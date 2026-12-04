@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build the app-facing data files. Offline: reads local JSON only, no network.
 
-Inputs : data/worst_reviews.json, data/apify/reviews_*.json, data/curated/*.json (optional)
-Outputs: data/app_places.json, data/app_places_streetview.json
+Inputs : data/worst_reviews.json, data/apify/reviews_*.json, data/curated/*.json (optional),
+         data/osm/roads_1700m.json (optional cache, made once by scraper/fetch_osm_roads.py)
+Outputs: data/app_places.json, data/app_places_streetview.json, data/app_places_drivable.json
 
 Safe to rerun at any time (when curated files land, or after new Apify dumps were added
 and scraper/build_dataset.py was rerun):
@@ -108,6 +109,128 @@ def haversine_m(lat1, lng1, lat2, lng2):
     return 6371000 * 2 * math.asin(math.sqrt(a))
 
 
+# --- "is this place on a drivable road" (estimate from OpenStreetMap geometry) -------------
+DRIVABLE = {"motorway", "trunk", "primary", "secondary", "tertiary", "unclassified",
+            "residential", "living_street", "motorway_link", "trunk_link", "primary_link",
+            "secondary_link", "tertiary_link"}
+WALKWAY = {"pedestrian", "footway", "path", "steps", "cycleway", "track"}
+ROAD_MAX_M = 25.0        # nearest drivable way (centre line) must be this close...
+ROAD_MAX_WIDE_M = 35.0   # ...or this close when it is a wide road (classes below)
+WIDE = {"motorway", "trunk", "primary", "secondary", "tertiary"}
+PED_MARGIN_M = 8.0       # ...and no pedestrian street nearer than it by more than this
+PED_ON_M = 12.0          # the pedestrian street itself must be this close to count
+ROAD_FIELDS = ["on_road", "on_road_basis", "road_distance_m", "road_name", "road_type",
+               "road_point", "walkway_distance_m", "walkway_type", "walkway_name",
+               "service_road_distance_m"]
+
+
+def load_roads():
+    """Cached OSM ways -> list of (kind, highway, name, is_area, [(lat, lng), ...]) or None."""
+    path = os.path.join(DATA, "osm", "roads_1700m.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            elements = json.load(f)["elements"]
+    except (OSError, ValueError, KeyError) as e:
+        warn("no usable OSM road cache (%s); on_road fields are null. "
+             "Run: python3 scraper/fetch_osm_roads.py" % e)
+        return None
+    ways = []
+    for el in elements:
+        t = el.get("tags") or {}
+        hw = t.get("highway")
+        pts = [(g["lat"], g["lon"]) for g in el.get("geometry") or [] if g]
+        if len(pts) < 2:
+            continue
+        closed = t.get("access") in ("no", "private")
+        no_cars = closed or t.get("motor_vehicle") in ("no", "private") or \
+            t.get("vehicle") in ("no", "private")
+        is_area = t.get("area") == "yes" and pts[0] == pts[-1]
+        if hw in DRIVABLE and not no_cars and t.get("area") != "yes":
+            kind = "road"
+        elif hw == "service" and not no_cars and t.get("area") != "yes":
+            kind = "service"
+        elif hw in WALKWAY or (hw in DRIVABLE and no_cars and not closed):
+            kind = "walk"
+        else:
+            continue
+        name = t.get("name:en") or t.get("int_name") or t.get("name")
+        lats, lngs = [a for a, _ in pts], [b for _, b in pts]
+        ways.append((kind, hw, name, is_area, pts, (min(lats), max(lats), min(lngs), max(lngs))))
+    return ways
+
+
+def _nearest(ways, lat, lng, kinds, pred=None, reach_m=400.0):
+    """Nearest way of the given kinds: (distance_m, highway, name, (lat, lng)) or None."""
+    ky, kx = 111320.0, 111320.0 * math.cos(math.radians(lat))
+    dlat, dlng = reach_m / ky, reach_m / kx
+    best = None
+    for kind, hw, name, is_area, pts, (s, n, w, e) in ways:
+        if kind not in kinds or (pred and not pred(hw, name)):
+            continue
+        if n < lat - dlat or s > lat + dlat or e < lng - dlng or w > lng + dlng:
+            continue
+        xy = [((b - lng) * kx, (a - lat) * ky) for a, b in pts]
+        if is_area:  # standing inside a pedestrian square counts as distance 0
+            inside = False
+            for (x1, y1), (x2, y2) in zip(xy, xy[1:]):
+                if (y1 > 0) != (y2 > 0) and 0 < x1 + (0 - y1) * (x2 - x1) / (y2 - y1):
+                    inside = not inside
+            if inside:
+                return (0.0, hw, name, (lat, lng))
+        for (x1, y1), (x2, y2) in zip(xy, xy[1:]):
+            dx, dy = x2 - x1, y2 - y1
+            L = dx * dx + dy * dy
+            t = 0.0 if L == 0 else max(0.0, min(1.0, -(x1 * dx + y1 * dy) / L))
+            px, py = x1 + t * dx, y1 + t * dy
+            d = math.hypot(px, py)
+            if best is None or d < best[0]:
+                best = (d, hw, name, (lat + py / ky, lng + px / kx))
+    return best
+
+
+def road_fields(ways, lat, lng):
+    if ways is None or lat is None or lng is None:
+        return {k: None for k in ROAD_FIELDS}
+    road = _nearest(ways, lat, lng, ("road",))
+    walk = _nearest(ways, lat, lng, ("walk",))
+    ped = _nearest(ways, lat, lng, ("walk",), lambda hw, name: hw != "footway" and hw != "steps"
+                   and hw != "cycleway" and (hw != "path" or name))
+    svc = _nearest(ways, lat, lng, ("service",))
+    rd = road[0] if road else None
+    rname = (road[2] or "unnamed") if road else None
+    out = {
+        "road_distance_m": round(rd, 1) if road else None,
+        "road_name": road[2] if road else None,
+        "road_type": road[1] if road else None,
+        "road_point": {"lat": round(road[3][0], 7), "lng": round(road[3][1], 7)} if road else None,
+        "walkway_distance_m": round(walk[0], 1) if walk else None,
+        "walkway_type": walk[1] if walk else None,
+        "walkway_name": walk[2] if walk else None,
+        "service_road_distance_m": round(svc[0], 1) if svc else None,
+    }
+    limit = ROAD_MAX_WIDE_M if road and road[1] in WIDE else ROAD_MAX_M
+    ped_txt = "%s '%s' %.0f m" % (ped[1], ped[2] or "unnamed", ped[0]) if ped else None
+    if road is None or rd > limit:
+        on = False
+        why = "no drivable road within %.0f m (nearest: %s)" % (
+            limit, "%s '%s' at %.0f m" % (road[1], rname, rd) if road else "none within 400 m")
+        if ped and ped[0] <= ROAD_MAX_M:
+            why += "; on/next to car-free %s" % ped_txt
+        elif svc and svc[0] <= ROAD_MAX_M:
+            why += "; only a service road at %.0f m" % svc[0]
+    elif ped and ped[0] <= PED_ON_M and rd - ped[0] > PED_MARGIN_M:
+        on = False
+        why = "car-free %s is nearer than drivable %s '%s' %.0f m" % (ped_txt, road[1], rname, rd)
+    else:
+        on = True
+        why = "drivable %s '%s' %.0f m away" % (road[1], rname, rd)
+        if ped and ped[0] < rd:
+            why += " (car-free %s also close)" % ped_txt
+    out["on_road"] = on
+    out["on_road_basis"] = "OSM-based estimate: " + why
+    return out
+
+
 def write_json(path, obj):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -140,6 +263,7 @@ def main():
         if pid not in known_ids:
             warn("curated place_id %s is not in worst_reviews.json, ignored" % pid)
 
+    roads = load_roads()
     center = (src.get("meta") or {}).get("center") or {}
     places, seen_places = [], set()
     for p in src["places"]:
@@ -161,6 +285,7 @@ def main():
         else:
             out["has_street_view"] = None  # not checked, NOT "no"
             out["street_view"] = None
+        out.update(road_fields(roads, out["lat"], out["lng"]))
 
         reviews, by_id = [], {}
         for r in p.get("reviews", []):
@@ -196,7 +321,7 @@ def main():
 
     sm = src.get("meta", {})
 
-    def meta_for(subset, extra_note=None):
+    def meta_for(subset, extra_note=None, extra_counts=None):
         notes = [
             "Reviews are individual customers' claims, not verified facts. Attribute them as such "
             "('one reviewer says...'); never state them as true about a business.",
@@ -205,16 +330,22 @@ def main():
             "it is hotlinked, not downloaded, and may stop working.",
             "place_id and review_id are stable keys. More places and reviews get appended by later "
             "runs and the order can change: key on the ids, never on array position.",
+            "on_road and the road_*/walkway_* fields are an ESTIMATE from OpenStreetMap geometry "
+            "(see on_road_basis), not a checked fact; null = no OSM cache at build time. "
+            "Road data (c) OpenStreetMap contributors, ODbL.",
             "picks = hand-curated funniest harmless reviews, best first; empty list and curated=false "
             "means the place has not been curated yet. reviews = all text reviews for the place.",
         ]
         if extra_note:
             notes.append(extra_note)
+        c = counts(subset)
+        if extra_counts:
+            c.update(extra_counts)
         return {
             "center": sm.get("center"),
             "radius_m": sm.get("radius_m"),
             "source": sm.get("source"),
-            "counts": counts(subset),
+            "counts": c,
             "curated_files_loaded": loaded,
             "notes": notes,
         }
@@ -227,8 +358,31 @@ def main():
         sv_places, "Subset of app_places.json: only places with has_street_view true."),
         "places": sv_places})
 
+    dr_places = [p for p in places if p["on_road"]]
+    out_dr = os.path.join(DATA, "app_places_drivable.json")
+    dr_sv = sum(1 for p in dr_places if p["has_street_view"])
+    write_json(out_dr, {"meta": meta_for(
+        dr_places,
+        "Subset of app_places.json: only places with on_road true, i.e. places a taxi can drive "
+        "past. on_road is an ESTIMATE from OpenStreetMap geometry: nearest drivable way within "
+        "%d m (%d m for primary/secondary/tertiary roads) and no car-free street within %d m "
+        "that is more than %d m nearer. Street View presence is CONFIRMED only where "
+        "has_street_view is true (%d of the %d places here; all confirmed ones are within 100 m "
+        "of SuiHub) and is otherwise ASSUMED, on the basis that Google Street View covers "
+        "drivable streets in central Athens. That assumption was NOT checked. road_point is the "
+        "closest point on the road: use it as the spot where the taxi passes the place." % (
+            ROAD_MAX_M, ROAD_MAX_WIDE_M, PED_ON_M, PED_MARGIN_M, dr_sv, len(dr_places)),
+        {"drivable_places": len(dr_places),
+         "drivable_with_confirmed_street_view": dr_sv,
+         "drivable_street_view_assumed_not_checked": len(dr_places) - dr_sv,
+         "drivable_total_picks": sum(len(p["picks"]) for p in dr_places)}),
+        "places": dr_places})
+    if roads is None:
+        warn("app_places_drivable.json is empty: no OSM road cache")
+
     for label, path, subset in (("app_places.json", out_all, places),
-                                ("app_places_streetview.json", out_sv, sv_places)):
+                                ("app_places_streetview.json", out_sv, sv_places),
+                                ("app_places_drivable.json", out_dr, dr_places)):
         print("%s (%.1f KB): %s" % (label, os.path.getsize(path) / 1024.0,
                                     json.dumps(counts(subset))))
     print("curated files loaded: %s" % (loaded or "none"))

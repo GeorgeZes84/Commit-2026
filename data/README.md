@@ -148,3 +148,34 @@ Notes:
   their distance from the coordinates and sorts them in; `has_street_view` stays null (unchecked).
 - Curated picks live in `data/curated/*.json`; add a new file for new places rather than
   editing an old one. Later files (by filename) extend earlier ones, duplicates are ignored.
+
+## Drivable filter (`on_road`)
+
+Three app files, same structure, all written by `python3 scraper/build_app_data.py`:
+
+- `app_places.json`: all places.
+- `app_places_streetview.json`: only places with `has_street_view: true` (panorama reference known).
+- `app_places_drivable.json`: only places with `on_road: true`, i.e. places a taxi can drive past.
+  Street View is CONFIRMED there only where `has_street_view` is true; for the rest it is
+  ASSUMED (Google Street View covers drivable streets in central Athens) and was not checked.
+
+Every place carries `on_road`, `on_road_basis`, `road_distance_m`, `road_name`, `road_type`,
+`road_point` (`{lat, lng}`, closest point on the road: where the taxi "passes" the place),
+`walkway_distance_m`, `walkway_type`, `walkway_name`, `service_road_distance_m`.
+
+`on_road` is an estimate from OpenStreetMap geometry, not a checked fact. It is true when:
+
+1. the nearest drivable way (motorway, trunk, primary, secondary, tertiary, unclassified,
+   residential, living_street and links; not `access=no/private`, `motor_vehicle=no`,
+   `vehicle=no`, `area=yes`; `service` roads do not count) is within 25 m of the place, or
+   within 35 m when it is a primary/secondary/tertiary road (wide, centre line far from the shops); and
+2. the place is not on a car-free street: no `highway=pedestrian` way or square, named path,
+   or road closed to motor vehicles within 12 m that is more than 8 m nearer than that road.
+
+Distances are from the place's map pin to the way's centre line. A place on a pedestrian
+street right at a corner with a road can go either way; `on_road_basis` shows the evidence.
+
+The road data is cached in `data/osm/roads_1700m.json` (all `highway=*` ways within about
+1,700 m of SuiHub), fetched once with `python3 scraper/fetch_osm_roads.py`. Without the cache
+the build still runs: the fields are null and the drivable file is empty.
+Road data © OpenStreetMap contributors, available under the Open Database License (ODbL).

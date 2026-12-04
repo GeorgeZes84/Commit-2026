@@ -25,6 +25,7 @@
    "has_street_view: true = a panorama reference is known; null = NOT CHECKED (it does not mean 'no').",
    "image_url is the place's cover photo on Google's image CDN (lh3.googleusercontent.com); it is hotlinked, not downloaded, and may stop working.",
    "place_id and review_id are stable keys. More places and reviews get appended by later runs and the order can change: key on the ids, never on array position.",
+   "on_road and the road_*/walkway_* fields are an ESTIMATE from OpenStreetMap geometry (see on_road_basis), not a checked fact; null = no OSM cache at build time. Road data (c) OpenStreetMap contributors, ODbL.",
    "picks = hand-curated funniest harmless reviews, best first; empty list and curated=false means the place has not been curated yet. reviews = all text reviews for the place."
   ]
  },
@@ -50,6 +51,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=D3S_SrdtV-U1euEZwb1CuQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=166.10214&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D3S_SrdtV-U1euEZwb1CuQ&heading=166.1&pitch=0"
    },
+   "road_distance_m": 94.2,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777505,
+    "lng": 23.7291805
+   },
+   "walkway_distance_m": 10.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Miltiadou",
+   "service_road_distance_m": 129.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 94 m); on/next to car-free pedestrian 'Miltiadou' 10 m",
    "curated": true,
    "picks": [
     {
@@ -397,6 +411,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IXRFUEw-5KKpKRtIQthGMQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=213.0377&pitch=-4.2678633&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IXRFUEw-5KKpKRtIQthGMQ&heading=213.0&pitch=0"
    },
+   "road_distance_m": 54.6,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794577,
+    "lng": 23.729663
+   },
+   "walkway_distance_m": 6.0,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 102.7,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 55 m); on/next to car-free residential 'Praxitelous' 6 m",
    "curated": true,
    "picks": [
     {
@@ -694,6 +721,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=184.79758&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=184.8&pitch=0"
    },
+   "road_distance_m": 45.3,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794995,
+    "lng": 23.7294107
+   },
+   "walkway_distance_m": 3.6,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Chrisospiliotissis",
+   "service_road_distance_m": 98.6,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 45 m); on/next to car-free pedestrian 'Chrisospiliotissis' 4 m",
    "curated": true,
    "picks": [
     {
@@ -1084,6 +1124,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeneVxDDJBUaMWaBabzPCEsCXN51GfAccfrEKbsdcDhZWKcMxZYm0mqJGUHDz66UmUQhkrIZEJAx_QcyuX8ygvioCO9iziVYptNO_9-ZHdBD0wsoiPZKLX8wePimOiB08dvzynV=w408-h612-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 46.6,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794848,
+    "lng": 23.7294996
+   },
+   "walkway_distance_m": 1.4,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 103.7,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 47 m); on/next to car-free residential 'Praxitelous' 7 m",
    "curated": true,
    "picks": [
     {
@@ -1551,6 +1604,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jX2RuYR6LILV-AzD1uZW2A&cb_client=search.gws-prod.grass&w=211&h=120&yaw=231.10423&pitch=7.58413&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jX2RuYR6LILV-AzD1uZW2A&heading=231.1&pitch=0"
    },
+   "road_distance_m": 65.8,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794538,
+    "lng": 23.7296868
+   },
+   "walkway_distance_m": 5.7,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 89.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 66 m); on/next to car-free residential 'Praxitelous' 6 m",
    "curated": true,
    "picks": [
     {
@@ -1943,6 +2009,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnmH1x9bP3XpQPknhuOC2nHWSI9DLMnhA97Pyh_LWJXuy-l9zmfFcv_HeT8HUpU0slRWae7vAGTUj_OhuUukHuMX9ias1YKwOJxfYsPY8Qy4XzJI88D7Tv85kGtZ8_yYPbzBugLw=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 65.8,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794538,
+    "lng": 23.7296868
+   },
+   "walkway_distance_m": 5.7,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 89.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 66 m); on/next to car-free residential 'Praxitelous' 6 m",
    "curated": true,
    "picks": [
     {
@@ -2410,6 +2489,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MifyQgfirqawPxNRNkRS0w&cb_client=search.gws-prod.grass&w=211&h=120&yaw=56.71684&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MifyQgfirqawPxNRNkRS0w&heading=56.7&pitch=0"
    },
+   "road_distance_m": 78.6,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9778214,
+    "lng": 23.7282719
+   },
+   "walkway_distance_m": 4.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Nikiou",
+   "service_road_distance_m": 166.8,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 79 m); on/next to car-free pedestrian 'Nikiou' 4 m",
    "curated": true,
    "picks": [
     {
@@ -2797,6 +2889,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=OtRHLvzSULljJ_5crrcdvw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=36.487957&pitch=7.5252914&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OtRHLvzSULljJ_5crrcdvw&heading=36.5&pitch=0"
    },
+   "road_distance_m": 52.6,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794538,
+    "lng": 23.7296868
+   },
+   "walkway_distance_m": 2.5,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 88.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 53 m); on/next to car-free pedestrian 'unnamed' 3 m",
    "curated": true,
    "picks": [
     {
@@ -3126,6 +3231,19 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLely64HytXhy_zqs7GYdtE5p2-XQPVg7g7njD_t83xtvwG8lZnn5_epUVJLoVIbPDD5FNiVu5QEYvJEENvjv1uIhtW5e8N1regQLEpJLd-g0pY3wuog2xpXTIDWfJGPoYL8lmjp=w114-h120-k-no-pi0-ya263.21362-ro-0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID44LyUOg&heading=248.7&pitch=0"
    },
+   "road_distance_m": 57.9,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794551,
+    "lng": 23.7297401
+   },
+   "walkway_distance_m": 4.5,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 82.7,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 58 m); on/next to car-free residential 'Praxitelous' 5 m",
    "curated": true,
    "picks": [
     {
@@ -3593,6 +3711,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2XMzBSyXuOpSFoC69Nnf8Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=223.831&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2XMzBSyXuOpSFoC69Nnf8Q&heading=223.8&pitch=0"
    },
+   "road_distance_m": 33.8,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9795418,
+    "lng": 23.7291545
+   },
+   "walkway_distance_m": 9.2,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 79.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free residential 'Praxitelous' 9 m is nearer than drivable tertiary 'Evripidou' 34 m",
    "curated": true,
    "picks": [
     {
@@ -4060,6 +4191,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=61.45365&pitch=1.3674257&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=61.5&pitch=0"
    },
+   "road_distance_m": 32.1,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794901,
+    "lng": 23.7294674
+   },
+   "walkway_distance_m": 4.2,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 90.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free residential 'Praxitelous' 4 m is nearer than drivable tertiary 'Evripidou' 32 m",
    "curated": true,
    "picks": [
     {
@@ -4447,6 +4591,19 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEpOwOPqsB2LHRv9U3Kj2sphFw6_w7M_Y0DNEjmUq9zFk6iCpnNhikH2CIs8OX8E_jDlQQlXXNNnxLQXoVGYAYsAAQT8PAK_wuGwsAJZlaI8vsfrOhdic6yduvtiDvhthRpWkE=w114-h120-k-no-pi0-ya0-ro0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICBtdfjXQ&heading=0.0&pitch=0"
    },
+   "road_distance_m": 30.0,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777885,
+    "lng": 23.7286492
+   },
+   "walkway_distance_m": 6.6,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 201.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 30 m); on/next to car-free pedestrian 'Nikiou' 9 m",
    "curated": true,
    "picks": [
     {
@@ -4844,6 +5001,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-D7BTuLT2cxdYODjouRMVg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=316.5698&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-D7BTuLT2cxdYODjouRMVg&heading=316.6&pitch=0"
    },
+   "road_distance_m": 38.2,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794538,
+    "lng": 23.7296868
+   },
+   "walkway_distance_m": 3.5,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 95.7,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 38 m); on/next to car-free pedestrian 'unnamed' 3 m",
    "curated": true,
    "picks": [
     {
@@ -5304,6 +5474,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLesAskkkGFojwmk7sy8-Wm5j5ZuWLcUFEYmyTaTLkUU11whkGDxs93i9u4eo_9gD0Np15cmzGzeKj5sf5mdqWndMRDiKwiUPe7b2XzW2wmTn0bIRTuHQ8bV_BXb1hwsRNTcu0Q=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 34.8,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794538,
+    "lng": 23.7296868
+   },
+   "walkway_distance_m": 5.0,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 95.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'unnamed' 5 m is nearer than drivable tertiary 'Evripidou' 35 m",
    "curated": true,
    "picks": [
     {
@@ -5771,6 +5954,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uyCzXcTnXMX2QqI1K_VByw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=342.52792&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uyCzXcTnXMX2QqI1K_VByw&heading=342.5&pitch=0"
    },
+   "road_distance_m": 8.6,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777512,
+    "lng": 23.7291706
+   },
+   "walkway_distance_m": 6.6,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 177.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 9 m away",
    "curated": true,
    "picks": [
     {
@@ -6128,6 +6324,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QbDJK4a9C-feQeR00xKtpA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=169.6544&pitch=-1.8007773&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QbDJK4a9C-feQeR00xKtpA&heading=169.7&pitch=0"
    },
+   "road_distance_m": 33.0,
+   "road_name": "Πλατεία Αγίων Θεοδώρων",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794405,
+    "lng": 23.7300089
+   },
+   "walkway_distance_m": 0.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 76.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'unnamed' 0 m is nearer than drivable tertiary 'Πλατεία Αγίων Θεοδώρων' 33 m",
    "curated": true,
    "picks": [
     {
@@ -6595,6 +6804,19 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctrx8VRgulyPTF-iLB4_b_b2sfsFRqVfINn99urKSCbyuxr6hyWGqItSGrGLtV-Pb895j0XpP8PLbmmEWwNwIOb2G2sXSFupeM2of_N8Iw1hYqntjIJsQGNoIUHc_meVSodhrB=w114-h120-k-no-pi-0-ya269.5-ro0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICR-rfccA&heading=0.0&pitch=0"
    },
+   "road_distance_m": 5.0,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777819,
+    "lng": 23.7287461
+   },
+   "walkway_distance_m": 2.3,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 208.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -6912,6 +7134,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bi7W9kGzVG37pdvoRLD6rQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=291.13138&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bi7W9kGzVG37pdvoRLD6rQ&heading=291.1&pitch=0"
    },
+   "road_distance_m": 97.4,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9778459,
+    "lng": 23.7280006
+   },
+   "walkway_distance_m": 5.1,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Vyssis",
+   "service_road_distance_m": 151.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 97 m); on/next to car-free pedestrian 'Vyssis' 5 m",
    "curated": true,
    "picks": [
     {
@@ -7379,6 +7614,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=37JxTFZIZyZlH4vQeBK8Iw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=329.6402&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=37JxTFZIZyZlH4vQeBK8Iw&heading=329.6&pitch=0"
    },
+   "road_distance_m": 4.6,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777336,
+    "lng": 23.729394
+   },
+   "walkway_distance_m": 2.7,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 164.7,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -7846,6 +8094,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=moPxlF6WkObfJTLYPrwGzg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=221.19252&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=moPxlF6WkObfJTLYPrwGzg&heading=221.2&pitch=0"
    },
+   "road_distance_m": 21.3,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.979613,
+    "lng": 23.728724
+   },
+   "walkway_distance_m": 5.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Agiou Markou",
+   "service_road_distance_m": 63.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Agiou Markou' 5 m is nearer than drivable tertiary 'Evripidou' 21 m",
    "curated": true,
    "picks": [
     {
@@ -8243,6 +8504,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GTU6JFzjCLK0FVjEaTI7Fg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=224.85521&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GTU6JFzjCLK0FVjEaTI7Fg&heading=224.9&pitch=0"
    },
+   "road_distance_m": 72.9,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.977846,
+    "lng": 23.727988
+   },
+   "walkway_distance_m": 7.8,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 176.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 73 m); on/next to car-free pedestrian 'Aiolou' 8 m",
    "curated": true,
    "picks": [
     {
@@ -8620,6 +8894,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CDNb876HOHGzHwMXdT3Wnw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=333.0214&pitch=-18.010662&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CDNb876HOHGzHwMXdT3Wnw&heading=333.0&pitch=0"
    },
+   "road_distance_m": 5.4,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777967,
+    "lng": 23.7285445
+   },
+   "walkway_distance_m": 2.5,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 222.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -8909,6 +9196,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N2xT3KhZ5EJBMRJ3wjOqsg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=17.568989&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N2xT3KhZ5EJBMRJ3wjOqsg&heading=17.6&pitch=0"
    },
+   "road_distance_m": 101.5,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9796959,
+    "lng": 23.7282232
+   },
+   "walkway_distance_m": 5.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Vyssis",
+   "service_road_distance_m": 143.4,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 101 m); on/next to car-free pedestrian 'Vyssis' 5 m",
    "curated": true,
    "picks": [
     {
@@ -9316,6 +9616,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N2xT3KhZ5EJBMRJ3wjOqsg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=17.568989&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N2xT3KhZ5EJBMRJ3wjOqsg&heading=17.6&pitch=0"
    },
+   "road_distance_m": 101.5,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9796959,
+    "lng": 23.7282232
+   },
+   "walkway_distance_m": 5.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Vyssis",
+   "service_road_distance_m": 143.4,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 101 m); on/next to car-free pedestrian 'Vyssis' 5 m",
    "curated": true,
    "picks": [
     {
@@ -9776,6 +10089,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCDglKUHyatfvaSK_2sr4hhDn6wzjVrCFvEJqwzIdAK9ZU7xCSRN4KcfyD5LC-IZMSxMYZsrICu26X97Wqdik0GSmA8DUrTLcMd8ktfZXIpG-ue7JwHxGKnaJI8t7FJwPgTylM3A=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 64.6,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.977846,
+    "lng": 23.727988
+   },
+   "walkway_distance_m": 12.2,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 185.8,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 65 m); on/next to car-free pedestrian 'Aiolou' 12 m",
    "curated": true,
    "picks": [
     {
@@ -10136,6 +10462,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcNQ4t-GlZlft0fgKpGNEZW7ujpaLGup0oKIeu3J-WBYUwKIK0CCSXU86icVFYP2AcoR2H29FUelgNfqV6pCrUzPKcug0KB75SxH9cdIonGXEKSLkCY9JzpdqaJEKFJe9sbYGw=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 9.1,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777783,
+    "lng": 23.7287958
+   },
+   "walkway_distance_m": 7.1,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 214.5,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 9 m away",
    "curated": true,
    "picks": [
     {
@@ -10496,6 +10835,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3PbE9lgjkuTXeYC-qP2y1bm_1Ev8LWBjQ1T2GDfu8clPXAbHiMxBabcT4Gnaui8Fnc_9a_6mauRBOqoP19bO5QP-vkTDaLgxgIf1sYY6sCg5OO0yfkXgyvpVe4-2d0L01H9cD=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 16.4,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777871,
+    "lng": 23.7286733
+   },
+   "walkway_distance_m": 5.8,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Limpona",
+   "service_road_distance_m": 227.3,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Limpona' 6 m is nearer than drivable residential 'Kolokotroni' 16 m",
    "curated": true,
    "picks": [
     {
@@ -10856,6 +11208,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd24_4KqN0rEMPPoxRXbdfGjBi-AvVf_cI1J9O-lTG0COSIV6QhiaOTK8nUlu93jBI5N9KLeXQslMuxZP9T68cYFbr72Ny0E1_9KlrP6-Sew6MEUMCNNd3_YROzEDVyE9XsaaH6=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 2.7,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9776552,
+    "lng": 23.7302906
+   },
+   "walkway_distance_m": 0.6,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 121.6,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 3 m away",
    "curated": true,
    "picks": [
     {
@@ -11208,6 +11573,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeISMNKEtttrCxOQaMLBOa-Tk65vthb-qA9i9JAEuMhP_zZ2PvEuw7ORZNjYcLfymDgYNlABXFHUva4Hu06n3YmIOjq48h65t8V7fiqDabl9ce5wOb9UhOFrhzXyiOhPjjdwJSlmA=w408-h296-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 32.8,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.97769,
+    "lng": 23.7298952
+   },
+   "walkway_distance_m": 4.2,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Klitiou",
+   "service_road_distance_m": 168.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 33 m); on/next to car-free pedestrian 'Klitiou' 4 m",
    "curated": true,
    "picks": [
     {
@@ -11568,6 +11946,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQezP8nbZaY1NgHsWdhprga3P_P2rL2eqv3h1JpbbXRBOJMBXEuW-Gr-pvB-vgJK7RBawln4ypSe1mGDr13t3TBNDtu40XDRutZfKwLR16lDPkdM3E2iEvWcNau50lZUWuc-Z_0MgJ2QhX=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 31.3,
+   "road_name": "Voreou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9776612,
+    "lng": 23.7278209
+   },
+   "walkway_distance_m": 4.8,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Plateia Agias Eirinis",
+   "service_road_distance_m": 254.6,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Voreou' at 31 m); on/next to car-free pedestrian 'Plateia Agias Eirinis' 5 m",
    "curated": true,
    "picks": [
     {
@@ -11928,6 +12319,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLerbKbm_tgbUgiwH9wvuqe_SeIOqHdSTpM_t3wU74Wte_pTC0_aeeMsbBPXk8Y0edAbBtTEA6-aasihB-IO8bpvL6eVdRQ9K1MK6u_Ayrq-ChNcwVQTTPsU9jArV2jis19mckakcA=w408-h408-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 36.0,
+   "road_name": "Athinaidos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9768952,
+    "lng": 23.7283262
+   },
+   "walkway_distance_m": 2.0,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Plateia Agias Eirinis",
+   "service_road_distance_m": 273.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Athinaidos' at 36 m); on/next to car-free pedestrian 'Plateia Agias Eirinis' 2 m",
    "curated": true,
    "picks": [
     {
@@ -12288,6 +12692,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_I0_E-IX9jHP53ejhtqAfcbSpzZaD9KhFtJKjbHlRIAiofxfBRf8au4d75448SMqeRPBRNuaPn7mqZ6eJrjRGuI3mYgq31OlY6aOEXvL1x4S1Dn1pIf0Q8j-zVlP-c6pXUEfhsvXg3P_E=w426-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 26.9,
+   "road_name": "Voreou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9776582,
+    "lng": 23.7277871
+   },
+   "walkway_distance_m": 5.0,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 237.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Voreou' at 27 m); on/next to car-free pedestrian 'Aiolou' 5 m",
    "curated": true,
    "picks": [
     {
@@ -12648,6 +13065,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhUwKQ0d98G13a40p39fTx8DCGV85ehovSTqcFKaovJYY6ktrmeKaZBQmRopIaIIMuLxZd-xPDDMWODwe18n_3JtMH5Cb1Lkw-Z6rVXUWfic2F9tKj4GU5Q81r6yAanW_xhwI=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 36.5,
+   "road_name": "Agias Eirinis",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9769905,
+    "lng": 23.7276146
+   },
+   "walkway_distance_m": 6.1,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 244.3,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Agias Eirinis' at 37 m); on/next to car-free pedestrian 'Aiolou' 6 m",
    "curated": true,
    "picks": [
     {
@@ -13008,6 +13438,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXJ3bWlir55aL29NoWq_d2ZvPoLKNm6N_VXaHbwnLBR2b0vH8j1ItXbfKjEAAISHYXrnsO6FI0nwfUQky7FUnDjWqmn4Uk1e3Fl9rnwR_C3V6r0yb7HsUKnxc-6s4CIVeS3s-xLMe9uyM=w426-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 13.0,
+   "road_name": "Athinas",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9784314,
+    "lng": 23.7265934
+   },
+   "walkway_distance_m": 6.1,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 98.7,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable tertiary 'Athinas' 13 m away (car-free pedestrian 'Vyssis' 8 m also close)",
    "curated": true,
    "picks": [
     {
@@ -13368,6 +13811,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnVe0oXBw8MxmcA382Jupk4DYyRe5AxqyzuO7pp1pOPmeiowMY59JPaSP-1Yh-Zt9LRAGVILKSCJjqDoG7PGlQiz2nIDQ5402606BkGpKtGnETs5MZoUu5M42Rjpa2ICCm4m_PeSX76d6o=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 50.9,
+   "road_name": "Sofokleous",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9808522,
+    "lng": 23.7285294
+   },
+   "walkway_distance_m": 9.1,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 40.3,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Sofokleous' at 51 m); on/next to car-free pedestrian 'Aiolou' 9 m",
    "curated": true,
    "picks": [
     {
@@ -13720,6 +14176,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcty-HKWrmrVNvEQUM3Bt2GsUOFi2v5Ygju--r0B33Xdk-qIuInLr9dmWwcRYq93ldGCTglL8EMsnruPSMYHhCtYuSJNKj-uUA_evFvdgpzBtU2O5Wo9uA_ZcAWNlHr2mIZQuVw=w426-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 7.9,
+   "road_name": "Athinaidos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9769197,
+    "lng": 23.7281094
+   },
+   "walkway_distance_m": 9.4,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 251.6,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Athinaidos' 8 m away",
    "curated": true,
    "picks": [
     {
@@ -14080,6 +14549,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRpVrgK7yczJTWU0Z-LMxvxycdclzqyX-0j_RKUQYIwE1Sc8doS3MctfRgJfBgG7Zt9uOQG3R1kM35VQi246k5Kb5H0F1K5ecD5iXSJ0bBRWAOisutdrkmKrmcE8o3lfohzr_cPg=w408-h612-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 17.5,
+   "road_name": "Athinaidos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9768317,
+    "lng": 23.7289105
+   },
+   "walkway_distance_m": 5.6,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Kalamiotou",
+   "service_road_distance_m": 223.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Kalamiotou' 6 m is nearer than drivable residential 'Athinaidos' 18 m",
    "curated": true,
    "picks": [
     {
@@ -14424,6 +14906,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_JlSjSPXqCy05VTG_2Cl0OSrHudboNPvoFS9w9Vzh4bWGDlp1T-eKyWCd6WWCBRL41aogcZYcRl8DIQDxoInSFbSiLFItYIZQyRGgML9yDVNGWsWmKY7qh_WQMfJgJrXzaa7U1hfz5jvU=w408-h612-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 8.0,
+   "road_name": "Ιωάννου Παπαρηγοπούλου",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9789821,
+    "lng": 23.7314927
+   },
+   "walkway_distance_m": 2.7,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 19.0,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Ιωάννου Παπαρηγοπούλου' 8 m away",
    "curated": true,
    "picks": [
     {
@@ -14784,6 +15279,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-6p3tXi8TOqJ94TD2hwC_lua9SJHUTNXYFZ68nOpyrAGYVNuN4VBX1AXwUS8xDuaTZA0Vw7FrpF0qhEi_9GRVqro-AJLedjWWIUnWCeWPqbpi5vm0LJR7sB-xS0tiwSlki9w_Lg=w408-h613-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 5.0,
+   "road_name": "Athinaidos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9769642,
+    "lng": 23.7277429
+   },
+   "walkway_distance_m": 5.9,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 269.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Athinaidos' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -15144,6 +15652,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2jx2-Iu2TZbwr4X-I4_Ou5P_HS6gp4MXMhIEnsGU3kqQG7jfgj0aY2CF8k6uAOD0BQZAIKHsyewIIOnHhOKu3UPffxV1sQyBDHsKE_Dlsqj_OOsg8PKqNPU1_AT_pcmtXaOID=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 5.3,
+   "road_name": "Agias Eirinis",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9769924,
+    "lng": 23.7276012
+   },
+   "walkway_distance_m": 6.5,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 272.1,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Agias Eirinis' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -15504,6 +16025,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7EcZzag4Y-Jx1Wfs4-l93usg-Yt8hPod2f6W7F8qaYPXPQ4kWSsjP9xwm5HjR5VX1uZ94DH5xlFI4CBj27qxOT9hQ1MNUqLf2H2N3msV1KVVTyZ39d8OBOWVvIFPZ68a555Ueo9RPnddH=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 15.9,
+   "road_name": "Agias Eirinis",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9769979,
+    "lng": 23.7275616
+   },
+   "walkway_distance_m": 9.9,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 269.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Agias Eirinis' 16 m away (car-free pedestrian 'Aiolou' 10 m also close)",
    "curated": true,
    "picks": [
     {
@@ -15864,6 +16398,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLciF--8VMAvmXM61F4kO0mieh6zzj_0gn-A2JczY1vgaAScYcVZaflOku1nM4kmuRqtk_1dbpZdz09ElKkM5MQR_mwe0IKeMn_SfvEGayUSLD8lKVAs4UbgX8YmOYdST2hbcrxGypIx89k=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 2.5,
+   "road_name": "Pallados",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9788662,
+    "lng": 23.7262882
+   },
+   "walkway_distance_m": 34.6,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Kairi",
+   "service_road_distance_m": 40.0,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Pallados' 2 m away",
    "curated": true,
    "picks": [
     {
@@ -16224,6 +16771,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXiL4KbYNnXu2qlo3tV9fHFnQ5cy809n2rkGDjEC7IqqDKv0Ss0hPgIwrmokRPfgUsY1JMKAFYMxtMEuJ1QHo9iuJSWZJLMJMRe8ulQSALEq6Sy5VFCPS9mPj3z-btuG9HUmkc8hjtbyA=w408-h541-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 60.3,
+   "road_name": "Athinaidos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9767934,
+    "lng": 23.7292363
+   },
+   "walkway_distance_m": 6.1,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Ermou",
+   "service_road_distance_m": 178.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Athinaidos' at 60 m); on/next to car-free pedestrian 'Ermou' 6 m",
    "curated": true,
    "picks": [
     {
@@ -16584,6 +17144,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLezzpdCQtOO3_YnaJD-CPVeZYBv0mLPojOOkTNY5kHT7aJqUT0SAOe-4au4Hnv-07czFU9_7QNU8-I799D_Up_H9rCgMQ3lNnAuFOJTAvn9U1GiruZnrkccIap-JmvU4CuuZEIjToXFZjOG=w408-h724-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 58.3,
+   "road_name": "Mitropoleos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9757012,
+    "lng": 23.7290934
+   },
+   "walkway_distance_m": 9.8,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Ermou",
+   "service_road_distance_m": 171.8,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Mitropoleos' at 58 m); on/next to car-free pedestrian 'Ermou' 10 m",
    "curated": true,
    "picks": [
     {
@@ -16944,6 +17517,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-I78VTLRMyRhO0XR2jGYHFAcXUAoZNbdW71BGnM3FXp6PU5lyk6IZQ1yKRhxV1QUzTmM1jbw9IMbEbGRZ5ddbW_OLq6tz6hjCVXSATkIE7u3YLqJBuAbf_l0GL6fi54-_YbMu=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 9.2,
+   "road_name": "Agias Eirinis",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9771375,
+    "lng": 23.7267689
+   },
+   "walkway_distance_m": 3.5,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 226.8,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Agias Eirinis' 9 m away",
    "curated": true,
    "picks": [
     {
@@ -17284,6 +17870,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZG4sKS1hC9tziNvlIdJ7E_cDyztkGsVl95l8HwOMI8Yc5pEGW_OJu2XfIAeNOc7cvfJs5JCJZhjlFEN9hHQzxn8tUT9kMd5ayhvsx_GV-rswcXRC2oaUbAxkpmF6lyogqQzsp6Fdfuz0=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 7.7,
+   "road_name": "Sofokleous",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.980944,
+    "lng": 23.7279711
+   },
+   "walkway_distance_m": 9.0,
+   "walkway_type": "footway",
+   "walkway_name": "Στρέιτ",
+   "service_road_distance_m": 10.2,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable tertiary 'Sofokleous' 8 m away",
    "curated": true,
    "picks": [
     {
@@ -17644,6 +18243,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAyvAguWnIZtGo1JYURejNYinKC6njRsEpgphtQydvXtJgPRCVz_bJOXNQswDSRY_0aXeXbE3OP0ux1l3CAMTg0Vg2KdyZOZDRggxilDED5d8xTPN6WQk5yq6EP7UJHIsG2p3T=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 8.4,
+   "road_name": "Lekka",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9771448,
+    "lng": 23.7317104
+   },
+   "walkway_distance_m": 3.5,
+   "walkway_type": "footway",
+   "walkway_name": "Στοά Γ. Κωνσταντακοπουλου",
+   "service_road_distance_m": 185.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Lekka' 8 m away",
    "curated": true,
    "picks": [
     {
@@ -17996,6 +18608,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeM1R0CECANyHYJTnITu2Ef-oLWdhIs_BubhryJfyq4BacU-qbJaEmgR_OMwrOK662PdmrVn7C3kGOFPTLXaZBrq7gQ_az_3pmwZH0Dwk_TpNCZa4bqkQwiVFqLK0Qx-YU3cJIQdBT79-wh=w408-h299-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 8.5,
+   "road_name": "Ανθίμου Γαζή",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9779505,
+    "lng": 23.732319
+   },
+   "walkway_distance_m": 1.8,
+   "walkway_type": "footway",
+   "walkway_name": "Στοά Εστίας",
+   "service_road_distance_m": 138.2,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Ανθίμου Γαζή' 8 m away",
    "curated": true,
    "picks": [
     {
@@ -18356,6 +18981,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHrjvOn3YKkO3z75H0Fe6QVxY-iDHQ9WNZJVHfW3jqEMVRTXnS5TT3Kgt8IEfMch_nZYHUJ-YjoDScKA1qZ7-pYtK8pDS2_LB5rddSoBmkRbAg_Xu1eev55hvLBUdfm5OcxR85_19FyTJN=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 16.7,
+   "road_name": "Mitropoleos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.975855,
+    "lng": 23.7283929
+   },
+   "walkway_distance_m": 5.9,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Kapnikareas",
+   "service_road_distance_m": 152.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Kapnikareas' 6 m is nearer than drivable residential 'Mitropoleos' 17 m",
    "curated": true,
    "picks": [
     {
@@ -18716,6 +19354,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8wzZ9jynJhERpMiBFvcISUF8KuIaS09RWhjqCNVzU8dPvx9NsVmSBhw813SOE5y4M_XfshGEZzQ22QKpw3cwEeepo8XtxrKCyeqyHt4drRcmNJnftUcB9-ppti2Weoka3sAK0XsLrgEUc=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 6.2,
+   "road_name": "Aiolou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9762588,
+    "lng": 23.7275118
+   },
+   "walkway_distance_m": 15.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Mitropoleos",
+   "service_road_distance_m": 216.8,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Aiolou' 6 m away",
    "curated": true,
    "picks": [
     {
@@ -19076,6 +19727,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTLq4cDsMQUVdAZLlijDRozTjfAlbmkOInRMBULFdVEc__oxVhyNVgbVFnfClUsYtCR-sGeGTts2HzeKYv6kcMDfsj1QqofgamZmrZ9pHcHB8mAK6DMyTv5uckuu1PVDKOCfcTNw=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 3.2,
+   "road_name": "Protogenous",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9781262,
+    "lng": 23.7256475
+   },
+   "walkway_distance_m": 33.7,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 101.0,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Protogenous' 3 m away",
    "curated": true,
    "picks": [
     {
@@ -19428,6 +20092,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBmLy5DG_iVHCyORhf2-_AGsF9yZ6HgXe_xHv4mCCCFAyecstfzpFEKCnZ0WeigaKMP-2ZaxHnylSLJbxgi_yGW8Y_e0_N-iw8UOVw4r8uJzx66KHCVDhmiXyEavifZykqAdBRqioDqd8=w408-h725-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 11.8,
+   "road_name": "Stadiou",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.9790489,
+    "lng": 23.7324286
+   },
+   "walkway_distance_m": 4.6,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 105.3,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable primary 'Stadiou' 12 m away",
    "curated": true,
    "picks": [
     {
@@ -19788,6 +20465,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe6Z_R1cClYI0F-CgwdirtsXIjwVa8iH-loYY-NdTZUAPHBXMmO0v1m-QXEUdgONjg7n52yrYXXGgmSiydVLNGbCkLU_k1LZnHWeUXad67ZYvczJ-pkl3WAvsGSDvAUn-RurFFvFQ=w408-h408-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 15.7,
+   "road_name": "Ermou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9766866,
+    "lng": 23.7263301
+   },
+   "walkway_distance_m": 7.9,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 244.3,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Ermou' 16 m away",
    "curated": true,
    "picks": [
     {
@@ -20148,6 +20838,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfne9jnhmS6iv8dQ7dO3uJmuPgc0SCjsaCusdIwYCvIcHrYMKAZscaRxpw11ZsHDt9WWwYdaIDJBYiTShamcWuPJw8hjFkrSgI9yaezjKa12TTO-j-mYGguHWwkkr3CkBMVAXXk=w431-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 13.4,
+   "road_name": "Agiou Dimitriou",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9795806,
+    "lng": 23.7259037
+   },
+   "walkway_distance_m": 44.8,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 60.3,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Agiou Dimitriou' 13 m away",
    "curated": true,
    "picks": [
     {
@@ -20508,6 +21211,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9v32u1lQApRMajL59e2aUuJWDOn0sERy5-NR1WXrKe69KVuktdmwMgNfhbPjVGJm6YnNctA9UZ1QelFWNb0A0a2QKblX7OiORptYlwyU6_xn-jJNcXTg6uh3suPaq6U74ID963alPtKlk=w408-h541-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 7.4,
+   "road_name": "Mitropoleos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9758142,
+    "lng": 23.7285781
+   },
+   "walkway_distance_m": 5.2,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 123.2,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Mitropoleos' 7 m away",
    "curated": true,
    "picks": [
     {
@@ -20860,6 +21576,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJp2msV5-upuWsEwGeVXtTqBDKdeEoGIo36nd8t_6uXvKe8w0e0lAFCMw1sMdYbUvzQNGLDo2pJ06Ae3IGb7P1hR21LMYkkraIV6R5eWSYIgzET2m5GcDNGYsERdVSZt3xG_2MQw=w408-h271-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 12.1,
+   "road_name": "Athinas",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9769108,
+    "lng": 23.7261971
+   },
+   "walkway_distance_m": 4.5,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 229.5,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable tertiary 'Athinas' 12 m away",
    "curated": true,
    "picks": [
     {
@@ -21220,6 +21949,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWwUKned18yw7kjS0j-vxWSS5dKI-7PicqSHu2xxDSmJhkhKNJ0lAEHEqS4Xf-klFGFB8GDxtMSO-2L76WwxDs01dx4_QDXxqg_r-48RYne9oM6EEfNoXUJnC17POgK0QI5Qwm5IplHOU=w426-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 8.1,
+   "road_name": "Mitropoleos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9757651,
+    "lng": 23.7288015
+   },
+   "walkway_distance_m": 4.9,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Mnisikleous",
+   "service_road_distance_m": 114.5,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Mitropoleos' 8 m away (car-free pedestrian 'Mnisikleous' 5 m also close)",
    "curated": true,
    "picks": [
     {
@@ -21580,6 +22322,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeehIZpdDQd6Ao5y1sxQrrAD7NTTR0J8jjOzzdgNqYgKIsUKk6WOPZsGziS5FzKy_auUxWt3WSNJjceeAudmOt9T7oEs1G0Ka0vWHPLFmAi51bvC690GYJ66P9DwK9xK68EtwY3=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 43.5,
+   "road_name": "Mitropoleos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9754485,
+    "lng": 23.730449
+   },
+   "walkway_distance_m": 3.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Fokionos",
+   "service_road_distance_m": 160.6,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Mitropoleos' at 43 m); on/next to car-free pedestrian 'Fokionos' 3 m",
    "curated": true,
    "picks": [
     {
@@ -21940,6 +22695,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfB0Xpw_5DsknQAuiGdWvCeC55oR9BsPOQr-YqC31hOLa-Wo6krpaimxYuF9AzBTdPVd7A3IYTY0FcVARwd4huAS4zop2axmNE0rehfx1A8vysfagmr16C7LkiqZ5RevKgnPXhT=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 37.1,
+   "road_name": "Stadiou",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.9780729,
+    "lng": 23.7332298
+   },
+   "walkway_distance_m": 1.0,
+   "walkway_type": "steps",
+   "walkway_name": null,
+   "service_road_distance_m": 182.8,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: primary 'Stadiou' at 37 m)",
    "curated": true,
    "picks": [
     {
@@ -22260,6 +23028,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQ8-2usQDCxP1PQb1lAt6dbV809x4lUkSzhlJQP4XTtyRIF8BblQMzi1Yt08Jto5UWZIE0OGPc2rYTHKDm0U4hWFdUpO1TDenP66wjbx_ddCso9Dn9C8QEAQLTaQ7M90LOln6wOA=w426-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 41.4,
+   "road_name": "Ermou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9766563,
+    "lng": 23.7265631
+   },
+   "walkway_distance_m": 2.6,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Mitropoleos",
+   "service_road_distance_m": 275.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Ermou' at 41 m); on/next to car-free pedestrian 'Mitropoleos' 3 m",
    "curated": true,
    "picks": [
     {
@@ -22620,6 +23401,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcw2V0W7KSw7aP3-OvMeisu5cZu84A0zhXxxxs98uekggpquiyOJ_hnqf1lVJTe-Vn_9-YJlkb4vsZw2v_Lo2H8jkEGuN88PKHrbjWX9TQyjq1CE3P0ma8HniHjJRNqU3XjDMASGg=w408-h255-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 4.5,
+   "road_name": "Miaouli",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9768828,
+    "lng": 23.7257167
+   },
+   "walkway_distance_m": 0.3,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 235.5,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Miaouli' 4 m away",
    "curated": true,
    "picks": [
     {
@@ -22980,6 +23774,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJ1kRL1iOkGM-hlE-XNLbeVIadrqHvKoFOxTiqA9hGr-g_UoZNl0ukk9ygFKj-f9Zaz4ykZHsvoG5hhqVY9mZDo4q0PVdBUJLw_grNPPGDJCbgei_kNzXpzLG69CR6wvgMCZT0NN4twTxU=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 11.5,
+   "road_name": "Σωκράτους",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9802236,
+    "lng": 23.7257708
+   },
+   "walkway_distance_m": 9.5,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 47.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Σωκράτους' 12 m away",
    "curated": true,
    "picks": [
     {
@@ -23340,6 +24147,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLei1b_MXCc8gdptrLKwMe49UpWjbNByR5GUW59Wx29-Eb0XTdWUGGFsrGkYXZV5RnpwTi1dDLxoonJNPNMxjILQwdFjOK1LoFF5czJ0LU8TOCVH9xThf919eQ-vYQVRfJbjZEWuIA=w408-h274-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 4.2,
+   "road_name": "Lekka",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9765596,
+    "lng": 23.7321527
+   },
+   "walkway_distance_m": 6.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Αξαρλιάν Αθανασίου",
+   "service_road_distance_m": 258.3,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Lekka' 4 m away",
    "curated": true,
    "picks": [
     {
@@ -23700,6 +24520,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLerhYeOH87L3R_ckjQ9f5fgqVlXiijmEhSIWnweOU_egQ2JhYK_e6egA-b_n0M3-mu2_aWR0x1CGtpLp3FTfNhO32F8A6QXVIdDOvh81BdZ2SMXmExqOmxBldaql6sjJtbJop26o3Ul4Bw=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 5.4,
+   "road_name": "Aisxilou",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9787603,
+    "lng": 23.7251093
+   },
+   "walkway_distance_m": 29.0,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Iroon Square",
+   "service_road_distance_m": 70.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Aisxilou' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -24060,6 +24893,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcz-Gsp_ySHVsnTOFt5gU-mTQDIKESIW87DWWh08XrJ8Q61OnqDyYWhf6m42Db_4rXvpjknFy1VyTTxlYxCs3N99ZSdV7GjejJuJbeEQljBg1feCVUAriH3eufsGtAmgmDuGFfO=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 67.9,
+   "road_name": "Ermou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9766345,
+    "lng": 23.7267312
+   },
+   "walkway_distance_m": 9.2,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Κηρυκείου",
+   "service_road_distance_m": 248.4,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Ermou' at 68 m); on/next to car-free pedestrian 'Κηρυκείου' 9 m",
    "curated": true,
    "picks": [
     {
@@ -24420,6 +25266,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRO4g6XbLFMi7IU9jw2Cj75wGsu52ARuRFrKBUFEkdGMbyvZab0L39Q9xftY7yQeQds3EXnQ9Rv0hboHJPBXoGc-gIqAhMV_w93a1MQd6b8JlLudvEr7Jj3hbTK13UbMBV-bVShw=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 42.8,
+   "road_name": "Perikleous",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9765548,
+    "lng": 23.731874
+   },
+   "walkway_distance_m": 4.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Diomeias",
+   "service_road_distance_m": 264.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Perikleous' at 43 m); on/next to car-free pedestrian 'Diomeias' 4 m",
    "curated": true,
    "picks": [
     {
@@ -24780,6 +25639,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDg_d_IQ3MydmaojyFRDww1ao44gKnrSjC5bTwZfC-XiU0Apn-ehO_A9euNsUqfILYyuYHCeIwWZxXnox_6LUJyZGtZRFUyYjHinN2e4Zb23nGGDPmYRHYd7oyMQxoocybRG738w=w408-h267-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 50.8,
+   "road_name": "Athinas",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9818781,
+    "lng": 23.727459
+   },
+   "walkway_distance_m": 41.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Kratinou",
+   "service_road_distance_m": 9.9,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Athinas' at 51 m); only a service road at 10 m",
    "curated": true,
    "picks": [
     {
@@ -25140,6 +26012,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvaNeWTBe_sULOSFxABZSYiOwgD4uBE6tlXd50ot1xfKcJoo2x0Jpgv9-FfFU5JoENSMB2NMea05GsP2afDSIygDOc-vSYEC1ltoU0xUWZyF8DhPgi1KZ8x1c1icZByTkmeLac=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 18.0,
+   "road_name": "Mitropoleos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9755334,
+    "lng": 23.729895
+   },
+   "walkway_distance_m": 16.8,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 87.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Mitropoleos' 18 m away",
    "curated": true,
    "picks": [
     {
@@ -25500,6 +26385,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfAwlFuAqSz4oZnfuPm124TAPJhWTjFWBqAwp9Nl-nslaHJrv0Z-pmnuq_1mOj8kcsMjI6VgX1xGm0ZfEhjiaDOiprN60V4SjEQbDO7wbOra5cMrBGLCCWwihsQl93eHiveZ4RIEkNv4hX=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 54.1,
+   "road_name": "Ermou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9766876,
+    "lng": 23.7263225
+   },
+   "walkway_distance_m": 15.5,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Mitropoleos",
+   "service_road_distance_m": 287.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Ermou' at 54 m); on/next to car-free pedestrian 'Mitropoleos' 15 m",
    "curated": true,
    "picks": [
     {
@@ -25860,6 +26758,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQFhOfCXCeGNqFS8cadG3ErAfHtU3U1YtpCn0xVcDQU9jCBDmeUGW4CbWQEJZ-oy24AMDdI7UOVEUBHDXLzCt1ZZAjHVh1E5p_OAfL67s8Mq1qzn6KN7gJPm2uWFv4jeqF419J=w533-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 47.6,
+   "road_name": "Perikleous",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9765434,
+    "lng": 23.7319711
+   },
+   "walkway_distance_m": 1.3,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 266.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Perikleous' at 48 m); on/next to car-free pedestrian 'Diomeias' 12 m",
    "curated": true,
    "picks": [
     {
@@ -26220,6 +27131,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMnimpd0z6Yg3vKD1zZnfpN6-JNVVevCz0f7GlaU13YPYBfE9m9mwnowLt1di3KvwJ393081dfGe-VDzTpZuP8c9ugfbX5pTzls5XfnQF0T9HZYMXZKCt4n8DhPP8g5fgm3WX1=w408-h271-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 15.8,
+   "road_name": "Agias Theklas",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9769106,
+    "lng": 23.7252551
+   },
+   "walkway_distance_m": 30.3,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 230.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Agias Theklas' 16 m away",
    "curated": true,
    "picks": [
     {
@@ -26580,6 +27504,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfissvWodDZUYLWBTngZtRkXBxoXz5qt0dkiV_QyqJuu9ZwKYEkIsr0uklXiefZjTmSRHDpyz30e6InYE_g_kgbKHcLqfILno525Vg3QcfBYt9rxEAIKqkKcdEWiZGERrOhTk7tMpcbxRA=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 36.5,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9767325,
+    "lng": 23.7259464
+   },
+   "walkway_distance_m": 2.0,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 287.3,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Ermou' at 36 m); on/next to car-free pedestrian 'Ifaistou' 24 m",
    "curated": true,
    "picks": [
     {
@@ -26940,6 +27877,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_bjujdvDvm_wJVPHMczlwz1Mx2fCWuyEuFJlMSkLnxHUhqd1uHicvkDm3ys_N7-6KR0Vx7dbyl1wOZ-DfT2IWgwMjUIQaN3Vq4p-6u5zB7HRo-GCCS7LJfhl1epAdpjBOwOntAA=w408-h255-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 43.4,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9767707,
+    "lng": 23.7256251
+   },
+   "walkway_distance_m": 15.5,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Ifaistou",
+   "service_road_distance_m": 291.3,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Ermou' at 43 m); on/next to car-free pedestrian 'Ifaistou' 16 m",
    "curated": true,
    "picks": [
     {
@@ -27300,6 +28250,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgjig5sLgHG3NpCwzdowIE3e6sWYeQ-fdV22y48fDhUtKWIzoqOiElQWJwsQnk0XvKRA1mtmmMs3oA6UJ38HRgY7hO6_386m7IyqPTkOpb01nCoA0WeFKvWssR_-6PZfp7LFxlNCFEU2_e=w408-h510-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 13.3,
+   "road_name": "Mitropoleos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9752663,
+    "lng": 23.7320536
+   },
+   "walkway_distance_m": 9.6,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 196.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Mitropoleos' 13 m away",
    "curated": true,
    "picks": [
     {
@@ -27660,6 +28623,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLceZEkwyNDNrXVVQj3eDi8P-BjSQkZ45qbdjcxf9MsjXHg9uLeWSg6hrD1LhvxbBqjoVpXq0R7XzDW2CaMnXNlk31vAa_kmmYT7ecf3_BeAdk83w4YEC0gkZZoCcoiGyQNYV4bE=w427-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 20.6,
+   "road_name": "Areos",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9755886,
+    "lng": 23.7257096
+   },
+   "walkway_distance_m": 0.6,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Adrianou",
+   "service_road_distance_m": 314.7,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Adrianou' 1 m is nearer than drivable living_street 'Areos' 21 m",
    "curated": true,
    "picks": [
     {
@@ -28020,6 +28996,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccSKU61c-FsRgfaFE3WJ8uz5Y1X-E-d7EMkKZ9x3H6D95ttApj5VvuqbQUFpcc6V4lcc4vIaIvsuFZnZCJodl5U1hGW7nk8z5eL5wgjCQuBE_SlTyMJy_7EyxQ2NeP-nFDmR27Q3nj6Bu_=w426-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 13.2,
+   "road_name": "Theatrou Square",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9806559,
+    "lng": 23.724547
+   },
+   "walkway_distance_m": 27.4,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 103.3,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Theatrou Square' 13 m away",
    "curated": true,
    "picks": [
     {
@@ -28380,6 +29369,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0UP2JeYDNDFWNURKd_LS0B1Hg4cMVhuCj05F9vx8q45iukJGCD5idSwGa_0CpsZUe53RoulhVeTeVexSVZL5wJ3H_kLaOV6MZOtvUWgK508nkNJr6le1nvAGbSWJRBSgozTRkyQ=w648-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 28.8,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9769109,
+    "lng": 23.724549
+   },
+   "walkway_distance_m": 8.2,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Normanou",
+   "service_road_distance_m": 227.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Normanou' 8 m is nearer than drivable tertiary 'Ermou' 29 m",
    "curated": true,
    "picks": [
     {
@@ -28740,6 +29742,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLciGn8xG818VvsLhrI35ekrZOfuKLmPaOFYCII2lpKIP2DxwzEIvHQ_v7oZ14nwrqWJML9VN9eRR5OhclCzO_hdXmNZIiNQKVYt7eb00MLAXnW2YPGQCgkedljkpF_z0UKy-gw=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 1.0,
+   "road_name": "Patroou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9748378,
+    "lng": 23.7312687
+   },
+   "walkway_distance_m": 26.5,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Ipitou",
+   "service_road_distance_m": 121.7,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Patroou' 1 m away",
    "curated": true,
    "picks": [
     {
@@ -29100,6 +30115,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0UHYAGGgxk38xDQnRYOYpZu9bNwGM-cbVmj1q0yM8Q-OnObvN6MlM1EDT1T-CiR5LIwA8b7PNi3UxNPzbzSgbD3SBamf_wqKzXQhxMz4ZWHVzJxdWlYT7OfWXfumzmEIkppDfGw=w408-h402-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 32.5,
+   "road_name": "Areos",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9755572,
+    "lng": 23.7256913
+   },
+   "walkway_distance_m": 1.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Adrianou",
+   "service_road_distance_m": 326.9,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: living_street 'Areos' at 33 m); on/next to car-free pedestrian 'Adrianou' 1 m",
    "curated": true,
    "picks": [
     {
@@ -29460,6 +30488,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeksSkYhH9fd-utGAJ4Pz_XjnVfCXUWBPiigeGtt_qOKJi1Ozs2Bcn6keYmQ8ebSKNVCuEd_DTZCubUL7zwnad--StpF-3kB400A5Y7npBinbDRebHAJc-bIrnl7oWmxpftjl-b=w408-h402-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 42.2,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9769124,
+    "lng": 23.7245375
+   },
+   "walkway_distance_m": 7.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Normanou",
+   "service_road_distance_m": 237.9,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Ermou' at 42 m); on/next to car-free pedestrian 'Normanou' 7 m",
    "curated": true,
    "picks": [
     {
@@ -29820,6 +30861,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCYDWxYVu_keNkvaazPFVmkxQUYIquTglwLOGjOkd3--5vNw41F5e9aSrlyx64rKpkeIGIXzi0el0ZGJSX9-T0IaaDPk1nb5ixlrC41XHXPvBdo7iw0N908cRAErx0T7cNRuvcOw=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 8.3,
+   "road_name": "Mitropoleos",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9752113,
+    "lng": 23.7325589
+   },
+   "walkway_distance_m": 4.5,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 206.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Mitropoleos' 8 m away",
    "curated": true,
    "picks": [
     {
@@ -30180,6 +31234,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUSNr9BFc3qIilXWUf5ykN2tKgu9wfgpq5leE9w2EiYtqGfOJISoa4ZEE_YdwoOhrLtbpIDIXNxOoJAPFXcUXNC1W_Wm-ey3xfnsWP74nZ9S78raR_c86N62q6SHp83XpR__YH=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 37.8,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9769594,
+    "lng": 23.7241768
+   },
+   "walkway_distance_m": 1.7,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Avissinias Square",
+   "service_road_distance_m": 219.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Ermou' at 38 m); on/next to car-free pedestrian 'Avissinias Square' 2 m",
    "curated": true,
    "picks": [
     {
@@ -30540,6 +31607,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfFVI3f3PoE0OimDZk-5oF7XDNTB6VF_fOeNRMWQ_kWkV7XPW_6ghWFr6rIGsy3i89z4RPmgHrv4jYT1ZXeM4jmxEA3p8YFQfGmInUrbfZg-F_U7NdN4EJqlOJ0JGzJOLVJJ3VXvQ=w408-h291-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 7.5,
+   "road_name": "Ναυάρχου Αποστόλη",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9782348,
+    "lng": 23.7234554
+   },
+   "walkway_distance_m": 7.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Taki",
+   "service_road_distance_m": 38.0,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Ναυάρχου Αποστόλη' 7 m away (car-free pedestrian 'Taki' 7 m also close)",
    "curated": true,
    "picks": [
     {
@@ -30890,6 +31970,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcApFDoymd63kHNwvTogSlXrDB4xY4KzreKlA6Xes5UpJsxihpTeklq9MqsQ6wtam4Za8O7coaxSb0CN70xPIbZ2HfHvtIy9H88stGySwlrUmIshZr67WNi45gxbA5r8AHoZs0kWPcr2WSt=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 22.9,
+   "road_name": "Karageorgi Servias",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9763058,
+    "lng": 23.7338273
+   },
+   "walkway_distance_m": 3.8,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 183.8,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Karageorgi Servias' 23 m away",
    "curated": true,
    "picks": [
     {
@@ -31250,6 +32343,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAJBuzOkjYKQbS0bFaw3Y7UfO1gMS1lxQzEyAFYgd9PR9y5C9y4nRyvVxATIOcej8ZTXfuDdSc9A3uxbq2SLL4_4_kpAeqjNlXlLPYhYmBkbGhjUf_5LWwmE6GbD7yXzZd7C-HRf4oKd1m=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 31.8,
+   "road_name": "Κυρρήστου",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9739931,
+    "lng": 23.7276568
+   },
+   "walkway_distance_m": 5.0,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 103.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: living_street 'Κυρρήστου' at 32 m); on/next to car-free pedestrian 'unnamed' 5 m",
    "curated": true,
    "picks": [
     {
@@ -31610,6 +32716,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDWp568KmNHenGzSWemOOGqoqTf8uETSulHCD1F6V1N0Dmj8vP6Rq3n9edNQYEKjooNj4hOWQk1Xfi4fLp2cWAjmQvDWJZyXl8y6ANCWBciOsdPzr7O3AFB6Jvm311amdmxcPs=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 28.2,
+   "road_name": "Πλατεία Συντάγματος",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.9757971,
+    "lng": 23.7340458
+   },
+   "walkway_distance_m": 2.2,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 186.0,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable primary 'Πλατεία Συντάγματος' 28 m away (car-free pedestrian 'Πλατεία Συντάγματος' 16 m also close)",
    "curated": true,
    "picks": [
     {
@@ -31970,6 +33089,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9g5lQIv8ssjENAqxSGMizHN-XMIMVqDmQEFSB1Ayn2_m-FdkyE6LgzZACGnPpKHwI1CEpO7hoKtLvT8uMt-HXELP3Av0p-JkWQgqPRTWG-HnMJqBMjg6n-H7VS8RILSPxLKE=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 7.7,
+   "road_name": "Ναυάρχου Αποστόλη",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9781041,
+    "lng": 23.7232761
+   },
+   "walkway_distance_m": 4.0,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Christokopidou",
+   "service_road_distance_m": 49.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Ναυάρχου Αποστόλη' 8 m away (car-free pedestrian 'Christokopidou' 4 m also close)",
    "curated": true,
    "picks": [
     {
@@ -32330,6 +33462,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxYwy-Z6urz34sBmJAwni7evzLTQcEhrEmtgkhPFPHDTaf2xbPwa0XgZY3EsiISkCWIXl-DNx-nYpjRsYdpilA84tKgUxxrA2vp_LTrT8hfKN80kDWvs_i2Z2UkEN3geft6EJulGzcmYAs=w408-h271-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 4.2,
+   "road_name": "Λεπενιώτου",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9783455,
+    "lng": 23.7232591
+   },
+   "walkway_distance_m": 4.7,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Αγαθάρχου",
+   "service_road_distance_m": 22.1,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Λεπενιώτου' 4 m away",
    "curated": true,
    "picks": [
     {
@@ -32690,6 +33835,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdykskkDkHXPN6kaa4McwyD8uInFZ1HsS4XTx7BEyOr6eQnUvu3N414QgGS_fEZ9iJsTPcTL9r_PbZlqhOw9n3MbKZUD4GbgeWFDUKYWxNH7Em0rV6CqEjfpdIW-Ak6dVBwpy-C7g=w408-h612-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 33.2,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.977045,
+    "lng": 23.723519
+   },
+   "walkway_distance_m": 2.2,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Agiou Filipou",
+   "service_road_distance_m": 189.8,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Agiou Filipou' 2 m is nearer than drivable tertiary 'Ermou' 33 m",
    "curated": true,
    "picks": [
     {
@@ -33050,6 +34208,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGyhn7ADXUD7NRGUPSId4p8fxTYpgFCD1k0djvNttS-TT2tI8pS7OHAYL80vv1rTMNNlYIxeL0aRNSAefkwLmZAHAOiuDEbbEG8svjAsd77Y_hojIFMerZg-rHCRYo7lv-A2Fj4JKU2AX1=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 7.9,
+   "road_name": "Menandrou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9819494,
+    "lng": 23.7247367
+   },
+   "walkway_distance_m": 70.2,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 159.6,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Menandrou' 8 m away",
    "curated": true,
    "picks": [
     {
@@ -33410,6 +34581,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4G5XcdZRN4fFOFHxSsmu5PdahB5ibDAe9gFkvfUPoLjq7qyv0IrvtOZa_1gdM_N4tBYVjMyUmQ6X-uExeeN-Z6hktGcobWmv6gcgsuUiTeei9RY84QV6NKnE3lhUiQr3U7XRU3A=w408-h543-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 1.5,
+   "road_name": "Αρίωνος",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9774,
+    "lng": 23.7229339
+   },
+   "walkway_distance_m": 2.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Avliton",
+   "service_road_distance_m": 112.1,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Αρίωνος' 2 m away",
    "curated": true,
    "picks": [
     {
@@ -33770,6 +34954,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCNSfEnhNyuKMzah87yHs50l13tIVHNPrgYGh1on5RQ0ECmo_y_m7izzDeRSVY-CVsUEVDoQ-e5YPHPEh9BhdTl3LytA4XvysNRqPlju1S03IrimCyKfG9lW2cPX5xcFAu7nvp=w426-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 56.7,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9770598,
+    "lng": 23.7234023
+   },
+   "walkway_distance_m": 0.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Agiou Filipou",
+   "service_road_distance_m": 208.9,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Ermou' at 57 m); on/next to car-free pedestrian 'Agiou Filipou' 0 m",
    "curated": true,
    "picks": [
     {
@@ -34130,6 +35327,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctTUD2ew1BDgLPR9QkAUdpB65t5rO2PzwOyvjTWoTPp5BNdXk2AQcz6R4BsqQp6dQ2NuCqTbA7dw9P5A-b4osUxlYWBC8VaiLjI_hC1wGNgu4c8HxFgUVga2fHeWxP3WYCGuFxdXzGCOtE=w408-h356-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 4.0,
+   "road_name": "Avliton",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.977222,
+    "lng": 23.7228637
+   },
+   "walkway_distance_m": 21.8,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Avliton",
+   "service_road_distance_m": 133.5,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Avliton' 4 m away",
    "curated": true,
    "picks": [
     {
@@ -34490,6 +35700,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOsAZ7nVrzYrdGgvRqokmtKemT03KNsSatzpZwXtV4vx0Yak0fxHWB_zzvtpA7D9OLAWYQhgvvrZp5Eyb-8rrucP_Xxg6kwOHZ6HzPGo0J0Vea-eqy6j9SYnqvMb4bL61q7vrohw=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 11.5,
+   "road_name": "Nikis",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9744739,
+    "lng": 23.7331068
+   },
+   "walkway_distance_m": 44.9,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 172.3,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Nikis' 11 m away",
    "curated": true,
    "picks": [
     {
@@ -34850,6 +36073,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLexve6CgFtvgtYiAjHHSQvT6M0Hf46MOMwRHbCvo4gw8kH84W1yjzrvgmbuLw0frGwJG34FiV0ZYn2qWtb_VkOxpocB0S7az-Eqs7zun5TNQv-7iAV67vPk1bmlsv033tQ9U40=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 2.5,
+   "road_name": "Vrysakiou",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9747821,
+    "lng": 23.7244945
+   },
+   "walkway_distance_m": 16.0,
+   "walkway_type": "steps",
+   "walkway_name": null,
+   "service_road_distance_m": 380.1,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Vrysakiou' 3 m away",
    "curated": true,
    "picks": [
     {
@@ -35210,6 +36446,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNdBrxH13umSCHlkaAObEl1JaoHUXS9iTo8Px7dqc8Mgmh71s9F-jIGEPwrMPZvWHe3bdNvZM_bZjHE5ePXQZbzjPnkDea_IWA9cdAeK4PTK9ktdHJVHiCR_42ybElx-XxaiJtXy_1aFgk=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 35.6,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9771259,
+    "lng": 23.7228715
+   },
+   "walkway_distance_m": 7.1,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Astigos",
+   "service_road_distance_m": 179.8,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Ermou' at 36 m); on/next to car-free pedestrian 'Astigos' 7 m",
    "curated": true,
    "picks": [
     {
@@ -35570,6 +36819,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZ0It-qqCAWucejSoEjZhmcEeeCjRXwKP3Z2dsA2J-pGZLWUqhXj3ZhzI80TowV9__cu-ceWRKCtM70S6KJfXtaeNZ_wo3ujDaOWkDNHtgSmgOpwwoGYwZtMZaJnWwJ-CMYTRw=w408-h510-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 6.2,
+   "road_name": "Λυσίου",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9733896,
+    "lng": 23.7286248
+   },
+   "walkway_distance_m": 13.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Ερεχθέως",
+   "service_road_distance_m": 149.8,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Λυσίου' 6 m away",
    "curated": true,
    "picks": [
     {
@@ -35930,6 +37192,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhPCxDu1KwdwlIenfI38dZVk17S5XNFvQelqMNaTFck_hBkItEgnj2B6oP9pp6uowRB_avlp8d8OIp5xNDblRu93fmix-FpTKNVv5FYkyF_wOzZEKzPmfr6BSliXvE4FbrVbTj=w408-h304-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 33.6,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9771345,
+    "lng": 23.7228103
+   },
+   "walkway_distance_m": 6.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Astigos",
+   "service_road_distance_m": 177.4,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Astigos' 6 m is nearer than drivable tertiary 'Ermou' 34 m",
    "curated": true,
    "picks": [
     {
@@ -36290,6 +37565,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGDzpxaQbbn6RR88JWPZnrSDkXJP2_CU9cvMNBXdyCMkMXsFDQ-YX2BVQ9KzDl5_j4lquxyD6tD-9azyI4n53CqJs3MghxHHj4KRc0qp9BNZBSjQgqeT9I7hnKUnCiGnMNGfRpRicUMjSy=w408-h307-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 14.9,
+   "road_name": "Plateia Omonia",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.9837515,
+    "lng": 23.7278883
+   },
+   "walkway_distance_m": 15.2,
+   "walkway_type": "tertiary",
+   "walkway_name": "Athinas",
+   "service_road_distance_m": 150.0,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable primary 'Plateia Omonia' 15 m away",
    "curated": true,
    "picks": [
     {
@@ -36642,6 +37930,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjl-TGcA8Ix6y_-Jh-Cs8IkYxVuyf1DuZl_anK2tlY9vDPdbPrpmjx7a-MlNkSnnoK8mux7lXqYuyZS6E8M5D9w0q0puNgr-SFzLQery7v4uijnZPchPrV6grQk874BoyzD4PPQvHkYy8=w408-h541-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 11.0,
+   "road_name": "Asklipiou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9816953,
+    "lng": 23.7346363
+   },
+   "walkway_distance_m": 12.2,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 50.6,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable tertiary 'Asklipiou' 11 m away",
    "curated": true,
    "picks": [
     {
@@ -37002,6 +38303,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVwlKGAjc-PPPCFm__6LGbbiXOFeh5rvHekgji7xDQL7uQXyC3E9-jDm0KgYkl949Zfag0hlHrmMfsDMM4HpnJJSKI4VvmD45U273Ilx_6sMGV8XHvUQmQfxyyx37KBa5pRfdD=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 37.3,
+   "road_name": "Ermou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9771612,
+    "lng": 23.7226318
+   },
+   "walkway_distance_m": 3.6,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Astigos",
+   "service_road_distance_m": 181.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Ermou' at 37 m); on/next to car-free pedestrian 'Astigos' 4 m",
    "curated": true,
    "picks": [
     {
@@ -37362,6 +38676,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMYGnr9Dmi0Ls7b_deBrPY2tcO0gzUMj7zlGCLdYk8p1eOC1gagvbEt-OwBfjd5FWS4kMzrJCPzoP1Ru9T-0DFQwUWVIFfjULPwrX5RCmzD3tjxm4v_LjS1Pwymm9rnCbRqdgc5aRkWm4N=w417-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 15.6,
+   "road_name": "Othonos",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9750186,
+    "lng": 23.7343346
+   },
+   "walkway_distance_m": 9.8,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 111.3,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable tertiary 'Othonos' 16 m away",
    "curated": true,
    "picks": [
     {
@@ -37722,6 +39049,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPy05I5_ebldLdW8osh2RyXW3pHxUG1aZs6xHfQkMv7dE5WWwRCqL4AQwrC9NKS6ZHiwu-NbkVPCeITu-bPJhBdwAaJKDu6YqRCeM5RRvlB0sRgn1G2y6VNMq939BAZiNtg01DNa2uGzs=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 42.0,
+   "road_name": "Themistokleous",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9842394,
+    "lng": 23.7307777
+   },
+   "walkway_distance_m": 5.7,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Κάνιγγος",
+   "service_road_distance_m": 84.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Themistokleous' at 42 m); on/next to car-free pedestrian 'Κάνιγγος' 6 m",
    "curated": true,
    "picks": [
     {
@@ -38082,6 +39422,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4PtEiTZA1eR7JkSTlya61KFN6mQEg23QCON4gwxdU0p4BdcZuRyVmuGFtG8e4Jbh4Ynjl158quCkfQVx5jwraDi3KnyU30T4Tt-QBWVLSFhHMdBsmbDy5ABO2m1yGLbUsi8VEoq48pi0T=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 199.8,
+   "road_name": "Apostolou Pavlou",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9743626,
+    "lng": 23.7199195
+   },
+   "walkway_distance_m": 4.5,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 227.6,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: living_street 'Apostolou Pavlou' at 200 m)",
    "curated": true,
    "picks": [
     {
@@ -38442,6 +39795,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqf01VnjD8KH9KejcRsoj5vV-9vqD6JWUT_-BZvyFMHaXFNfrun--JdwsunjlfpexsVjG7O4l_tQbfypkFe5RqeIAaTw7dsW_PH8OUA7ib154FlPVjoqyUk0I3e3Sp3_S0uq6Wtw=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 0.3,
+   "road_name": "Μονής Αστερίου",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9723783,
+    "lng": 23.732051
+   },
+   "walkway_distance_m": 3.9,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Κυδαθηναίων",
+   "service_road_distance_m": 46.5,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Μονής Αστερίου' 0 m away",
    "curated": true,
    "picks": [
     {
@@ -38802,6 +40168,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdin5cqK0nFSGPtXjwTGqZfjrlhtUrQTtwyb73nj2ll722cne0mJ3317Q9FTtJgqlQCI_m_y0vT2eYcenIiP9gWMKTPHxJ-rke9hFdfaGo4xrCUGqX6zpRT7vF58sY4oDPBeSRf=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 178.2,
+   "road_name": "Vasilis",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.975574,
+    "lng": 23.7194218
+   },
+   "walkway_distance_m": 8.9,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 171.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Vasilis' at 178 m)",
    "curated": true,
    "picks": [
     {
@@ -39162,6 +40541,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfSldBXFcBNorZjVtAvQCYc929vM8rNvfxDjFadx7asPnCBtUZAPlieNBbtUy_yiSmmZDrZCcN0wVYvm8L4RQCUilM4KOPU3SPKk1nX202qDhx0rHI-uyOnHs9DAwHB6cha3h_s6r3f3XU=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 16.9,
+   "road_name": "Sellei",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9715703,
+    "lng": 23.7300983
+   },
+   "walkway_distance_m": 4.8,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Adrianou",
+   "service_road_distance_m": 139.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Adrianou' 5 m is nearer than drivable living_street 'Sellei' 17 m",
    "curated": true,
    "picks": [
     {
@@ -39522,6 +40914,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJfDye4s3FkOsLxVXcQgDgkBCDUIqQstf2sL38SQsj-6Kth4PJUAMIoGJdrFrr1fiNrQWGyVbu45yuKfesm8wusV_XS0EWBL2AMf8MxeD5N_i1ABs2lytoBcmB25_0Xaj7_Ca0=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 186.5,
+   "road_name": "Στράτωνος",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9720554,
+    "lng": 23.728734
+   },
+   "walkway_distance_m": 25.9,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 361.9,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: living_street 'Στράτωνος' at 187 m)",
    "curated": true,
    "picks": [
     {
@@ -39882,6 +41287,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcO7Z-uBnI7mIwQOEYC-2jZhsx0tYHxOhOSeoJ2J1JlR9_ZOXVVD1jXclKbid89CeVWNsu5_rOTlM2cUyWnG3HFjp_XkwuWXKKQk9LCDIyrKEMixy7UKnXElYuTQjXWVGyimfNV=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 207.9,
+   "road_name": "Erechtheiou",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9697514,
+    "lng": 23.7250347
+   },
+   "walkway_distance_m": 16.9,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 303.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Erechtheiou' at 208 m)",
    "curated": true,
    "picks": [
     {
@@ -40242,6 +41660,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLckleGAftiGBZngfNEwJu2ng6K-E408ppLakGADqL3XG8c5ixXOJ8WIdjUba6Br7P211QSBSx2oqsUtIW_wvQPqnf51JzUEDr7HTdXYNX4DitN8CbtlNWQ1SCVPGsaD6QEBcsNg=w620-h240-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 6.6,
+   "road_name": "Αγίας Μαρίνας",
+   "road_type": "living_street",
+   "road_point": {
+    "lat": 37.9740233,
+    "lng": 23.7199364
+   },
+   "walkway_distance_m": 11.8,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 93.0,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable living_street 'Αγίας Μαρίνας' 7 m away",
    "curated": true,
    "picks": [
     {
@@ -40602,6 +42033,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdcXXP1k_r-boBEytFbwr-d1Bc5GEPvZ9PKgq_YH1axgSiCWqZuLogzEOUKIw6bLxN7hOhR4Vlqiob0lKkgs1Lx3McigaoFjLihK8g-z1uIVkjJZl2XFVLQjAxPSRla4J6vlcWC=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 19.4,
+   "road_name": "Panagi Tsaldari",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.9796975,
+    "lng": 23.7181684
+   },
+   "walkway_distance_m": 6.2,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Salaminos",
+   "service_road_distance_m": 196.4,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Salaminos' 6 m is nearer than drivable primary 'Panagi Tsaldari' 19 m",
    "curated": true,
    "picks": [
     {
@@ -40962,6 +42406,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfiH2iE9yUOFcWuL95sgfFzmVN37HyzyJtFNaCGSc8tyR2WjUsAZ6P7IaEJw7ri5F6btRFisgcAljUwzbgXAau9tTjjGuiDuDn1kjK3kWWac70lZpwgaC7O4BXH8Nwd1fjxvEdl=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 213.2,
+   "road_name": "Vasilissis Amalias",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.9733881,
+    "lng": 23.7352259
+   },
+   "walkway_distance_m": 0.5,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 209.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: primary 'Vasilissis Amalias' at 213 m)",
    "curated": true,
    "picks": [
     {
@@ -41322,6 +42779,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRBsIkZSLCUa7FkediERaZBCHklXLjy9Xy0wluo7AaccX4MCiSX5de4o56NFpgqZ5iU6I_LrSgSqVy30z57l_vzULNgQFNyjYYEqGwSt-vUEI40Zpz2XauropZgeN5OgJhLtBzcw=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 13.9,
+   "road_name": "Koubari",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9759403,
+    "lng": 23.7406042
+   },
+   "walkway_distance_m": 21.6,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 87.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable tertiary 'Koubari' 14 m away",
    "curated": true,
    "picks": [
     {
@@ -41682,6 +43152,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfojxXyP3boijNwH5C5ZhDSyCWfhBDOyOS2TLNRCMZSDe0hjvGDN-vAFnPDQhetJk0QvEXkDxbHw_S2w9pxqrrNBoNO8LAVNA_R-heWBlU5BbeioBwxSX7xkCbN-yesjJ_kOEPm7Q=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 12.1,
+   "road_name": "Achilleos",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.9852896,
+    "lng": 23.7209133
+   },
+   "walkway_distance_m": 29.3,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 65.6,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable primary 'Achilleos' 12 m away",
    "curated": true,
    "picks": [
     {
@@ -42042,6 +43525,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLczhbavFLkMvyjaqFlTr7fBVzmEtEZpR9Aah_u1DgyoVKYJKL8hVdnwr4DYy6-V70IRs3VtiYae4k-Tz5Eb7BUuiL4kS66JMdQfOUxBvEEmjpQ60qb_gAOjLzth05lys6zXVHxw=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 116.9,
+   "road_name": "Andrea Syngrou",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.9692988,
+    "lng": 23.7317685
+   },
+   "walkway_distance_m": 26.1,
+   "walkway_type": "path",
+   "walkway_name": null,
+   "service_road_distance_m": 223.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: primary 'Andrea Syngrou' at 117 m)",
    "curated": true,
    "picks": [
     {
@@ -42402,6 +43898,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzRRkmwDiOLuvxigEyFviR4TZ7AD87KEv_oTYEzH4iSs6r-swV_XD6nkZBY68VI31rUQpd-wvVGgh3ZV5qPWzzGiTc4hjMbis01Gy4Fh5DTWi2lzmdE4CLnYc5aKTBBXBTeld4=w408-h261-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 65.2,
+   "road_name": "Χατζηχρήστου",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9678967,
+    "lng": 23.7282795
+   },
+   "walkway_distance_m": 25.0,
+   "walkway_type": "steps",
+   "walkway_name": null,
+   "service_road_distance_m": 135.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Χατζηχρήστου' at 65 m)",
    "curated": true,
    "picks": [
     {
@@ -42762,6 +44271,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBTbPbcQ4LVBvtimdY-dTaGon-vMlpZe2_KyLTCkVzOk8mn-68X9vkCVzmwZsysFUou8JQcs6Zi83ljl4_jZD2c1poI6BlR0HZ5K871xLyKZIkie94Rl0_EaiNDh9Dr-FLbZJy=w408-h272-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 65.2,
+   "road_name": "Boumpoulinas",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9889099,
+    "lng": 23.7334889
+   },
+   "walkway_distance_m": 57.2,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 124.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Boumpoulinas' at 65 m)",
    "curated": true,
    "picks": [
     {
@@ -43122,6 +44644,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8Sq9opPLObGX6IgOKzpaVQloPsRCrWuxpknXGdgVaneTvfMGaYdnDyHLt2WEtIz45O4JVS7a7WYxpCMc9DjUGN6DJ0xLYxUixmk4TgktU1SLM9zGU-n1P7egj-sUDfSir95uKVA=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 41.8,
+   "road_name": "Vasilissis Sofias",
+   "road_type": "primary",
+   "road_point": {
+    "lat": 37.975674,
+    "lng": 23.7444936
+   },
+   "walkway_distance_m": 1.2,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 93.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: primary 'Vasilissis Sofias' at 42 m)",
    "curated": true,
    "picks": [
     {
@@ -43482,6 +45017,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdi0qN8Jp8501QYz9QUPxePdyR4HS3IVtfpv5Hj3V8naJv8prfoB6uPeN4tFlwJBF6_H1vuYSgHCedRw03AWsaH2cQFfkyBjfXud00D2Zy_TbjwdQL_PMkJiEjnYG_i3-Z8xrzrre01KjiZ=w408-h544-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 114.1,
+   "road_name": "Mouson",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9663758,
+    "lng": 23.7224699
+   },
+   "walkway_distance_m": 3.1,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 116.6,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Mouson' at 114 m)",
    "curated": true,
    "picks": [
     {
@@ -43842,6 +45390,19 @@
    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjcRDSDIwMonkOWGVfoNnPCT_-_r7Nec6P4nufp7KnUItiEjRwvTZYQu-JAlDy5QrssP_ReIPlpErmRiXGL7IlPUz-TIcm9XGYFsnHrd4zf8fZ4VpsNaj_WuYxPPWxXX8SDLNrgQ=w408-h306-k-no",
    "has_street_view": null,
    "street_view": null,
+   "road_distance_m": 5.9,
+   "road_name": "Persefonis",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.977762,
+    "lng": 23.7124905
+   },
+   "walkway_distance_m": 23.2,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 65.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Persefonis' 6 m away",
    "curated": true,
    "picks": [
     {

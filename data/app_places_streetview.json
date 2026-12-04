@@ -25,6 +25,7 @@
    "has_street_view: true = a panorama reference is known; null = NOT CHECKED (it does not mean 'no').",
    "image_url is the place's cover photo on Google's image CDN (lh3.googleusercontent.com); it is hotlinked, not downloaded, and may stop working.",
    "place_id and review_id are stable keys. More places and reviews get appended by later runs and the order can change: key on the ids, never on array position.",
+   "on_road and the road_*/walkway_* fields are an ESTIMATE from OpenStreetMap geometry (see on_road_basis), not a checked fact; null = no OSM cache at build time. Road data (c) OpenStreetMap contributors, ODbL.",
    "picks = hand-curated funniest harmless reviews, best first; empty list and curated=false means the place has not been curated yet. reviews = all text reviews for the place.",
    "Subset of app_places.json: only places with has_street_view true."
   ]
@@ -51,6 +52,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=D3S_SrdtV-U1euEZwb1CuQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=166.10214&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D3S_SrdtV-U1euEZwb1CuQ&heading=166.1&pitch=0"
    },
+   "road_distance_m": 94.2,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777505,
+    "lng": 23.7291805
+   },
+   "walkway_distance_m": 10.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Miltiadou",
+   "service_road_distance_m": 129.5,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 94 m); on/next to car-free pedestrian 'Miltiadou' 10 m",
    "curated": true,
    "picks": [
     {
@@ -398,6 +412,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IXRFUEw-5KKpKRtIQthGMQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=213.0377&pitch=-4.2678633&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IXRFUEw-5KKpKRtIQthGMQ&heading=213.0&pitch=0"
    },
+   "road_distance_m": 54.6,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794577,
+    "lng": 23.729663
+   },
+   "walkway_distance_m": 6.0,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 102.7,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 55 m); on/next to car-free residential 'Praxitelous' 6 m",
    "curated": true,
    "picks": [
     {
@@ -695,6 +722,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=184.79758&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=184.8&pitch=0"
    },
+   "road_distance_m": 45.3,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794995,
+    "lng": 23.7294107
+   },
+   "walkway_distance_m": 3.6,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Chrisospiliotissis",
+   "service_road_distance_m": 98.6,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 45 m); on/next to car-free pedestrian 'Chrisospiliotissis' 4 m",
    "curated": true,
    "picks": [
     {
@@ -1092,6 +1132,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jX2RuYR6LILV-AzD1uZW2A&cb_client=search.gws-prod.grass&w=211&h=120&yaw=231.10423&pitch=7.58413&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jX2RuYR6LILV-AzD1uZW2A&heading=231.1&pitch=0"
    },
+   "road_distance_m": 65.8,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794538,
+    "lng": 23.7296868
+   },
+   "walkway_distance_m": 5.7,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 89.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 66 m); on/next to car-free residential 'Praxitelous' 6 m",
    "curated": true,
    "picks": [
     {
@@ -1491,6 +1544,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MifyQgfirqawPxNRNkRS0w&cb_client=search.gws-prod.grass&w=211&h=120&yaw=56.71684&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MifyQgfirqawPxNRNkRS0w&heading=56.7&pitch=0"
    },
+   "road_distance_m": 78.6,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9778214,
+    "lng": 23.7282719
+   },
+   "walkway_distance_m": 4.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Nikiou",
+   "service_road_distance_m": 166.8,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 79 m); on/next to car-free pedestrian 'Nikiou' 4 m",
    "curated": true,
    "picks": [
     {
@@ -1878,6 +1944,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=OtRHLvzSULljJ_5crrcdvw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=36.487957&pitch=7.5252914&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OtRHLvzSULljJ_5crrcdvw&heading=36.5&pitch=0"
    },
+   "road_distance_m": 52.6,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794538,
+    "lng": 23.7296868
+   },
+   "walkway_distance_m": 2.5,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 88.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 53 m); on/next to car-free pedestrian 'unnamed' 3 m",
    "curated": true,
    "picks": [
     {
@@ -2207,6 +2286,19 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLely64HytXhy_zqs7GYdtE5p2-XQPVg7g7njD_t83xtvwG8lZnn5_epUVJLoVIbPDD5FNiVu5QEYvJEENvjv1uIhtW5e8N1regQLEpJLd-g0pY3wuog2xpXTIDWfJGPoYL8lmjp=w114-h120-k-no-pi0-ya263.21362-ro-0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID44LyUOg&heading=248.7&pitch=0"
    },
+   "road_distance_m": 57.9,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794551,
+    "lng": 23.7297401
+   },
+   "walkway_distance_m": 4.5,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 82.7,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 58 m); on/next to car-free residential 'Praxitelous' 5 m",
    "curated": true,
    "picks": [
     {
@@ -2674,6 +2766,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2XMzBSyXuOpSFoC69Nnf8Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=223.831&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2XMzBSyXuOpSFoC69Nnf8Q&heading=223.8&pitch=0"
    },
+   "road_distance_m": 33.8,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9795418,
+    "lng": 23.7291545
+   },
+   "walkway_distance_m": 9.2,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 79.1,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free residential 'Praxitelous' 9 m is nearer than drivable tertiary 'Evripidou' 34 m",
    "curated": true,
    "picks": [
     {
@@ -3141,6 +3246,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=61.45365&pitch=1.3674257&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=61.5&pitch=0"
    },
+   "road_distance_m": 32.1,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794901,
+    "lng": 23.7294674
+   },
+   "walkway_distance_m": 4.2,
+   "walkway_type": "residential",
+   "walkway_name": "Praxitelous",
+   "service_road_distance_m": 90.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free residential 'Praxitelous' 4 m is nearer than drivable tertiary 'Evripidou' 32 m",
    "curated": true,
    "picks": [
     {
@@ -3528,6 +3646,19 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEpOwOPqsB2LHRv9U3Kj2sphFw6_w7M_Y0DNEjmUq9zFk6iCpnNhikH2CIs8OX8E_jDlQQlXXNNnxLQXoVGYAYsAAQT8PAK_wuGwsAJZlaI8vsfrOhdic6yduvtiDvhthRpWkE=w114-h120-k-no-pi0-ya0-ro0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICBtdfjXQ&heading=0.0&pitch=0"
    },
+   "road_distance_m": 30.0,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777885,
+    "lng": 23.7286492
+   },
+   "walkway_distance_m": 6.6,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 201.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 30 m); on/next to car-free pedestrian 'Nikiou' 9 m",
    "curated": true,
    "picks": [
     {
@@ -3925,6 +4056,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-D7BTuLT2cxdYODjouRMVg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=316.5698&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-D7BTuLT2cxdYODjouRMVg&heading=316.6&pitch=0"
    },
+   "road_distance_m": 38.2,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794538,
+    "lng": 23.7296868
+   },
+   "walkway_distance_m": 3.5,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 95.7,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 38 m); on/next to car-free pedestrian 'unnamed' 3 m",
    "curated": true,
    "picks": [
     {
@@ -4392,6 +4536,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uyCzXcTnXMX2QqI1K_VByw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=342.52792&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uyCzXcTnXMX2QqI1K_VByw&heading=342.5&pitch=0"
    },
+   "road_distance_m": 8.6,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777512,
+    "lng": 23.7291706
+   },
+   "walkway_distance_m": 6.6,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 177.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 9 m away",
    "curated": true,
    "picks": [
     {
@@ -4749,6 +4906,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QbDJK4a9C-feQeR00xKtpA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=169.6544&pitch=-1.8007773&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QbDJK4a9C-feQeR00xKtpA&heading=169.7&pitch=0"
    },
+   "road_distance_m": 33.0,
+   "road_name": "Πλατεία Αγίων Θεοδώρων",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9794405,
+    "lng": 23.7300089
+   },
+   "walkway_distance_m": 0.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": null,
+   "service_road_distance_m": 76.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'unnamed' 0 m is nearer than drivable tertiary 'Πλατεία Αγίων Θεοδώρων' 33 m",
    "curated": true,
    "picks": [
     {
@@ -5216,6 +5386,19 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctrx8VRgulyPTF-iLB4_b_b2sfsFRqVfINn99urKSCbyuxr6hyWGqItSGrGLtV-Pb895j0XpP8PLbmmEWwNwIOb2G2sXSFupeM2of_N8Iw1hYqntjIJsQGNoIUHc_meVSodhrB=w114-h120-k-no-pi-0-ya269.5-ro0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICR-rfccA&heading=0.0&pitch=0"
    },
+   "road_distance_m": 5.0,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777819,
+    "lng": 23.7287461
+   },
+   "walkway_distance_m": 2.3,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 208.9,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -5533,6 +5716,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bi7W9kGzVG37pdvoRLD6rQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=291.13138&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bi7W9kGzVG37pdvoRLD6rQ&heading=291.1&pitch=0"
    },
+   "road_distance_m": 97.4,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9778459,
+    "lng": 23.7280006
+   },
+   "walkway_distance_m": 5.1,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Vyssis",
+   "service_road_distance_m": 151.2,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 97 m); on/next to car-free pedestrian 'Vyssis' 5 m",
    "curated": true,
    "picks": [
     {
@@ -6000,6 +6196,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=37JxTFZIZyZlH4vQeBK8Iw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=329.6402&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=37JxTFZIZyZlH4vQeBK8Iw&heading=329.6&pitch=0"
    },
+   "road_distance_m": 4.6,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777336,
+    "lng": 23.729394
+   },
+   "walkway_distance_m": 2.7,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 164.7,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -6467,6 +6676,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=moPxlF6WkObfJTLYPrwGzg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=221.19252&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=moPxlF6WkObfJTLYPrwGzg&heading=221.2&pitch=0"
    },
+   "road_distance_m": 21.3,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.979613,
+    "lng": 23.728724
+   },
+   "walkway_distance_m": 5.4,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Agiou Markou",
+   "service_road_distance_m": 63.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: car-free pedestrian 'Agiou Markou' 5 m is nearer than drivable tertiary 'Evripidou' 21 m",
    "curated": true,
    "picks": [
     {
@@ -6864,6 +7086,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GTU6JFzjCLK0FVjEaTI7Fg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=224.85521&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GTU6JFzjCLK0FVjEaTI7Fg&heading=224.9&pitch=0"
    },
+   "road_distance_m": 72.9,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.977846,
+    "lng": 23.727988
+   },
+   "walkway_distance_m": 7.8,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Aiolou",
+   "service_road_distance_m": 176.0,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 25 m (nearest: residential 'Kolokotroni' at 73 m); on/next to car-free pedestrian 'Aiolou' 8 m",
    "curated": true,
    "picks": [
     {
@@ -7241,6 +7476,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CDNb876HOHGzHwMXdT3Wnw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=333.0214&pitch=-18.010662&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CDNb876HOHGzHwMXdT3Wnw&heading=333.0&pitch=0"
    },
+   "road_distance_m": 5.4,
+   "road_name": "Kolokotroni",
+   "road_type": "residential",
+   "road_point": {
+    "lat": 37.9777967,
+    "lng": 23.7285445
+   },
+   "walkway_distance_m": 2.5,
+   "walkway_type": "footway",
+   "walkway_name": null,
+   "service_road_distance_m": 222.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable residential 'Kolokotroni' 5 m away",
    "curated": true,
    "picks": [
     {
@@ -7530,6 +7778,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N2xT3KhZ5EJBMRJ3wjOqsg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=17.568989&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N2xT3KhZ5EJBMRJ3wjOqsg&heading=17.6&pitch=0"
    },
+   "road_distance_m": 101.5,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9796959,
+    "lng": 23.7282232
+   },
+   "walkway_distance_m": 5.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Vyssis",
+   "service_road_distance_m": 143.4,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 101 m); on/next to car-free pedestrian 'Vyssis' 5 m",
    "curated": true,
    "picks": [
     {
@@ -7937,6 +8198,19 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N2xT3KhZ5EJBMRJ3wjOqsg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=17.568989&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N2xT3KhZ5EJBMRJ3wjOqsg&heading=17.6&pitch=0"
    },
+   "road_distance_m": 101.5,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9796959,
+    "lng": 23.7282232
+   },
+   "walkway_distance_m": 5.3,
+   "walkway_type": "pedestrian",
+   "walkway_name": "Vyssis",
+   "service_road_distance_m": 143.4,
+   "on_road": false,
+   "on_road_basis": "OSM-based estimate: no drivable road within 35 m (nearest: tertiary 'Evripidou' at 101 m); on/next to car-free pedestrian 'Vyssis' 5 m",
    "curated": true,
    "picks": [
     {
