@@ -34,7 +34,8 @@ export function routeFromSupabase(row){
  const pois=row.pois.map(p=>{
   const f=Number(p.routeProgress);if(!(f>0&&f<1)||f<previous)throw Error("invalid POI progress");previous=f;
   const picks=(Array.isArray(p.picks)?p.picks:[]).slice(0,5).map(k=>({quote:short(k.quote,240),hook:short(k.hook,120),funny:k.funny,stars:k.stars}));
-  const notes=Array.isArray(p.verifiedContext)&&p.verifiedContext.length?p.verifiedContext:picks.map(k=>"A reviewer wrote: "+k.quote);
+  // The driver passes reviews on as "someone told me", so stored "A reviewer wrote:" notes are reworded the same way.
+  const notes=(Array.isArray(p.verifiedContext)&&p.verifiedContext.length?p.verifiedContext:picks.map(k=>"A reviewer wrote: "+k.quote)).map(n=>String(n??"").replace(/^\s*a reviewer wrote:\s*/i,"Someone told me: "));
   return {id:String(p.id),name:short(p.name,80),coord:lngLat(p.location),category:short(p.category,40),progress:byIndex(f),address:short(p.address,160),image_url:typeof p.image_url==="string"&&p.image_url.startsWith("https://")?p.image_url:"",picks,context:notes.slice(0,3).map(n=>short(n,220)).join("\n")};
  });
  if(!pois.length||!pois[0].name)throw Error("no POIs");

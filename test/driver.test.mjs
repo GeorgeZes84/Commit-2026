@@ -220,3 +220,16 @@ test("validateOutput forces non-fictional type when a comment is used", () => {
   assert.equal(r.ok, true);
   assert.equal(r.line.contextType, "mixed");
 });
+
+test("the driver passes reviews on as «Κάποιος μου είπε» and that counts as attributed", async () => {
+  const { SYSTEM_PROMPT } = await import("../src/driver/persona.mjs");
+  assert.match(SYSTEM_PROMPT, /Κάποιος μου είπε ότι/);
+  assert.doesNotMatch(SYSTEM_PROMPT, /έγραψε στις κριτικές|λέει ένας πελάτης|γράφει στο ίντερνετ/);
+  const id = place.picks[0].review_id;
+  const agent = createDriverAgent({
+    complete: reply({ text: "Κάποιος μου είπε ότι ο φλατ γουάιτ εδώ δεν είχε γάλα. Εγώ πίνω φραπέ, δεν έχω τέτοια προβλήματα.", contextType: "mixed", usedCommentIds: [id] })
+  });
+  const line = await agent.generate({ kind: "poi", place, comments: place.picks });
+  assert.equal(line.source, "llm");
+  assert.match(line.text, /^Κάποιος μου είπε/);
+});
