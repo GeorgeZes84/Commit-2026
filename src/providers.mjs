@@ -2,6 +2,7 @@
 import {createDriverAgent} from "./driver/agent.mjs";
 import {openAIChat} from "./driver/llm.mjs";
 import {fallbackText} from "./driver/fallback.mjs";
+import {fetchRoute} from "./supabase.mjs";
 const env=process.env;
 const destinations=[
  {id:"monastiraki",name:"Μοναστηράκι",coord:[23.7257,37.9763]},
@@ -18,8 +19,36 @@ const cleanCoord=(x,y)=>Number.isFinite(x)&&Number.isFinite(y)&&x>=23.65&&x<=23.
 const originConfigured=Boolean(env.AUA_ORIGIN_LNG&&env.AUA_ORIGIN_LAT&&cleanCoord(Number(env.AUA_ORIGIN_LNG),Number(env.AUA_ORIGIN_LAT)));
 const origin=originConfigured?[Number(env.AUA_ORIGIN_LNG),Number(env.AUA_ORIGIN_LAT)]:[23.7370,37.9770];
 export const config=()=>({destinations,originLabel:originConfigured?"Παραλαβή: SuiHub":"Ενδεικτική παραλαβή στο κέντρο της Αθήνας — ορίστε τις συντεταγμένες του SuiHub",mapboxToken:env.MAPBOX_PUBLIC_TOKEN?.startsWith("pk.")?env.MAPBOX_PUBLIC_TOKEN:"",llmConfigured:!!env.OPENAI_API_KEY,ttsConfigured:!!(env.ELEVENLABS_API_KEY&&env.ELEVENLABS_DRIVER_VOICE_ID),hostCodeRequired:!!env.HOST_ACCESS_CODE});
+// Supabase `routes` row ({lat,lng} objects, routeProgress as a fraction of distance) -> the app's route ([lng,lat] arrays, `coord`, `progress`).
+// Throws on anything malformed so the caller can fall back. Review text is individual customers' claims, never facts.
+const lngLat=p=>{const c=[Number(p?.lng),Number(p?.lat)];if(!cleanCoord(c[0],c[1]))throw Error("coordinate outside Athens");return c;};
+const short=(v,n)=>String(v??"").replace(/\s+/g," ").trim().slice(0,n);
+export function routeFromSupabase(row){
+ const geometry=row.geometry.map(lngLat);if(geometry.length<2)throw Error("geometry too short");
+ // The frontend places the taxi by geometry index (pointAt in public/app.js), so convert the distance fraction to an index fraction.
+ const cum=[0];for(let i=1;i<geometry.length;i++)cum.push(cum[i-1]+Math.hypot((geometry[i][0]-geometry[i-1][0])*Math.cos(geometry[i][1]*Math.PI/180),geometry[i][1]-geometry[i-1][1]));
+ const total=cum[cum.length-1];if(!(total>0))throw Error("empty geometry");
+ const byIndex=f=>{const d=f*total;let i=1;while(i<cum.length-1&&cum[i]<d)i++;const seg=cum[i]-cum[i-1];return (i-1+(seg?(d-cum[i-1])/seg:0))/(geometry.length-1);};
+ let previous=0;
+ const pois=row.pois.map(p=>{
+  const f=Number(p.routeProgress);if(!(f>0&&f<1)||f<previous)throw Error("invalid POI progress");previous=f;
+  const picks=(Array.isArray(p.picks)?p.picks:[]).slice(0,5).map(k=>({quote:short(k.quote,240),hook:short(k.hook,120),funny:k.funny,stars:k.stars}));
+  const notes=Array.isArray(p.verifiedContext)&&p.verifiedContext.length?p.verifiedContext:picks.map(k=>"A reviewer wrote: "+k.quote);
+  return {id:String(p.id),name:short(p.name,80),coord:lngLat(p.location),category:short(p.category,40),progress:byIndex(f),address:short(p.address,160),image_url:typeof p.image_url==="string"&&p.image_url.startsWith("https://")?p.image_url:"",picks,context:notes.slice(0,3).map(n=>short(n,220)).join("\n")};
+ });
+ if(!pois.length||!pois[0].name)throw Error("no POIs");
+ return {origin:lngLat(row.origin),destination:{id:String(row.id),name:short(row.meta?.destination_name,80)||"Σύνταγμα",coord:lngLat(row.destination)},geometry,pois,source:"supabase"};
+}
+async function supabaseRoute(){
+ if(!env.SUPABASE_URL||!env.SUPABASE_ANON_KEY)return null;
+ const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),4000);
+ try{const row=await fetchRoute(env.AUA_ROUTE_ID||"suihub-parliament-v1",abort.signal);if(!row)throw Error("route not found");return routeFromSupabase(row);}
+ catch(e){console.warn("Supabase route unavailable, using the built-in route: "+(abort.signal.aborted?"timeout":e?.message||"error"));return null;}
+ finally{clearTimeout(timer);}
+}
 export async function makeRoute(destinationId){
  const destination=destinations.find(d=>d.id===destinationId);if(!destination)throw Error("Διάλεξε προορισμό μέσα στη ζώνη της Αθήνας");
+ const stored=await supabaseRoute();if(stored)return stored;
  const coords=[origin,...waypointList.map(p=>p.coord),destination.coord];
  const fixture={origin:coords[0],destination,geometry:coords,pois:waypointList.map((p,i)=>({...p,progress:(i+1)/(coords.length-1)})),source:"fixture"};
  const token=env.MAPBOX_SERVER_TOKEN||env.MAPBOX_PUBLIC_TOKEN;if(!token)return fixture;
