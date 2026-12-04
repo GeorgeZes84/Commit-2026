@@ -1,19 +1,19 @@
-// Driver cam: a talking-head loop of Kostas, rendered once with HeyGen Avatar 6 in ElevenLabs
-// from the portrait and the driver voice. It plays muted while a driver line is spoken
-// (ElevenLabs or browser voice) and fades back out when he goes quiet.
-const cam = document.getElementById("driverCam");
-const video = document.getElementById("driverCamVideo");
+// Animated driver: a talking loop of Kostas at the wheel, rendered once with HeyGen Avatar 6 in
+// ElevenLabs from the driver's part of /img/ride.jpg and the driver voice. The video sits exactly
+// over that part of the painting and fades in while a driver line is spoken (ElevenLabs or
+// browser voice), then fades back to the still painting when he goes quiet.
+const video = document.getElementById("driverVideo");
 
 export function talk() {
-  if (!cam || !video) return;
-  cam.classList.add("talking");
-  // Start somewhere new in the loop each time so repeated lines don't look identical.
-  if (video.duration) video.currentTime = Math.random() * Math.max(0, video.duration - 2);
+  if (!video) return;
+  // The first frame matches the still painting, so starting at 0 makes the fade-in seamless.
+  video.currentTime = 0;
+  video.classList.add("talking");
   video.play().catch(() => {});
 }
 
 export function hush() {
-  if (!cam || !video) return;
-  cam.classList.remove("talking");
+  if (!video) return;
+  video.classList.remove("talking");
   video.pause();
 }
