@@ -6,8 +6,14 @@
 //    steers back to it, and the next stop picks the thread back up.
 // UI-agnostic: used by the terminal chat (scripts/driver-chat.mjs) and the HTTP API (src/driver/http.mjs).
 
-const MAX_RECENT = 8;
+import { isRisky } from "./comments.mjs";
+
+export const MAX_RECENT = 8; // full lines the driver sees as conversationSoFar
 const MAX_SAVED = 12; // history entries kept in a snapshot
+// Ride memory, kept for the whole ride (and in the snapshot) so the driver can call back to it:
+const MAX_REPLY_CHARS = 120; // driver reply kept next to each passenger line
+const MAX_LOG_CHARS = 4000; // passengerLog budget: oldest replies go first, then oldest passenger lines are shortened
+const MAX_SAID_CHARS = 80; // start of each stop line, so the next stops do not repeat its person/wording
 
 // stops: how many of the places to stop and talk at (the plan picks the funniest); default all.
 export function createRideSession({ agent, places: allPlaces = [], destination = null, state = null, stops = null }) {
@@ -30,6 +36,8 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
   let plan = null;
   let interrupted = false; // passenger spoke since the last story beat
   let history = []; // { speaker: "driver" | "passenger", text, kind, id? }
+  let passengerLog = []; // { passenger, driver? }: everything the passenger said, with the driver's reply
+  let said = []; // said[n - 1]: start of the line spoken at stop n (LLM lines only)
   // Resume a ride from snapshot() (serverless: the client sends the state back with each call).
   if (state) {
     plan = state.plan ?? null;
@@ -37,6 +45,8 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
     step = Math.max(-1, Math.min(steps.length - 1, Number.isInteger(state.step) ? state.step : -1));
     interrupted = Boolean(state.interrupted);
     history = Array.isArray(state.history) ? state.history.slice(-MAX_SAVED) : [];
+    passengerLog = Array.isArray(state.passengerLog) ? state.passengerLog.filter((e) => typeof e?.passenger === "string") : [];
+    said = Array.isArray(state.said) ? state.said.map((t) => (typeof t === "string" ? t : null)) : [];
   }
 
   const remember = (speaker, text, kind, id) => {
@@ -45,6 +55,14 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
   };
   const recent = () =>
     history.slice(-MAX_RECENT).map((h) => (h.speaker === "passenger" ? "Επιβάτης: " : "Οδηγός: ") + h.text);
+  const logChars = () => passengerLog.reduce((n, e) => n + e.passenger.length + (e.driver?.length ?? 0), 0);
+  const logPassenger = (text, line) => {
+    if (isRisky(text)) return;
+    passengerLog.push(line.source === "llm" ? { passenger: text, driver: line.text.slice(0, MAX_REPLY_CHARS) } : { passenger: text });
+    for (let i = 0; logChars() > MAX_LOG_CHARS && i < passengerLog.length; i++) delete passengerLog[i].driver;
+    for (let i = 0; logChars() > MAX_LOG_CHARS && i < passengerLog.length; i++) passengerLog[i].passenger = passengerLog[i].passenger.slice(0, 40);
+    while (logChars() > MAX_LOG_CHARS) passengerLog.shift();
+  };
   const commentsOf = (place) => (place?.picks?.length ? place.picks : place?.comments ?? place?.reviews ?? []);
   const stopNumber = (i) => i; // steps[0] is the intro, so step i is stop i
   const planFor = (i) => plan?.stops?.[stopNumber(i) - 1] ?? null;
@@ -53,6 +71,18 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
     for (let i = step; i >= 0; i--) if (steps[i].kind === "poi") return i;
     return -1;
   };
+
+  // What happened earlier in the ride; null while there is nothing yet (so the intro does not invent history).
+  function rideMemory() {
+    const stopsCovered = [];
+    for (let i = 1; i <= step && i < steps.length; i++) {
+      if (steps[i].kind !== "poi") continue;
+      const angle = planFor(i)?.angle, start = said[stopNumber(i) - 1];
+      stopsCovered.push({ name: steps[i].place.name, ...(angle ? { angle } : {}), ...(start ? { said: start } : {}) });
+    }
+    if (!passengerLog.length && !stopsCovered.length) return null;
+    return { ...(passengerLog.length ? { passengerLog } : {}), ...(stopsCovered.length ? { stopsCovered } : {}) };
+  }
 
   // What the driver knows about his own story at this point of the ride.
   function storyContext(i, extra = {}) {
@@ -76,11 +106,13 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
       focusCommentId: s.kind === "poi" ? planFor(i)?.commentId ?? null : null,
       destination,
       story: storyContext(i, interrupted && s.kind !== "intro" ? { resumeAfterInterruption: true } : {}),
+      rideMemory: rideMemory(),
       recent: recent(),
       seed: i
     });
     step = i;
     interrupted = false;
+    if (s.kind === "poi" && line.source === "llm") said[stopNumber(i) - 1] = line.text.slice(0, MAX_SAID_CHARS);
     remember("driver", line.text, s.kind, line.id);
     return {
       ...line,
@@ -116,23 +148,26 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
         comments: commentsOf(place),
         destination,
         story: storyContext(Math.max(step, 0)),
+        rideMemory: rideMemory(),
         recent: recent(),
         seed: history.length
       });
       interrupted = true;
+      logPassenger(text, line);
       remember("driver", line.text, "answer", line.id);
       return line;
     },
 
     // Everything needed to continue this ride later with createRideSession({ ..., state }).
     snapshot() {
-      return { step, plan, interrupted, history: history.slice(-MAX_SAVED) };
+      return { step, plan, interrupted, history: history.slice(-MAX_SAVED), passengerLog, said };
     },
 
     get plan() { return plan; },
     get place() { const i = currentIndex(); return i >= 0 ? steps[i].place : null; },
     get position() { return { step, of: steps.length - 1, kind: steps[step]?.kind ?? null }; },
     get done() { return step >= steps.length - 1; },
-    get history() { return history.slice(); }
+    get history() { return history.slice(); },
+    get rideMemory() { return rideMemory(); }
   };
 }

@@ -9,6 +9,7 @@
 import { SYSTEM_PROMPT, MAX_LINE_CHARS, MAX_STOP_CHARS, buildUserMessage, STORY_INSTRUCTIONS, buildStoryMessage, PLAN_INSTRUCTIONS, buildPlanMessage } from "./persona.mjs";
 import { selectComments, isRisky } from "./comments.mjs";
 import { fallbackText } from "./fallback.mjs";
+import { MAX_RECENT } from "./session.mjs";
 
 export const KINDS = ["intro", "poi", "answer", "arrival"];
 const CONTEXT_TYPES = ["fictional", "sourced", "mixed"];
@@ -130,7 +131,8 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
           question,
           destination: input.destination ?? null,
           story: input.story ?? null,
-          recent: (input.recent ?? []).slice(-8).map((r) => (typeof r === "string" ? r : r?.text)).filter(Boolean)
+          rideMemory: input.rideMemory ?? null,
+          recent: (input.recent ?? []).slice(-MAX_RECENT).map((r) => (typeof r === "string" ? r : r?.text)).filter(Boolean)
         })
       }
     ];

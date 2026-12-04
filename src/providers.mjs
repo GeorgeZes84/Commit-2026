@@ -90,7 +90,7 @@ export async function driverLine(kind,room){
  // During "answer" the room index has already moved past the POI the question was asked at.
  const poiIndex=kind==="answer"?room.index-1:room.index;
  const poi=kind==="poi"||kind==="answer"?room.route.pois[poiIndex]??null:null;
- const line=await driverAgent.generate({kind,place:poi,comments:kind==="poi"?(poi?.picks??poi?.comments??poi?.reviews??[]):[],question:kind==="answer"?room.selected?.text:null,destination:room.route.destination?.name??null,recent:room.previous.slice(-4),seed:room.index});
+ const line=await driverAgent.generate({kind,place:poi,comments:kind==="poi"?(poi?.picks??poi?.comments??poi?.reviews??[]):[],question:kind==="answer"?room.selected?.text:null,destination:room.route.destination?.name??null,recent:room.previous.slice(-4).map(p=>(p.kind==="passenger"?"Επιβάτης: ":"Οδηγός: ")+p.text),seed:room.index});
  return {text:line.text,source:line.source==="llm"?"openai":line.source==="mock"?"mock":"mock-fallback",contextType:line.contextType,usedCommentIds:line.usedCommentIds};
 }
 export async function speech(line, timed = false){

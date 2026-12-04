@@ -341,3 +341,139 @@ test("the ride can stop at only some places: the plan picks them, in route order
   assert.equal(again.done, true);
   assert.equal(again.position.of, 5);
 });
+
+// Ride memory: everything the passenger said and the stops already covered reach later prompts.
+const payloadOf = (user) => JSON.parse(user.slice(user.indexOf("\n") + 1));
+
+test("ride memory: the first thing the passenger said reaches the arrival, long after it left conversationSoFar", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const stops = places.slice(0, 2);
+  const calls = [];
+  const ride = createRideSession({ agent: createDriverAgent({ complete: fakeLLM(calls, stops) }), places: stops, destination: "Βουλή" });
+  await ride.start();
+  const intro = payloadOf(calls.at(-1).user);
+  assert.equal("rideMemory" in intro, false); // nothing to remember yet: omitted, not empty
+  assert.ok(Array.isArray(intro.conversationSoFar));
+  await ride.next();
+  const first = "Δουλεύω αστροναύτης και φοβάμαι τα περιστέρια";
+  await ride.ask(first);
+  for (let n = 2; n <= 9; n++) await ride.ask("Ερώτηση νούμερο " + n);
+  await ride.next();
+  assert.equal((await ride.next()).kind, "arrival");
+  const arrival = payloadOf(calls.at(-1).user);
+  assert.ok(!arrival.conversationSoFar.some((l) => l.includes(first)), "first question is outside the recent window");
+  assert.equal(arrival.rideMemory.passengerLog.length, 9);
+  assert.equal(arrival.rideMemory.passengerLog[0].passenger, first);
+  assert.ok(arrival.rideMemory.passengerLog[0].driver.length <= 120);
+  assert.deepEqual(arrival.rideMemory.stopsCovered.map((s) => s.name), stops.map((p) => p.name));
+  assert.match(arrival.rideMemory.stopsCovered[0].angle, /πρώτο σοκ/);
+  assert.ok(arrival.rideMemory.stopsCovered[0].said.length <= 80);
+  // The stop being spoken is not yet "covered".
+  const stop2 = payloadOf(calls.at(-2).user);
+  assert.deepEqual(stop2.rideMemory.stopsCovered.map((s) => s.name), [stops[0].name]);
+});
+
+test("ride memory skips canned fallback lines and risky passenger text", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const stops = places.slice(0, 1);
+  const calls = [];
+  const good = fakeLLM(calls, stops);
+  // Stops and answers fail validation (English), so they come back as canned fallback lines.
+  const llm = async (messages) => (/"kind": "(poi|answer)"/.test(messages[1].content) ? JSON.stringify({ text: "English only here", contextType: "fictional", usedCommentIds: [] }) : good(messages));
+  const ride = createRideSession({ agent: createDriverAgent({ complete: llm }), places: stops, destination: "Βουλή" });
+  await ride.start();
+  assert.equal((await ride.next()).source, "fallback");
+  assert.equal((await ride.ask("Μένω στο Παγκράτι")).source, "fallback");
+  await ride.ask("Μου έκαναν κλοπή στο μετρό");
+  const memory = ride.rideMemory;
+  assert.deepEqual(memory.passengerLog, [{ passenger: "Μένω στο Παγκράτι" }]); // no canned reply, no risky line
+  assert.equal(memory.stopsCovered[0].said, undefined); // the canned stop line is not remembered
+  assert.ok(!JSON.stringify(memory).includes("κλοπή"));
+});
+
+test("ride memory survives snapshot → restore", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const stops = places.slice(0, 2);
+  const ride = createRideSession({ agent: createDriverAgent({ complete: fakeLLM([], stops) }), places: stops, destination: "Βουλή" });
+  await ride.start();
+  await ride.next();
+  await ride.ask("Είμαι χορτοφάγος");
+  const state = JSON.parse(JSON.stringify(ride.snapshot()));
+  const calls = [];
+  const again = createRideSession({ agent: createDriverAgent({ complete: fakeLLM(calls, stops) }), places: stops, destination: "Βουλή", state });
+  assert.deepEqual(again.rideMemory, ride.rideMemory);
+  await again.next();
+  const p = payloadOf(calls.at(-1).user);
+  assert.equal(p.rideMemory.passengerLog[0].passenger, "Είμαι χορτοφάγος");
+  assert.ok(p.rideMemory.stopsCovered[0].said);
+});
+
+test("buildUserMessage: conversationSoFar replaces recentLinesToAvoidRepeating, empty rideMemory is omitted", async () => {
+  const { buildUserMessage, SYSTEM_PROMPT } = await import("../src/driver/persona.mjs");
+  const p = payloadOf(buildUserMessage({ kind: "intro", recent: ["Οδηγός: γεια"], rideMemory: { passengerLog: [], stopsCovered: [] } }));
+  assert.deepEqual(p.conversationSoFar, ["Οδηγός: γεια"]);
+  assert.equal("rideMemory" in p, false);
+  assert.equal("recentLinesToAvoidRepeating" in p, false);
+  assert.doesNotMatch(SYSTEM_PROMPT + buildUserMessage({ kind: "answer" }) + buildUserMessage({ kind: "poi", story: { resumeAfterInterruption: true } }), /recentLinesToAvoidRepeating/);
+  const withMemory = payloadOf(buildUserMessage({ kind: "arrival", rideMemory: { passengerLog: [{ passenger: "γεια" }] } }));
+  assert.deepEqual(withMemory.rideMemory.passengerLog, [{ passenger: "γεια" }]);
+});
+
+test("passengerLog stays within its budget: oldest driver replies go first, then oldest passenger lines are shortened", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const stops = places.slice(0, 1);
+  const ride = createRideSession({ agent: createDriverAgent({ complete: fakeLLM([], stops) }), places: stops, destination: "Βουλή" });
+  await ride.start();
+  const size = (log) => log.reduce((n, e) => n + e.passenger.length + (e.driver?.length ?? 0), 0);
+  for (let n = 0; n < 20; n++) await ride.ask(n + " " + "Αθήνα ".repeat(40));
+  let log = ride.rideMemory.passengerLog;
+  assert.equal(log.length, 20);
+  assert.ok(size(log) <= 4000);
+  assert.equal(log[0].driver, undefined); // oldest reply dropped
+  assert.ok(log.at(-1).driver); // newest kept
+  assert.equal(log[0].passenger.length, 180); // passenger lines untouched so far
+  for (let n = 20; n < 30; n++) await ride.ask(n + " " + "Αθήνα ".repeat(40));
+  log = ride.rideMemory.passengerLog;
+  assert.ok(size(log) <= 4000);
+  assert.ok(log[0].passenger.length < 180 && log[0].passenger.startsWith("0 ")); // shortened, not dropped
+  assert.equal(log.at(-1).passenger.length, 180);
+});
+
+test("worst-case ride (4 stops, 10 max-length questions, max-length lines) keeps the state under MAX_STATE_CHARS", async () => {
+  const { createDriverApi } = await import("../src/driver/http.mjs");
+  const { MAX_LINE_CHARS, MAX_STOP_CHARS } = await import("../src/driver/persona.mjs");
+  // Seeded random Greek, so deflate cannot shrink it much.
+  let seed = 7;
+  const rand = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
+  const letters = "αβγδζηθκλνξοπρστυφχψω";
+  const greek = (n) => { let s = ""; while (s.length < n - 1) s += rand() < 0.15 ? " " : letters[Math.floor(rand() * letters.length)]; return s.replace(/\s+/g, " ").slice(0, n - 1) + "."; };
+  const llm = async (messages) => {
+    if (/PLAN MODE/.test(messages[0].content)) return "{}"; // fallback plan: 4 spread stops
+    const kind = payloadOf(messages[1].content).kind;
+    return JSON.stringify({ text: greek(kind === "poi" ? MAX_STOP_CHARS : MAX_LINE_CHARS - 30) + (kind === "arrival" ? " Καλό βράδυ, φτάσατε!" : ""), contextType: "fictional", usedCommentIds: [] });
+  };
+  const api = createDriverApi({ agent: createDriverAgent({ complete: llm }), memory: false, secret: Buffer.from("test-secret") });
+  const call = async (path, body) => {
+    let out;
+    const send = (_r, status, data) => { out = { status, body: data }; };
+    await api.handle({ method: "POST" }, { writeHead() {}, end() {} }, { url: new URL(path, "http://x"), send, readBody: async () => body ?? {} });
+    return out;
+  };
+  const base = "/api/driver/rides";
+  let r = await call(base);
+  const { rideId } = r.body;
+  let max = 0, asked = 0;
+  const track = (res) => { assert.ok(res.status < 300, JSON.stringify(res.body)); max = Math.max(max, res.body.state.length); return res; };
+  track(r);
+  while (!r.body.done) {
+    for (let k = 0; k < 3 && asked < 10; k++, asked++) r = track(await call(`${base}/${rideId}/ask`, { text: greek(180), state: r.body.state }));
+    r = track(await call(`${base}/${rideId}/next`, { state: r.body.state }));
+  }
+  assert.equal(asked, 10);
+  assert.ok(max < 30000, "state " + max + " chars");
+  // The memory from the very first question is still in the last state.
+  const { inflateRawSync } = await import("node:zlib");
+  const last = JSON.parse(inflateRawSync(Buffer.from(r.body.state.split(".")[0], "base64url")).toString("utf8"));
+  assert.equal(last.v, 2);
+  assert.equal(last.passengerLog.length, 10);
+});

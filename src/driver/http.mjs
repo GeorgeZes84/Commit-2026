@@ -46,8 +46,9 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
   };
   const sign = (data) => createHmac("sha256", secret).update(data).digest("base64url");
 
+  // v2: the snapshot carries the ride memory (passengerLog, said); older states are rejected cleanly.
   const encodeState = (id, r) => {
-    const json = JSON.stringify({ v: 1, id, route: r.route, created: r.created, ...r.session.snapshot() });
+    const json = JSON.stringify({ v: 2, id, route: r.route, created: r.created, ...r.session.snapshot() });
     const data = deflateRawSync(Buffer.from(json, "utf8")).toString("base64url");
     return data + "." + sign(data);
   };
@@ -60,7 +61,7 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
     if (expected.length !== given.length || !timingSafeEqual(expected, given)) throw bad();
     let s;
     try { s = JSON.parse(inflateRawSync(Buffer.from(data, "base64url"), { maxOutputLength: 200000 }).toString("utf8")); } catch { throw bad(); }
-    if (s?.v !== 1 || s.id !== id || !ROUTES[s.route]) throw bad();
+    if (s?.v !== 2 || s.id !== id || !ROUTES[s.route]) throw bad();
     if (Date.now() - s.created > TTL_MS) throw error("Η διαδρομή έληξε", 404);
     const { places, destination } = ride(s.route);
     const session = createRideSession({ agent, places, destination, state: s });
