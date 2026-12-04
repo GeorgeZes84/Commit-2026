@@ -86,23 +86,14 @@ footer{margin-top:25px;text-align:center;color:var(--muted);font-size:12px}
 body:has(#home:not([hidden]), #host:not([hidden])) header{display:none}
 main:has(#home:not([hidden]), #host:not([hidden])){max-width:1480px;padding:0 0 16px}
 .scene{position:relative;isolation:isolate;overflow:hidden;container-type:inline-size;background-color:#38291f}
-.booking-scene,.ride-scene{aspect-ratio:16/9}
-.booking-scene{background-image:url("/img/booking.jpg");background-size:100% 100%}
+.ride-scene{aspect-ratio:16/9}
 .screen{background:#fffcf5;color:#201d1a;display:flex;flex-direction:column;position:absolute;overflow:auto;scrollbar-width:thin;border-radius:6% / 3%;line-height:1.2}
 .screen-brand{background:#222324;text-align:center;color:#fff4d9;font-style:italic;letter-spacing:-.05em;font-weight:900;font-size:clamp(18px,2.4cqw,38px);padding:.16em}
 .screen-brand span{color:#fac346}
-.booking-map{position:relative;flex:1 0 30px;background:url("/img/athens-map.webp") center/cover}
-.booking-map span{position:absolute;top:50%;left:50%;transform:translate(-50%,-100%);background:#ab1931;color:white;padding:3px 8px;border-radius:16px;font-weight:bold}
 .credit{position:absolute;bottom:0;right:0;font:10px/1.2 system-ui;background:#fff9;color:#363023}
-.booking-screen form,.trip-progress{padding:5%;gap:.3em}
-.booking-screen #origin{display:block;font-size:inherit;padding:0;margin:0 0 .4em;border:0;background:none}
-.booking-screen #origin::before{display:none}
-.booking-screen label,.trip-progress label{font-size:.8em}
+.trip-progress{padding:5%;gap:.3em}
+.trip-progress label{font-size:.8em}
 .screen select,.screen input,.screen button{padding:.55em;font-size:inherit;border-radius:8px}
-.booking-screen button{margin-top:.45em}
-#home .home-actions{flex-direction:row;justify-content:center;flex-wrap:wrap;margin:15px}
-#home .home-actions button{width:auto}
-#setupStatus{text-align:center;padding:0 12px}
 .ride-art{position:absolute;inset:0;background:url("/img/ride.jpg") center/100% 100%}
 .ride-phase{padding:4% 5% 0;font-weight:800;font-size:.8em}
 .ride-screen h2{padding:2% 5%;font-size:1.18em}
@@ -115,7 +106,6 @@ main:has(#home:not([hidden]), #host:not([hidden])){max-width:1480px;padding:0 0 
 .speaker{display:flex;align-items:center;gap:12px}
 .speaker .avatar{width:50px;height:50px;border-width:2px}
 .stage{overflow:hidden;background:#38291f}
-.booking-screen{left:38.6%;top:9.6%;width:25%;height:82.5%;font-size:clamp(14px,1.3cqw,20px)}
 .ride-screen{left:20.55%;top:2.5%;width:20.35%;height:62.6%;font-size:clamp(13px,1.4cqw,20px)}
 .driver-layer{position:absolute;inset:0;background:inherit;background-image:url("/img/ride.jpg");background-size:100% 100%;clip-path:polygon(0 87%,100% 40%,100% 100%,0 100%);transform-origin:70% 80%}
 #jaw{position:absolute;left:61.24%;top:68.12%;width:9.57%;height:10.63%;transform:rotate(15deg);mask-image:radial-gradient(ellipse,#000 48%,transparent 73%)}
@@ -124,8 +114,7 @@ main:has(#home:not([hidden]), #host:not([hidden])){max-width:1480px;padding:0 0 
 .moving .driver-layer{animation:driving-sway 3s ease-in-out infinite alternate}
 @keyframes driving-sway{to{transform:translateY(.22%) rotate(.24deg) scale(1.007)}}
 @media(max-width:850px){
- .booking-scene,.ride-scene{left:50%;transform:translateX(-50%)}
- .booking-scene{width:max(100%,820px)}
+ .ride-scene{left:50%;transform:translateX(-50%)}
  .ride-scene{width:max(100%,550px)}
 }
 @media(max-width:750px){
@@ -136,7 +125,40 @@ main:has(#home:not([hidden]), #host:not([hidden])){max-width:1480px;padding:0 0 
 .route-credit{font-size:8px}
 #fallbackMap[hidden] ~ .route-credit{display:none}
 
-.booking-map span::after{content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#ab1931}
+/* Home: the painted taxi fills the window and the booking card floats over the sky on the left. */
+main:has(#home:not([hidden])){max-width:none;padding:0;position:relative}
+.home{position:relative;isolation:isolate;display:flex;flex-direction:column}
+.home-art{position:relative;background:#9cc3e6 url("/img/home-taxi.jpg") 62% 50%/cover no-repeat;aspect-ratio:4/3}
+.home-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 55%,#1c223340)}
+.home-body{padding:0 16px}
+.home-intro{position:absolute;top:14px;left:16px;right:72px}
+.home-brand{font-size:clamp(46px,7vw,96px);line-height:.9;font-weight:900;font-style:italic;letter-spacing:-.04em;color:var(--navy);text-shadow:0 2px 0 #fffdf8aa}
+.home-brand span{color:var(--yellow);text-shadow:0 2px 0 var(--navy)}
+.home-tag{display:inline-block;margin:10px 0 0;padding:5px 10px;border-radius:999px;background:var(--navy);color:var(--cream);font-size:10px;font-weight:700;letter-spacing:1.2px}
+.home-card{position:relative;margin-top:-34px;background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:20px;box-shadow:0 18px 50px #1c223340}
+.home-card h1{margin:4px 0 14px}
+.home-card form{gap:8px}
+.home-card label{font-size:13px}
+.home-card #origin{margin:0 0 4px}
+.home-card form button{margin-top:6px}
+#home .home-actions{flex-direction:row;flex-wrap:wrap;margin-top:16px;padding-top:16px;border-top:1px dashed var(--line)}
+#home .home-actions:not(:has(button:not([hidden]))){display:none}
+#home .home-actions button{flex:1 1 auto;width:auto;white-space:nowrap;font-size:15px;padding:12px 14px}
+#setupStatus{text-align:center;margin:14px 0 0;font-size:12px}
+#setupStatus:empty{display:none}
+body:has(#home:not([hidden])) #error:empty{display:none}
+@media(max-width:560px){.home-brand{font-size:44px}.home-tag{display:none}}
+@media(min-width:851px){
+ .home{min-height:100vh;min-height:100dvh;justify-content:center;padding:clamp(24px,5vh,56px) 0 64px}
+ .home-art{position:absolute;inset:0;z-index:-1;aspect-ratio:auto;background-position:68% 50%}
+ .home-art::after{background:linear-gradient(90deg,#1c223333 0,#0000 40%),linear-gradient(180deg,#0000 70%,#1c223366)}
+ .home-body{width:min(420px,40vw);margin-left:clamp(24px,5vw,96px);padding:0}
+ .home-intro{position:static;margin:0 0 18px}
+ .home-tag{font-size:11px}
+ .home-card{margin:0;padding:22px 24px;background:#fffdf8f2;backdrop-filter:blur(6px)}
+ body:has(#home:not([hidden])) footer{position:absolute;right:16px;bottom:14px;margin:0;padding:5px 12px;border-radius:999px;background:#1c2233b3;color:var(--cream);font-size:11px;max-width:calc(100% - 32px)}
+}
+body:has(#home:not([hidden])) #error:not(:empty){position:fixed;z-index:40;left:50%;bottom:16px;transform:translateX(-50%);width:max-content;max-width:min(92vw,560px);margin:0;padding:10px 16px;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px #1c223333}
 /* Full-screen toggle, available on every screen. */
 .fs-toggle{position:fixed;top:12px;right:12px;z-index:50;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:12px;background:#1e2536d9;color:var(--cream);box-shadow:0 2px 10px #0006}
 .fs-toggle:hover{background:var(--navy)}
