@@ -53,12 +53,13 @@ The roast material (Google Maps reviews of places within 1.5 km of SuiHub) is on
 
 | Path | What it is |
 |---|---|
-| `data/places_ready.json` | **USE THIS for the demo.** 293 places on a drivable road, with a Street View panorama within 30 m and an image link. Curated funny picks only (1,341 picks: `quote`, `hook`, `funny` score); no raw reviews. |
-| `data/app_places.json` | All 396 places with every field: `image_url`, `on_road`, `road_point`, `street_view_check`, `picks` (1,676) and the raw `reviews` (10,304). |
+| `data/places_ready.json` | **USE THIS for the demo.** 326 places on a drivable road, with a Street View panorama within 30 m and an image link. Curated funny picks only (1,495 picks: `quote`, `hook`, `funny` score); no raw reviews. |
+| `data/app_places.json` | All 396 places with every field: `image_url`, `on_road`, `road_point`, `street_view_check`, `picks` (1,830) and the raw `reviews` (10,304). |
 | `data/routes/` | Generated taxi routes in the section 6 `RideRoute` shape plus extras (`suihub_to_parliament.json`: SuiHub to the Hellenic Parliament, 10 POIs with picks, full road geometry; `.geojson` twin for geojson.io). Built offline by `python3 scraper/build_route.py` from `places_ready.json` and the OSM cache. |
-| `data/app_places_drivable.json`, `data/app_places_streetview.json` | Filtered views of the same structure: 54 places with `on_road: true`; 21 places with an older Street View reference. |
+| `data/app_places_drivable.json`, `data/app_places_streetview.json` | Filtered views of the same structure: 330 places with `on_road: true`; 22 places with an older Street View reference. |
 | `data/worst_reviews.json` | Raw lowest-rated reviews per place (120 places, 3,690 reviews, 3,587 of them 1-2 star). Contains serious allegations: do not feed it to the driver unfiltered. |
-| `data/curated/` | Hand-picked picks per place (`part_1.json` to `part_3.json`). |
+| `supabase/` | The same demo data for Supabase: `schema.sql` (tables `places`, `picks`, `routes`, view `places_with_picks`, public read only), `payload/*.json` upload rows written by `python3 scraper/export_supabase.py`, and the upload steps in [supabase/README.md](supabase/README.md). `src/supabase.mjs` reads it back. |
+| `data/curated/` | Hand-picked picks per place (`part_1.json` to `part_11.json`). |
 | `data/apify/` | Raw Apify dumps (`reviews_*.json`), the candidate list (`candidates_1500m.json`) and the Street View check (`streetview/`). |
 | `data/osm/` | Cached OpenStreetMap roads (`roads_1700m.json`). © OpenStreetMap contributors, ODbL. |
 | `data/raw/places/` | Per-place Street View references from an early scrape (139 files). |
