@@ -182,7 +182,9 @@ def main():
             picks.append({
                 "review_id": rid, "stars": r["stars"],
                 "quote": pk.get("quote"), "hook": pk.get("hook"), "funny": pk.get("funny"),
-                "text_en": r["text_en"], "date": r["date"], "owner_reply": r["owner_reply"],
+                # quote only: the full text of a picked review can contain a serious
+                # allegation that the curated excerpt deliberately leaves out
+                "date": r["date"],
             })
         out["curated"] = p["place_id"] in curated
         out["picks"] = picks

@@ -11,11 +11,15 @@
    "places": 21,
    "places_with_image": 21,
    "places_with_street_view_known": 21,
-   "curated_places": 0,
-   "total_picks": 0,
+   "curated_places": 21,
+   "total_picks": 102,
    "reviews": 697
   },
-  "curated_files_loaded": [],
+  "curated_files_loaded": [
+   "part_1.json",
+   "part_2.json",
+   "part_3.json"
+  ],
   "notes": [
    "Reviews are individual customers' claims, not verified facts. Attribute them as such ('one reviewer says...'); never state them as true about a business.",
    "has_street_view: true = a panorama reference is known; null = NOT CHECKED (it does not mean 'no').",
@@ -47,8 +51,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=D3S_SrdtV-U1euEZwb1CuQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=166.10214&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D3S_SrdtV-U1euEZwb1CuQ&heading=166.1&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGTmRFbEdZelJzTTJZNFpqZFJkRzlEU0VJMFIzYxAB",
+     "stars": 2,
+     "quote": "… Cucumber salad 7.50 euros, sample, how much cucumber did you put in? 1/8; It's cucumber, please, put a little more. …",
+     "hook": "Seven fifty for one eighth of a cucumber",
+     "funny": 5,
+     "date": "2026-03-30"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25waGFFd3pOMmt4VEhKUFowNU9VVWRUUlhKVGJHYxAB",
+     "stars": 1,
+     "quote": "The portions are tragic!!!!!! 🤣🤣🤣\nThe kids menu is bigger",
+     "hook": "Burger smaller than the kids menu",
+     "funny": 4,
+     "date": "2026-03-21"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201WmFsZzBNVGxyTlRNM09FODVaWFJMYTBSdVRsRRAB",
+     "stars": 1,
+     "quote": "… the sizes were shrunk. 4 bites at most. The sauce we chose as an accompaniment (1 euro for 10ml) was really great …",
+     "hook": "Four-bite burger, sauce priced by the millilitre",
+     "funny": 4,
+     "date": "2026-03-31"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSU1tNHRZVUZXZFRaMldHaHhPVkF6VERORlIzYxAB",
+     "stars": 3,
+     "quote": "… We sat upstairs (where unfortunately the waiters can't see you so to order we went downstairs to tell them) …",
+     "hook": "Upstairs seating is invisible to waiters",
+     "funny": 3,
+     "date": "2025-11-29"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kQlVHczVObkpYWDJJMFJUVjBSemxVTURBMlQxRRAB",
+     "stars": 2,
+     "quote": "… another TikTok trap. A restaurant that is simply suitable for posting on social media.",
+     "hook": "Food made for TikTok, not for eating",
+     "funny": 3,
+     "date": "2026-01-21"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201WmFsZzBNVGxyTlRNM09FODVaWFJMYTBSdVRsRRAB",
@@ -353,8 +398,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IXRFUEw-5KKpKRtIQthGMQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=213.0377&pitch=-4.2678633&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IXRFUEw-5KKpKRtIQthGMQ&heading=213.0&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t3NGVEaEpUMWxGT1ZwdWNua3hNeTFQYkhodU1VRRAB",
+     "stars": 1,
+     "quote": "Order placed date: 12/30/2025. Ampelokipoi area. Santa Claus never came. I canceled the order after 21 days.",
+     "hook": "Santa never delivered the art supplies",
+     "funny": 5,
+     "date": "2026-01-23"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tjMVIxSmZYMmhzVVhsdUxUTkZZVzA1V1ZaNFZIYxAB",
+     "stars": 1,
+     "quote": "… In the meantime I made an order from Bulgaria on 16/11 and even Sunday and I have already received it!!! From Athens to Piraeus so far 6 days and it continues!!!",
+     "hook": "Bulgaria delivers faster than Athens to Piraeus",
+     "funny": 4,
+     "date": "2025-11-20"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURtaE1XMllBEAE",
+     "stars": 3,
+     "quote": "No parking. relatively tidy area. don't know if they have what they have. …",
+     "hook": "Even the shop doesn't know what it stocks",
+     "funny": 4,
+     "date": "2022-01-18"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twZlFYUkVMUzFpYkdSSWRHSmxSSGxYTUhGUVlVRRAB",
+     "stars": 1,
+     "quote": "… I make a mistake and deposit 1 euro less. They tell me to deposit 1 extra euro in the bank!!! …",
+     "hook": "A whole bank trip for one euro",
+     "funny": 3,
+     "date": "2025-12-11"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dlgzRjBWblpVTjBWcGJXZ3pNM0ZtVjB4VGJrRRAB",
+     "stars": 1,
+     "quote": "… constantly finding myself in front of a closed door.",
+     "hook": "Opening hours are an art installation",
+     "funny": 2,
+     "date": "2025-12-12"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGTmFtNHlRVlJxU1cxcVYyTXhTbEppZEhWa2NsRRAB",
@@ -609,8 +695,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=184.79758&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=184.8&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKb2Nid3p3RRAB",
+     "stars": 2,
+     "quote": "And I didn't ask for well done.",
+     "hook": "Pizza arrived well done, uninvited",
+     "funny": 5,
+     "date": "2023-06-28"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pNMWJtUm5Nak5EWlRoWFRUZ3pTMVkyTjJzeU5WRRAB",
+     "stars": 2,
+     "quote": "… I don’t have an oven to finish cooking it myself, so I took it downstairs and left it for the homeless. Then I went out for a souvlaki instead. That says it all. …",
+     "hook": "Pizza so bad he went for souvlaki",
+     "funny": 4,
+     "date": "2026-10-29"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNleDQtV213RRAB",
+     "stars": 1,
+     "quote": "… This should be 5 kind of cheese.. 2 maximum. CHEAPEST INGREDINCE ON MARKET.. Taste like frozen from Tesco. SHAME ON YOU !!!",
+     "hook": "Five-cheese pizza, he counted two",
+     "funny": 4,
+     "date": "2022-09-25"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURfcHB5SzFnRRAB",
+     "stars": 2,
+     "quote": "… All three times I left a comment to put oregano on my margherita pizza, and the 3rd time it came without oregano …",
+     "hook": "The three-order war over oregano",
+     "funny": 3,
+     "date": "2025-01-23"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wWmNtUmxlak16V1ZGQmJDMU5URGR3ZVhOTFZWRRAB",
+     "stars": 1,
+     "quote": "… I also didn’t receive any tissues with my order.",
+     "hook": "The final insult: no napkins",
+     "funny": 3,
+     "date": "2026-03-09"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pnME1YaHpXRXRoZUZKdlJrUkVaWGhUYkc5UlNXYxAB",
@@ -965,8 +1092,41 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jX2RuYR6LILV-AzD1uZW2A&cb_client=search.gws-prod.grass&w=211&h=120&yaw=231.10423&pitch=7.58413&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jX2RuYR6LILV-AzD1uZW2A&heading=231.1&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20wd2JUaDNXREp3YVhsRlUwdDFXblV0WW1wMmJsRRAB",
+     "stars": 2,
+     "quote": "… The bread was a hot dog bun, the boiled eggs was the only thing that wasn't weird. …",
+     "hook": "Four-star breakfast: a hot dog bun",
+     "funny": 5,
+     "date": "2025-10-16"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1TWFrbEJNWE4xWTJGZk5WOXFPVnBvT1VaelNWRRAB",
+     "stars": 1,
+     "quote": "The place looks like an office building converted into a hotel. The air conditioning in the neighboring rooms is incredibly noisy, like an industrial fan …",
+     "hook": "Sleeping in a converted office",
+     "funny": 4,
+     "date": "2025-09-17"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURocE1PQWx3RRAB",
+     "stars": 1,
+     "quote": "Very loud streets. Is a good place if you don't plan not to sleep at night. …",
+     "hook": "Perfect hotel if you don't plan to sleep",
+     "funny": 3,
+     "date": "2023-03-02"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOVE1GWlJjbDl0VEZwZlQyZHFhM05zY1ZkM01VRRAB",
+     "stars": 2,
+     "quote": "No comments.",
+     "hook": "Two stars and a full essay: 'No comments.'",
+     "funny": 3,
+     "date": "2026-02-15"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNMd2ZTYkxBEAE",
@@ -1331,8 +1491,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MifyQgfirqawPxNRNkRS0w&cb_client=search.gws-prod.grass&w=211&h=120&yaw=56.71684&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MifyQgfirqawPxNRNkRS0w&heading=56.7&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNnbWNISmtBRRAB",
+     "stars": 1,
+     "quote": "… just to let you know that the round bar stools cannot sit next to the rectangular stools in the glass bar to serve customers.. it is forbidden!!",
+     "hook": "Round stools and square stools must not mix",
+     "funny": 5,
+     "date": "2025-02-18"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNYNktIZkFREAE",
+     "stars": 2,
+     "quote": "… Chill guys you are not in Copenhagen, it’s still Exarchia :)",
+     "hook": "150 euros of wine and not one free nut",
+     "funny": 5,
+     "date": "2024-10-12"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkWVEwMU1aSEF3ZFZJME0ySlZaRnBXYmkwNGMzYxAB",
+     "stars": 3,
+     "quote": "… tragic with a whole bottle not even having a single peanut! …",
+     "hook": "A whole bottle, not a single peanut",
+     "funny": 5,
+     "date": "2025-10-18"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNiaGFydEZnEAE",
+     "stars": 3,
+     "quote": "Gamay... Our pockets. Two glasses of wine below the waist in quantity, 14€. …",
+     "hook": "Wine poured below the waistline",
+     "funny": 4,
+     "date": "2024-07-29"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURYZ3Ita3N3RRAB",
+     "stars": 2,
+     "quote": "A surgically impersonal environment. … The crowd on a daily basis is reminiscent of Glyfada or Chalandri. …",
+     "hook": "Exarchia bar full of Glyfada people",
+     "funny": 4,
+     "date": "2024-10-25"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5elp6bGpaRkpHVFZRMmNreFhTR2RrWkRsZlVHYxAB",
@@ -1677,8 +1878,41 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=OtRHLvzSULljJ_5crrcdvw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=36.487957&pitch=7.5252914&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OtRHLvzSULljJ_5crrcdvw&heading=36.5&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNxNF91c0hREAE",
+     "stars": 2,
+     "quote": "The staff literally chases you from behind, not because you might need help, but because they might be able to sell you all the merchandise on the floor. …",
+     "hook": "Bead-shop staff chase you across four floors",
+     "funny": 4,
+     "date": "2021-06-17"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNOE1tUlRnEAE",
+     "stars": 2,
+     "quote": "… I also asked them if the fur in some products is real or synthetic and after 5 days of delaying they told me they don't have this information …",
+     "hook": "Five days to not know if fur is real",
+     "funny": 4,
+     "date": "2019-11-19"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNEcjZHRm5nRRAB",
+     "stars": 2,
+     "quote": "… I prefer the competition who see me and are smiling without wanting to brainwash me! …",
+     "hook": "Brainwashed while shopping for beads",
+     "funny": 3,
+     "date": "2024-04-03"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2swelRqbGlhMFpuYWtsb1FqVktTMjFEVUhCYVZIYxAB",
+     "stars": 1,
+     "quote": "It said it closed at 4:30 PM and while I was on the entire trip it was closed.",
+     "hook": "Closed for his entire holiday",
+     "funny": 3,
+     "date": "2026-01-03"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNxd29iWDJnRRAB",
@@ -1973,8 +2207,49 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLely64HytXhy_zqs7GYdtE5p2-XQPVg7g7njD_t83xtvwG8lZnn5_epUVJLoVIbPDD5FNiVu5QEYvJEENvjv1uIhtW5e8N1regQLEpJLd-g0pY3wuog2xpXTIDWfJGPoYL8lmjp=w114-h120-k-no-pi0-ya263.21362-ro-0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID44LyUOg&heading=248.7&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaRk1VUnFUVWh4YzJOUWMya3phbGN3Y1V0SVpuYxAB",
+     "stars": 1,
+     "quote": "… It was about as enjoyable as a hole in a raincoat. …",
+     "hook": "World-famous bar: fun as a hole in a raincoat",
+     "funny": 5,
+     "date": "2025-10-20"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4cXJlV1Z3EAE",
+     "stars": 1,
+     "quote": "… we were celebrating a birthday and they told us to be quiet when saying happy birthday. …",
+     "hook": "Shushed for singing happy birthday",
+     "funny": 5,
+     "date": "2023-05-15"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1LV9DdklnEAE",
+     "stars": 1,
+     "quote": "… I ordered Havana Club and the bartender said they didn’t have it. I until I pointed to it on the shelf a minute later. …",
+     "hook": "Bartender couldn't find rum on own shelf",
+     "funny": 4,
+     "date": "2022-08-30"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNad3NXeTd3RRAB",
+     "stars": 1,
+     "quote": "… After playing a game of cards for an hour or so we were promptly told to stop our game of cards and leave due to playing illegally. …",
+     "hook": "Kicked out for an illegal card game",
+     "funny": 4,
+     "date": "2023-09-06"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VKMlZtWW5PcWJ5MzF3RRAB",
+     "stars": 1,
+     "quote": "… The “sunscreen flavored” cocktail I was recommended …",
+     "hook": "The cocktail that tastes like sunscreen",
+     "funny": 4,
+     "date": "2025-06-05"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZMmNIRHVBRRAB",
@@ -2399,8 +2674,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2XMzBSyXuOpSFoC69Nnf8Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=223.831&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2XMzBSyXuOpSFoC69Nnf8Q&heading=223.8&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GV1JXcDNVbDkxY0U5eVkybFBOVU14VEc5NFJGRRAB",
+     "stars": 1,
+     "quote": "… Hey waiters, wave your hand if you being kept there by force😄",
+     "hook": "Waiters, wave if you're being held hostage",
+     "funny": 5,
+     "date": "2026-05-20"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR6NnFyTnpRRRAB",
+     "stars": 1,
+     "quote": "… Putting a toast in a waffle just doesn’t work but that’s my mistake ordering it. …",
+     "hook": "Ordered toast inside a waffle, blames self",
+     "funny": 5,
+     "date": "2024-06-09"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VMWGo0cXZfbnNTLWZREAE",
+     "stars": 1,
+     "quote": "… I waited 10 minutes for bread after my Omelette arrived. Instead of apologies I received excuses: \"it takes time to heat up the bread\". …",
+     "hook": "Bread takes longer than the omelette",
+     "funny": 4,
+     "date": "2025-05-22"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURUcGV1MlBnEAE",
+     "stars": 1,
+     "quote": "… Very rude personal with a cocky attitude. Would recommend coming here",
+     "hook": "One star, would recommend",
+     "funny": 4,
+     "date": "2024-05-26"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ3N2NEVFdnEAE",
+     "stars": 1,
+     "quote": "If you don’t eat eggs you have no choice!",
+     "hook": "Brunch place: eggs or nothing",
+     "funny": 3,
+     "date": "2024-08-27"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN6amNhNHNRRRAB",
@@ -2825,8 +3141,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=61.45365&pitch=1.3674257&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=61.5&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURLb3Q3YVF3EAE",
+     "stars": 1,
+     "quote": "… because they said I didn't keep the exchange card (after 3 years!). Should I have worn them with the tag? …",
+     "hook": "Should she wear earrings with the tag on?",
+     "funny": 5,
+     "date": "2021-05-05"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMtOF8tQmZ3EAE",
+     "stars": 1,
+     "quote": "… it broke on the second day I wore it. I returned it to the store and they replaced it with a box of instructions for use that I must follow to protect it …",
+     "hook": "Bracelet broke, got an instruction manual",
+     "funny": 4,
+     "date": "2022-11-13"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNRc2JHTThRRRAB",
+     "stars": 2,
+     "quote": "… when we asked if they had discounts (during a discount period!!) on some pieces they looked at us like we were aliens.",
+     "hook": "Asked about discounts, treated like aliens",
+     "funny": 4,
+     "date": "2018-08-28"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VKajIwc0RqaXZ2VnBBRRAB",
+     "stars": 2,
+     "quote": "… All the rings I have bought from there have broken and all the bracelets and necklaces have been damaged. For some reason, the earrings have survived. …",
+     "hook": "Only the earrings survived",
+     "funny": 4,
+     "date": "2025-06-08"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMxM3JQVThRRRAB",
+     "stars": 1,
+     "quote": "… The girl with the air of a thousand cardinals …",
+     "hook": "Served with the air of a thousand cardinals",
+     "funny": 4,
+     "date": "2023-12-30"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMtOF8tQmZ3EAE",
@@ -3171,8 +3528,49 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEpOwOPqsB2LHRv9U3Kj2sphFw6_w7M_Y0DNEjmUq9zFk6iCpnNhikH2CIs8OX8E_jDlQQlXXNNnxLQXoVGYAYsAAQT8PAK_wuGwsAJZlaI8vsfrOhdic6yduvtiDvhthRpWkE=w114-h120-k-no-pi0-ya0-ro0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICBtdfjXQ&heading=0.0&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURSbHMzUVZ3EAE",
+     "stars": 1,
+     "quote": "… Rooftop bar closed because it 'is not summer yet' end of April despite lots of other roof top bars being open in the area. …",
+     "hook": "Rooftop bar waiting for official summer",
+     "funny": 4,
+     "date": "2023-04-24"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxbVVUVTBlV2s1UmtGME5WcG1SMnM0ZEU1R2JsRRAB",
+     "stars": 1,
+     "quote": "Small rooms, championship location, ordinary breakfast. It's a bit of a shame that the dining room is on the 1st floor.",
+     "hook": "Outraged the dining room is upstairs",
+     "funny": 4,
+     "date": "2026-02-07"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURIN29fdWtBRRAB",
+     "stars": 1,
+     "quote": "… very cheap linens, you can hear the waterproof mattress cover anyway you move in the bed …",
+     "hook": "The mattress cover that narrates your sleep",
+     "funny": 4,
+     "date": "2024-09-16"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWRFMwcG1SRFJ6V0VNeVUwUlVaamRJVjFrMVpWRRAB",
+     "stars": 3,
+     "quote": "It's not a hotel, it's a boutique …",
+     "hook": "It's not a hotel, it's a boutique",
+     "funny": 3,
+     "date": "2026-01-13"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kaE5XMU5kekJHWlRoQlVWSjNhMUZPY21rMVpYYxAB",
+     "stars": 3,
+     "quote": "… wall view by the window, felt a bit like in the cellar …",
+     "hook": "Room with a wall view",
+     "funny": 3,
+     "date": "2026-04-16"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25weFFqRk1jRGt0VWsxa1ZWcDFTRVJCTW05SVkwRRAB",
@@ -3527,8 +3925,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-D7BTuLT2cxdYODjouRMVg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=316.5698&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-D7BTuLT2cxdYODjouRMVg&heading=316.6&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnTURRbV9iSlpBEAE",
+     "stars": 1,
+     "quote": "That shop should be named Klapsa. …",
+     "hook": "Kapsa should be renamed Klapsa (crying)",
+     "funny": 4,
+     "date": "2025-03-14"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21RdFUzWjJkMjh5UlY5dmRrbFNkVzE1YlhWVk9WRRAB",
+     "stars": 1,
+     "quote": "Ridiculously overpriced and sample sized gyros. Basically an overpriced soft taco.",
+     "hook": "Gyros demoted to a soft taco",
+     "funny": 4,
+     "date": "2025-06-20"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taUVJtaEtjbEZtTms1MVdsSkVTa2MzWXpaVlYxRRAB",
+     "stars": 1,
+     "quote": "… it took 2 hours to get a waffel and then are got a icecrem",
+     "hook": "Waited two hours for a waffle at a souvlaki place",
+     "funny": 4,
+     "date": "2026-09-14"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2todFNGaDZTbFZCYjNKQlowVklZVXRQV0VGUGNVRRAB",
+     "stars": 1,
+     "quote": "… have them say \"ohhh nice souvlaki, good tzatziki bravo very good\". A Greek only goes there once to try it and that's it.",
+     "hook": "Impression of tourists praising the tzatziki",
+     "funny": 4,
+     "date": "2026-07-28"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYcnN6ZHZBRRAB",
+     "stars": 1,
+     "quote": "… 10 minutes pass, 15 minutes pass, 20 minutes pass, 25 minutes pass & I go and ask sorry 3 chicken strips need 25 minutes to be cooked? …",
+     "hook": "Live commentary on a 25-minute chicken wait",
+     "funny": 3,
+     "date": "2024-10-16"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205cVlWRlhZMHc0V0RrM04xSXdSMlpDTVU1TU5IYxAB",
@@ -3953,8 +4392,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uyCzXcTnXMX2QqI1K_VByw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=342.52792&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uyCzXcTnXMX2QqI1K_VByw&heading=342.5&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZbXE3b3Z3RRAB",
+     "stars": 1,
+     "quote": "learn to make a flat white buddy 🤣 *hint: it has milk in it*",
+     "hook": "Flat white hint: it has milk in it",
+     "funny": 5,
+     "date": "2025-05-03"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURsdElYV1F3EAE",
+     "stars": 1,
+     "quote": "If you expect a smile or even something else than a very rude service, you should run to any other random nice Greek people nearby. Really run.",
+     "hook": "Run to any random nice Greek. Really run.",
+     "funny": 4,
+     "date": "2023-11-30"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204M2VtSnpjR1JoVWtSUGJUSTBSa1Z4WVcxRlJrRRAB",
+     "stars": 1,
+     "quote": "… you have to go and collect it yourself, even though they charged us an extra €4 for four smoothies that were already expensive. …",
+     "hook": "Pay extra to sit, then serve yourself",
+     "funny": 4,
+     "date": "2025-08-01"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xV2FVUkVNR2gxWm1GSGNsZHpkMkpVY205WmRHYxAB",
+     "stars": 1,
+     "quote": "Ugh, ugh, ugh... The coffee is tasteless... …",
+     "hook": "A review that opens with three ughs",
+     "funny": 3,
+     "date": "2025-07-11"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCajU2V293RRAB",
+     "stars": 1,
+     "quote": "… I asked for a glass of water with the coffees and she told me that she is not allowed to give it. I should definitely get a bottle! …",
+     "hook": "Glass of water is forbidden by law apparently",
+     "funny": 3,
+     "date": "2023-01-07"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5dFFUUnVNekpOTTNoWFlrMWhSamRPVmtJMVRsRRAB",
@@ -4269,8 +4749,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QbDJK4a9C-feQeR00xKtpA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=169.6544&pitch=-1.8007773&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QbDJK4a9C-feQeR00xKtpA&heading=169.7&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oaE5YWkdSSGhqVUc5blNsWk9WV05KWlc1Q1VHYxAB",
+     "stars": 1,
+     "quote": "… I’m wearing archive Giorgio Armani from the 80s, a vintage Hermes bag, a skirt of only 50 were made. The cost of the dry cleaning is well beyond dessert or two free spritz. …",
+     "hook": "Spritz spilled on archive Armani, offered dessert",
+     "funny": 5,
+     "date": "2026-08-07"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Ga1NYQldWRW94TjBWV1UyTlZVakZwTVZGNmVsRRAB",
+     "stars": 1,
+     "quote": "Don’t have pita bread and refuses to warm the cold bread ! lol",
+     "hook": "Greek restaurant with no pita, cold bread",
+     "funny": 4,
+     "date": "2026-06-02"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCUlpUVjVTa00yTUd0cVVGQnBTVUpIWVRaWWNXYxAB",
+     "stars": 1,
+     "quote": "The smallest and most expensive Greek salad ever! Actually for half a person! …",
+     "hook": "Greek salad sized for half a person",
+     "funny": 4,
+     "date": "2025-08-28"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYMFpXXzdBRRAB",
+     "stars": 1,
+     "quote": "… The hostess stated we could have the \"cold\" weather table for 1.5 hours. …",
+     "hook": "Offered the cold table, with a time limit",
+     "funny": 4,
+     "date": "2024-10-17"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GME1WUjFNSGhVUTBoUVkxWnFWVlJGWVROT1JVRRAB",
+     "stars": 1,
+     "quote": "… the tzatziki reminded me of coleslaw …",
+     "hook": "Tzatziki that identifies as coleslaw",
+     "funny": 4,
+     "date": "2026-05-31"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tZd01YcFFXREUyVTI0eU16WTNTVUpsZW5wamNXYxAB",
@@ -4695,8 +5216,49 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctrx8VRgulyPTF-iLB4_b_b2sfsFRqVfINn99urKSCbyuxr6hyWGqItSGrGLtV-Pb895j0XpP8PLbmmEWwNwIOb2G2sXSFupeM2of_N8Iw1hYqntjIJsQGNoIUHc_meVSodhrB=w114-h120-k-no-pi-0-ya269.5-ro0-fo100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICR-rfccA&heading=0.0&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4dExQdEVBEAE",
+     "stars": 3,
+     "quote": "… Brownie was very chalky but the toast was good! An ok place to go if looking for an ok time.",
+     "hook": "An ok place for an ok time",
+     "funny": 5,
+     "date": "2023-05-11"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZeFJqWjNiVVEzWVY5QlFXbGhhVXBSWlRWNFpHYxAB",
+     "stars": 3,
+     "quote": "I got my morning coffee to go. The air was still clean, and I could hear prayers coming from the church.",
+     "hook": "Three-star review that is actually a poem",
+     "funny": 4,
+     "date": "2025-10-15"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNIMmZDNU1nEAE",
+     "stars": 1,
+     "quote": "… She told us that there wasn't a coffee like that on the menu. But she could make us a double espresso and add the same amount of milk. …",
+     "hook": "No lattes, but espresso with milk is fine",
+     "funny": 4,
+     "date": "2024-09-06"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNldElyei1BRRAB",
+     "stars": 1,
+     "quote": "… Simple, tasteless tea served after a few reminders - 20 minutes after first order. Quick only bills.",
+     "hook": "Only the bill arrives quickly",
+     "funny": 4,
+     "date": "2022-09-07"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURQd3RhX3dnRRAB",
+     "stars": 1,
+     "quote": "Damn expensive rock hipster larping. Bread costs a ton. …",
+     "hook": "Expensive hipster cosplay, pricey bread",
+     "funny": 4,
+     "date": "2024-11-30"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oNlYwcDFVRGMwTURsdlZVVlZjR1JTWkhKc1JWRRAB",
@@ -4971,8 +5533,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bi7W9kGzVG37pdvoRLD6rQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=291.13138&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bi7W9kGzVG37pdvoRLD6rQ&heading=291.1&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0d1QyeEdjVWc0T0ZreVkwZHpVRzh0UW1oVVdIYxAB",
+     "stars": 1,
+     "quote": "… The moussaka was as depressing as Groundhog Day. …",
+     "hook": "Moussaka as depressing as Groundhog Day",
+     "funny": 5,
+     "date": "2026-05-12"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25keWJVMXhkREEyYXpWdk5tcFlabWQzUTBKNFlVRRAB",
+     "stars": 1,
+     "quote": "Amazing food and amazing hospitality 🩷😍👌",
+     "hook": "Loved everything, gave one star",
+     "funny": 5,
+     "date": "2025-07-17"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNldUxyUWZREAE",
+     "stars": 1,
+     "quote": "… If you have 3 hours to spare they might be able to seat you, take your order, and eventually serve you … maybe … we found pizza next door …",
+     "hook": "Three hours to maybe get served",
+     "funny": 4,
+     "date": "2022-09-05"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNUd0lqWGRREAE",
+     "stars": 1,
+     "quote": "… 4 pieces of stuffed vine leaves cost €14 and 1 slice of feta with honey costs €9.50. Let's take it easy on the wallet, shall we? …",
+     "hook": "Dolmades at 3.50 a leaf",
+     "funny": 4,
+     "date": "2024-05-09"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4MlNFeHBhV3BhZDBWcFUwNVViazVNT1hoSlJVRRAB",
+     "stars": 1,
+     "quote": "Disappointed that they couldn't offer us some chips/nuts included with drinks. We were 25 people …",
+     "hook": "Twenty-five people, zero free nuts",
+     "funny": 3,
+     "date": "2025-11-06"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSVFIxUlRVVU5yVW1NNU5YaFpaVGRZWlVJM2NrRRAB",
@@ -5397,8 +6000,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=37JxTFZIZyZlH4vQeBK8Iw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=329.6402&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=37JxTFZIZyZlH4vQeBK8Iw&heading=329.6&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOZk5YRnFWM2xXYjIxeU5HZDBOV3RwYlUxS2EwRRAB",
+     "stars": 1,
+     "quote": "… as soon as I took out the heels one of the two was open (fabric material) as if an elephant had worn it!! …",
+     "hook": "Heels pre-worn by an elephant",
+     "funny": 5,
+     "date": "2025-12-21"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxcF9ENXJBRRAB",
+     "stars": 1,
+     "quote": "… I always talk about an open store. I could buy one pair at 9:30 while the second one at 10. …",
+     "hook": "First pair sold at 9:30, second at 10",
+     "funny": 4,
+     "date": "2021-07-17"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKVWQzVnVaaTFNZEcxRVgzZEpka3BmZHpoTE1XYxAB",
+     "stars": 1,
+     "quote": "… told me that she doesn't have a ruler in the store to measure it....UNACCEPTABLE AND TRAGIC …",
+     "hook": "Shoe shop without a ruler: tragic",
+     "funny": 4,
+     "date": "2026-01-15"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21NNVMyZEZaVk5pVVY5SldEZDVVMGhUVEhKdWNWRRAB",
+     "stars": 1,
+     "quote": "… they told me to order them from their website, then why do they have stores?? …",
+     "hook": "A shoe store that sends you to the website",
+     "funny": 4,
+     "date": "2025-10-23"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aU1NWUlViVkJFTTA1clVHVllPV3BzWVdGdVEyYxAB",
+     "stars": 1,
+     "quote": "… I FELT LUCKY NOT TO BE CHARGED FOR DAREING TO ENTER THE STORE. …",
+     "hook": "Lucky they didn't charge an entry fee",
+     "funny": 4,
+     "date": "2026-01-06"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURxNU8zWElnEAE",
@@ -5823,8 +6467,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=moPxlF6WkObfJTLYPrwGzg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=221.19252&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=moPxlF6WkObfJTLYPrwGzg&heading=221.2&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GT1N6RjVjblIwVTJ4bFVIWklSMFpwVW13MVRYYxAB",
+     "stars": 1,
+     "quote": "Eat like Greek  pay like King.... …",
+     "hook": "Eat like a Greek, pay like a king",
+     "funny": 4,
+     "date": "2026-08-18"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWFNsbDRkM3BTVEZoSGFEQXRWRVV4TlVkVVRGRRAB",
+     "stars": 1,
+     "quote": "… The food is tasty, but I would be more certain if I had eaten what I ordered, which wasn't the case! …",
+     "hook": "Tasty, but not what he ordered",
+     "funny": 4,
+     "date": "2026-03-21"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCTlRIWXdOMU40TVhOUVEyWlZVVEZYTTFKWmExRRAB",
+     "stars": 1,
+     "quote": "… again they managed to forget the fries in an order with only 3 things",
+     "hook": "Three-item order, still forgot the fries",
+     "funny": 4,
+     "date": "2026-04-14"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOZlJIWnFabGx1ZUhkcmNXaENRbFV3VlhaVGVWRRAB",
+     "stars": 1,
+     "quote": "Souvlaki portion 180g meat and 100g potatoes 10.70€ ;;; …",
+     "hook": "Customer brought scales to the souvlaki",
+     "funny": 4,
+     "date": "2026-06-05"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wZmRYVk1lWGd5VmpSdGNXTlpSVGR2ZFdGdVYxRRAB",
+     "stars": 1,
+     "quote": "… the best thing was the water! I don't recommend it unless you come full! Good luck!!!",
+     "hook": "Only go if you've already eaten",
+     "funny": 4,
+     "date": "2026-04-24"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214eGNsbFVlRlZ5VUhGUWRsTnRXRWt5WVZWTldWRRAB",
@@ -6179,8 +6864,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GTU6JFzjCLK0FVjEaTI7Fg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=224.85521&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GTU6JFzjCLK0FVjEaTI7Fg&heading=224.9&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURZd3ZLWVZBEAE",
+     "stars": 1,
+     "quote": "I've never been there, I've just parked in the area... but Google insists!!!",
+     "hook": "Never been inside, Google made him review",
+     "funny": 5,
+     "date": "2019-05-04"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM0aVBHNHVBRRAB",
+     "stars": 3,
+     "quote": "I found something.",
+     "hook": "Three stars: 'I found something.'",
+     "funny": 4,
+     "date": "2019-05-31"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3cW9MUV93RRAB",
+     "stars": 2,
+     "quote": "It's not really all that bad and good.",
+     "hook": "Not all that bad, not all that good",
+     "funny": 4,
+     "date": "2017-10-06"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQwN1lPX2FREAE",
+     "stars": 3,
+     "quote": "… I went there too, happy, but the classic modern Greek \"I don't have it right now\" is a complete hassle. …",
+     "hook": "The classic Greek 'I don't have it right now'",
+     "funny": 4,
+     "date": "2019-11-16"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtNklPS0F3EAE",
+     "stars": 1,
+     "quote": "… label said dimensions were 140x220 and I paid €30 for it. When I went home and laid it out, I found that it was 135x172. …",
+     "hook": "The tablecloth that shrank on the way home",
+     "funny": 3,
+     "date": "2021-12-17"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURiX0s3dDVBRRAB",
@@ -6515,8 +7241,41 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CDNb876HOHGzHwMXdT3Wnw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=333.0214&pitch=-18.010662&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CDNb876HOHGzHwMXdT3Wnw&heading=333.0&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5eWVFbEliREF0VmpCRVoxZHROMUpzTFdRMFRuYxAB",
+     "stars": 1,
+     "quote": "I am copying the review of … (I don't know her) because it is exactly what I wanted to write. …",
+     "hook": "Copy-pasted a stranger's bad review",
+     "funny": 5,
+     "date": "2026-07-06"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHbThtR0ZREAE",
+     "stars": 4,
+     "quote": "… if you go after 3 they are tired (and it makes sense) and are in the \"it's over, I can't take it anymore\" phase.\nThe only reason I gave 4 stars is the heating. …",
+     "hook": "After 3pm staff enter 'can't take it anymore' phase",
+     "funny": 5,
+     "date": "2021-12-10"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRODdQcGJnEAE",
+     "stars": 1,
+     "quote": "Thank you for calling the traffic police to write us a ticket for 20 minutes of parking your motorbike on the side street with so much sidewalk.",
+     "hook": "Sarcastic thanks for the parking ticket",
+     "funny": 4,
+     "date": "2018-06-15"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SdU5GWTBjbE54TkhKWVgxWkhSbk52Y2xocFNFRRAB",
+     "stars": 1,
+     "quote": "Extremely rude person with 2-3 exceptions!",
+     "hook": "Everyone's rude, with two or three exceptions",
+     "funny": 4,
+     "date": "2026-04-23"
+    }
+   ],
    "reviews": [
     {
      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5eWVFbEliREF0VmpCRVoxZHROMUpzTFdRMFRuYxAB",
@@ -6771,8 +7530,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N2xT3KhZ5EJBMRJ3wjOqsg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=17.568989&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N2xT3KhZ5EJBMRJ3wjOqsg&heading=17.6&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkWFV6WTVXVGxXTTFWa1ZuZFdhbVJTZEdoR1prRRAB",
+     "stars": 1,
+     "quote": "… the wet sink is NEXT TO THE BED. the bathrooms walls are SEE THROUGH. You can see the toilet and the shower through the doors, right from the bed. …",
+     "hook": "Sink by the bed, see-through toilet",
+     "funny": 5,
+     "date": "2026-10-31"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VPVE5xSi1abkl6cWRBEAE",
+     "stars": 1,
+     "quote": "… After arrival I learned that the \"Fitness centre\" was an external partner.  It took me approx. 30 minutes to get to the gym partner, and I would give it 1 star …",
+     "hook": "The hotel gym is a 30-minute walk away",
+     "funny": 5,
+     "date": "2025-05-23"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURaOFlEZzBBRRAB",
+     "stars": 1,
+     "quote": "… There was no person in the lobby, just a robot you were supposed to call.  We dug our European plugs out of our suitcase, because our phones were out of juice. …",
+     "hook": "Reception is a robot and your phone is dead",
+     "funny": 5,
+     "date": "2023-10-03"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURaNG9hTG5BRRAB",
+     "stars": 1,
+     "quote": "… it's noisy until 2-3am (think bass'y music from nearby bars/restaurants). That's ignoring the church bells every 30 minutes. …",
+     "hook": "Bass till 3am, church bells every half hour",
+     "funny": 4,
+     "date": "2023-09-27"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kwdFltRktYemQwU2pCUU1YaDJibUo0WVV3elJHYxAB",
+     "stars": 1,
+     "quote": "It should be illegal to call this a hotel. Outsourcing everything to an app isn't a hotel. …",
+     "hook": "A hotel that is actually an app",
+     "funny": 4,
+     "date": "2025-07-22"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURwMF9tUk1nEAE",
@@ -7137,8 +7937,49 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N2xT3KhZ5EJBMRJ3wjOqsg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=17.568989&pitch=0&thumbfov=100",
     "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N2xT3KhZ5EJBMRJ3wjOqsg&heading=17.6&pitch=0"
    },
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aTlUwZzJWMVE1T0VKck4zSm9hbTlWZVhCRFptYxAB",
+     "stars": 1,
+     "quote": "Aperol Spritz, 3-2-1 rule are not followed. 3 prosecco, 2 Aperol, 1 Soda.\nMore like 0-1,5-4,5 rule. Will work on Americans. …",
+     "hook": "Forensic audit of the Aperol Spritz ratio",
+     "funny": 5,
+     "date": "2026-05-11"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kRExVTm5kMHA1V0dGR056Sm9jRzh0UVZGblFsRRAB",
+     "stars": 1,
+     "quote": "We'll call the water \"watery water\"...3 euros per liter. Shame.",
+     "hook": "Three euros for 'watery water'",
+     "funny": 4,
+     "date": "2026-10-10"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNsX2J2NmFnEAE",
+     "stars": 1,
+     "quote": "PHARMACY! 2 freddo espresso and a freddo cappuccino 17 euros. …",
+     "hook": "Coffee at pharmacy prices",
+     "funny": 4,
+     "date": "2023-11-25"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSbVQyd3ROa3BmUnkxdGJraEROWEZvYTNGSlJWRRAB",
+     "stars": 1,
+     "quote": "As tourists, we wanted to try Ouzo, a Greek alcoholic beverage, but the staff didn't give us any proper advice. …",
+     "hook": "Tourists demanded an ouzo consultation",
+     "funny": 4,
+     "date": "2026-08-07"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGc1RHMTVNRFp2TlhWT1MyUnlPVzFWT0hJd2NtYxAB",
+     "stars": 1,
+     "quote": "… I asked for a chocolate with a drink inside. The waiter told me that they don't serve it (?) and that he would bring the drink in a shot glass next to it. …",
+     "hook": "Hot chocolate with a shot: some assembly required",
+     "funny": 3,
+     "date": "2026-10-29"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNGeFplaVF3EAE",

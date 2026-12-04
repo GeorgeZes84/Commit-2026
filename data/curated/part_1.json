@@ -1,0 +1,1400 @@
+[
+ {
+  "place_id": "ChIJEyFQAQC9oRQRfI6vF09jiuc",
+  "name": "F* Smashing District",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGTmRFbEdZelJzTTJZNFpqZFJkRzlEU0VJMFIzYxAB",
+    "quote": "… Cucumber salad 7.50 euros, sample, how much cucumber did you put in? 1/8; It's cucumber, please, put a little more. …",
+    "hook": "Seven fifty for one eighth of a cucumber",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25waGFFd3pOMmt4VEhKUFowNU9VVWRUUlhKVGJHYxAB",
+    "quote": "The portions are tragic!!!!!! 🤣🤣🤣\nThe kids menu is bigger",
+    "hook": "Burger smaller than the kids menu",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201WmFsZzBNVGxyTlRNM09FODVaWFJMYTBSdVRsRRAB",
+    "quote": "… the sizes were shrunk. 4 bites at most. The sauce we chose as an accompaniment (1 euro for 10ml) was really great …",
+    "hook": "Four-bite burger, sauce priced by the millilitre",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOSU1tNHRZVUZXZFRaMldHaHhPVkF6VERORlIzYxAB",
+    "quote": "… We sat upstairs (where unfortunately the waiters can't see you so to order we went downstairs to tell them) …",
+    "hook": "Upstairs seating is invisible to waiters",
+    "funny": 3
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kQlVHczVObkpYWDJJMFJUVjBSemxVTURBMlQxRRAB",
+    "quote": "… another TikTok trap. A restaurant that is simply suitable for posting on social media.",
+    "hook": "Food made for TikTok, not for eating",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJk6gJlXOYoRQRBEbVkA6ITAs",
+  "name": "Art & Hobby",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t3NGVEaEpUMWxGT1ZwdWNua3hNeTFQYkhodU1VRRAB",
+    "quote": "Order placed date: 12/30/2025. Ampelokipoi area. Santa Claus never came. I canceled the order after 21 days.",
+    "hook": "Santa never delivered the art supplies",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tjMVIxSmZYMmhzVVhsdUxUTkZZVzA1V1ZaNFZIYxAB",
+    "quote": "… In the meantime I made an order from Bulgaria on 16/11 and even Sunday and I have already received it!!! From Athens to Piraeus so far 6 days and it continues!!!",
+    "hook": "Bulgaria delivers faster than Athens to Piraeus",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURtaE1XMllBEAE",
+    "quote": "No parking. relatively tidy area. don't know if they have what they have. …",
+    "hook": "Even the shop doesn't know what it stocks",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twZlFYUkVMUzFpYkdSSWRHSmxSSGxYTUhGUVlVRRAB",
+    "quote": "… I make a mistake and deposit 1 euro less. They tell me to deposit 1 extra euro in the bank!!! …",
+    "hook": "A whole bank trip for one euro",
+    "funny": 3
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5dlgzRjBWblpVTjBWcGJXZ3pNM0ZtVjB4VGJrRRAB",
+    "quote": "… constantly finding myself in front of a closed door.",
+    "hook": "Opening hours are an art installation",
+    "funny": 2
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ34c2lHW9oRQR7socfZqC1mk",
+  "name": "Mozzart Pizza Center",
+  "picks": [
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKb2Nid3p3RRAB",
+    "quote": "And I didn't ask for well done.",
+    "hook": "Pizza arrived well done, uninvited",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pNMWJtUm5Nak5EWlRoWFRUZ3pTMVkyTjJzeU5WRRAB",
+    "quote": "… I don’t have an oven to finish cooking it myself, so I took it downstairs and left it for the homeless. Then I went out for a souvlaki instead. That says it all. …",
+    "hook": "Pizza so bad he went for souvlaki",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNleDQtV213RRAB",
+    "quote": "… This should be 5 kind of cheese.. 2 maximum. CHEAPEST INGREDINCE ON MARKET.. Taste like frozen from Tesco. SHAME ON YOU !!!",
+    "hook": "Five-cheese pizza, he counted two",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURfcHB5SzFnRRAB",
+    "quote": "… All three times I left a comment to put oregano on my margherita pizza, and the 3rd time it came without oregano …",
+    "hook": "The three-order war over oregano",
+    "funny": 3
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wWmNtUmxlak16V1ZGQmJDMU5URGR3ZVhOTFZWRRAB",
+    "quote": "… I also didn’t receive any tissues with my order.",
+    "hook": "The final insult: no napkins",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ-1R9-QW9oRQRuBZHFVgHaIo",
+  "name": "Anana Coffee & Food",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sTU1XZHJOWGRYZGs1RE9WRjNhMkY0T0VSaFlWRRAB",
+    "quote": "Me: Hi, can I have a cappuccino please?\n\nStaff: Sir, you need to get a seat first. I can't take your order before you get a seat. …",
+    "hook": "Cappuccino bureaucracy: seat first, then queue again",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNMdXBfYlJnEAE",
+    "quote": "… she came running in saying ‘no, she already asked for chai she’s being a pain’ problem is I understand Greek so it was a bit awkward.",
+    "hook": "Staff gossiped in Greek; customer speaks Greek",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNaNG92aTBRRRAB",
+    "quote": "‘All fur coat and no knickers’ is the best expression to describe this place. …",
+    "hook": "All fur coat and no knickers",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tveVR6QkpSRlEyZEdOWVFqZHRhMDlTYlRWRlVWRRAB",
+    "quote": "… 4,90 for milk with ice. Barely any matcha. …",
+    "hook": "Five euros for milk with ice",
+    "funny": 3
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNwZ082bTRBRRAB",
+    "quote": "… Could not drink it. Too sour. Too fruity. Not my cap of …",
+    "hook": "Specialty coffee too fruity for this man",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJHXnGCkq9oRQR0zIZSJ2YsMY",
+  "name": "overoll",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNfM2NtVGV3EAE",
+    "quote": "It is not a real french croissant it tastes like a tiropita",
+    "hook": "Fancy croissant is secretly a tiropita",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ5OTdlWUxnEAE",
+    "quote": "How hard can it be to eat a croissant? I don't like food that's hard to eat. …",
+    "hook": "Defeated by a croissant",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21neVEwOVRaa3RmZUV4c1VGSTBRbE5yWVdsNldWRRAB",
+    "quote": "… these were like you left them out for a month. Thanks a lot for the staleness, next time I might prefer a 7days",
+    "hook": "Would rather have a packaged 7Days croissant",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNCNTlhaER3EAE",
+    "quote": "… half a slice of ham, half a slice of cheese, like a cigarette, in essence just dough.",
+    "hook": "Ham and cheese rolled thin as a cigarette",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWb05FRlVTRjl4Y1hKSU9VdEJVWEUxZEVoWWNHYxAB",
+    "quote": "… It did not make the characteristic “crack” when you cut or press it, as it should. …",
+    "hook": "The croissant failed the crack test",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ1YQpbYy9oRQRZA3sQPCGxM8",
+  "name": "The Vault Athens Hotel",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20wd2JUaDNXREp3YVhsRlUwdDFXblV0WW1wMmJsRRAB",
+    "quote": "… The bread was a hot dog bun, the boiled eggs was the only thing that wasn't weird. …",
+    "hook": "Four-star breakfast: a hot dog bun",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1TWFrbEJNWE4xWTJGZk5WOXFPVnBvT1VaelNWRRAB",
+    "quote": "The place looks like an office building converted into a hotel. The air conditioning in the neighboring rooms is incredibly noisy, like an industrial fan …",
+    "hook": "Sleeping in a converted office",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURocE1PQWx3RRAB",
+    "quote": "Very loud streets. Is a good place if you don't plan not to sleep at night. …",
+    "hook": "Perfect hotel if you don't plan to sleep",
+    "funny": 3
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOVE1GWlJjbDl0VEZwZlQyZHFhM05zY1ZkM01VRRAB",
+    "quote": "No comments.",
+    "hook": "Two stars and a full essay: 'No comments.'",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJN5JDfha9oRQRwYP016rjnH4",
+  "name": "Gamay Wine Bar",
+  "picks": [
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNnbWNISmtBRRAB",
+    "quote": "… just to let you know that the round bar stools cannot sit next to the rectangular stools in the glass bar to serve customers.. it is forbidden!!",
+    "hook": "Round stools and square stools must not mix",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNYNktIZkFREAE",
+    "quote": "… Chill guys you are not in Copenhagen, it’s still Exarchia :)",
+    "hook": "150 euros of wine and not one free nut",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkWVEwMU1aSEF3ZFZJME0ySlZaRnBXYmkwNGMzYxAB",
+    "quote": "… tragic with a whole bottle not even having a single peanut! …",
+    "hook": "A whole bottle, not a single peanut",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNiaGFydEZnEAE",
+    "quote": "Gamay... Our pockets. Two glasses of wine below the waist in quantity, 14€. …",
+    "hook": "Wine poured below the waistline",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURYZ3Ita3N3RRAB",
+    "quote": "A surgically impersonal environment. … The crowd on a daily basis is reminiscent of Glyfada or Chalandri. …",
+    "hook": "Exarchia bar full of Glyfada people",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ8Yoybzu9oRQRHonfACKE__Q",
+  "name": "Nikolis Group S.A.",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNxNF91c0hREAE",
+    "quote": "The staff literally chases you from behind, not because you might need help, but because they might be able to sell you all the merchandise on the floor. …",
+    "hook": "Bead-shop staff chase you across four floors",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNOE1tUlRnEAE",
+    "quote": "… I also asked them if the fur in some products is real or synthetic and after 5 days of delaying they told me they don't have this information …",
+    "hook": "Five days to not know if fur is real",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNEcjZHRm5nRRAB",
+    "quote": "… I prefer the competition who see me and are smiling without wanting to brainwash me! …",
+    "hook": "Brainwashed while shopping for beads",
+    "funny": 3
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2swelRqbGlhMFpuYWtsb1FqVktTMjFEVUhCYVZIYxAB",
+    "quote": "It said it closed at 4:30 PM and while I was on the entire trip it was closed.",
+    "hook": "Closed for his entire holiday",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJYatZZTu9oRQRJrkQceYY2uQ",
+  "name": "The Clumsies",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaRk1VUnFUVWh4YzJOUWMya3phbGN3Y1V0SVpuYxAB",
+    "quote": "… It was about as enjoyable as a hole in a raincoat. …",
+    "hook": "World-famous bar: fun as a hole in a raincoat",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4cXJlV1Z3EAE",
+    "quote": "… we were celebrating a birthday and they told us to be quiet when saying happy birthday. …",
+    "hook": "Shushed for singing happy birthday",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1LV9DdklnEAE",
+    "quote": "… I ordered Havana Club and the bartender said they didn’t have it. I until I pointed to it on the shelf a minute later. …",
+    "hook": "Bartender couldn't find rum on own shelf",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNad3NXeTd3RRAB",
+    "quote": "… After playing a game of cards for an hour or so we were promptly told to stop our game of cards and leave due to playing illegally. …",
+    "hook": "Kicked out for an illegal card game",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VKMlZtWW5PcWJ5MzF3RRAB",
+    "quote": "… The “sunscreen flavored” cocktail I was recommended …",
+    "hook": "The cocktail that tastes like sunscreen",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJL-NAOc-9oRQRXMYCdQGL_Uo",
+  "name": "The Makers Athens",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GV1JXcDNVbDkxY0U5eVkybFBOVU14VEc5NFJGRRAB",
+    "quote": "… Hey waiters, wave your hand if you being kept there by force😄",
+    "hook": "Waiters, wave if you're being held hostage",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR6NnFyTnpRRRAB",
+    "quote": "… Putting a toast in a waffle just doesn’t work but that’s my mistake ordering it. …",
+    "hook": "Ordered toast inside a waffle, blames self",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VMWGo0cXZfbnNTLWZREAE",
+    "quote": "… I waited 10 minutes for bread after my Omelette arrived. Instead of apologies I received excuses: \"it takes time to heat up the bread\". …",
+    "hook": "Bread takes longer than the omelette",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURUcGV1MlBnEAE",
+    "quote": "… Very rude personal with a cocky attitude. Would recommend coming here",
+    "hook": "One star, would recommend",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ3N2NEVFdnEAE",
+    "quote": "If you don’t eat eggs you have no choice!",
+    "hook": "Brunch place: eggs or nothing",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJP0u_hTy9oRQRt35k8nr1zfg",
+  "name": "PRIGIPO",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURLb3Q3YVF3EAE",
+    "quote": "… because they said I didn't keep the exchange card (after 3 years!). Should I have worn them with the tag? …",
+    "hook": "Should she wear earrings with the tag on?",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMtOF8tQmZ3EAE",
+    "quote": "… it broke on the second day I wore it. I returned it to the store and they replaced it with a box of instructions for use that I must follow to protect it …",
+    "hook": "Bracelet broke, got an instruction manual",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNRc2JHTThRRRAB",
+    "quote": "… when we asked if they had discounts (during a discount period!!) on some pieces they looked at us like we were aliens.",
+    "hook": "Asked about discounts, treated like aliens",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VKajIwc0RqaXZ2VnBBRRAB",
+    "quote": "… All the rings I have bought from there have broken and all the bracelets and necklaces have been damaged. For some reason, the earrings have survived. …",
+    "hook": "Only the earrings survived",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMxM3JQVThRRRAB",
+    "quote": "… The girl with the air of a thousand cardinals …",
+    "hook": "Served with the air of a thousand cardinals",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJIf3-S929oRQRlTAC3Q_ZUtI",
+  "name": "Pure Hotel by Athens Prime Hotels",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURSbHMzUVZ3EAE",
+    "quote": "… Rooftop bar closed because it 'is not summer yet' end of April despite lots of other roof top bars being open in the area. …",
+    "hook": "Rooftop bar waiting for official summer",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxbVVUVTBlV2s1UmtGME5WcG1SMnM0ZEU1R2JsRRAB",
+    "quote": "Small rooms, championship location, ordinary breakfast. It's a bit of a shame that the dining room is on the 1st floor.",
+    "hook": "Outraged the dining room is upstairs",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURIN29fdWtBRRAB",
+    "quote": "… very cheap linens, you can hear the waterproof mattress cover anyway you move in the bed …",
+    "hook": "The mattress cover that narrates your sleep",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWRFMwcG1SRFJ6V0VNeVUwUlVaamRJVjFrMVpWRRAB",
+    "quote": "It's not a hotel, it's a boutique …",
+    "hook": "It's not a hotel, it's a boutique",
+    "funny": 3
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kaE5XMU5kekJHWlRoQlVWSjNhMUZPY21rMVpYYxAB",
+    "quote": "… wall view by the window, felt a bit like in the cellar …",
+    "hook": "Room with a wall view",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ_xntagC9oRQRY0fwnTNfiK8",
+  "name": "Kapsa Souvlaki",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnTURRbV9iSlpBEAE",
+    "quote": "That shop should be named Klapsa. …",
+    "hook": "Kapsa should be renamed Klapsa (crying)",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21RdFUzWjJkMjh5UlY5dmRrbFNkVzE1YlhWVk9WRRAB",
+    "quote": "Ridiculously overpriced and sample sized gyros. Basically an overpriced soft taco.",
+    "hook": "Gyros demoted to a soft taco",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taUVJtaEtjbEZtTms1MVdsSkVTa2MzWXpaVlYxRRAB",
+    "quote": "… it took 2 hours to get a waffel and then are got a icecrem",
+    "hook": "Waited two hours for a waffle at a souvlaki place",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2todFNGaDZTbFZCYjNKQlowVklZVXRQV0VGUGNVRRAB",
+    "quote": "… have them say \"ohhh nice souvlaki, good tzatziki bravo very good\". A Greek only goes there once to try it and that's it.",
+    "hook": "Impression of tourists praising the tzatziki",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYcnN6ZHZBRRAB",
+    "quote": "… 10 minutes pass, 15 minutes pass, 20 minutes pass, 25 minutes pass & I go and ask sorry 3 chicken strips need 25 minutes to be cooked? …",
+    "hook": "Live commentary on a 25-minute chicken wait",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJVUoqWe-9oRQRMMJLELr09xI",
+  "name": "Manári Taverna",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201T1ptSnJYM1Z4ZDFaclZFMVlhM0ZtTUdwQlVHYxAB",
+    "quote": "THEY DESTROYED MY SHOE!! They burned it by kicking the coal they use to somewhat protect from the wasps that are everywhere. No sorry, no discount, no dessert, anything. Disaster.",
+    "hook": "The taverna that set his shoe on fire",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tORWFUZHFZbUZhYlhOSGRsQldOR3RhTFVvMVZVRRAB",
+    "quote": "… The waiter said he would only know how long the wait would take after 30 minutes. 30 minutes later he said he still didn’t know. …",
+    "hook": "Waiting to find out how long the wait is",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWTGFucHZOWHAxZG1SUU5rMW9iRkEyVFZBeGEyYxAB",
+    "quote": "… The chops arrived 50 minutes after ordering with an embarrassing amount of meat, it seems they had already been eaten. …",
+    "hook": "Lamb chops arrived pre-eaten",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xBNWJHczNOMUpKWlVoRWJVeDFTMmxFY25ZeVNYYxAB",
+    "quote": "Actually I have never been at this place or have I ever heard of it... Actually I currently live abroad …",
+    "hook": "One star from someone who's never been",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25FNGRtOTBSbXRLU2pReVNURnVlbFJYZDJkMllWRRAB",
+    "quote": "Arrived at opening time to a fully empty restaurant and all empty tables only to be told we’re busy, you can wait for 20 minutes.",
+    "hook": "Empty restaurant, fully booked",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJbU1vlzy9oRQRzIHACFPsaHw",
+  "name": "Theiko Athens",
+  "picks": [
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZbXE3b3Z3RRAB",
+    "quote": "learn to make a flat white buddy 🤣 *hint: it has milk in it*",
+    "hook": "Flat white hint: it has milk in it",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURsdElYV1F3EAE",
+    "quote": "If you expect a smile or even something else than a very rude service, you should run to any other random nice Greek people nearby. Really run.",
+    "hook": "Run to any random nice Greek. Really run.",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204M2VtSnpjR1JoVWtSUGJUSTBSa1Z4WVcxRlJrRRAB",
+    "quote": "… you have to go and collect it yourself, even though they charged us an extra €4 for four smoothies that were already expensive. …",
+    "hook": "Pay extra to sit, then serve yourself",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xV2FVUkVNR2gxWm1GSGNsZHpkMkpVY205WmRHYxAB",
+    "quote": "Ugh, ugh, ugh... The coffee is tasteless... …",
+    "hook": "A review that opens with three ughs",
+    "funny": 3
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCajU2V293RRAB",
+    "quote": "… I asked for a glass of water with the coffees and she told me that she is not allowed to give it. I should definitely get a bottle! …",
+    "hook": "Glass of water is forbidden by law apparently",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJsfLwRzu9oRQRE_v1LaMtL88",
+  "name": "Dopios Athens",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oaE5YWkdSSGhqVUc5blNsWk9WV05KWlc1Q1VHYxAB",
+    "quote": "… I’m wearing archive Giorgio Armani from the 80s, a vintage Hermes bag, a skirt of only 50 were made. The cost of the dry cleaning is well beyond dessert or two free spritz. …",
+    "hook": "Spritz spilled on archive Armani, offered dessert",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Ga1NYQldWRW94TjBWV1UyTlZVakZwTVZGNmVsRRAB",
+    "quote": "Don’t have pita bread and refuses to warm the cold bread ! lol",
+    "hook": "Greek restaurant with no pita, cold bread",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCUlpUVjVTa00yTUd0cVVGQnBTVUpIWVRaWWNXYxAB",
+    "quote": "The smallest and most expensive Greek salad ever! Actually for half a person! …",
+    "hook": "Greek salad sized for half a person",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYMFpXXzdBRRAB",
+    "quote": "… The hostess stated we could have the \"cold\" weather table for 1.5 hours. …",
+    "hook": "Offered the cold table, with a time limit",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GME1WUjFNSGhVUTBoUVkxWnFWVlJGWVROT1JVRRAB",
+    "quote": "… the tzatziki reminded me of coleslaw …",
+    "hook": "Tzatziki that identifies as coleslaw",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJlRy3ju29oRQR1QbT--f3Gn8",
+  "name": "Shedia Home - Cafe, Restaurant & Giftshop",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4dExQdEVBEAE",
+    "quote": "… Brownie was very chalky but the toast was good! An ok place to go if looking for an ok time.",
+    "hook": "An ok place for an ok time",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZeFJqWjNiVVEzWVY5QlFXbGhhVXBSWlRWNFpHYxAB",
+    "quote": "I got my morning coffee to go. The air was still clean, and I could hear prayers coming from the church.",
+    "hook": "Three-star review that is actually a poem",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNIMmZDNU1nEAE",
+    "quote": "… She told us that there wasn't a coffee like that on the menu. But she could make us a double espresso and add the same amount of milk. …",
+    "hook": "No lattes, but espresso with milk is fine",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNldElyei1BRRAB",
+    "quote": "… Simple, tasteless tea served after a few reminders - 20 minutes after first order. Quick only bills.",
+    "hook": "Only the bill arrives quickly",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURQd3RhX3dnRRAB",
+    "quote": "Damn expensive rock hipster larping. Bread costs a ton. …",
+    "hook": "Expensive hipster cosplay, pricey bread",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ16NohWq9oRQRUNrioA8O2Ds",
+  "name": "Aioliki odos",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0d1QyeEdjVWc0T0ZreVkwZHpVRzh0UW1oVVdIYxAB",
+    "quote": "… The moussaka was as depressing as Groundhog Day. …",
+    "hook": "Moussaka as depressing as Groundhog Day",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25keWJVMXhkREEyYXpWdk5tcFlabWQzUTBKNFlVRRAB",
+    "quote": "Amazing food and amazing hospitality 🩷😍👌",
+    "hook": "Loved everything, gave one star",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNldUxyUWZREAE",
+    "quote": "… If you have 3 hours to spare they might be able to seat you, take your order, and eventually serve you … maybe … we found pizza next door …",
+    "hook": "Three hours to maybe get served",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNUd0lqWGRREAE",
+    "quote": "… 4 pieces of stuffed vine leaves cost €14 and 1 slice of feta with honey costs €9.50. Let's take it easy on the wallet, shall we? …",
+    "hook": "Dolmades at 3.50 a leaf",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4MlNFeHBhV3BhZDBWcFUwNVViazVNT1hoSlJVRRAB",
+    "quote": "Disappointed that they couldn't offer us some chips/nuts included with drinks. We were 25 people …",
+    "hook": "Twenty-five people, zero free nuts",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJQWrgAja9oRQRgr3d-K81g8M",
+  "name": "CG Stores - Kolokotroni 48",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOZk5YRnFWM2xXYjIxeU5HZDBOV3RwYlUxS2EwRRAB",
+    "quote": "… as soon as I took out the heels one of the two was open (fabric material) as if an elephant had worn it!! …",
+    "hook": "Heels pre-worn by an elephant",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxcF9ENXJBRRAB",
+    "quote": "… I always talk about an open store. I could buy one pair at 9:30 while the second one at 10. …",
+    "hook": "First pair sold at 9:30, second at 10",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKVWQzVnVaaTFNZEcxRVgzZEpka3BmZHpoTE1XYxAB",
+    "quote": "… told me that she doesn't have a ruler in the store to measure it....UNACCEPTABLE AND TRAGIC …",
+    "hook": "Shoe shop without a ruler: tragic",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21NNVMyZEZaVk5pVVY5SldEZDVVMGhUVEhKdWNWRRAB",
+    "quote": "… they told me to order them from their website, then why do they have stores?? …",
+    "hook": "A shoe store that sends you to the website",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aU1NWUlViVkJFTTA1clVHVllPV3BzWVdGdVEyYxAB",
+    "quote": "… I FELT LUCKY NOT TO BE CHARGED FOR DAREING TO ENTER THE STORE. …",
+    "hook": "Lucky they didn't charge an entry fee",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ65UeatW9oRQRYNSKHpkXg9k",
+  "name": "Savvikos - Great Greek Grill",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GT1N6RjVjblIwVTJ4bFVIWklSMFpwVW13MVRYYxAB",
+    "quote": "Eat like Greek  pay like King.... …",
+    "hook": "Eat like a Greek, pay like a king",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWFNsbDRkM3BTVEZoSGFEQXRWRVV4TlVkVVRGRRAB",
+    "quote": "… The food is tasty, but I would be more certain if I had eaten what I ordered, which wasn't the case! …",
+    "hook": "Tasty, but not what he ordered",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCTlRIWXdOMU40TVhOUVEyWlZVVEZYTTFKWmExRRAB",
+    "quote": "… again they managed to forget the fries in an order with only 3 things",
+    "hook": "Three-item order, still forgot the fries",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOZlJIWnFabGx1ZUhkcmNXaENRbFV3VlhaVGVWRRAB",
+    "quote": "Souvlaki portion 180g meat and 100g potatoes 10.70€ ;;; …",
+    "hook": "Customer brought scales to the souvlaki",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wZmRYVk1lWGd5VmpSdGNXTlpSVGR2ZFdGdVYxRRAB",
+    "quote": "… the best thing was the water! I don't recommend it unless you come full! Good luck!!!",
+    "hook": "Only go if you've already eaten",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJS6rAqTy9oRQRQBXJezxIMWg",
+  "name": "Pennie | Λευκά Είδη",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURZd3ZLWVZBEAE",
+    "quote": "I've never been there, I've just parked in the area... but Google insists!!!",
+    "hook": "Never been inside, Google made him review",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM0aVBHNHVBRRAB",
+    "quote": "I found something.",
+    "hook": "Three stars: 'I found something.'",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3cW9MUV93RRAB",
+    "quote": "It's not really all that bad and good.",
+    "hook": "Not all that bad, not all that good",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQwN1lPX2FREAE",
+    "quote": "… I went there too, happy, but the classic modern Greek \"I don't have it right now\" is a complete hassle. …",
+    "hook": "The classic Greek 'I don't have it right now'",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtNklPS0F3EAE",
+    "quote": "… label said dimensions were 140x220 and I paid €30 for it. When I went home and laid it out, I found that it was 135x172. …",
+    "hook": "The tablecloth that shrank on the way home",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ07pHYTu9oRQREgPI4s_mPNk",
+  "name": "Argyropoulos, S.A.",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5eWVFbEliREF0VmpCRVoxZHROMUpzTFdRMFRuYxAB",
+    "quote": "I am copying the review of … (I don't know her) because it is exactly what I wanted to write. …",
+    "hook": "Copy-pasted a stranger's bad review",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHbThtR0ZREAE",
+    "quote": "… if you go after 3 they are tired (and it makes sense) and are in the \"it's over, I can't take it anymore\" phase.\nThe only reason I gave 4 stars is the heating. …",
+    "hook": "After 3pm staff enter 'can't take it anymore' phase",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNRODdQcGJnEAE",
+    "quote": "Thank you for calling the traffic police to write us a ticket for 20 minutes of parking your motorbike on the side street with so much sidewalk.",
+    "hook": "Sarcastic thanks for the parking ticket",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SdU5GWTBjbE54TkhKWVgxWkhSbk52Y2xocFNFRRAB",
+    "quote": "Extremely rude person with 2-3 exceptions!",
+    "hook": "Everyone's rude, with two or three exceptions",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJvTH7oMG9oRQRBgot6Rpa-Os",
+  "name": "Folk.",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aTlUwZzJWMVE1T0VKck4zSm9hbTlWZVhCRFptYxAB",
+    "quote": "Aperol Spritz, 3-2-1 rule are not followed. 3 prosecco, 2 Aperol, 1 Soda.\nMore like 0-1,5-4,5 rule. Will work on Americans. …",
+    "hook": "Forensic audit of the Aperol Spritz ratio",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kRExVTm5kMHA1V0dGR056Sm9jRzh0UVZGblFsRRAB",
+    "quote": "We'll call the water \"watery water\"...3 euros per liter. Shame.",
+    "hook": "Three euros for 'watery water'",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNsX2J2NmFnEAE",
+    "quote": "PHARMACY! 2 freddo espresso and a freddo cappuccino 17 euros. …",
+    "hook": "Coffee at pharmacy prices",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSbVQyd3ROa3BmUnkxdGJraEROWEZvYTNGSlJWRRAB",
+    "quote": "As tourists, we wanted to try Ouzo, a Greek alcoholic beverage, but the staff didn't give us any proper advice. …",
+    "hook": "Tourists demanded an ouzo consultation",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGc1RHMTVNRFp2TlhWT1MyUnlPVzFWT0hJd2NtYxAB",
+    "quote": "… I asked for a chocolate with a drink inside. The waiter told me that they don't serve it (?) and that he would bring the drink in a shot glass next to it. …",
+    "hook": "Hot chocolate with a shot: some assembly required",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJRzo1KCK9oRQRWor5nUeJOCs",
+  "name": "Bob W Athens Eolou",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkWFV6WTVXVGxXTTFWa1ZuZFdhbVJTZEdoR1prRRAB",
+    "quote": "… the wet sink is NEXT TO THE BED. the bathrooms walls are SEE THROUGH. You can see the toilet and the shower through the doors, right from the bed. …",
+    "hook": "Sink by the bed, see-through toilet",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VPVE5xSi1abkl6cWRBEAE",
+    "quote": "… After arrival I learned that the \"Fitness centre\" was an external partner.  It took me approx. 30 minutes to get to the gym partner, and I would give it 1 star …",
+    "hook": "The hotel gym is a 30-minute walk away",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURaOFlEZzBBRRAB",
+    "quote": "… There was no person in the lobby, just a robot you were supposed to call.  We dug our European plugs out of our suitcase, because our phones were out of juice. …",
+    "hook": "Reception is a robot and your phone is dead",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURaNG9hTG5BRRAB",
+    "quote": "… it's noisy until 2-3am (think bass'y music from nearby bars/restaurants). That's ignoring the church bells every 30 minutes. …",
+    "hook": "Bass till 3am, church bells every half hour",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kwdFltRktYemQwU2pCUU1YaDJibUo0WVV3elJHYxAB",
+    "quote": "It should be illegal to call this a hotel. Outsourcing everything to an app isn't a hotel. …",
+    "hook": "A hotel that is actually an app",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJKTQFqTy9oRQRLCXUF5Ax1wE",
+  "name": "Falafellas (Athens)",
+  "picks": [
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNZajdiLTVnRRAB",
+    "quote": "… the chickpeas provide enough propulsion to get you up to the Acropolis, but the texture is only worse than the taste. …",
+    "hook": "Chickpea propulsion to the Acropolis",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURPb1pybXJ3RRAB",
+    "quote": "… But ! Who cares, it is just food ! (Yet not a good one)",
+    "hook": "Who cares, it's just food. Bad food.",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNZeF9fdnNnRRAB",
+    "quote": "… it's normally Spicy and you leave there and look for a place to fall to put out the fire …",
+    "hook": "'A little spicy' means call the fire brigade",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOaU4wZG9NVE51UVVneVNFeGZja2RmYW5STk4wRRAB",
+    "quote": "The falafel is soft and tasted like a nothing patty! …",
+    "hook": "Falafel described as a 'nothing patty'",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwS1RIUnBlbWszV2pNNGJ6UmZMV05uTW5WWVRXYxAB",
+    "quote": "Staff not smiling, unpleasant, but excellent sandwich!",
+    "hook": "One star for an excellent sandwich",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJqXM1sTy9oRQRCi8Tqyr_CNo",
+  "name": "The Traditional",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURSMTdEM0JREAE",
+    "quote": "If your expectations are very low, this will meet them. Completely undressed salad. Just hunks of tomato and cucumber. Lamb that looked like roadkill, and tasted about the same. …",
+    "hook": "Meets very low expectations",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ5aF82cDhRRRAB",
+    "quote": "… Was told to watch out since the food was hot. Which was in fact cold …",
+    "hook": "Careful, it's hot! It was cold.",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pnME1HeFRWMGx3TTNORVNGVjZWakZZUnpoNWRVRRAB",
+    "quote": "… Are known for this dish, but never seemed to have it when you go there. …",
+    "hook": "Famous for moussaka, never has moussaka",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTURna3BQMHpnRRAB",
+    "quote": "… I get that we are out of eggplant season, but for the love of god use spices. …",
+    "hook": "For the love of god use spices",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ5Z19LNC13RRAB",
+    "quote": "… I announced the problem and the answer was\n‘I eat every day that is fine ‘😂 ok",
+    "hook": "Complaint handled: 'I eat it every day'",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJC-_flzy9oRQRszSczo2Gqyo",
+  "name": "Noel",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMxdWFYclhBEAE",
+    "quote": "… PLEASE BRING ME A FN GLASS THAT TAKES A FN HALF LITER OF MURPHY'S …",
+    "hook": "All-caps fury over a too-small beer glass",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWeE1HZHFTelpXYW1sMFMwOXRRemxRUmpkclZYYxAB",
+    "quote": "Mulled wine was terrible — the previous guests at the table had also left it almost untouched. …",
+    "hook": "Evidence: previous table left it too",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3LTg3d19RRRAB",
+    "quote": "… that’s when we get informed that we cannot order anymore because the kitchen closes at 18:00 and reopens at 19:00, waitress walks away …",
+    "hook": "Menu handed over just as kitchen closes",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWMGJGSjNXSEZ6U0hOMGJXWnBlWHBOVFdGUGRuYxAB",
+    "quote": "… I had to get up and ask for a menu myself because the staff were too busy watching football to pay any attention to their customers. …",
+    "hook": "Staff too busy watching the match",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taaldIWnljR3hmWDBoa1pqZE5RMDlJTjNoWVZXYxAB",
+    "quote": "… There are lots of male waiters but they were insistent that they cant take orders. There was only one woman who could take our order …",
+    "hook": "Ten waiters, one licensed to take orders",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJs75Dhjy9oRQRMa2G-hOH6kw",
+  "name": "Street Souvlaki",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN0bUpfc05BEAE",
+    "quote": "… I have to believe the people who run this are working hard to make this a bad place to eat. I think ambivalence would have resulted in better service. …",
+    "hook": "They must be trying hard to be this bad",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURoMG9LRW5RRRAB",
+    "quote": "… there is a woman who is just walking around doing nothing. Her job is to tell you it is a self service place. …",
+    "hook": "Staff hired to announce it's self-service",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNILWRiUG5BRRAB",
+    "quote": "… Ended up having to wait for everyone else’s orders to be made before mine was (order 119, 125, even 126). …",
+    "hook": "Order 118 served after 126",
+    "funny": 3
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkc1lYVXRjek42Y0ZwWU4yWXRaVXBSVWpCUGNFRRAB",
+    "quote": "Terrible!! You DO NOT GET GYROS!!!!!!!!! They call it gyros, but it’s something completely different. …",
+    "hook": "They call it gyros. It is not gyros.",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJFVsBjjy9oRQR7XnarON2k94",
+  "name": "Baba au Rum",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsMFUxa3pWVmQwWkdRemIyVjRaVGRtUmpaM2EyYxAB",
+    "quote": "Baba au Rum. Lol more like waiting 30 mins for Baba to bring a glass of rum. A level of incompetence thats almost impressive",
+    "hook": "Waiting for Baba to bring the rum",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMzanFhUl9BRRAB",
+    "quote": "This bar shouldn't be in the top 10,000. …",
+    "hook": "Top 50 bar? Not top 10,000",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURwNWNMbjJ3RRAB",
+    "quote": "Asked if I could have a fruity sweet drink and was told NO. They don’t do fruity or “trendy” drinks. …",
+    "hook": "Asked for something fruity, got a lecture",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMwdmZUQUV3EAE",
+    "quote": "… we asked for a Kirki beer and the waitress brought a Guiness. When 5 people we told her that we asked for a Kirki, she insisted that we said Guiness …",
+    "hook": "Five witnesses say Kirki, waitress says Guinness",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kQ1gyNU5XVVJIUjE5dWFEbFFlRzV4YkVGSWRFRRAB",
+    "quote": "We waited 35 minutes for warm beer.",
+    "hook": "Thirty-five minutes for a warm beer",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJg-PjyTy9oRQRzb0O2qxPA2Q",
+  "name": "Kosta",
+  "picks": [
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNld3NDY3J3RRAB",
+    "quote": "… It’s like having tomato spaghetti on a pita. Just weird …",
+    "hook": "Legendary souvlaki: spaghetti sauce on pita",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNHcGFibkdnEAE",
+    "quote": "Maybe an impostor Kostas opened up near the same spot and that is the one I went to? …",
+    "hook": "Theory: there's an impostor Kostas",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xvM1Z6SnlRMU52VTA5elRUaFFWSEZYZDNZdGQzYxAB",
+    "quote": "… Don’t let the line fool you it’s just tourists in a trap. …",
+    "hook": "The queue is just tourists in a trap",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ2M0lUdlNREAE",
+    "quote": "… I was so frustrated I just left and seeked moussaka instead.",
+    "hook": "Queued 40 minutes, rage-quit for moussaka",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURoazViR0p3EAE",
+    "quote": "… It would be nice for the store and its customers to stop selling kalamaki. …",
+    "hook": "Politely asks souvlaki shop to stop selling souvlaki",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJFfctxjy9oRQRGWhZiyP9rd0",
+  "name": "Rooster",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWMFNWRjJWSE5uWmpSMFJYTjFRVkI0Vm5KeFYwRRAB",
+    "quote": "A great place to go if you only want water. We arrived and were seated, given water and then ignored. …",
+    "hook": "Great bar if you only want water",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURPbjhQdm1nRRAB",
+    "quote": "… When we asked why they were late the waiter replied \"it just happened, now your drinks are here\".",
+    "hook": "Waiter's philosophy: 'it just happened'",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSVVYzUlJkRkp2UlZoRUxUbGtVV2RtVUcxbmVWRRAB",
+    "quote": "… they had no idea what brand they used (after they called the expert that makes the shisha) - the response was \"some Arabic flavour\". …",
+    "hook": "Shisha expert: 'some Arabic flavour'",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxRlJqZzRiMlJ1VlZKUmRubENMVXhEWVhkVGVIYxAB",
+    "quote": "… when i asked him politely for the sandwich, he was angry and shouting “ we are not McDonalds” …",
+    "hook": "Cheese toastie after 30 minutes: 'we are not McDonalds'",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2eU1LVjVBRRAB",
+    "quote": "… In November 2022 freddo espresso was below 4 euros, late December became above 4 euro. I love 💕 you guys 😘",
+    "hook": "Tracks freddo inflation, signs off with kisses",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJFUiakyy9oRQR3Y-GntfJmzI",
+  "name": "Πάμε Τσίπουρο Πάμε Καφενείο - Αιόλου - Tavern",
+  "picks": [
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURia3BEUGt3RRAB",
+    "quote": "… He said they were only a restaurant and did not have drinks!  So, be aware that you eat here without beverages. …",
+    "hook": "Place named 'Let's go tsipouro' has no drinks",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkYVgwMDNTbmhvWW5wc1FubEJlR1IzY0RkdWVWRRAB",
+    "quote": "… At €18 I was expecting alot more than one tentacle and a dozen chips. …",
+    "hook": "Eighteen euros, one tentacle",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURPdGJENDBRRRAB",
+    "quote": "… Despite their aquatic tendencies, all the fish were dry and dusty. Wasn't aware a sardine could dehydrate. …",
+    "hook": "Didn't know a sardine could dehydrate",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNJZ09tNVRREAE",
+    "quote": "… No wine glasses. Dolmas had just plain rice no flavor at all. The Musaka had no aubergine.",
+    "hook": "Moussaka without aubergine, wine without glasses",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WaE1YRTBibkZxUW00MGJHTjJNSGxuYVhveFRYYxAB",
+    "quote": "… It literally  came 4 minutes after we had ordered so you know something was cooking... …",
+    "hook": "Suspiciously fast food",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJvR6Zyzy9oRQR8uUVFK6LxnI",
+  "name": "BARRUS",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSeFFrOVVOVmt6WDI1bFkxQkpUbnBaTTFkS05WRRAB",
+    "quote": "The cocktail menu was animalistic and very difficult to read. I gave the food 3 stars without having eaten …",
+    "hook": "Rated the food without eating any",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZaG9ubHJ3RRAB",
+    "quote": "… We asked for a few peanuts as an accompaniment to four drinks. … Of course the peanuts never came. …",
+    "hook": "The peanuts that never came",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wWWNGb3dTRmRLT0doMFlsbHVZMUJvZW5oQlVHYxAB",
+    "quote": "… There were more waiters than customers, and we were quite transparent. …",
+    "hook": "More waiters than customers, still invisible",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKRFYyNWZaVk5YWkUxV1kyeFVVRVZqZVRGU1ZIYxAB",
+    "quote": "… it took 25 minutes to serve us two canned beers!! They left them unopened on the table …",
+    "hook": "Twenty-five minutes to not open two cans",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNHM0ltTHdBRRAB",
+    "quote": "The worst Aperol ever... simply colored soda",
+    "hook": "Aperol spritz: orange-coloured soda",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJS-DyWiO9oRQRkbKcsDZpUYQ",
+  "name": "Just Pita",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxbFpXTmFXREpRVWxSeE1HNXZOSGhxVldwblYzYxAB",
+    "quote": "… the lady told us we shouldn’t get them because it’s too much work and suggested to get something more expensive because that would’ve been worth her time …",
+    "hook": "Pita is too much work, order pricier",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkVFh6ZHNUMjlOUVZKbVNXbE5kMnM0Ums5cWVFRRAB",
+    "quote": "… For some reason French fries are added inside wrap and not on the side like usual.\n\nThe person who delivers their produce, drove inside the terrace on his moped. …",
+    "hook": "Tourist discovers fries go inside the pita",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4OS0teERREAE",
+    "quote": "… then he comes and shouts at us saying you are reading take away menu …",
+    "hook": "Yelled at for reading the wrong menu",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNlaVBQOGl3RRAB",
+    "quote": "… I tell her I’m reviewing you (and she’s like whatever). …",
+    "hook": "Threatened a bad review, got 'whatever'",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM2aWZmb0RnEAE",
+    "quote": "… the waiter said for simple pita gyros (price 3 euro)we will have to wait over an hour (cause of deliveries) …",
+    "hook": "At Just Pita, a pita takes an hour",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJE8e_Oju9oRQRjiYqQ1VEloE",
+  "name": "Krinos (since 1923)",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GcFVXZ3hTbGhxUldKeWFpMVJYMk00VUdZeVpHYxAB",
+    "quote": "I have come twice from Thessaloniki to try it and unfortunately I have never been able to eat …",
+    "hook": "Two trips from Thessaloniki, zero loukoumades",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNJN1pMUXlRRRAB",
+    "quote": "The donuts tasted like water and fat. Never had a donut this bad. :(",
+    "hook": "Loukoumades tasting of water and fat",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ObFREQmFabGRrZW5oUFdFTnZhV2xNU0V0c1lrRRAB",
+    "quote": "… the dough, whatever there was, was all air and was tasteless. As for the honey, it was pure sugar water, far better at the festivals …",
+    "hook": "Village festival loukoumades are better",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toNFRHMVJURk5YWmxGU2VEQk9NMnBVVm5wUVptYxAB",
+    "quote": "… The menu says baguette 290. However, butter 370 is not listed in the menu!!! …",
+    "hook": "The butter costs more than the baguette",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ67owzjy9oRQRGVELgyd4lgY",
+  "name": "hoocut",
+  "picks": [
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURHek8tVXNBRRAB",
+    "quote": "This is the smallest and most expensive pork Gyors i’ve had in my life, so honestly I was expecting to find some gold inside.. …",
+    "hook": "At that price, expected gold inside",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNZcEpMUU9nEAE",
+    "quote": "… my worst fears were reawakened when I saw my pita gyro the size of a pencil. …",
+    "hook": "A pita gyro the size of a pencil",
+    "funny": 5
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURCdXR6WWZnEAE",
+    "quote": "… The goat meat was totally burned like carbohydrates! …",
+    "hook": "Goat burned 'like carbohydrates'",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNPZ015UGx3RRAB",
+    "quote": "… the \"black pig\" is a hotdog in a pita and not very good …",
+    "hook": "The famous black pig is a hotdog",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMtbnIzNDBBRRAB",
+    "quote": "Good street food but recycle non exist...we are at 2022 in Athens.",
+    "hook": "One star for the lack of recycling",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJ09Qfwzy9oRQRil6r_77_tqk",
+  "name": "Kuko's The Bar",
+  "picks": [
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURtM3RfRzh3RRAB",
+    "quote": "… the water wasn't enough to cover the tea leaves. Once we told the waitress about the problem she offered to add more water in the same tea pot …",
+    "hook": "Teapot with not enough water for the tea",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQteGVpMDlnRRAB",
+    "quote": "… we had to leave. It sounded very rude, so we went to the clumsies which was 73x better. …",
+    "hook": "The rival bar is precisely 73 times better",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURVM08yaGhBRRAB",
+    "quote": "… Took 40min to 50min for an omelette and some scramble eggs... How hard can it be to make those two if you sell breakfasts? …",
+    "hook": "Fifty minutes for an omelette",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJQUQvvju9oRQRkefGT4htGAA",
+  "name": "Black Duck",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOWVRVUkNTVlJNZFRoMFNWOURYMmRoZUhSVUxXYxAB",
+    "quote": "45 people for a birthday and it was a problem to put Happy Birthday to Vissi on the cake. This is not the style of the shop, they told us. …",
+    "hook": "Too classy to play the Vissi birthday song",
+    "funny": 5
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURMMzVyajdRRRAB",
+    "quote": "… They have a guy, like a doorman and all, and he thinks he works at the Buddha Bar in Paris. …",
+    "hook": "Doorman thinks it's Buddha Bar in Paris",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xReU5rRlZkR1o0WlhCT2VFRnZlbGswUnpoU1RIYxAB",
+    "quote": "… when does your garden offer coffee.. Answer - depending..on the day.. …",
+    "hook": "Garden coffee hours: 'depends on the day'",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25jeVUwOUdTa1l4ZUc5UVV5MWpkakZTZFZsTU5HYxAB",
+    "quote": "… They informed me they had no croissants, I said that was ok, bread would do instead. Then the bread was a problem, so I still had no issue and was ok with the scrambled eggs and bacon alone. …",
+    "hook": "Negotiating downwards for scrambled eggs",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5ZmVtazVWSFZhZFZWMU5VazVTME40WlZCbmFuYxAB",
+    "quote": "… made me leave because I opened a Sprite from the store next door. I had to leave my friend to eat alone. …",
+    "hook": "Exiled over a contraband Sprite",
+    "funny": 4
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJf6U0qaK9oRQRQsVUka4ks10",
+  "name": "Pax burgers Athens",
+  "picks": [
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSURPeUxmZVZREAE",
+    "quote": "… McDonald's is five times better and I don't like McDonald's. …",
+    "hook": "McDonald's is better and he hates McDonald's",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21jMGRFTlNWMXAyYzIxRlNXMUZkVmhUWlZoVFZuYxAB",
+    "quote": "… There was a begger. I offered her my burger , she point for gyro across Pax burgers. 🤣 …",
+    "hook": "Even free, the burger lost to the gyro",
+    "funny": 4
+   },
+   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR2LTVlZ2VBEAE",
+    "quote": "… they were mainly buns, with hardly any meat inside. To be honest, I blame my partner; …",
+    "hook": "Bad burger, blames the partner",
+    "funny": 4
+   },
+   {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURycTUyZHNRRRAB",
+    "quote": "… I think this is over rated place or people are rate the opposite GYRO 🥙 TYLIXTO instead. …",
+    "hook": "Theory: the good reviews are for the gyro place opposite",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4T1JuTkZNSGxJUkVZemVHTlJWV1Y2Vm1ob1lVRRAB",
+    "quote": "… Waiting 20 minutes for some fries then telling me that i cant eat there because i have products from others!",
+    "hook": "Evicted for carrying a rival's gyro",
+    "funny": 3
+   }
+  ]
+ },
+ {
+  "place_id": "ChIJP8W10jy9oRQRR1nPQ7uV2-o",
+  "name": "Lukumades",
+  "picks": [
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkdlZWTjZRVEF3VEhsR1ZXUlRWR1JrUkMweVJXYxAB",
+    "quote": "Said they closed at 1:58am …",
+    "hook": "Closed two minutes early, one star",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oNlprSnNaVlpMVldKWVRXeHRZMWN4UmpSdGFuYxAB",
+    "quote": "They are specialist of lukumades , and they open at 9AM but when we arrived they said the lukumades will not be available until 11AM. …",
+    "hook": "Loukoumades shop with no loukoumades till eleven",
+    "funny": 5
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aTVRuaDZhMmxIYlZsbWIzVldVM0U1VDBvNVFrRRAB",
+    "quote": "… Double greek coffee very bitter and powdery. Even three sugars couldn't save it. …",
+    "hook": "Greek coffee three sugars couldn't save",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WVVlrbHpkV0ZSUjAxUFZVeDBlVGxWZVhaSFFuYxAB",
+    "quote": "Cashed me 6 instead of 5 for 2 scoops of ice cream and blamed me that it was my fault for not specifying i need them in 1 cup.",
+    "hook": "Should have specified: both scoops, one cup",
+    "funny": 4
+   },
+   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WUVRVMWFObTVrVjFOTFZtd3lORUo0Ykd0Rk1VRRAB",
+    "quote": "… They Said they called the beeper,  but i didnt come …",
+    "hook": "Forty minutes staring at a silent beeper",
+    "funny": 4
+   }
+  ]
+ }
+]
