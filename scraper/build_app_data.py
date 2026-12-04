@@ -3,7 +3,9 @@
 
 Inputs : data/worst_reviews.json, data/apify/reviews_*.json, data/curated/*.json (optional),
          data/osm/roads_1700m.json (optional cache, made once by scraper/fetch_osm_roads.py)
-Outputs: data/app_places.json, data/app_places_streetview.json, data/app_places_drivable.json
+         data/apify/streetview/streetview_by_place.json (optional Street View check)
+Outputs: data/app_places.json, data/app_places_streetview.json, data/app_places_drivable.json,
+         data/places_ready.json (demo set: drivable + Street View + image, picks only)
 
 Safe to rerun at any time (when curated files land, or after new Apify dumps were added
 and scraper/build_dataset.py was rerun):
@@ -231,6 +233,32 @@ def road_fields(ways, lat, lng):
     return out
 
 
+SV_CHECK_KEYS = ["has_street_view", "pano_id", "pano_lat", "pano_lng", "pano_distance_m",
+                 "heading", "pano_date", "is_official_google_pano"]
+
+
+def load_streetview_check():
+    """place_id -> Street View check from the Apify run, or {} when the file is absent."""
+    path = os.path.join(DATA, "apify", "streetview", "streetview_by_place.json")
+    if not os.path.exists(path):
+        return {}
+    try:
+        with open(path, encoding="utf-8") as f:
+            rows = json.load(f)
+        if not isinstance(rows, list):
+            raise ValueError("expected a list")
+    except (OSError, ValueError) as e:
+        warn("streetview_by_place.json is not usable, skipped (%s)" % e)
+        return {}
+    out = {}
+    for r in rows:
+        if isinstance(r, dict) and r.get("place_id"):
+            check = {k: r.get(k) for k in SV_CHECK_KEYS}
+            check["source"] = "apify"
+            out[r["place_id"]] = check
+    return out
+
+
 def write_json(path, obj):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -264,6 +292,7 @@ def main():
             warn("curated place_id %s is not in worst_reviews.json, ignored" % pid)
 
     roads = load_roads()
+    sv_checks = load_streetview_check()
     center = (src.get("meta") or {}).get("center") or {}
     places, seen_places = [], set()
     for p in src["places"]:
@@ -285,6 +314,8 @@ def main():
         else:
             out["has_street_view"] = None  # not checked, NOT "no"
             out["street_view"] = None
+        if sv_checks:  # separate, newer check of all places; None = this place was not in it
+            out["street_view_check"] = sv_checks.get(p["place_id"])
         out.update(road_fields(roads, out["lat"], out["lng"]))
 
         reviews, by_id = [], {}
@@ -379,6 +410,43 @@ def main():
         "places": dr_places})
     if roads is None:
         warn("app_places_drivable.json is empty: no OSM road cache")
+
+    # places_ready.json: the demo set. Drivable + Street View confirmed + has an image,
+    # and without the raw reviews (they contain serious allegations; picks are the vetted excerpts).
+    ready = [{k: v for k, v in p.items() if k != "reviews"} for p in places
+             if p["on_road"] is True and p["image_url"]
+             and (p.get("street_view_check") or {}).get("has_street_view") is True]
+    out_ready = os.path.join(DATA, "places_ready.json")
+    ready_counts = {"places": len(ready), "picks": sum(len(p["picks"]) for p in ready),
+                    "places_without_picks": sum(1 for p in ready if not p["picks"])}
+    write_json(out_ready, {"meta": {
+        "status": "PRELIMINARY: more places will be appended. Key on place_id / review_id, "
+                  "never on array position.",
+        "selection_rule": "Subset of app_places.json: on_road is true AND "
+                          "street_view_check.has_street_view is true AND image_url is non-empty.",
+        "center": sm.get("center"),
+        "radius_m": sm.get("radius_m"),
+        "source": sm.get("source"),
+        "counts": ready_counts,
+        "curated_files_loaded": loaded,
+        "notes": [
+            "on_road is an ESTIMATE from OpenStreetMap geometry (see on_road_basis), not a "
+            "checked fact. Road data (c) OpenStreetMap contributors, ODbL.",
+            "street_view_check (source: apify) true means a Street View panorama exists within "
+            "30 m of the place's map pin. It does NOT mean the storefront is visible in it. "
+            "heading is the computed bearing from the panorama to the pin. The older "
+            "has_street_view / street_view fields come from an earlier source: ignore them here.",
+            "picks are individual customers' claims, not verified facts. Attribute them as such "
+            "('one reviewer says...'); never state them as true about a business.",
+            "The raw reviews list is deliberately left out of this file; picks are the vetted excerpts.",
+            "image_url is hotlinked from Google's image CDN (lh3.googleusercontent.com); it was "
+            "never fetched or tested and may stop working.",
+        ],
+    }, "places": ready})
+    print("places_ready.json (%.1f KB): %s" % (os.path.getsize(out_ready) / 1024.0,
+                                               json.dumps(ready_counts)))
+    if not sv_checks:
+        warn("places_ready.json is empty: no data/apify/streetview/streetview_by_place.json")
 
     for label, path, subset in (("app_places.json", out_all, places),
                                 ("app_places_streetview.json", out_sv, sv_places),

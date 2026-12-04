@@ -179,3 +179,18 @@ The road data is cached in `data/osm/roads_1700m.json` (all `highway=*` ways wit
 1,700 m of SuiHub), fetched once with `python3 scraper/fetch_osm_roads.py`. Without the cache
 the build still runs: the fields are null and the drivable file is empty.
 Road data © OpenStreetMap contributors, available under the Open Database License (ODbL).
+
+## Demo set: `places_ready.json` (use this file for the demo)
+
+Written by `python3 scraper/build_app_data.py`. Same place structure as `app_places.json`, but only
+places where `on_road` is true AND `street_view_check.has_street_view` is true AND `image_url` is set,
+and WITHOUT the raw `reviews` list (only the curated `picks`).
+
+- Preliminary: more places will be appended. Key on `place_id` / `review_id`, never on array position.
+- `on_road` is an OpenStreetMap-based estimate (see above), not a checked fact.
+- `street_view_check` (`has_street_view, pano_id, pano_lat, pano_lng, pano_distance_m, heading,
+  pano_date, is_official_google_pano, source`) comes from `apify/streetview/streetview_by_place.json`.
+  True means a panorama exists within 30 m of the place pin, not that the storefront is visible.
+  Ignore the older `has_street_view` / `street_view` fields in this file.
+- `picks` are individual customers' claims: attribute them ("one reviewer says..."), never state them as fact.
+- `image_url` is hotlinked from Google's image CDN and untested; it may stop working.
