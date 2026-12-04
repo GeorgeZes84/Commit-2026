@@ -1,0 +1,17 @@
+{
+  "name": "aua-taxi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test",
+    "check": "node --check server.mjs && node --check public/app.js && node --check src/room.mjs && node --check src/providers.mjs"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  }
+}
