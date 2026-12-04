@@ -1,9 +1,10 @@
 import { animate, rest } from "./kostas.mjs";
 import { talk, hush } from "./driver-cam.mjs";
 import { createStory } from "./story.mjs";
+import { buildFare, euros, cardExcuses } from "./fare.mjs";
 let story=null;
 const $=id=>document.getElementById(id);
-let soloCode="",askShownFor=0;
+let soloCode="",askShownFor=0,fareShown=false,storyAnswers=0,excuse=0;const answered=new Set();
 let cfg,mode="home",code="",auth="",state=null,joinUrl="",qrData="",polling=false,activeLine=null,playedId=0,sound=null,speechTimeout=null,map=null,mapRoute=null,marker=null,scanStream=null,scanTimer=0,jsqrLoader=null;
 const show=screen=>{mode=screen;for(const x of ["home","join","host","passenger"])$(x).hidden=x!==screen;};
 const error=e=>{$("error").textContent=e?.message||String(e||"");};
@@ -48,13 +49,13 @@ $("joinForm").onsubmit=async e=>{e.preventDefault();const form=e.currentTarget;b
 $("copyLink").onclick=async()=>{try{await navigator.clipboard.writeText(joinUrl);$("copyLink").textContent="Αντιγράφηκε!";}catch{error("Αντίγραψε τον σύνδεσμο με το χέρι.");}};
 $("start").onclick=async()=>{try{error("");unlockAudio();if("speechSynthesis" in window)speechSynthesis.resume();$("start").disabled=true;if(cfg.sharedStorage!==false&&await startStory())return;state=await api(endpoint("start"),{method:"POST",data:{}});render();}catch(e){error(e);$("start").disabled=false;}};
 $("skip").onclick=()=>{if(activeLine)finish(activeLine);};
-async function sendQuestion(text,form){if(story){story.ask(text);return;}busy(form,true);error("");try{await api(endpoint("question"),{method:"POST",data:{windowId:state.windowId,text}});state.hasSubmitted=true;render();}catch(ex){error(ex);}finally{busy(form,false);}}
+async function sendQuestion(text,form){if(story){story.ask(text);storyAnswers++;return;}busy(form,true);error("");try{await api(endpoint("question"),{method:"POST",data:{windowId:state.windowId,text}});state.hasSubmitted=true;render();}catch(ex){error(ex);}finally{busy(form,false);}}
 $("ask").onsubmit=async e=>{e.preventDefault();const text=$("question").value;$("question").value="";$("sent").textContent="Η ερώτηση στάλθηκε. Ο οδηγός ίσως απαντήσει μόλις λήξει ο χρόνος.";await sendQuestion(text,e.currentTarget);};
 $("hostAsk").onsubmit=async e=>{e.preventDefault();const text=$("hostQuestion").value;$("hostQuestion").value="";await sendQuestion(text,e.currentTarget);};
 async function poll(){if(!auth||polling||!["host","passenger"].includes(mode))return;polling=true;try{state=await api(endpoint("state"));render();}catch(e){error(e);}finally{polling=false;}}
 setInterval(poll,700);
 function seconds(){return Math.max(0,Math.ceil((state.windowEnd-state.serverNow)/1000));}
-function render(){if(!state)return;if(mode==="host"){$("rideDestination").textContent=state.route.destination.name;
+function render(){if(!state)return;if(state.phase==="lobby"){fareShown=false;answered.clear();}if(state.line?.kind==="answer")answered.add(state.line.id);if(state.phase==="done")showFare();if(mode==="host"){$("rideDestination").textContent=state.route.destination.name;
 $("speaker").textContent=state.line?.role==="passenger"?"Επιβάτης":"Κώστας";
 $("host").classList.toggle("moving", !["lobby","done"].includes(state.phase));
 renderMap(state.route,state.progress);$("progress").value=state.progress;$("phase").textContent={lobby:"ΑΝΑΜΟΝΗ",generating:"ΣΚΕΦΤΕΤΑΙ",speaking:"ΜΙΛΑΕΙ",driving:"ΟΔΗΓΕΙ",window:"ΕΡΩΤΗΣΕΙΣ",done:"ΦΤΑΣΑΜΕ"}[state.phase]||state.phase.toUpperCase();if(!story)$("caption").textContent=state.line?.text||({lobby:cfg.sharedStorage===false?"Έτοιμοι; Πάμε!":"Περιμένουμε τους επιβάτες… Σάρωσε το QR ή μοιράσου τον κωδικό.",driving:"Παίρνουμε τη γραφική διαδρομή…",window:"Ρωτήστε τον οδηγό ό,τι θέλετε — οι ερωτήσεις κατευθύνουν τη διαδρομή.",generating:"Ο οδηγός σκέφτεται…",done:"Ευχαριστούμε που διαλέξατε AUA!"}[state.phase]||"");$("start").hidden=state.phase!=="lobby";$("skip").hidden=!state.line;$("hostAsk").hidden=state.phase!=="window"||state.hasSubmitted;if(!$("hostAsk").hidden&&askShownFor!==state.windowId){askShownFor=state.windowId;$("hostAsk").scrollIntoView({block:"nearest"});}$("passengerCount").textContent=state.playerCount+(state.playerCount===1?" επιβάτης":" επιβάτες");$("hostWindow").textContent=state.phase==="window"?"ΑΝΟΙΧΤΕΣ ΕΡΩΤΗΣΕΙΣ · "+seconds()+" δευτ.":"";const q=$("queue");q.replaceChildren();if(state.phase==="window"){for(const item of state.questions||[]){const b=document.createElement("button");b.className="question"+(state.selected===item.id?" selected":"");b.textContent=item.name+": "+item.text;b.onclick=async()=>{try{state=await api(endpoint("select"),{method:"POST",data:{id:item.id}});render();}catch(e){error(e);}};q.append(b);}if(!(state.questions||[]).length)q.textContent="Περιμένουμε ερωτήσεις…";}if(state.line&&state.line.id>playedId){play(state.line);}else if(!state.line&&activeLine){stopAudio();activeLine=null;}}
@@ -95,7 +96,7 @@ if(r.headers.get("content-type")?.includes("application/json")){
 // Story API (Node server only): plays intro → stops → arrival, answers questions in between. Falls back to the room flow.
 const storyFetch=async(path,data)=>{const headers={"Content-Type":"application/json"};const c=$("accessCode")?.value;if(c)headers["x-host-code"]=c;const r=await fetch(path,{method:"POST",headers,body:JSON.stringify(data??{}),cache:"no-store"});const j=await r.json().catch(()=>({}));if(!r.ok)throw Error(j.error||"Το αίτημα απέτυχε");return j;};
 function storySpeak(line){return new Promise(async resolve=>{stopAudio();activeLine=null;$("speaker").textContent="Κώστας";$("caption").textContent=line.text;$("phase").textContent="ΜΙΛΑΕΙ";const done=()=>{clearTimeout(speechTimeout);rest();hush();resolve();};speechTimeout=setTimeout(done,Math.max(3000,line.text.length*70));try{const r=await fetch("/api/driver/rides/"+story.rideId+"/lines/"+line.id+"/audio",{headers:$("accessCode")?.value?{"x-host-code":$("accessCode").value}:{}});if(r.status!==200){$("voiceStatus").textContent="Μόνο υπότιτλοι · "+line.source;return;}sound=new Audio(URL.createObjectURL(await r.blob()));sound.onended=done;await sound.play();talk();clearTimeout(speechTimeout);speechTimeout=setTimeout(done,60000);$("voiceStatus").textContent="ElevenLabs · "+line.source;}catch{$("voiceStatus").textContent="Μόνο υπότιτλοι · "+line.source;}});}
-async function startStory(){try{story=createStory({fetchJson:storyFetch,speak:storySpeak,onEnd:()=>{$("phase").textContent="ΦΤΑΣΑΜΕ";$("caption").textContent="Φτάσαμε! Ευχαριστούμε που διαλέξατε AUA!";}});$("caption").textContent="Ο οδηγός σκέφτεται…";const r=await story.start();if(r.plan?.title)$("rideDestination").textContent=r.plan.title;$("host").classList.add("moving");$("hostAsk").hidden=false;return true;}catch{story=null;return false;}}
+async function startStory(){fareShown=false;storyAnswers=0;try{story=createStory({fetchJson:storyFetch,speak:storySpeak,onEnd:()=>{$("phase").textContent="ΦΤΑΣΑΜΕ";$("caption").textContent="Φτάσαμε! Ευχαριστούμε που διαλέξατε AUA!";showFare();}});$("caption").textContent="Ο οδηγός σκέφτεται…";const r=await story.start();if(r.plan?.title)$("rideDestination").textContent=r.plan.title;$("host").classList.add("moving");$("hostAsk").hidden=false;return true;}catch{story=null;return false;}}
 // Full screen for the whole app: button, or F when not typing.
 const page=document.documentElement,fsButton=$("fullscreen");
 const fsActive=()=>document.fullscreenElement||document.webkitFullscreenElement;
@@ -105,4 +106,13 @@ fsButton.hidden=!(page.requestFullscreen||page.webkitRequestFullscreen);
 fsButton.onclick=toggleFullscreen;
 document.addEventListener("fullscreenchange",syncFullscreen);document.addEventListener("webkitfullscreenchange",syncFullscreen);
 document.addEventListener("keydown",e=>{if(e.code!=="KeyF"||e.repeat||e.ctrlKey||e.metaKey||e.altKey||fsButton.hidden||document.querySelector("dialog[open]")||e.target.closest?.("input,textarea,select,[contenteditable]"))return;e.preventDefault();toggleFullscreen();});
+// Joke receipt on arrival, once per ride, for the host and every passenger.
+function showFare(){if(fareShown||!state?.route)return;fareShown=true;const f=buildFare(state.route,{answers:Math.max(answered.size,storyAnswers)});
+ $("fareMeta").textContent="Νο "+(code||"DEMO")+"-"+String(Date.now()%100000).padStart(5,"0")+" · "+new Date().toLocaleString("el-GR",{dateStyle:"short",timeStyle:"short"});
+ $("fareRoute").textContent=($("origin").textContent||"Παραλαβή")+" → "+(state.route.destination?.name||"Προορισμός");
+ $("fareItems").replaceChildren(...f.items.map(i=>{const li=document.createElement("li"),label=document.createElement("span"),amount=document.createElement("b");label.textContent=i.label;amount.textContent=euros(i.cents);li.append(label,amount);return li;}));
+ $("fareTotal").textContent=euros(f.total);$("fareHonest").textContent=euros(f.honest);$("fareExcuse").textContent="Μόνο μετρητά.";excuse=0;
+ const d=$("fareDialog");if(!d.open)setTimeout(()=>{if(!d.open)d.showModal();},1200);}
+$("payCard").onclick=()=>{$("fareExcuse").textContent=cardExcuses[excuse++%cardExcuses.length];const b=$("payCard");b.classList.remove("nope");void b.offsetWidth;b.classList.add("nope");};
+$("keepChange").onclick=()=>$("fareDialog").close();
 init();
