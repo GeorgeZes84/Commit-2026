@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "source": "Subset of data/places_ready.json on feature/reviews-data. Picks are individual customers claims, not facts."
+ },
+ "places": [
+  {
+   "place_id": "ChIJbU1vlzy9oRQRzIHACFPsaHw",
+   "name": "Theiko Athens",
+   "category": "Brunch restaurant",
+   "road_name": "Kolokotroni",
+   "rating": 4.3,
+   "picks": [
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZbXE3b3Z3RRAB",
+     "stars": 1,
+     "quote": "learn to make a flat white buddy 🤣 *hint: it has milk in it*",
+     "hook": "Flat white hint: it has milk in it",
+     "funny": 5,
+     "date": "2025-05-03"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURsdElYV1F3EAE",
+     "stars": 1,
+     "quote": "If you expect a smile or even something else than a very rude service, you should run to any other random nice Greek people nearby. Really run.",
+     "hook": "Run to any random nice Greek. Really run.",
+     "funny": 4,
+     "date": "2023-11-30"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204M2VtSnpjR1JoVWtSUGJUSTBSa1Z4WVcxRlJrRRAB",
+     "stars": 1,
+     "quote": "… you have to go and collect it yourself, even though they charged us an extra €4 for four smoothies that were already expensive. …",
+     "hook": "Pay extra to sit, then serve yourself",
+     "funny": 4,
+     "date": "2025-08-01"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xV2FVUkVNR2gxWm1GSGNsZHpkMkpVY205WmRHYxAB",
+     "stars": 1,
+     "quote": "Ugh, ugh, ugh... The coffee is tasteless... …",
+     "hook": "A review that opens with three ughs",
+     "funny": 3,
+     "date": "2025-07-11"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCajU2V293RRAB",
+     "stars": 1,
+     "quote": "… I asked for a glass of water with the coffees and she told me that she is not allowed to give it. I should definitely get a bottle! …",
+     "hook": "Glass of water is forbidden by law apparently",
+     "funny": 3,
+     "date": "2023-01-07"
+    }
+   ]
+  },
+  {
+   "place_id": "ChIJlRy3ju29oRQR1QbT--f3Gn8",
+   "name": "Shedia Home - Cafe, Restaurant & Giftshop",
+   "category": "Brunch restaurant",
+   "road_name": "Kolokotroni",
+   "rating": 4.7,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4dExQdEVBEAE",
+     "stars": 3,
+     "quote": "… Brownie was very chalky but the toast was good! An ok place to go if looking for an ok time.",
+     "hook": "An ok place for an ok time",
+     "funny": 5,
+     "date": "2023-05-11"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ZeFJqWjNiVVEzWVY5QlFXbGhhVXBSWlRWNFpHYxAB",
+     "stars": 3,
+     "quote": "I got my morning coffee to go. The air was still clean, and I could hear prayers coming from the church.",
+     "hook": "Three-star review that is actually a poem",
+     "funny": 4,
+     "date": "2025-10-15"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNIMmZDNU1nEAE",
+     "stars": 1,
+     "quote": "… She told us that there wasn't a coffee like that on the menu. But she could make us a double espresso and add the same amount of milk. …",
+     "hook": "No lattes, but espresso with milk is fine",
+     "funny": 4,
+     "date": "2024-09-06"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNldElyei1BRRAB",
+     "stars": 1,
+     "quote": "… Simple, tasteless tea served after a few reminders - 20 minutes after first order. Quick only bills.",
+     "hook": "Only the bill arrives quickly",
+     "funny": 4,
+     "date": "2022-09-07"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURQd3RhX3dnRRAB",
+     "stars": 1,
+     "quote": "Damn expensive rock hipster larping. Bread costs a ton. …",
+     "hook": "Expensive hipster cosplay, pricey bread",
+     "funny": 4,
+     "date": "2024-11-30"
+    }
+   ]
+  },
+  {
+   "place_id": "ChIJQWrgAja9oRQRgr3d-K81g8M",
+   "name": "CG Stores - Kolokotroni 48",
+   "category": "Shoe store",
+   "road_name": "Kolokotroni",
+   "rating": 3.1,
+   "picks": [
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOZk5YRnFWM2xXYjIxeU5HZDBOV3RwYlUxS2EwRRAB",
+     "stars": 1,
+     "quote": "… as soon as I took out the heels one of the two was open (fabric material) as if an elephant had worn it!! …",
+     "hook": "Heels pre-worn by an elephant",
+     "funny": 5,
+     "date": "2025-12-21"
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxcF9ENXJBRRAB",
+     "stars": 1,
+     "quote": "… I always talk about an open store. I could buy one pair at 9:30 while the second one at 10. …",
+     "hook": "First pair sold at 9:30, second at 10",
+     "funny": 4,
+     "date": "2021-07-17"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKVWQzVnVaaTFNZEcxRVgzZEpka3BmZHpoTE1XYxAB",
+     "stars": 1,
+     "quote": "… told me that she doesn't have a ruler in the store to measure it....UNACCEPTABLE AND TRAGIC …",
+     "hook": "Shoe shop without a ruler: tragic",
+     "funny": 4,
+     "date": "2026-01-15"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21NNVMyZEZaVk5pVVY5SldEZDVVMGhUVEhKdWNWRRAB",
+     "stars": 1,
+     "quote": "… they told me to order them from their website, then why do they have stores?? …",
+     "hook": "A shoe store that sends you to the website",
+     "funny": 4,
+     "date": "2025-10-23"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aU1NWUlViVkJFTTA1clVHVllPV3BzWVdGdVEyYxAB",
+     "stars": 1,
+     "quote": "… I FELT LUCKY NOT TO BE CHARGED FOR DAREING TO ENTER THE STORE. …",
+     "hook": "Lucky they didn't charge an entry fee",
+     "funny": 4,
+     "date": "2026-01-06"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+// AUA driver agent (workstream C).
+// Input: a ride moment + place + comments (+ passenger question) → Output: a validated DriverLine.
+//
+//   const agent = createDriverAgent({ complete: openAIChat({ apiKey }) });
+//   const line = await agent.generate({ kind: "poi", place: { id, name, category }, comments: place.picks });
+//
+// Never throws: any LLM/validation failure returns a deterministic Greek fallback line.
+
+import { SYSTEM_PROMPT, MAX_LINE_CHARS, buildUserMessage, STORY_INSTRUCTIONS, buildStoryMessage, PLAN_INSTRUCTIONS, buildPlanMessage } from "./persona.mjs";
+import { selectComments, isRisky } from "./comments.mjs";
+import { fallbackText } from "./fallback.mjs";
+
+export const KINDS = ["intro", "poi", "answer", "arrival"];
+const CONTEXT_TYPES = ["fictional", "sourced", "mixed"];
+const MAX_QUESTION_CHARS = 180;
+const PLAN_COMMENTS = 5; // comments per place the planner chooses from
+const ATTRIBUTION = /κριτικ|έγραψ|γράφ|σχόλι|πελάτ|λέει (ένας|μια|κάποι)|λένε|στο ίντερνετ|στο google/i;
+const GREEK = /[Ͱ-Ͽἀ-῿]/g;
+const LATIN = /[a-z]/gi;
+
+let counter = 0;
+const newId = () => "line-" + Date.now().toString(36) + "-" + (++counter).toString(36);
+
+function placeSummary(place) {
+  if (!place) return null;
+  return {
+    name: String(place.name ?? "").slice(0, 80),
+    ...(place.category ? { category: String(place.category).slice(0, 60) } : {}),
+    ...(place.road_name || place.street ? { street: String(place.road_name ?? place.street).slice(0, 60) } : {}),
+    ...(Number.isFinite(place.rating) ? { rating: place.rating } : {})
+  };
+}
+
+// Parse + validate the model's JSON. Returns { ok, line } or { ok:false, reason }.
+export function validateOutput(raw, allowedIds) {
+  let obj;
+  try {
+    obj = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
+  } catch {
+    return { ok: false, reason: "not-json" };
+  }
+  let text = typeof obj?.text === "string" ? obj.text.trim().replace(/^["«“]+|["»”]+$/g, "").trim() : "";
+  if (text.length < 8) return { ok: false, reason: "too-short" };
+  if (text.length > MAX_LINE_CHARS) return { ok: false, reason: "too-long" };
+  const greek = (text.match(GREEK) || []).length;
+  const latin = (text.match(LATIN) || []).length;
+  if (greek < 10 || greek < latin * 2) return { ok: false, reason: "not-greek" };
+  if (isRisky(text)) return { ok: false, reason: "risky-content" };
+
+  const used = Array.isArray(obj.usedCommentIds) ? obj.usedCommentIds.map(String).filter((id) => allowedIds.has(id)) : [];
+  let contextType = CONTEXT_TYPES.includes(obj.contextType) ? obj.contextType : used.length ? "mixed" : "fictional";
+  if (used.length && contextType === "fictional") contextType = "mixed";
+  if (!used.length && contextType !== "fictional" && allowedIds.size === 0) contextType = "fictional";
+  // A line that leans on a real review must say it is someone's review.
+  if ((used.length || contextType !== "fictional") && !ATTRIBUTION.test(text)) return { ok: false, reason: "unattributed-review" };
+
+  return { ok: true, line: { text, contextType, usedCommentIds: used } };
+}
+
+export function createDriverAgent({ complete = null, logger = null } = {}) {
+  async function generate(input = {}) {
+    const kind = KINDS.includes(input.kind) ? input.kind : "poi";
+    const place = input.place ?? null;
+    // Answers may also lean on the current place's reviews ("is the food good there?").
+    let comments = kind === "poi" || kind === "answer" ? selectComments(input.comments ?? place?.picks ?? place?.reviews ?? [], PLAN_COMMENTS) : [];
+    // A planned stop narrates only the comment the plan chose for it; otherwise the top few.
+    const focused = input.focusCommentId ? comments.filter((c) => c.id === input.focusCommentId) : [];
+    comments = focused.length ? focused : comments.slice(0, 3);
+    const question = kind === "answer" && input.question ? String(input.question).replace(/\s+/g, " ").trim().slice(0, MAX_QUESTION_CHARS) : null;
+    const base = { id: newId(), kind, ...(place?.id || place?.place_id ? { poiId: String(place.id ?? place.place_id) } : {}) };
+
+    const fallback = (source, reason) => ({
+      ...base,
+      text: fallbackText(kind, { placeName: kind === "poi" ? place?.name : null, seed: input.seed ?? 0 }),
+      contextType: "fictional",
+      usedCommentIds: [],
+      source,
+      ...(reason ? { reason } : {})
+    });
+
+    if (!complete) return fallback("mock");
+
+    const messages = [
+      { role: "system", content: SYSTEM_PROMPT },
+      {
+        role: "user",
+        content: buildUserMessage({
+          kind,
+          place: placeSummary(place),
+          comments,
+          question,
+          destination: input.destination ?? null,
+          story: input.story ?? null,
+          recent: (input.recent ?? []).slice(-8).map((r) => (typeof r === "string" ? r : r?.text)).filter(Boolean)
+        })
+      }
+    ];
+
+    try {
+      const raw = await complete(messages);
+      const result = validateOutput(raw, new Set(comments.map((c) => c.id)));
+      if (!result.ok) {
+        logger?.warn?.("[driver-agent] rejected LLM output:", result.reason);
+        return fallback("fallback", result.reason);
+      }
+      return { ...base, ...result.line, source: "llm" };
+    } catch (err) {
+      logger?.warn?.("[driver-agent] LLM error:", err?.message);
+      return fallback("fallback", "llm-error");
+    }
+  }
+  // Story mode: several places → one connected story (intro, one beat per place, arrival).
+  // Each beat is validated on its own; an invalid beat is replaced by a fallback line, the rest are kept.
+  async function generateStory({ places = [], destination = null } = {}) {
+    const prepared = places.map((p, i) => {
+      const id = String(p.place_id ?? p.id ?? "place" + (i + 1));
+      return { id, place: p, comments: selectComments(p.picks?.length ? p.picks : p.comments ?? p.reviews ?? []) };
+    });
+    const fallbackBeat = (kind, p, i, source, reason) => ({
+      id: newId(), kind, ...(p ? { poiId: p.id } : {}),
+      text: fallbackText(kind, { placeName: p?.place?.name, seed: i }),
+      contextType: "fictional", usedCommentIds: [], source, ...(reason ? { reason } : {})
+    });
+    const allFallback = (source, reason) => ({
+      title: "Η γραφική διαδρομή",
+      source,
+      ...(reason ? { reason } : {}),
+      beats: [
+        fallbackBeat("intro", null, 0, source),
+        ...prepared.map((p, i) => fallbackBeat("poi", p, i, source)),
+        fallbackBeat("arrival", null, 0, source)
+      ]
+    });
+
+    if (!complete) return allFallback("mock");
+
+    const messages = [
+      { role: "system", content: SYSTEM_PROMPT + "\n\n" + STORY_INSTRUCTIONS },
+      {
+        role: "user",
+        content: buildStoryMessage({
+          destination,
+          places: prepared.map(({ id, place, comments }) => ({ id, ...placeSummary(place), comments }))
+        })
+      }
+    ];
+
+    let parsed;
+    try {
+      const raw = await complete(messages, { maxTokens: 400 + 300 * prepared.length, timeout: 15000 + 5000 * prepared.length });
+      parsed = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
+      if (!Array.isArray(parsed?.beats)) throw Error("no beats");
+    } catch (err) {
+      logger?.warn?.("[driver-agent] story failed:", err?.message);
+      return allFallback("fallback", err instanceof SyntaxError ? "not-json" : "llm-error");
+    }
+
+    const pick = (kind, placeId) => parsed.beats.find((b) => b?.kind === kind && (placeId == null || String(b.placeId) === placeId));
+    const check = (kind, beat, p, i) => {
+      if (!beat) return fallbackBeat(kind, p, i, "fallback", "missing-beat");
+      const allowed = new Set((p?.comments ?? []).map((c) => c.id));
+      const r = validateOutput(beat, allowed);
+      if (!r.ok) {
+        logger?.warn?.("[driver-agent] story beat rejected:", kind, p?.id ?? "", r.reason);
+        return fallbackBeat(kind, p, i, "fallback", r.reason);
+      }
+      return { id: newId(), kind, ...(p ? { poiId: p.id } : {}), ...r.line, source: "llm" };
+    };
+
+    return {
+      title: typeof parsed.title === "string" && parsed.title.trim() ? parsed.title.trim().slice(0, 80) : "Η γραφική διαδρομή",
+      source: "llm",
+      beats: [
+        check("intro", pick("intro"), null, 0),
+        ...prepared.map((p, i) => check("poi", pick("poi", p.id) ?? parsed.beats.filter((b) => b?.kind === "poi")[i], p, i)),
+        check("arrival", pick("arrival"), null, 0)
+      ]
+    };
+  }
+
+  // Plan mode: read all places + comments, choose the cheesiest comment per stop, and design
+  // one story that runs through the whole ride. Never throws; falls back to a simple plan.
+  async function planStory({ places = [], destination = null } = {}) {
+    const prepared = places.map((p, i) => ({
+      id: String(p.place_id ?? p.id ?? "place" + (i + 1)),
+      place: p,
+      comments: selectComments(p.picks?.length ? p.picks : p.comments ?? p.reviews ?? [], PLAN_COMMENTS)
+    }));
+    const fallbackPlan = (source, reason) => ({
+      title: "Η γραφική διαδρομή",
+      premise: "Η ιστορία του πώς ο κουνιάδος μου έψαξε σε όλη την Αθήνα το τέλειο μαγαζί και δεν το βρήκε ποτέ.",
+      finale: "Ο κουνιάδος μου ακόμα ψάχνει. Εσύ τουλάχιστον έφτασες.",
+      stops: prepared.map((p) => ({ placeId: p.id, name: p.place.name, commentId: p.comments[0]?.id ?? null, angle: null })),
+      source,
+      ...(reason ? { reason } : {})
+    });
+    if (!complete) return fallbackPlan("mock");
+
+    const messages = [
+      { role: "system", content: SYSTEM_PROMPT + "\n\n" + PLAN_INSTRUCTIONS },
+      {
+        role: "user",
+        content: buildPlanMessage({
+          destination,
+          places: prepared.map(({ id, place, comments }) => ({ id, ...placeSummary(place), comments }))
+        })
+      }
+    ];
+    let parsed;
+    try {
+      const raw = await complete(messages, { maxTokens: 300 + 120 * prepared.length, timeout: 10000 + 1500 * prepared.length });
+      parsed = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
+    } catch (err) {
+      logger?.warn?.("[driver-agent] plan failed:", err?.message);
+      return fallbackPlan("fallback", err instanceof SyntaxError ? "not-json" : "llm-error");
+    }
+    const greekText = (v, max) => {
+      const t = typeof v === "string" ? v.trim().slice(0, max) : "";
+      return t && (t.match(GREEK) || []).length >= 5 && !isRisky(t) ? t : null;
+    };
+    const premise = greekText(parsed?.premise, 300);
+    if (!premise) return fallbackPlan("fallback", "bad-plan");
+    const base = fallbackPlan("llm");
+    const planned = Array.isArray(parsed.stops) ? parsed.stops : [];
+    return {
+      title: greekText(parsed.title, 80) ?? base.title,
+      premise,
+      finale: greekText(parsed.finale, 200) ?? base.finale,
+      // Keep the real route order; trust the model only for ids that exist at that stop.
+      stops: prepared.map((p, i) => {
+        const s = planned.find((x) => String(x?.placeId) === p.id) ?? planned[i] ?? {};
+        const ids = new Set(p.comments.map((c) => c.id));
+        return {
+          placeId: p.id,
+          name: p.place.name,
+          commentId: ids.has(String(s.commentId)) ? String(s.commentId) : p.comments[0]?.id ?? null,
+          angle: greekText(s.angle, 160)
+        };
+      }),
+      source: "llm"
+    };
+  }
+
+  return { generate, generateStory, planStory };
+}
