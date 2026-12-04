@@ -1,7 +1,7 @@
 {
  "meta": {
   "status": "PRELIMINARY: more places will be appended. Key on place_id / review_id, never on array position.",
-  "selection_rule": "Subset of app_places.json: on_road is true AND street_view_check.has_street_view is true AND image_url is non-empty.",
+  "selection_rule": "Subset of app_places.json: on_road is true AND street_view_check.has_street_view is true AND image_url is non-empty AND the place has at least one curated pick.",
   "center": {
    "name": "SuiHub Athens",
    "lat": 37.978615,

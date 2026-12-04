@@ -2,9 +2,9 @@
 
 ## Use this file: `worst_reviews.json`
 
-The lowest-rated Google Maps reviews of 120 places within 1.5 km of SuiHub Athens
-(37.978615, 23.729095): 3,690 reviews with text, 3,587 of them 1-2 star. It is the
-material the taxi driver riffs on when the ride passes a place. About 4.6 MB.
+The lowest-rated Google Maps reviews of 396 places within 1.5 km of SuiHub Athens
+(37.978615, 23.729095): 10,304 reviews with text, 8,835 of them 1-2 star. It is the
+material the taxi driver riffs on when the ride passes a place. About 12.3 MB.
 
 ### Schema
 
@@ -53,7 +53,7 @@ Example place, with one review:
 |---|---|
 | `distance_m` | Straight-line metres from SuiHub. |
 | `rating`, `review_count` | The place's overall Google rating and total review count. |
-| `street_view` | Object or `null`. Present for only 21 of 120 places. |
+| `street_view` | Object or `null`. Present for only 22 of 396 places. |
 | `text_en` | English translation where the review was in another language, otherwise the original. |
 | `text_original`, `language` | The review as written and its language code. |
 | `url` | Always `null`: per-review links are not returned with personal data switched off. Link to the place's `maps_url` instead. |
@@ -64,8 +64,10 @@ Example place, with one review:
 All 1,512 places found within 1.5 km were ranked by `review_count x (5 - rating)`,
 so big places with mediocre ratings come first. The top 100 by that score, plus 24 high-scoring
 places within 100 m of SuiHub from an earlier pass, were fetched (120 distinct places): the 30 lowest-rated
-reviews each (40 for the 24 nearby places). Star-only reviews with no text are
-dropped. Every place has at least 23 text reviews.
+reviews each (40 for the 24 nearby places). A second batch (`apify/reviews_1500m_drivable_batch2.json`)
+added 142 more places chosen as drivable (`on_road`) candidates, 30 reviews each, and a third (`apify/reviews_1500m_drivable_batch3.json`)
+added 134 more of the same kind: 396 places in all.
+Star-only reviews with no text are dropped. Every place has at least 6 text reviews.
 
 ### How it was produced
 
@@ -86,8 +88,8 @@ dropped. Every place has at least 23 text reviews.
   the `reviewerUrl` / `reviewerPhotoUrl` keys, but every value is null. They do contain
   `reviewImageUrls` (photos attached to reviews); these are not copied into
   `worst_reviews.json`.
-- 103 reviews are 3-4 star, from places that have fewer than 30 bad reviews.
-- `street_view` is sparse (21 places, nearly all within about 100 m of SuiHub).
+- 1,353 reviews are 3-4 star and 116 are 5 star, from places that have fewer than 30 bad reviews.
+- `street_view` is sparse (22 places, nearly all within about 100 m of SuiHub).
   `null` means no reference was collected, not that the place is invisible from the street.
 - A few places are listed as closed or moved by their own reviewers (e.g. Kosta).
 - SuiHub itself is not in the dataset: it has 40 reviews, all 4-5 star, so there is
@@ -183,13 +185,14 @@ Road data © OpenStreetMap contributors, available under the Open Database Licen
 ## Demo set: `places_ready.json` (use this file for the demo)
 
 Written by `python3 scraper/build_app_data.py`. Same place structure as `app_places.json`, but only
-places where `on_road` is true AND `street_view_check.has_street_view` is true AND `image_url` is set,
+places where `on_road` is true AND `street_view_check.has_street_view` is true AND `image_url` is set
+AND the place has at least one curated pick (uncurated places appear after their curated file lands and a rerun),
 and WITHOUT the raw `reviews` list (only the curated `picks`).
 
 - Preliminary: more places will be appended. Key on `place_id` / `review_id`, never on array position.
 - `on_road` is an OpenStreetMap-based estimate (see above), not a checked fact.
 - `street_view_check` (`has_street_view, pano_id, pano_lat, pano_lng, pano_distance_m, heading,
-  pano_date, is_official_google_pano, source`) comes from `apify/streetview/streetview_by_place.json`.
+  pano_date, is_official_google_pano, source`) comes from every `apify/streetview/streetview_by_place*.json` (merged; a later file never turns a true into false).
   True means a panorama exists within 30 m of the place pin, not that the storefront is visible.
   Ignore the older `has_street_view` / `street_view` fields in this file.
 - `picks` are individual customers' claims: attribute them ("one reviewer says..."), never state them as fact.
