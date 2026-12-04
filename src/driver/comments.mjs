@@ -37,7 +37,8 @@ export function normalizeComment(c, i) {
   if (!c || typeof c !== "object") return null;
   return {
     id: String(c.review_id ?? c.id ?? "c" + (i + 1)),
-    text: clean(c.quote ?? c.text ?? c.text_en ?? c.text_original, MAX_COMMENT_CHARS),
+    // Prefer the curated quote, then the English translation, then whatever was written.
+    text: clean(c.quote ?? c.text_en ?? c.text ?? c.text_original, MAX_COMMENT_CHARS),
     hook: c.hook ? clean(c.hook, MAX_HOOK_CHARS) : null,
     stars: Number.isFinite(c.stars) ? c.stars : null,
     funny: Number.isFinite(c.funny) ? c.funny : null

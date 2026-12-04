@@ -9,7 +9,7 @@
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",
     "test": "node --test",
-    "check": "node --check server.mjs && node --check public/app.js && node --check src/room.mjs && node --check src/providers.mjs && node --check api/index.mjs && node --check public/demo.mjs && node --check public/room.mjs && node --check src/driver/agent.mjs && node --check scripts/try-driver.mjs"
+    "check": "node --check server.mjs && node --check public/app.js && node --check src/room.mjs && node --check src/providers.mjs && node --check api/index.mjs && node --check public/demo.mjs && node --check public/room.mjs && node --check src/driver/agent.mjs && node --check scripts/try-driver.mjs && node --check scripts/driver-story.mjs && node --check src/driver/places.mjs"
   },
   "dependencies": {
     "qrcode": "1.5.4",

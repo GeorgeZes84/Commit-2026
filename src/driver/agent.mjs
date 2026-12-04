@@ -6,7 +6,7 @@
 //
 // Never throws: any LLM/validation failure returns a deterministic Greek fallback line.
 
-import { SYSTEM_PROMPT, MAX_LINE_CHARS, buildUserMessage } from "./persona.mjs";
+import { SYSTEM_PROMPT, MAX_LINE_CHARS, buildUserMessage, STORY_INSTRUCTIONS, buildStoryMessage } from "./persona.mjs";
 import { selectComments, isRisky } from "./comments.mjs";
 import { fallbackText } from "./fallback.mjs";
 
@@ -103,5 +103,74 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
       return fallback("fallback", "llm-error");
     }
   }
-  return { generate };
+  // Story mode: several places → one connected story (intro, one beat per place, arrival).
+  // Each beat is validated on its own; an invalid beat is replaced by a fallback line, the rest are kept.
+  async function generateStory({ places = [], destination = null } = {}) {
+    const prepared = places.map((p, i) => {
+      const id = String(p.place_id ?? p.id ?? "place" + (i + 1));
+      return { id, place: p, comments: selectComments(p.picks?.length ? p.picks : p.comments ?? p.reviews ?? []) };
+    });
+    const fallbackBeat = (kind, p, i, source, reason) => ({
+      id: newId(), kind, ...(p ? { poiId: p.id } : {}),
+      text: fallbackText(kind, { placeName: p?.place?.name, seed: i }),
+      contextType: "fictional", usedCommentIds: [], source, ...(reason ? { reason } : {})
+    });
+    const allFallback = (source, reason) => ({
+      title: "Η γραφική διαδρομή",
+      source,
+      ...(reason ? { reason } : {}),
+      beats: [
+        fallbackBeat("intro", null, 0, source),
+        ...prepared.map((p, i) => fallbackBeat("poi", p, i, source)),
+        fallbackBeat("arrival", null, 0, source)
+      ]
+    });
+
+    if (!complete) return allFallback("mock");
+
+    const messages = [
+      { role: "system", content: SYSTEM_PROMPT + "\n\n" + STORY_INSTRUCTIONS },
+      {
+        role: "user",
+        content: buildStoryMessage({
+          destination,
+          places: prepared.map(({ id, place, comments }) => ({ id, ...placeSummary(place), comments }))
+        })
+      }
+    ];
+
+    let parsed;
+    try {
+      const raw = await complete(messages, { maxTokens: 400 + 300 * prepared.length, timeout: 25000 });
+      parsed = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
+      if (!Array.isArray(parsed?.beats)) throw Error("no beats");
+    } catch (err) {
+      logger?.warn?.("[driver-agent] story failed:", err?.message);
+      return allFallback("fallback", err instanceof SyntaxError ? "not-json" : "llm-error");
+    }
+
+    const pick = (kind, placeId) => parsed.beats.find((b) => b?.kind === kind && (placeId == null || String(b.placeId) === placeId));
+    const check = (kind, beat, p, i) => {
+      if (!beat) return fallbackBeat(kind, p, i, "fallback", "missing-beat");
+      const allowed = new Set((p?.comments ?? []).map((c) => c.id));
+      const r = validateOutput(beat, allowed);
+      if (!r.ok) {
+        logger?.warn?.("[driver-agent] story beat rejected:", kind, p?.id ?? "", r.reason);
+        return fallbackBeat(kind, p, i, "fallback", r.reason);
+      }
+      return { id: newId(), kind, ...(p ? { poiId: p.id } : {}), ...r.line, source: "llm" };
+    };
+
+    return {
+      title: typeof parsed.title === "string" && parsed.title.trim() ? parsed.title.trim().slice(0, 80) : "Η γραφική διαδρομή",
+      source: "llm",
+      beats: [
+        check("intro", pick("intro"), null, 0),
+        ...prepared.map((p, i) => check("poi", pick("poi", p.id) ?? parsed.beats.filter((b) => b?.kind === "poi")[i], p, i)),
+        check("arrival", pick("arrival"), null, 0)
+      ]
+    };
+  }
+
+  return { generate, generateStory };
 }

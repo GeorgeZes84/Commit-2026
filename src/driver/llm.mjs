@@ -3,7 +3,7 @@
 
 export function openAIChat({ apiKey, model = "gpt-4o-mini", timeoutMs = 8500, fetchImpl = fetch } = {}) {
   if (!apiKey) return null;
-  return async function complete(messages) {
+  return async function complete(messages, { maxTokens = 350, timeout = timeoutMs } = {}) {
     const res = await fetchImpl("https://api.openai.com/v1/chat/completions", {
       method: "POST",
       headers: { Authorization: "Bearer " + apiKey, "Content-Type": "application/json" },
@@ -11,10 +11,10 @@ export function openAIChat({ apiKey, model = "gpt-4o-mini", timeoutMs = 8500, fe
         model,
         messages,
         temperature: 0.9,
-        max_tokens: 350,
+        max_tokens: maxTokens,
         response_format: { type: "json_object" }
       }),
-      signal: AbortSignal.timeout(timeoutMs)
+      signal: AbortSignal.timeout(timeout)
     });
     if (!res.ok) throw Error("LLM HTTP " + res.status);
     const json = await res.json();

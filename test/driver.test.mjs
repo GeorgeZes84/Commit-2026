@@ -72,6 +72,33 @@ test("LLM output that is unattributed, English, too long, risky or broken falls 
   assert.equal(failing.reason, "llm-error");
 });
 
+test("story mode: one connected story, beats validated individually", async () => {
+  const [a, b] = places;
+  const story = await createDriverAgent({
+    complete: reply({
+      title: "Η μέρα με τα παπούτσια",
+      beats: [
+        { kind: "intro", text: "Από το SuiHub; Κάτσε, σήμερα θα σου πω μια ιστορία για καφέδες και παπούτσια.", contextType: "fictional", usedCommentIds: [] },
+        { kind: "poi", placeId: a.place_id, text: "Κάποιος έγραψε στις κριτικές ότι ο φλατ γουάιτ εδώ δεν είχε γάλα. Θυμήσου το, θα μας χρειαστεί.", contextType: "mixed", usedCommentIds: [a.picks[0].review_id] },
+        { kind: "poi", placeId: b.place_id, text: "Here the brownie was chalky, everyone knows.", contextType: "sourced", usedCommentIds: [] },
+        { kind: "arrival", text: "Φτάσαμε! Πέντε αστέρια, αλλιώς σου φέρνω φλατ γουάιτ χωρίς γάλα.", contextType: "fictional", usedCommentIds: [] }
+      ]
+    })
+  }).generateStory({ places: [a, b] });
+  assert.equal(story.title, "Η μέρα με τα παπούτσια");
+  assert.deepEqual(story.beats.map((x) => x.kind), ["intro", "poi", "poi", "arrival"]);
+  assert.equal(story.beats[1].source, "llm");
+  assert.deepEqual(story.beats[1].usedCommentIds, [a.picks[0].review_id]);
+  assert.equal(story.beats[2].source, "fallback"); // English line replaced, rest kept
+  assert.equal(story.beats[2].poiId, b.place_id);
+});
+
+test("story mode without LLM returns a full fallback story", async () => {
+  const story = await createDriverAgent().generateStory({ places });
+  assert.equal(story.source, "mock");
+  assert.equal(story.beats.length, places.length + 2);
+});
+
 test("validateOutput forces non-fictional type when a comment is used", () => {
   const r = validateOutput({ text: "Μια κυρία γράφει στο ίντερνετ ότι τα παπούτσια τα φόρεσε ελέφαντας.", contextType: "fictional", usedCommentIds: ["x"] }, new Set(["x"]));
   assert.equal(r.ok, true);
