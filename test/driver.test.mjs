@@ -59,7 +59,7 @@ test("LLM output that is unattributed, English, too long, risky or broken falls 
   const bad = [
     { text: "Εδώ ο καφές δεν έχει γάλα, το ξέρουν όλοι και είναι γεγονός.", contextType: "sourced", usedCommentIds: [id] },
     { text: "This place is terrible, the coffee has no milk at all.", contextType: "fictional", usedCommentIds: [] },
-    { text: "Α".repeat(400), contextType: "fictional", usedCommentIds: [] },
+    { text: "Α".repeat(600), contextType: "fictional", usedCommentIds: [] },
     { text: "Εδώ βρήκαν κατσαρίδα, λέει ένας πελάτης στις κριτικές.", contextType: "sourced", usedCommentIds: [id] }
   ];
   for (const obj of bad) {
@@ -177,7 +177,7 @@ test("HTTP API: create ride, next, ask, state, audio 204 without TTS", async () 
     assert.equal(created.status, 201);
     const { rideId, plan, line } = await created.json();
     assert.equal(line.kind, "intro");
-    assert.equal(plan.stops.length, 10);
+    assert.equal(plan.stops.length, 4); // the driver talks at 4 of the 10 stops
     const next = await (await post(`${base}/${rideId}/next`)).json();
     assert.equal(next.line.stop.number, 1);
     const ask = await (await post(`${base}/${rideId}/ask`, { text: "Γιατί από εδώ;" })).json();
@@ -294,4 +294,50 @@ test("the persona asks for Athenian taxi-driver slang in every line, and the can
       }
     }
   }
+});
+
+test("a rejected line is retried once with the reason, then falls back", async () => {
+  const replies = [
+    { text: "Έχει το πιο μικρό σουβλάκι της Αθήνας, ρε φίλε, δεν υπάρχει αυτό.", contextType: "mixed", usedCommentIds: ["c1"] },
+    { text: "Κάποιος μου είπε ότι έχει το πιο μικρό σουβλάκι της Αθήνας. Δεν υπάρχει αυτό!", contextType: "mixed", usedCommentIds: ["c1"] }
+  ];
+  const seen = [];
+  const agent = createDriverAgent({ complete: async (messages) => { seen.push(messages); return JSON.stringify(replies.shift()); } });
+  const place = { id: "p1", name: "Σουβλατζίδικο", picks: [{ review_id: "c1", quote: "Tiny souvlaki, finished it in two bites", stars: 2 }] };
+  const line = await agent.generate({ kind: "answer", question: "Τρως εκεί;", place, comments: place.picks });
+  assert.equal(line.source, "llm");
+  assert.match(line.text, /^Κάποιος μου είπε/);
+  assert.equal(seen.length, 2);
+  assert.match(seen[1].at(-1).content, /Κάποιος μου είπε/);
+  const stubborn = createDriverAgent({ complete: async () => JSON.stringify({ text: "Έχει το πιο μικρό σουβλάκι της Αθήνας, δεν υπάρχει.", contextType: "mixed", usedCommentIds: ["c1"] }) });
+  assert.equal((await stubborn.generate({ kind: "answer", question: "Τρως εκεί;", place, comments: place.picks })).source, "fallback");
+});
+
+test("the ride can stop at only some places: the plan picks them, in route order", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const { loadRide } = await import("../src/driver/places.mjs");
+  const { places } = loadRide(fileURLToPath(new URL("../data/routes/suihub_to_parliament.json", import.meta.url)));
+  const ids = places.map((p) => String(p.place_id ?? p.id));
+  // The model picks stops 9, 2, 5 and an unknown id: route order is kept and the missing one is topped up.
+  const llm = async (messages) => {
+    if (/PLAN MODE/.test(messages[0].content)) {
+      assert.match(messages[1].content, /"pickStops": 4/);
+      return JSON.stringify({ title: "Τίτλος", premise: "Ο κουνιάδος μου ψάχνει το τέλειο σουβλάκι.", finale: "Τέλος.", stops: [ids[8], ids[1], ids[4], "nope"].map((placeId) => ({ placeId, angle: "Εδώ γίνεται χαμός." })) });
+    }
+    return JSON.stringify({ text: "Άκου, μπαγάσα μου, εδώ γίνεται χαμός. Εσύ τι λες;", contextType: "fictional", usedCommentIds: [] });
+  };
+  const ride = createRideSession({ agent: createDriverAgent({ complete: llm }), places, destination: "Σύνταγμα", stops: 4 });
+  await ride.start();
+  const planned = ride.plan.stops.map((s) => ids.indexOf(s.placeId));
+  assert.equal(planned.length, 4);
+  assert.deepEqual([...planned].sort((a, b) => a - b), planned);
+  assert.ok([1, 4, 8].every((i) => planned.includes(i)));
+  const spoken = [];
+  for (let l = await ride.next(); l; l = await ride.next()) spoken.push(l);
+  assert.deepEqual(spoken.map((l) => l.kind), ["poi", "poi", "poi", "poi", "arrival"]);
+  assert.deepEqual(spoken.slice(0, 4).map((l) => l.stop.of), [4, 4, 4, 4]);
+  // The ride resumes from a snapshot with the same 4 stops.
+  const again = createRideSession({ agent: createDriverAgent(), places, destination: "Σύνταγμα", state: ride.snapshot() });
+  assert.equal(again.done, true);
+  assert.equal(again.position.of, 5);
 });

@@ -6,7 +6,7 @@
 //
 // Never throws: any LLM/validation failure returns a deterministic Greek fallback line.
 
-import { SYSTEM_PROMPT, MAX_LINE_CHARS, buildUserMessage, STORY_INSTRUCTIONS, buildStoryMessage, PLAN_INSTRUCTIONS, buildPlanMessage } from "./persona.mjs";
+import { SYSTEM_PROMPT, MAX_LINE_CHARS, MAX_STOP_CHARS, buildUserMessage, STORY_INSTRUCTIONS, buildStoryMessage, PLAN_INSTRUCTIONS, buildPlanMessage } from "./persona.mjs";
 import { selectComments, isRisky } from "./comments.mjs";
 import { fallbackText } from "./fallback.mjs";
 
@@ -33,7 +33,7 @@ function placeSummary(place) {
 }
 
 // Parse + validate the model's JSON. Returns { ok, line } or { ok:false, reason }.
-export function validateOutput(raw, allowedIds) {
+export function validateOutput(raw, allowedIds, maxChars = MAX_LINE_CHARS) {
   let obj;
   try {
     obj = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
@@ -42,9 +42,9 @@ export function validateOutput(raw, allowedIds) {
   }
   let text = typeof obj?.text === "string" ? obj.text.trim().replace(/^["«“]+|["»”]+$/g, "").trim() : "";
   if (text.length < 8) return { ok: false, reason: "too-short" };
-  if (text.length > MAX_LINE_CHARS) {
+  if (text.length > maxChars) {
     // Keep the longest run of whole sentences that fits instead of throwing the line away.
-    const cut = text.slice(0, MAX_LINE_CHARS);
+    const cut = text.slice(0, maxChars);
     const end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! "), cut.lastIndexOf("; "), cut.lastIndexOf(";"), cut.lastIndexOf("!"), cut.lastIndexOf("."));
     if (end < 60) return { ok: false, reason: "too-long" };
     text = cut.slice(0, end + 1).trim();
@@ -62,6 +62,32 @@ export function validateOutput(raw, allowedIds) {
   if ((used.length || contextType !== "fictional") && !ATTRIBUTION.test(text)) return { ok: false, reason: "unattributed-review" };
 
   return { ok: true, line: { text, contextType, usedCommentIds: used } };
+}
+
+const RETRY_HINTS = {
+  "unattributed-review": "Rejected: you used something from the comments without saying it is what someone told you. Rewrite the same line, either starting that part with «Κάποιος μου είπε ότι...», or without using the comments at all (then usedCommentIds: [] and contextType: \"fictional\"). Same JSON format.",
+  "not-greek": "Rejected: the line must be in Greek. Rewrite it in casual Athenian Greek. Same JSON format.",
+  "too-long": "Rejected: too long. Rewrite it in 1-2 short sentences. Same JSON format.",
+  "too-short": "Rejected: too short. Rewrite it as 1-2 full sentences. Same JSON format.",
+  "not-json": "Return ONLY the JSON object described in the instructions."
+};
+
+// `n` places spread evenly along the route (route order kept).
+function spread(list, n) {
+  if (n >= list.length) return list;
+  return Array.from({ length: n }, (_, k) => list[Math.floor(((k + 0.5) * list.length) / n)]);
+}
+// The places the model planned (route order), topped up evenly if it picked too few or unknown ids.
+function chosen(prepared, planned, n) {
+  if (n >= prepared.length) return prepared;
+  const ids = new Set(planned.map((s) => String(s?.placeId)));
+  let picked = prepared.filter((p) => ids.has(p.id)).slice(0, n);
+  if (picked.length < n) {
+    const extra = spread(prepared, n).filter((p) => !picked.includes(p));
+    picked = [...picked, ...extra.slice(0, n - picked.length)];
+    picked.sort((a, b) => prepared.indexOf(a) - prepared.indexOf(b));
+  }
+  return picked;
 }
 
 // The ride always ends with the same goodbye, even if the model forgets it.
@@ -108,8 +134,16 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
     ];
 
     try {
-      const raw = await complete(messages);
-      const result = validateOutput(raw, new Set(comments.map((c) => c.id)));
+      const allowed = new Set(comments.map((c) => c.id));
+      const maxChars = kind === "poi" ? MAX_STOP_CHARS : MAX_LINE_CHARS;
+      const raw = await complete(messages, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 15000 : 9000 });
+      let result = validateOutput(raw, allowed, maxChars);
+      // One retry for fixable rejections, telling the model what was wrong.
+      if (!result.ok && RETRY_HINTS[result.reason]) {
+        logger?.warn?.("[driver-agent] retrying after:", result.reason);
+        const again = [...messages, { role: "assistant", content: typeof raw === "string" ? raw : JSON.stringify(raw) }, { role: "user", content: RETRY_HINTS[result.reason] }];
+        result = validateOutput(await complete(again, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 15000 : 9000 }), allowed, maxChars);
+      }
       if (!result.ok) {
         logger?.warn?.("[driver-agent] rejected LLM output:", result.reason);
         return fallback("fallback", result.reason);
@@ -191,17 +225,19 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
 
   // Plan mode: read all places + comments, choose the cheesiest comment per stop, and design
   // one story that runs through the whole ride. Never throws; falls back to a simple plan.
-  async function planStory({ places = [], destination = null } = {}) {
+  // stops: how many places to tell the story at (the model picks the funniest; default all).
+  async function planStory({ places = [], destination = null, stops: wanted = null } = {}) {
     const prepared = places.map((p, i) => ({
       id: String(p.place_id ?? p.id ?? "place" + (i + 1)),
       place: p,
       comments: selectComments(p.picks?.length ? p.picks : p.comments ?? p.reviews ?? [], PLAN_COMMENTS)
     }));
+    const pick = wanted && wanted > 0 && wanted < prepared.length ? Math.floor(wanted) : prepared.length;
     const fallbackPlan = (source, reason) => ({
       title: "Η γραφική διαδρομή",
       premise: "Η ιστορία του πώς ο κουνιάδος μου έψαξε σε όλη την Αθήνα το τέλειο μαγαζί και δεν το βρήκε ποτέ.",
       finale: "Ο κουνιάδος μου ακόμα ψάχνει. Εσύ τουλάχιστον έφτασες.",
-      stops: prepared.map((p) => ({ placeId: p.id, name: p.place.name, commentId: p.comments[0]?.id ?? null, angle: null })),
+      stops: spread(prepared, pick).map((p) => ({ placeId: p.id, name: p.place.name, commentId: p.comments[0]?.id ?? null, angle: null })),
       source,
       ...(reason ? { reason } : {})
     });
@@ -213,6 +249,7 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
         role: "user",
         content: buildPlanMessage({
           destination,
+          pickStops: pick < prepared.length ? pick : null,
           places: prepared.map(({ id, place, comments }) => ({ id, ...placeSummary(place), comments }))
         })
       }
@@ -238,8 +275,8 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
       premise,
       finale: greekText(parsed.finale, 200) ?? base.finale,
       // Keep the real route order; trust the model only for ids that exist at that stop.
-      stops: prepared.map((p, i) => {
-        const s = planned.find((x) => String(x?.placeId) === p.id) ?? planned[i] ?? {};
+      stops: chosen(prepared, planned, pick).map((p, i) => {
+        const s = planned.find((x) => String(x?.placeId) === p.id) ?? (pick === prepared.length ? planned[i] : null) ?? {};
         const ids = new Set(p.comments.map((c) => c.id));
         return {
           placeId: p.id,

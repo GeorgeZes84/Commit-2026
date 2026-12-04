@@ -9,17 +9,32 @@
 const MAX_RECENT = 8;
 const MAX_SAVED = 12; // history entries kept in a snapshot
 
-export function createRideSession({ agent, places = [], destination = null, state = null }) {
-  // Ride steps: intro, one per place, arrival. step = index of the last step spoken (-1 = not started).
-  const steps = [{ kind: "intro" }, ...places.map((place) => ({ kind: "poi", place })), { kind: "arrival" }];
+// stops: how many of the places to stop and talk at (the plan picks the funniest); default all.
+export function createRideSession({ agent, places: allPlaces = [], destination = null, state = null, stops = null }) {
+  // Ride steps: intro, one per planned place, arrival. step = index of the last step spoken (-1 = not started).
+  let places = allPlaces;
+  let steps = [];
+  const setPlaces = (list) => {
+    places = list;
+    steps = [{ kind: "intro" }, ...places.map((place) => ({ kind: "poi", place })), { kind: "arrival" }];
+  };
+  // The places the plan chose, in route order (all of them if there is no plan yet).
+  const planned = (plan) => {
+    if (!plan?.stops?.length) return allPlaces;
+    const byId = new Map(allPlaces.map((p, i) => [String(p.place_id ?? p.id ?? "place" + (i + 1)), p]));
+    const list = plan.stops.map((s) => byId.get(String(s.placeId))).filter(Boolean);
+    return list.length === plan.stops.length ? list : allPlaces;
+  };
+  setPlaces(allPlaces);
   let step = -1;
   let plan = null;
   let interrupted = false; // passenger spoke since the last story beat
   let history = []; // { speaker: "driver" | "passenger", text, kind, id? }
   // Resume a ride from snapshot() (serverless: the client sends the state back with each call).
   if (state) {
-    step = Math.max(-1, Math.min(steps.length - 1, Number.isInteger(state.step) ? state.step : -1));
     plan = state.plan ?? null;
+    setPlaces(planned(plan));
+    step = Math.max(-1, Math.min(steps.length - 1, Number.isInteger(state.step) ? state.step : -1));
     interrupted = Boolean(state.interrupted);
     history = Array.isArray(state.history) ? state.history.slice(-MAX_SAVED) : [];
   }
@@ -76,7 +91,8 @@ export function createRideSession({ agent, places = [], destination = null, stat
   return {
     async start() {
       if (step >= 0 || plan) throw Error("Ride already started");
-      plan = await agent.planStory({ places, destination });
+      plan = await agent.planStory({ places: allPlaces, destination, stops });
+      setPlaces(planned(plan));
       return speak(0);
     },
 

@@ -1,7 +1,7 @@
 // HTTP API for the interactive driver (text only). The voice/TTS workstream calls these
 // endpoints and speaks `line.text`; see docs/DRIVER_API.md for the contract and examples.
 //
-//   POST /api/driver/rides                    {route?}         → 201 {rideId, plan, line, done, state}
+//   POST /api/driver/rides                    {route?, stops?} → 201 {rideId, plan, line, done, state}
 //   POST /api/driver/rides/:id/next           {state?}         → 200 {line, done, state}
 //   POST /api/driver/rides/:id/ask            {text, state?}   → 200 {line, done, state}
 //   GET  /api/driver/rides/:id                                 → 200 {rideId, plan, position, done, history}  (local server only)
@@ -23,6 +23,7 @@ const ROUTES = {
   suihub_to_parliament: fileURLToPath(new URL("../../data/routes/suihub_to_parliament.json", import.meta.url))
 };
 const MAX_RIDES = 50;
+const DEFAULT_STOPS = 4; // the driver talks at 4 of the route's stops (the funniest), a bit longer at each
 const TTL_MS = 2 * 60 * 60 * 1000;
 const MAX_STATE_CHARS = 30000;
 
@@ -104,7 +105,8 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
       const route = input.route ?? "suihub_to_parliament";
       if (!ROUTES[route]) throw error("Άγνωστη διαδρομή: " + String(route).slice(0, 40));
       const { places, destination } = ride(route);
-      const session = createRideSession({ agent, places, destination });
+      const count = Number.isInteger(input.stops) && input.stops >= 1 && input.stops <= places.length ? input.stops : DEFAULT_STOPS;
+      const session = createRideSession({ agent, places, destination, stops: count });
       const rideId = randomBytes(9).toString("base64url");
       const r = { session, route, created: Date.now(), touched: Date.now() };
       const line = await session.start();

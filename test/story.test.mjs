@@ -19,11 +19,20 @@ test("after each stop the passenger gets a chat pause; a message ends it and the
  const spoken=[],pauses=[];let n=0;
  const fetchJson=async(path,data)=>{
   if(path==="/api/driver/rides")return{rideId:"r1",line:{kind:"intro",text:"intro"},done:false,state:"s0"};
-  if(path.endsWith("/ask")){assert.equal(data.state,"s1");return{line:{kind:"answer",text:"answer"},done:false,state:"s2"};}
+  if(path.endsWith("/ask"))return{line:{kind:"answer",text:"answer:"+data.state},done:false,state:"s2"};
   n++;if(n===2)assert.equal(data.state,"s2");return n>2?{line:null,done:true}:{line:{kind:n===2?"arrival":"poi",text:"stop"+n},done:n===2,state:"s"+n};};
  let ended;const finished=new Promise(r=>ended=r);
  const s=createStory({fetchJson,pauseMs:60000,onPause:ms=>{pauses.push(ms);setTimeout(()=>s.ask("hi"),5);},speak:async l=>{spoken.push(l.text);},onEnd:ended});
  await s.start();await finished;
- assert.deepEqual(spoken,["intro","stop1","answer","stop2"]);
- assert.deepEqual(pauses,[60000]); // one pause after the stop, none after the arrival; the message cut it short
+ assert.deepEqual(spoken,["intro","answer:s0","stop1","answer:s1","stop2"]);
+ assert.deepEqual(pauses,[60000,60000]); // after the intro and the stop, none after the arrival; each message cut it short
+});
+
+test("waiting for the passenger has no time limit; skip() continues without an answer", async()=>{
+ const spoken=[];let n=0;
+ const fetchJson=async path=>{if(path==="/api/driver/rides")return{rideId:"r",line:{kind:"intro",text:"intro"},done:false};n++;return{line:{kind:n===1?"poi":"arrival",text:"l"+n},done:n===2};};
+ let ended;const finished=new Promise(r=>ended=r);
+ const s=createStory({fetchJson,pauseMs:Infinity,onPause:()=>setTimeout(()=>s.skip(),5),speak:async l=>{spoken.push(l.text);},onEnd:ended});
+ await s.start();await finished;
+ assert.deepEqual(spoken,["intro","l1","l2"]);
 });

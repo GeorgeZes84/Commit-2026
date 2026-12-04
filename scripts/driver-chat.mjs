@@ -20,7 +20,7 @@ const agent = createDriverAgent({
   complete: openAIChat({ apiKey: process.env.OPENAI_API_KEY, model: process.env.OPENAI_MODEL || "gpt-4o-mini" }),
   logger: { warn: (...a) => console.error("  (" + a.join(" ") + ")") }
 });
-const ride = createRideSession({ agent, places, destination });
+const ride = createRideSession({ agent, places, destination, stops: Number(process.env.AUA_STOPS) || 4 });
 
 const say = (line) => {
   const where = line.stop ? `📍 ${line.stop.number}/${line.stop.of} ${line.stop.name}\n` : "";
@@ -29,13 +29,14 @@ const say = (line) => {
 };
 
 if (!process.env.OPENAI_API_KEY) console.log("(Δεν υπάρχει OPENAI_API_KEY: ο οδηγός λέει έτοιμες εφεδρικές ατάκες.)");
-console.log(`Διαδρομή: SuiHub → ${places.map((p) => p.name).join(" → ")} → ${destination}`);
+
 console.log("Enter = συνέχισε · γράψε κάτι = μίλα στον οδηγό · /quit = έξοδος");
 
 const rl = createInterface({ input: stdin, output: stdout });
 // Start listening for lines right away, so nothing typed while the driver is thinking is lost.
 const lines = rl[Symbol.asyncIterator]();
 const intro = await ride.start();
+console.log(`Διαδρομή: SuiHub → ${ride.plan.stops.map((s) => s.name).join(" → ")} → ${destination}`);
 if (ride.plan) console.log(`
 === ${ride.plan.title} ===
 ${ride.plan.premise}`);
