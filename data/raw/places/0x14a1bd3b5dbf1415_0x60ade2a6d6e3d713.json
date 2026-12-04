@@ -1,0 +1,134 @@
+{
+ "feature_id": "0x14a1bd3b5dbf1415:0x60ade2a6d6e3d713",
+ "place_id": "ChIJFRS_XTu9oRQRE9fj1qbirWA",
+ "cid": "6966473404809729811",
+ "kgmid": "/g/11nw54y7rg",
+ "name": "Apartments Historical Center - Apartment with Balcony",
+ "category": "Lodging",
+ "categories": [
+  "Lodging",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9788819,
+ "lng": 23.7289601,
+ "distance_m": 31.9,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5dbf1415:0x60ade2a6d6e3d713?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=6966473404809729811",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "zzT8OtQzh1xi1u7roIccbA",
+  "pano_type_code": 0,
+  "pano_lat": 37.9788256159955,
+  "pano_lng": 23.728913398272315,
+  "heading": 33.155415,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zzT8OtQzh1xi1u7roIccbA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=33.155415&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.5,
+  "bearing_pano_to_place": 33.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zzT8OtQzh1xi1u7roIccbA&heading=33.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 7.5 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: vacation,lodging"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VMUEJ4NU9WOHJmWnZRRRAB",
+   "stars": null,
+   "text": "Excellent apartment with everything you...<br>#128578; We loved our star here. It was very comfortable! It has everything we needed. Great location with everything you need. You feel right at home here \nHighly recommend this apartment! We will stay here again if we return.<br>#128577; Nothing",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-08-08",
+   "url": "https://www.bluepillow.com/search/5a84f9b87c00cb0e0427fa70?dest=bkng&cat=Apartment&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VKT0x6UFd1XzRQck1REAE",
+   "stars": null,
+   "text": "This property was located on a quiet street and was the perfect location for walking to all the local major attractions. Unit very large and has everything you would need for a stay. Dimitris the property owner personally met us and showed us everything we needed to know. Ask him about a great restaurant to go to. Would stay again.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "3 years ago",
+   "date": "2023-05-20",
+   "url": "https://www.bluepillow.com/search/5a84f9b87c00cb0e0427fa70?dest=bkng&cat=Apartment&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VKM0x2TlRqdWMtXzdnRRAB",
+   "stars": null,
+   "text": "Great location, very clean and lovely apartment full of amenities. We enjoyed our stay and will come back for sure. The only minor issue is that the owner didn’t communicate with us about how to check in the apartment, we couldn’t get his response from the Expedia message, but had to make an expensive international call to get him to open the door when we arrived. He was very nice showing us around the apartment.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "4 years ago",
+   "date": "2022-09-11",
+   "url": "https://www.bluepillow.com/search/5a84f9b87c00cb0e0427fa70?dest=bkng&cat=Apartment&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VKaXd6TU9lMExHb2tnRRAB",
+   "stars": null,
+   "text": "Great appartment in the Historical Centre close to pretty much everything. \nThe apartment was clean, and good size, with everything we needed. \nBesides the chimes from the beautiful neighborhood church (which did NOT chime at night, thankfully), this is a  very quiet, artistic, young and safe neighborhood.  \nWe would stay again in a heartbeat!",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "7 years ago",
+   "date": "2019-07-10",
+   "url": "https://www.bluepillow.com/search/5a84f9b87c00cb0e0427fa70?dest=bkng&cat=Apartment&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VPanNpcGZtcU1iZ09nEAE",
+   "stars": null,
+   "text": "Super host! Casa pulita<br>#128578; Host veramente accogliente e disponibile",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-01",
+   "url": "https://www.bluepillow.com/search/5a84f9b87c00cb0e0427fa70?dest=bkng&cat=Apartment&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VMUEJ4NU9WOHJmWnZRRRAB",
+   "ChZDSUhNMG9nS0VKT0x6UFd1XzRQck1REAE",
+   "ChdDSUhNMG9nS0VKM0x2TlRqdWMtXzdnRRAB",
+   "ChdDSUhNMG9nS0VKaXd6TU9lMExHb2tnRRAB",
+   "ChZDSUhNMG9nS0VPanNpcGZtcU1iZ09nEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:37.981026+00:00"
+}

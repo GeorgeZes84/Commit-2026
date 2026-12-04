@@ -1,0 +1,229 @@
+{
+ "feature_id": "0x14a1bd4a0ac6791d:0xc6b0989d481932d3",
+ "place_id": "ChIJHXnGCkq9oRQR0zIZSJ2YsMY",
+ "cid": "14317111016697705171",
+ "kgmid": "/g/11l86k04t0",
+ "name": "overoll",
+ "category": "Cafe",
+ "categories": [
+  "Cafe",
+  "Brunch restaurant",
+  "Bakery",
+  "Coffee shop",
+  "Confectionery store",
+  "Dessert shop",
+  "Pastry shop"
+ ],
+ "address": "Praxitelous 27, Athina 105 60",
+ "address_local": "Πραξιτέλους 27, Αθήνα 105 60",
+ "lat": 37.9788624,
+ "lng": 23.729688499999998,
+ "distance_m": 58.8,
+ "rating": 4.6,
+ "review_count": 3646,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd4a0ac6791d:0xc6b0989d481932d3?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=14317111016697705171",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "coffee shop",
+  "bakery",
+  "dessert"
+ ],
+ "star_distribution": {
+  "1": 104,
+  "2": 76,
+  "3": 141,
+  "4": 478,
+  "5": 2847
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s4eE1HaHBORVJhTTNSc1JWUmxObGQzUlVGVGRrRRAB",
+   "stars": 1,
+   "text": "A friend from Turkey who came to visit me after a long time recommended this place, so we came together. The food was actually very good and tasty, but the service was a big disappointment.\nI repeatedly asked for a double espresso, very hot, but the coffee arrived cold. When I asked them to make it hot, instead of preparing a fresh coffee, they simply used the steam wand to heat it. The staff’s attitude was also quite unfriendly.\nThe food was good, but due to the poor service and the fact that they simply don’t listen to customers, I unfortunately cannot recommend this place.",
+   "text_en": "A friend from Turkey who came to visit me after a long time recommended this place, so we came together. The food was actually very good and tasty, but the service was a big disappointment.\nI repeatedly asked for a double espresso, very hot, but the coffee arrived cold. When I asked them to make it hot, instead of preparing a fresh coffee, they simply used the steam wand to heat it. The staff’s attitude was also quite unfriendly.\nThe food was good, but due to the poor service and the fact that they simply don’t listen to customers, I unfortunately cannot recommend this place.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s4eE1HaHBORVJhTTNSc1JWUmxObGQzUlVGVGRrRRAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CAIQACodChtycF9oOk8xMGhpNERaM3RsRVRlNld3RUFTdkE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGeVZrWnpNVnB6TURSeWJrcExYMHBZYWs1RWJWRRAB",
+   "stars": 1,
+   "text": "BAD!!! a cup of oat milk  latte cost 9€, and they explain that the extra surcharge of 3€ is due to using oat milk instead of regular milk….\n\nThere is a limit to absurdity, and this is beyond words and this concept of absurd",
+   "text_en": "BAD!!! a cup of oat milk  latte cost 9€, and they explain that the extra surcharge of 3€ is due to using oat milk instead of regular milk….\n\nThere is a limit to absurdity, and this is beyond words and this concept of absurd",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGeVZrWnpNVnB6TURSeWJrcExYMHBZYWs1RWJWRRAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CAIQACodChtycF9oOlFyVkZzMVpzMDRybkpLX0pYak5EbVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYd2NMUzJRRRAB",
+   "stars": 1,
+   "text": "What's this????? different from the previous form😡Your quality has changed... you were always my favorite... not anymore👎👎👎👎👎",
+   "text_en": "What's this????? different from the previous form😡Your quality has changed... you were always my favorite... not anymore👎👎👎👎👎",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-10-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNYd2NMUzJRRRAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CIHM0ogKEICAgICXwcLS2QE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNaa05hcExBEAE",
+   "stars": 1,
+   "text": "Typical Greek coffee place, nothing close to croissant, also the service is so bad, just pay and leave policy (Greek Style)",
+   "text_en": "Typical Greek coffee place, nothing close to croissant, also the service is so bad, just pay and leave policy (Greek Style)",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-09-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNaa05hcExBEAE!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CIHM0ogKEICAgICZkNapLA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WSU1XTjRjVW81VjNkQ1lrOTVhV0pMVlVSUlIzYxAB",
+   "stars": 1,
+   "text": "Shocking service\nBad coffee\nIf I could give less than one star I would",
+   "text_en": "Shocking service\nBad coffee\nIf I could give less than one star I would",
+   "language": "en",
+   "date_relative": "9 months ago",
+   "date": "2026-02-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WSU1XTjRjVW81VjNkQ1lrOTVhV0pMVlVSUlIzYxAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CAIQACodChtycF9oOnVIMWN4cUo5V3dCYk95aWJLVURRR3c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We sincerely thank you for sharing your experience with us. We truly appreciate your feedback and will take it into consideration as we work to improve our products and services. Our products are prepared daily in our workshop using only top-quality ingredients, so that we can always offer you the very best.\nWe would be delighted to hear more details about your experience. You can reach us at hello@overoll.gr and share anything you wish with us. Thank you for your trust!",
+    "date_relative": "9 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214c1drcHJObmhPTFdkeVRHOW1kVVU0VG5KMk5YYxAB",
+   "stars": 5,
+   "text": "Absolutely delicious croissants and a wonderful experience! 🥐☕\n\nEverything we tried was incredibly fresh, flavorful, and beautifully prepared. The staff were exceptionally friendly, welcoming, and helpful, making our visit even more enjoyable.\n\nA fantastic spot in Athens for anyone who appreciates excellent pastries and warm hospitality. Highly recommended!\n\n#BloominBag was here, Athens(November,2026)\n\n⭐⭐⭐⭐⭐",
+   "text_en": "Absolutely delicious croissants and a wonderful experience! 🥐☕\n\nEverything we tried was incredibly fresh, flavorful, and beautifully prepared. The staff were exceptionally friendly, welcoming, and helpful, making our visit even more enjoyable.\n\nA fantastic spot in Athens for anyone who appreciates excellent pastries and warm hospitality. Highly recommended!\n\n#BloominBag was here, Athens(November,2026)\n\n⭐⭐⭐⭐⭐",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214c1drcHJObmhPTFdkeVRHOW1kVVU0VG5KMk5YYxAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CAIQACodChtycF9oOmxsWkprNnhOLWdyTG9mdUU4TnJ2NXc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your kind words! We're delighted that you were satisfied and look forward to serving you again soon!",
+    "date_relative": "a week ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxVk5tVkhSV0pKYWtZeVdHUlljVGxSU1c1dE1GRRAB",
+   "stars": 5,
+   "text": "So glad we managed to come here on almost our last day in Athens, although we lived literally two blocks away!\n\nReally creative croissants and everything we got was a hit!\n\nMy brother got the Chicken Caesar Sandwich Croissant and it was shockingly good! Very unique presentation in the flavors were also really nice.\n\nHusband got a Fredo latte and he really enjoyed it and I loved my matcha latte!",
+   "text_en": "So glad we managed to come here on almost our last day in Athens, although we lived literally two blocks away!\n\nReally creative croissants and everything we got was a hit!\n\nMy brother got the Chicken Caesar Sandwich Croissant and it was shockingly good! Very unique presentation in the flavors were also really nice.\n\nHusband got a Fredo latte and he really enjoyed it and I loved my matcha latte!",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxVk5tVkhSV0pKYWtZeVdHUlljVGxSU1c1dE1GRRAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CAIQACodChtycF9oOi1VNmVHRWJJakYyWGRYcTlRSW5tMFE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your kind words! We're delighted that you were satisfied and look forward to serving you again soon!",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25nMlRsWTNSbGQwYzJaaFlqZFNOMUZxZVc1WGIzYxAB",
+   "stars": 2,
+   "text": "The matcha latte they gave me vs the matcha latte they advertise. Had hundreds of matchas around the world, and this is definitely the worst. It didn’t even taste like milk - it tasted like water.\n\nI get that they don’t specialize in matcha, but businesses need to stop marketing what they can’t deal. Giving two stars because their pistachio croissant was delicious, just a little too sweet.",
+   "text_en": "The matcha latte they gave me vs the matcha latte they advertise. Had hundreds of matchas around the world, and this is definitely the worst. It didn’t even taste like milk - it tasted like water.\n\nI get that they don’t specialize in matcha, but businesses need to stop marketing what they can’t deal. Giving two stars because their pistachio croissant was delicious, just a little too sweet.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25nMlRsWTNSbGQwYzJaaFlqZFNOMUZxZVc1WGIzYxAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CAIQACodChtycF9oOng2TlY3Rld0c2ZhYjdSN1FqeW5Xb3c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your feedback! We’re glad you enjoyed the pistachio croissant, but we’re truly sorry that the Matcha Latte was a disappointment. We take our beverages seriously and have already shared your comments with our baristas to improve our preparation. We’d love to hear more at hello@overoll.gr and hope to welcome you back for a much better experience!\n",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5RmNUSlBja1V5YlZsSVZXZGxSeTFoVUZKM2NHYxAB",
+   "stars": 5,
+   "text": "Best croissants in Athens!!!!! The coffee won’t disappoint either!  My  favorite was the croque madame …. I don’t think I’ve ever had something like it! The almond croissant is also a winner for me! When in Athens make sure to try this place!",
+   "text_en": "Best croissants in Athens!!!!! The coffee won’t disappoint either!  My  favorite was the croque madame …. I don’t think I’ve ever had something like it! The almond croissant is also a winner for me! When in Athens make sure to try this place!",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5RmNUSlBja1V5YlZsSVZXZGxSeTFoVUZKM2NHYxAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CAIQACodChtycF9oOk9FcTJPckUybVlIVWdlRy1hUFJ3cGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your kind words! We're delighted that you were satisfied and look forward to serving you again soon!",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOM2NIVm9lVFpJYUV0WWNYTnlVVmgwYUZGSWRFRRAB",
+   "stars": 5,
+   "text": "Such a charming little coffee bar with the prettiest pink aesthetic! 🌸☕ I had a café latte and an almond croissant, and both were absolutely delicious. The latte was smooth and perfectly made, and the almond croissant was flaky, fresh, and full of flavor. Such a cozy, picture-perfect spot to relax and enjoy a treat. Definitely worth stopping by!  Full\nDisclosure: I’m not a paid reviewer!",
+   "text_en": "Such a charming little coffee bar with the prettiest pink aesthetic! 🌸☕ I had a café latte and an almond croissant, and both were absolutely delicious. The latte was smooth and perfectly made, and the almond croissant was flaky, fresh, and full of flavor. Such a cozy, picture-perfect spot to relax and enjoy a treat. Definitely worth stopping by!  Full\nDisclosure: I’m not a paid reviewer!",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOM2NIVm9lVFpJYUV0WWNYTnlVVmgwYUZGSWRFRRAB!2m1!1s0x0:0xc6b0989d481932d3!3m1!1s2@1:CAIQACodChtycF9oOkN3cHVoeTZIaEtYcXNyUVh0aFFIdEE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your kind words! We're delighted that you were satisfied and look forward to serving you again soon!",
+    "date_relative": "6 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2s4eE1HaHBORVJhTTNSc1JWUmxObGQzUlVGVGRrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGeVZrWnpNVnB6TURSeWJrcExYMHBZYWs1RWJWRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNYd2NMUzJRRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNaa05hcExBEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT25WSU1XTjRjVW81VjNkQ1lrOTVhV0pMVlVSUlIzYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT214c1drcHJObmhPTFdkeVRHOW1kVVU0VG5KMk5YYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2kxVk5tVkhSV0pKYWtZeVdHUlljVGxSU1c1dE1GRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25nMlRsWTNSbGQwYzJaaFlqZFNOMUZxZVc1WGIzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5RmNUSlBja1V5YlZsSVZXZGxSeTFoVUZKM2NHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tOM2NIVm9lVFpJYUV0WWNYTnlVVmgwYUZGSWRFRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.382488+00:00"
+}

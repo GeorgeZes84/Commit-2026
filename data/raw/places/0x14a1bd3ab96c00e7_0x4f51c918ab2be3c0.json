@@ -1,0 +1,234 @@
+{
+ "feature_id": "0x14a1bd3ab96c00e7:0x4f51c918ab2be3c0",
+ "place_id": "ChIJ5wBsuTq9oRQRwOMrqxjJUU8",
+ "cid": "5715570509898048448",
+ "kgmid": "/g/1vg0sxx5",
+ "name": "Damigos",
+ "category": "Toy store",
+ "categories": [
+  "Toy store"
+ ],
+ "address": "Nikiou 6, Athina 105 60",
+ "address_local": "Νικίου 6, Αθήνα 105 60",
+ "lat": 37.977979399999995,
+ "lng": 23.7286742,
+ "distance_m": 79.7,
+ "rating": 4.8,
+ "review_count": 137,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3ab96c00e7:0x4f51c918ab2be3c0?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=5715570509898048448",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "kJj7XX21JWGdLhS2AcPjhw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97798695224242,
+  "pano_lng": 23.728575457962766,
+  "heading": 95.53834,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=kJj7XX21JWGdLhS2AcPjhw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=95.53834&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 8.7,
+  "bearing_pano_to_place": 95.5,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kJj7XX21JWGdLhS2AcPjhw&heading=95.5&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 8.7 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 3,
+  "2": 0,
+  "3": 6,
+  "4": 8,
+  "5": 120
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURtNk5fbDNnRRAB",
+   "stars": 1,
+   "text": "Για τη σκηνή και πάλι. Φαινόταν ότι είχαν ξεκολλήσει και ξανακολλήσει τις ταινίες του κουτιού. Γι' αυτό ρώτησα αν ήταν χρησιμοποιημένη και μου είπαν όχι. Είναι απαράδεκτο για τη φήμη και την ιστορία του μαγαζιού.",
+   "text_en": "About the scene again. It looked like they had peeled off and re-sticked the tapes on the box. That's why I asked if it was used and they said no. It's unacceptable for the reputation and history of the store.",
+   "language": "el",
+   "date_relative": "Edited 4 years ago",
+   "date": "2022-01-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURtNk5fbDNnRRAB!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CIHM0ogKEICAgIDm6N_l3gE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Κατά αρχάς λυπουμαστε για το πρόβλημα. Οι σκηνές παραλαμβάνονται σε σφραγισμένο κουτί, όπως παραδόθηκε και σε εσάς, άρα προφανώς από εμάς δεν έχει χρησιμοποιηθεί. Καλό θα ήταν να την επιστρέψετε στο μαγαζί ώστε να δούμε το πρόβλημα από κοντά.",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSNWNrSjNkMmhZUVZaa1N5MDJWVk4xYjBoQ2RFRRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a month ago",
+   "date": "2026-10-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSNWNrSjNkMmhZUVZaa1N5MDJWVk4xYjBoQ2RFRRAB!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CAIQACodChtycF9oOlR5ckJ3d2hYQVZkSy02VVN1b0hCdEE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTaXU3MnFBRRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "5 years ago",
+   "date": "2020-12-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURTaXU3MnFBRRAB!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CIHM0ogKEICAgIDSiu72qAE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR4MmV5VUZBEAE",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "3 years ago",
+   "date": "2023-06-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR4MmV5VUZBEAE!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CIHM0ogKEICAgIDx2eyUFA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtaWZXS2ZnEAE",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "4 years ago",
+   "date": "2022-01-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNtaWZXS2ZnEAE!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CIHM0ogKEICAgICmifWKfg%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VKU2J1Y21tOVBEM19RRRAB",
+   "stars": 5,
+   "text": "Wonderful store!\nI came to this toys store by accident but it was a great surprise! This store have a variety of \"old toys\" designed, wooden toys and more (see the photos). After, i realized that this is a very old store with a lot of experience.",
+   "text_en": "Wonderful store!\nI came to this toys store by accident but it was a great surprise! This store have a variety of \"old toys\" designed, wooden toys and more (see the photos). After, i realized that this is a very old store with a lot of experience.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-05-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VKU2J1Y21tOVBEM19RRRAB!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CIHM0ogKEJSbucmm9PD3_QE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you very much for your kind words!",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25abVkzTTFSMGhaTFRWb09HUktXak5UT1Y5NGRsRRAB",
+   "stars": 5,
+   "text": "Very beautiful and quality collection of toys, you can see that they are carefully chosen with love.",
+   "text_en": "Very beautiful and quality collection of toys, you can see that they are carefully chosen with love.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-07-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25abVkzTTFSMGhaTFRWb09HUktXak5UT1Y5NGRsRRAB!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CAIQACodChtycF9oOnZmY3M1R0hZLTVoOGRKWjNTOV94dlE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Dear Mariam thank you very much for your kind words! ",
+    "date_relative": "5 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WT1NGTm9hMGMwT0VJeFpVaENObkJYTkdJeU5rRRAB",
+   "stars": 5,
+   "text": "Loved the window and walked in. The toys it carries are different, of high quality and most are eco-friendly. Great for collectors too as one can find some rare vintage cars and vintage figurines. The owners are friendly and very helpful. Got toys for all my friends' kids. Will certainly go back.",
+   "text_en": "Loved the window and walked in. The toys it carries are different, of high quality and most are eco-friendly. Great for collectors too as one can find some rare vintage cars and vintage figurines. The owners are friendly and very helpful. Got toys for all my friends' kids. Will certainly go back.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WT1NGTm9hMGMwT0VJeFpVaENObkJYTkdJeU5rRRAB!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CAIQACodChtycF9oOnVOSFNoa0c0OEIxZUhCNnBXNGIyNkE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you very nuch for your kind words and hope to see you again soon!",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURybXVEZ3VnRRAB",
+   "stars": 5,
+   "text": "we came from the U.S. and the lady who worked here was super kind and informative about her products! a wide variety of high quality toys and lots of different things you won’t find at your average commercial toy store. the paola reina dolls and babies are my favorite! lots of cute little trinkets and things too. thank you 🤗.",
+   "text_en": "we came from the U.S. and the lady who worked here was super kind and informative about her products! a wide variety of high quality toys and lots of different things you won’t find at your average commercial toy store. the paola reina dolls and babies are my favorite! lots of cute little trinkets and things too. thank you 🤗.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-07-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURybXVEZ3VnRRAB!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CIHM0ogKEICAgIDrmuDgugE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you very much for your kind words! It was our pleasure.",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tFd1YzRlNUMVZPUWpKaVZGQlZTbmhNVmtwSFowRRAB",
+   "stars": 5,
+   "text": "Wow! Family business, 101 years old!!! Authentic and handmade toys!! High Quality",
+   "text_en": "Wow! Family business, 101 years old!!! Authentic and handmade toys!! High Quality",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-04-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tFd1YzRlNUMVZPUWpKaVZGQlZTbmhNVmtwSFowRRAB!2m1!1s0x0:0x4f51c918ab2be3c0!3m1!1s2@1:CAIQACodChtycF9oOkEwV3FST1VOQjJiVFBVSnhMVkpHZ0E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you very much for your kind words!",
+    "date_relative": "7 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSURtNk5fbDNnRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSNWNrSjNkMmhZUVZaa1N5MDJWVk4xYjBoQ2RFRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURTaXU3MnFBRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUR4MmV5VUZBEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNtaWZXS2ZnEAE"
+  ],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VKU2J1Y21tOVBEM19RRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25abVkzTTFSMGhaTFRWb09HUktXak5UT1Y5NGRsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25WT1NGTm9hMGMwT0VJeFpVaENObkJYTkdJeU5rRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURybXVEZ3VnRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tFd1YzRlNUMVZPUWpKaVZGQlZTbmhNVmtwSFowRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.404073+00:00"
+}

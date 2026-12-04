@@ -1,0 +1,121 @@
+{
+ "feature_id": "0x14a1bd3ca7681385:0x46986ee1c9e0d158",
+ "place_id": "ChIJhRNopzy9oRQRWNHgyeFumEY",
+ "cid": "5086937695148626264",
+ "kgmid": "/g/11p2_z5xgt",
+ "name": "La Maison Athenes - Superior Apartment 2",
+ "category": "House",
+ "categories": [
+  "House",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9785195,
+ "lng": 23.728599499999998,
+ "distance_m": 44.7,
+ "rating": 5,
+ "review_count": 8,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3ca7681385:0x46986ee1c9e0d158?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=5086937695148626264",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 8 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VPakZfS0tQdWZ6SEhnEAE",
+   "stars": null,
+   "text": "Sehr geschmackvolle Unterkunft in perfekter...<br>#128578; Absolut empfehlenswerte Unterkunft. Wir waren schon ein paar Mal in Athen, aber dieses Appartement hat unsere Erwartungen übertroffen. Sehr stil- und geschmackvoll eingerichtet, alles auf Maß angefertigt. wirklich ein schönes Zimmer und die Lage ist perfekt. Von der Unterkunft alles fußläufig erreichbar. Sehr guter Service, die Gastgeberin war sehr bemüht und hat sehr schnell jegliche Fragen beantwortet. Wir würden hier jederzeit wieder buchen.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-16",
+   "url": "https://www.bluepillow.com/search/5ccbd095e24da41cfc1a4ad9/491934502?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VMZnBxWkx0Mm9iRDhnRRAB",
+   "stars": null,
+   "text": "Great property and location for...<br>#128578; The property is clean, well set up, modern and newly renovated, comfortable bed, cleverly arranged with the second bed sliding in and out of the platform.\nThe communication was very fluid with the property managers, very helpful too. Great customer service.<br>#128577; There is a first flight of stairs to climb before getting to the elevator. We did not have heavy luggage so it was fine.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-26",
+   "url": "https://www.bluepillow.com/search/5ccbd095e24da41cfc1a4ad9/491934502?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VPM240SVhJdF9TMGhnRRAB",
+   "stars": null,
+   "text": "We would stay there again...<br>#128578; It was modern, spotlessly clean and in a great area with restaurants close by. Access to the apartment was easy and we felt very safe.<br>#128577; The only issue was there were a few stairs to navigate as the lift was located on the second floor. But the apartment was worth the stairs.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-16",
+   "url": "https://www.bluepillow.com/search/5ccbd095e24da41cfc1a4ad9/491934502?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VLMlp1S1RxdXNETXlRRRAB",
+   "stars": null,
+   "text": "Beautiful apartment<br>#128578; Very clean modern studio, and the apartment staff are so hospitable we enjoyed our stay.<br>#128577; The elevator starts from the first floor it might be difficult if you have a lot of luggage",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-16",
+   "url": "https://www.bluepillow.com/search/5ccbd095e24da41cfc1a4ad9/491934502?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VPelQ0NUhUczZQQklREAE",
+   "stars": null,
+   "text": "Je recommande vivement de séjourner...<br>#128578; La gentillesse et l’accueil de Dina",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-27",
+   "url": "https://www.bluepillow.com/search/5ccbd095e24da41cfc1a4ad9/491934502?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VPakZfS0tQdWZ6SEhnEAE",
+   "ChdDSUhNMG9nS0VMZnBxWkx0Mm9iRDhnRRAB",
+   "ChdDSUhNMG9nS0VPM240SVhJdF9TMGhnRRAB",
+   "ChdDSUhNMG9nS0VLMlp1S1RxdXNETXlRRRAB",
+   "ChZDSUhNMG9nS0VPelQ0NUhUczZQQklREAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:32:16.677872+00:00"
+}

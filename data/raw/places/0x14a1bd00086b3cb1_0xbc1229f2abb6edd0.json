@@ -1,0 +1,177 @@
+{
+ "feature_id": "0x14a1bd00086b3cb1:0xbc1229f2abb6edd0",
+ "place_id": "ChIJsTxrCAC9oRQR0O22q_IpErw",
+ "cid": "13551940350950960592",
+ "kgmid": "/g/11m5v2gs60",
+ "name": "Booze cooperativa",
+ "category": "Bar",
+ "categories": [
+  "Bar"
+ ],
+ "address": "Kolokotroni 52, Athina 105 60",
+ "address_local": "Κολοκοτρώνη 52, Αθήνα 105 60",
+ "lat": 37.9778081,
+ "lng": 23.728987999999998,
+ "distance_m": 90.2,
+ "rating": 4.7,
+ "review_count": 66,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd00086b3cb1:0xbc1229f2abb6edd0?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=13551940350950960592",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "tcfMhE1GjwC9jJMzkTufUw",
+  "pano_type_code": 0,
+  "pano_lat": 37.977728088577535,
+  "pano_lng": 23.728998291895216,
+  "heading": 354.22583,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=tcfMhE1GjwC9jJMzkTufUw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=354.22583&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 8.9,
+  "bearing_pano_to_place": 354.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tcfMhE1GjwC9jJMzkTufUw&heading=354.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 8.9 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: bar"
+  ]
+ },
+ "found_by": [
+  "bar"
+ ],
+ "star_distribution": {
+  "1": 3,
+  "2": 0,
+  "3": 2,
+  "4": 7,
+  "5": 54
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KcE4zbERZekF0U0RCcWVXbDJRbFJuVlRWMFdsRRAB",
+   "stars": 1,
+   "text": "Absolutely disastrous staff and service. If you are looking for a glimpse of hospitality, do yourself a favor: take a massive detour and never look back. Go to ANY other bar in Athens and you’ll easily have a better experience.",
+   "text_en": "Absolutely disastrous staff and service. If you are looking for a glimpse of hospitality, do yourself a favor: take a massive detour and never look back. Go to ANY other bar in Athens and you’ll easily have a better experience.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KcE4zbERZekF0U0RCcWVXbDJRbFJuVlRWMFdsRRAB!2m1!1s0x0:0xbc1229f2abb6edd0!3m1!1s2@1:CAIQACodChtycF9oOmJpN3lDYzAtSDBqeWl2QlRnVTV0WlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xvNVJuZEdRbDkyYkRCYU1UQlhUbWRuYzFSVmJtYxAB",
+   "stars": 1,
+   "text": "Never experienced such total ignorance.\nThe bar was almost empty, staff was chatting among themselves and completely ignored us. No greeting , no service despite standing right in front of them at the bar and tried to order.\nClaiming to be a ‚cultural hub‘ while treating guests with such arrogance is pure hypocrisy. We left with a terrible feeling.\nDisgusting!",
+   "text_en": "Never experienced such total ignorance.\nThe bar was almost empty, staff was chatting among themselves and completely ignored us. No greeting , no service despite standing right in front of them at the bar and tried to order.\nClaiming to be a ‚cultural hub‘ while treating guests with such arrogance is pure hypocrisy. We left with a terrible feeling.\nDisgusting!",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvNVJuZEdRbDkyYkRCYU1UQlhUbWRuYzFSVmJtYxAB!2m1!1s0x0:0xbc1229f2abb6edd0!3m1!1s2@1:CAIQACodChtycF9oOlo5RndGQl92bDBaMTBXTmdnc1RVbmc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205ZlJFTTRlbmRPWldSclIzRlFOalpUU2xreFVWRRAB",
+   "stars": 1,
+   "text": "Not even a menu and of course no receipt. No variety of alcohol. From what I remember when we asked, 2-3 beers, wine and basic liquor. Wouldn't recommend.",
+   "text_en": "Not even a menu and of course no receipt. No variety of alcohol. From what I remember when we asked, 2-3 beers, wine and basic liquor. Wouldn't recommend.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205ZlJFTTRlbmRPWldSclIzRlFOalpUU2xreFVWRRAB!2m1!1s0x0:0xbc1229f2abb6edd0!3m1!1s2@1:CAIQACodChtycF9oOm9fREM4endOZWRrR3FQNjZTSlkxUVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaR1oxQkROelZmYVhFdFZXVlNWMGR0WTBOc1FrRRAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 months ago",
+   "date": "2026-04-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xaR1oxQkROelZmYVhFdFZXVlNWMGR0WTBOc1FrRRAB!2m1!1s0x0:0xbc1229f2abb6edd0!3m1!1s2@1:CAIQACodChtycF9oOlZGZ1BDNzVfaXEtVWVSV0dtY0NsQkE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xVeVdVOHhjSFp0TTFGVVR5MVFjR05NWkVGbVVGRRAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "8 months ago",
+   "date": "2026-03-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xVeVdVOHhjSFp0TTFGVVR5MVFjR05NWkVGbVVGRRAB!2m1!1s0x0:0xbc1229f2abb6edd0!3m1!1s2@1:CAIQACodChtycF9oOlUyWU8xcHZtM1FUTy1QcGNMZEFmUFE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGSGMyWXdWamxHTVc5V2VpMUZOVkpVVEZSRmNGRRAB",
+   "stars": 5,
+   "text": "Yeah, a very likeable Bohemian bar where what you see is what you get. Sit inside the 'cathedral' of a building along with the DJ and some hip old guys playing chess, or outside on the street taking in the vibe (you can still hear the music). The only beer they sell is Budvar! What's not to like?! Our waitress was cool, hip, funny and has amazing eyes. It's difficult not to like this place if you like going off grid for a while 😎",
+   "text_en": "Yeah, a very likeable Bohemian bar where what you see is what you get. Sit inside the 'cathedral' of a building along with the DJ and some hip old guys playing chess, or outside on the street taking in the vibe (you can still hear the music). The only beer they sell is Budvar! What's not to like?! Our waitress was cool, hip, funny and has amazing eyes. It's difficult not to like this place if you like going off grid for a while 😎",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGSGMyWXdWamxHTVc5V2VpMUZOVkpVVEZSRmNGRRAB!2m1!1s0x0:0xbc1229f2abb6edd0!3m1!1s2@1:CAIQACodChtycF9oOkFHc2YwVjlGMW9Wei1FNVJUTFRFcFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25Sd1owRlRSa3N3UVd4UVV6UjJSazlEVkRodmFXYxAB",
+   "stars": 5,
+   "text": "Very interesting bar, it seems to be trying to out weird Brussels. People smoking indoors, legally. Google will tell you why if you ask.",
+   "text_en": "Very interesting bar, it seems to be trying to out weird Brussels. People smoking indoors, legally. Google will tell you why if you ask.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25Sd1owRlRSa3N3UVd4UVV6UjJSazlEVkRodmFXYxAB!2m1!1s0x0:0xbc1229f2abb6edd0!3m1!1s2@1:CAIQACodChtycF9oOnRwZ0FTRkswQWxQUzR2Rk9DVDhvaWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21KcE4zbERZekF0U0RCcWVXbDJRbFJuVlRWMFdsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xvNVJuZEdRbDkyYkRCYU1UQlhUbWRuYzFSVmJtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT205ZlJFTTRlbmRPWldSclIzRlFOalpUU2xreFVWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xaR1oxQkROelZmYVhFdFZXVlNWMGR0WTBOc1FrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xVeVdVOHhjSFp0TTFGVVR5MVFjR05NWkVGbVVGRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tGSGMyWXdWamxHTVc5V2VpMUZOVkpVVEZSRmNGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21KcE4zbERZekF0U0RCcWVXbDJRbFJuVlRWMFdsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25Sd1owRlRSa3N3UVd4UVV6UjJSazlEVkRodmFXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xvNVJuZEdRbDkyYkRCYU1UQlhUbWRuYzFSVmJtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT205ZlJFTTRlbmRPWldSclIzRlFOalpUU2xreFVWRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.409606+00:00"
+}

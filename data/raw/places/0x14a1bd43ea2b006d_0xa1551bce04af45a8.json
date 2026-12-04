@@ -1,0 +1,234 @@
+{
+ "feature_id": "0x14a1bd43ea2b006d:0xa1551bce04af45a8",
+ "place_id": "ChIJbQAr6kO9oRQRqEWvBM4bVaE",
+ "cid": "11625228584782611880",
+ "kgmid": "/g/11k3vshrrd",
+ "name": "Central Nail Salon",
+ "category": "Nail salon",
+ "categories": [
+  "Nail salon"
+ ],
+ "address": "Nikiou 8, Athina 105 60",
+ "address_local": "Νικίου 8, Αθήνα 105 60",
+ "lat": 37.9780576,
+ "lng": 23.7286742,
+ "distance_m": 72.1,
+ "rating": 4.8,
+ "review_count": 417,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd43ea2b006d:0xa1551bce04af45a8?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=11625228584782611880",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "kJj7XX21JWGdLhS2AcPjhw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97798695224242,
+  "pano_lng": 23.728575457962766,
+  "heading": 47.793957,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=kJj7XX21JWGdLhS2AcPjhw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=47.793957&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 11.7,
+  "bearing_pano_to_place": 47.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=kJj7XX21JWGdLhS2AcPjhw&heading=47.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 11.7 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: salon"
+  ]
+ },
+ "found_by": [
+  "beauty salon"
+ ],
+ "star_distribution": {
+  "1": 11,
+  "2": 4,
+  "3": 4,
+  "4": 2,
+  "5": 396
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOUGRuaEtlbGxWV0V3NWNEZGliRU5pU0dGbE5YYxAB",
+   "stars": 1,
+   "text": "Bad experience… I booked my appointment at 12:00 and lady called me and said that they don’t have nail technician eventually and I can come at 12:15 what I did.\nI am doing my nails more than 15 years and I always use the same technique semi permanent with nail strengthening and little curve because I don’t like my nails to be flat.\nSo girl in that salon was really unprofessional and wanted to persuade me that it’s a gel and my nails are damaged.\nShe said exactly like this “your nails are damaged” that was for me unacceptable behaviour and bad customer service.\n\nThe removal process was extremely unpleasant. She hurt me multiple times while removing my previous manicure, and the process took almost 45 minutes. I have never experienced anything like this before.\n\nWhen I asked to see the available colours, I got many options and chose a black colour with a silver effect. The staff spent at least 20 minutes trying to find it, only to eventually tell me that they did not have it. This was very disappointing and a complete waste of time.\nThere were also pricing issues. On the phone, I was told that removal would cost €5, but at the salon they insisted it was €12, which I ended up paying. They also wanted to charge an additional €5 because the colour was a cat-eye effect. We had originally agreed that the semi-permanent manicure would cost €23 and €5 removal.\nSo all experience was super stressful and not professional. I felt like I had to fight for a satisfactory result, which I never received. In the end, I left without any colour on my nails because the process took so long that I was at risk of missing my boat to the island.\n\nI would not recommend this salon.",
+   "text_en": "Bad experience… I booked my appointment at 12:00 and lady called me and said that they don’t have nail technician eventually and I can come at 12:15 what I did.\nI am doing my nails more than 15 years and I always use the same technique semi permanent with nail strengthening and little curve because I don’t like my nails to be flat.\nSo girl in that salon was really unprofessional and wanted to persuade me that it’s a gel and my nails are damaged.\nShe said exactly like this “your nails are damaged” that was for me unacceptable behaviour and bad customer service.\n\nThe removal process was extremely unpleasant. She hurt me multiple times while removing my previous manicure, and the process took almost 45 minutes. I have never experienced anything like this before.\n\nWhen I asked to see the available colours, I got many options and chose a black colour with a silver effect. The staff spent at least 20 minutes trying to find it, only to eventually tell me that they did not have it. This was very disappointing and a complete waste of time.\nThere were also pricing issues. On the phone, I was told that removal would cost €5, but at the salon they insisted it was €12, which I ended up paying. They also wanted to charge an additional €5 because the colour was a cat-eye effect. We had originally agreed that the semi-permanent manicure would cost €23 and €5 removal.\nSo all experience was super stressful and not professional. I felt like I had to fight for a satisfactory result, which I never received. In the end, I left without any colour on my nails because the process took so long that I was at risk of missing my boat to the island.\n\nI would not recommend this salon.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOUGRuaEtlbGxWV0V3NWNEZGliRU5pU0dGbE5YYxAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOkNPdnhKellVWEw5cDdibENiSGFlNXc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your feedback.\n\nWe are sorry that your visit did not meet your expectations. However, we would like to clarify a few points.\n\nOn the day of your appointment, the technician originally assigned to you became unexpectedly unwell and had to leave the salon. We contacted you immediately to inform you of the situation and advised you of a short 15-minute delay before your arrival.\n\nRegarding the removal cost, the €5 price discussed over the phone referred to the removal of a regular semi-permanent manicure, based on the information provided during the booking. Upon your arrival, it became clear that you were wearing BIAB, which is a different service requiring significantly more time and a different removal process. For this reason, the applicable removal charge was €12, in accordance with our price list. You also requested a cat-eye effect, which is considered nail art and carries an additional charge. This was explained nabefore the service.\n\nFinally, the service could not be completed because you chose to leave in order to catch your boat. We regret that the appointment ended this way, but we cannot accept the suggestion that our pricing or professionalism was misleading.\n\nWe remain committed to transparent pricing, professional advice and high standards of service for every client.\n",
+    "date_relative": "5 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GNFpISm1MV2Q1Y21nNE9XVTRVbUZLWTBKWWMyYxAB",
+   "stars": 1,
+   "text": "I had a pedicure and hand gel removal here. The gel removal was very good - the staff member was professional, gentle and careful throughout.\n\nUnfortunately, the pedicure was a completely different experience and was honestly very painful and felt like torture. During the preparation work (cutting and filing/polishing around the nails), I felt quite uncomfortable, but I didn’t complain at the time because I thought I could just put up with it. However, two of my toes started visibly bleeding. The staff member did not initially acknowledge or apologize for it until I pointed out that I could see the bleeding, after which she apologized.\n\nWhen alcohol was applied afterwards, almost all of my toes were stinging and hurting, which I found strange at the time. Now, on the second day, I understand why. I can see small wounds and red, injured areas around almost all of my toes. Some were not clearly visible yesterday, but today I can identify at least five separate injuries, and my toes have been hurting on and off since the pedicure.\n\nBecause the staff member who did my hand gel removal was very professional and nice, I initially wasn’t planning to leave a negative review. However, after seeing the extent of the injuries today, I felt I should share my experience.\n\nAt this point, I just hope none of the wounds become infected. This was a very disappointing experience, especially for a place with a 4.9 rating.",
+   "text_en": "I had a pedicure and hand gel removal here. The gel removal was very good - the staff member was professional, gentle and careful throughout.\n\nUnfortunately, the pedicure was a completely different experience and was honestly very painful and felt like torture. During the preparation work (cutting and filing/polishing around the nails), I felt quite uncomfortable, but I didn’t complain at the time because I thought I could just put up with it. However, two of my toes started visibly bleeding. The staff member did not initially acknowledge or apologize for it until I pointed out that I could see the bleeding, after which she apologized.\n\nWhen alcohol was applied afterwards, almost all of my toes were stinging and hurting, which I found strange at the time. Now, on the second day, I understand why. I can see small wounds and red, injured areas around almost all of my toes. Some were not clearly visible yesterday, but today I can identify at least five separate injuries, and my toes have been hurting on and off since the pedicure.\n\nBecause the staff member who did my hand gel removal was very professional and nice, I initially wasn’t planning to leave a negative review. However, after seeing the extent of the injuries today, I felt I should share my experience.\n\nAt this point, I just hope none of the wounds become infected. This was a very disappointing experience, especially for a place with a 4.9 rating.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GNFpISm1MV2Q1Y21nNE9XVTRVbUZLWTBKWWMyYxAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOnF4ZHJmLWd5cmg4OWU4UmFKY0JYc2c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for taking the time to share your feedback. We are sorry to hear that you experienced discomfort during your pedicure.\n\nAfter discussing the appointment in detail with the technician, we would like to clarify that she noticed that the skin around your nails was particularly sensitive and adjusted her technique accordingly, avoiding the electric file on the sensitive areas and continuing the preparation manually.\n\nThe extent of irritation described in your review as appearing the following day was not evident during the appointment. Nevertheless, we take any report of discomfort very seriously, as client safety, hygiene and careful technique are extremely important to us.\n\nWe also appreciate that you described your second service, the hand gel removal, as “very good” and the technician as “professional, gentle and careful throughout.”\n\nWhile we completely respect your right to share your experience and your disappointment with the pedicure, we were therefore saddened to receive a one-star rating for the salon as a whole, particularly when one of the two services you received was, by your own description, a very positive experience.\n\nWe value all feedback and will always use it to review and improve our services.",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OMFdFdFhWMnN5VEVWSVZsSmxibE5FY2xweFVVRRAB",
+   "stars": 1,
+   "text": "I visited this salon after reading many positive reviews, but unfortunately, I was disappointed with the experience.\n\nI only had an express pedicure, they barely filed the nails and simply applied regular polish — no base coat, no top coat. As you can see, the application itself was also sloppy.\n\nWhen I inquired about their manicure service, I found out they use acrylic-based products rather than true gel polish. From my understanding, acrylic can be a lower-quality material and may increase the risk of allergic reactions, so I chose not to proceed.",
+   "text_en": "I visited this salon after reading many positive reviews, but unfortunately, I was disappointed with the experience.\n\nI only had an express pedicure, they barely filed the nails and simply applied regular polish — no base coat, no top coat. As you can see, the application itself was also sloppy.\n\nWhen I inquired about their manicure service, I found out they use acrylic-based products rather than true gel polish. From my understanding, acrylic can be a lower-quality material and may increase the risk of allergic reactions, so I chose not to proceed.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-06-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OMFdFdFhWMnN5VEVWSVZsSmxibE5FY2xweFVVRRAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOnN0WEtXV2syTEVIVlJlblNEclpxUUE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re sorry to hear that your visit did not meet your expectations, but we’d like to clarify a few key points that they are totally incorrect of what you mention!!!!\n\nYou were a walk-in guest, and we did our best to accommodate you for an express pedicure, which we clearly explained is a quick service — not a full treatment..sth that you saw and chose yourself!!!. A top coat was applied, as always, and the service was delivered as described!!\n\nFurthermore, your statement about us using acrylic products is incorrect. We DO NOT USE ACRYLICS in any of our manicure or pedicure services -We only use certified, professional-grade gel and semi-permanent products that are safe and widely used in top salons!!\n\n\nIt’s important to provide accurate information when reviewing a business, as misleading claims can damage reputations unfairly.\n\nKind regards,\nCentral Nail Salon\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xJd1MzVkVWbVpsVkdKdFkwMWFSRjgyYTFwcU9HYxAB",
+   "stars": 1,
+   "text": "DO NOT BOOK PEDICURE WITH THIS SERVICE!\nI made an appointment in advance and had to wait 30 minutes, bacause of the delay. Noone explained me anything until I asked. I booked classic pedicure without polish, which was supposed to be 45 minutes. I receive 30 min of service, like for speed pedicure. I was charged full amount, despite all these facts. The dead skin on the foot wasn't removed properly. The shape of nails is not good!",
+   "text_en": "DO NOT BOOK PEDICURE WITH THIS SERVICE!\nI made an appointment in advance and had to wait 30 minutes, bacause of the delay. Noone explained me anything until I asked. I booked classic pedicure without polish, which was supposed to be 45 minutes. I receive 30 min of service, like for speed pedicure. I was charged full amount, despite all these facts. The dead skin on the foot wasn't removed properly. The shape of nails is not good!",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xJd1MzVkVWbVpsVkdKdFkwMWFSRjgyYTFwcU9HYxAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOlIwS3VEVmZlVGJtY01aRF82a1pqOGc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for sharing your feedback. We’re truly sorry that your experience did not meet your expectations. Unfortunately, on that day we experienced an unexpected delay due to circumstances beyond our control, and we apologize that this was not communicated clearly. Our goal is always to provide the full service booked, with the highest level of care and attention. We also take your comments regarding the pedicure result seriously, as this is not the standard we aim to deliver. We appreciate your feedback and will use it to continue improving our service. We wish you all the best.",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJU00zYnF0ell6eEhnEAE",
+   "stars": 1,
+   "text": "Sorry but this work is unacceptable!",
+   "text_en": "Sorry but this work is unacceptable!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-05-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJU00zYnF0ell6eEhnEAE!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CIHM0ogKEISM3bqtzYzxHg%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Αγαπητή κ. Βενέρη,\nΣας ευχαριστούμε που επιλέξατε την υπηρεσία μας και λυπούμαστε πολύ που η εμπειρία σας δεν ήταν όπως περιμένατε. Για να κατανοήσουμε καλύτερα τι ακριβώς συνέβη και να βελτιωθούμε στο μέλλον, θα θέλαμε να σας ζητήσουμε λίγη παραπάνω πληροφόρηση, μιας και η βαθμολογία σας είναι χρήσιμη για να διαπιστώσουμε σε πόσα και σε ποια από τα κριτήρια που είμαστε προσηλωμένοι δεν ανταποκρίθηκαν στα υψηλά πρότυπα και προδιαγραφές που έχει το κατάστημα μας.\nΠαρακαλούμε όπως μας απαντήσετε στα παρακάτω ερωτήματα, ώστε να μπορέσουμε να διερευνήσουμε την κατάσταση και  να   διασφαλίσουμε ότι παρέχουμε την καλύτερη δυνατή ποιότητα:\nΉταν καθαρός και τακτοποιημένος ο χώρος όταν ήρθατε;\nΉταν το υλικό που χρησιμοποιήθηκε σύμφωνα με τις προσδοκίες σας;\nΕνημερωθήκατε επαρκώς για τη διαδικασία και τα προϊόντα που χρησιμοποιήθηκαν;\nΗ τεχνίτρια ήταν προσεκτική κατά την εφαρμογή του μανικιούρ και πεντικιούρ;\nΤα πετάλια (περιττά δέρματα) καθαρίστηκαν σχολαστικά όπως αναμενόταν;\nΠαρατηρήσατε κάποιο πρόβλημα ή πόνο κατά τη διάρκεια της υπηρεσίας;\nΕνημερώσατε την τεχνίτρια αν είχατε κάποιο παράπονο ή αν κάτι δεν σας άρεσε;\nΤο αποτέλεσμα του πεντικιούρ και του μανικιούρ ήταν σύμφωνα με τις προσδοκίες σας;\nΗ τεχνίτρια διόρθωσε αμέσως οποιοδήποτε πρόβλημα αναφέρατε;\nΥπήρχε αέρας ή φουσκάλες κάτω από το υλικό;\nΣημειώσατε κάποιες ατέλειες όπως υλικό πάνω στο δέρμα ή πετάλια;\nΘεωρείτε ότι το προσωπικό ήταν φιλικό και επαγγελματικό;\n\nΘα εκτιμούσαμε πολύ τις απαντήσεις σας ώστε να μπορέσουμε να διορθώσουμε τυχόν προβλήματα.\nΕίμαστε πάντα ανοιχτοί  και σε προσωπική επικοινωνία, γιατί για εμάς η ικανοποίηση κάθε πελάτισσας είναι προτεραιότητα.\nΜη διστάσετε να επικοινωνήσετε μαζί μας προσωπικά, ώστε να σας προσφέρουμε μια λύση ή επανεξέταση της υπηρεσίας.\n\nΜε εκτίμηση,\nCentral Nail Salon",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CTlIyVTNSRmxtTTFkS2MyUk9kRlozVkY4emMyYxAB",
+   "stars": 2,
+   "text": "I came in for a simple semi-permanent manicure and unfortunately wasn’t happy with the result. The application was uneven and chunky in places, and the polish didn’t fully cover the nail on all sides — visible gaps were left at the edges. The technician was polite and checked in a few times to see if corrections were needed, which I appreciated, but after a certain point I felt uncomfortable continuing to ask for fixes, even though the overall finish still wasn’t where it needed to be.",
+   "text_en": "I came in for a simple semi-permanent manicure and unfortunately wasn’t happy with the result. The application was uneven and chunky in places, and the polish didn’t fully cover the nail on all sides — visible gaps were left at the edges. The technician was polite and checked in a few times to see if corrections were needed, which I appreciated, but after a certain point I felt uncomfortable continuing to ask for fixes, even though the overall finish still wasn’t where it needed to be.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CTlIyVTNSRmxtTTFkS2MyUk9kRlozVkY4emMyYxAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOnBNR2U3RFlmM1dKc2ROdFZ3VF8zc2c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GdlgwRjRiVXBMYURkaFVYaDJOVzFOUzNCRmRVRRAB",
+   "stars": 5,
+   "text": "I’m very pleased with my nails! Evie was gentle, thorough and paid great attention to detail. The result is beautiful. I would definitely recommend this salon and will happily come back! ❤️",
+   "text_en": "I’m very pleased with my nails! Evie was gentle, thorough and paid great attention to detail. The result is beautiful. I would definitely recommend this salon and will happily come back! ❤️",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GdlgwRjRiVXBMYURkaFVYaDJOVzFOUzNCRmRVRRAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOnFvX0F4bUpLaDdhUXh2NW1NS3BFdUE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aNGIySlVhbEZKZEd3dFN6WnRjVzl6ZWpBNGFVRRAB",
+   "stars": 5,
+   "text": "I requested a classic manicure with a polish change, no hard gel or shellac, and asked for my nails to be shaped into a medium almond. My manicurist spoke limited English, but honestly, it didn’t matter at all. We were able to communicate exactly what I wanted, and she did a fantastic job. She was careful, thorough, and shaped my nails beautifully. I’m very happy with how my manicure turned out and would absolutely recommend her!",
+   "text_en": "I requested a classic manicure with a polish change, no hard gel or shellac, and asked for my nails to be shaped into a medium almond. My manicurist spoke limited English, but honestly, it didn’t matter at all. We were able to communicate exactly what I wanted, and she did a fantastic job. She was careful, thorough, and shaped my nails beautifully. I’m very happy with how my manicure turned out and would absolutely recommend her!",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aNGIySlVhbEZKZEd3dFN6WnRjVzl6ZWpBNGFVRRAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOnZ4b2JUalFJdGwtSzZtcW9zejA4aUE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your lovely words that make us really happy!!! 💜💜",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xJMU1YSTFjM0JEZEVvMk0zYzRTMjFEYlZFNGIwRRAB",
+   "stars": 5,
+   "text": "I loved everything about the experience at this Salon!\nEleni was so professional, talented ( because I saw some of her other designs also) and paid much attention to the details and was so clean with her work! Also we had great conversations so time flew 🥰\nI wanted a very simple meni-pedi shellac and got exactly what I wanted🤏🏽\nI recommend everyone to visit",
+   "text_en": "I loved everything about the experience at this Salon!\nEleni was so professional, talented ( because I saw some of her other designs also) and paid much attention to the details and was so clean with her work! Also we had great conversations so time flew 🥰\nI wanted a very simple meni-pedi shellac and got exactly what I wanted🤏🏽\nI recommend everyone to visit",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xJMU1YSTFjM0JEZEVvMk0zYzRTMjFEYlZFNGIwRRAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOlI1MXI1c3BDdEo2M3c4S21DbVE4b0E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pnMFdVUndNa3BJTjNSMFFVZDNSVTFmTjJsTWJtYxAB",
+   "stars": 5,
+   "text": "Excellent experience! I came in with my nails in critical condition, they made an outstanding job, the girl was extremely kind. I love the final result. 100% recommend! Worth it!",
+   "text_en": "Excellent experience! I came in with my nails in critical condition, they made an outstanding job, the girl was extremely kind. I love the final result. 100% recommend! Worth it!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pnMFdVUndNa3BJTjNSMFFVZDNSVTFmTjJsTWJtYxAB!2m1!1s0x0:0xa1551bce04af45a8!3m1!1s2@1:CAIQACodChtycF9oOjg0WURwMkpIN3R0QUd3RU1fN2lMbmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tOUGRuaEtlbGxWV0V3NWNEZGliRU5pU0dGbE5YYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25GNFpISm1MV2Q1Y21nNE9XVTRVbUZLWTBKWWMyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25OMFdFdFhWMnN5VEVWSVZsSmxibE5FY2xweFVVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xJd1MzVkVWbVpsVkdKdFkwMWFSRjgyYTFwcU9HYxAB",
+   "ChZDSUhNMG9nS0VJU00zYnF0ell6eEhnEAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25CTlIyVTNSRmxtTTFkS2MyUk9kRlozVkY4emMyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25GdlgwRjRiVXBMYURkaFVYaDJOVzFOUzNCRmRVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25aNGIySlVhbEZKZEd3dFN6WnRjVzl6ZWpBNGFVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xJMU1YSTFjM0JEZEVvMk0zYzRTMjFEYlZFNGIwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pnMFdVUndNa3BJTjNSMFFVZDNSVTFmTjJsTWJtYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.397372+00:00"
+}

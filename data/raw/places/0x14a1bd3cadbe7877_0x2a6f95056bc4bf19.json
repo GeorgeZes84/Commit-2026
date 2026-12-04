@@ -1,0 +1,183 @@
+{
+ "feature_id": "0x14a1bd3cadbe7877:0x2a6f95056bc4bf19",
+ "place_id": "ChIJd3i-rTy9oRQRGb_EawWVbyo",
+ "cid": "3057826522523287321",
+ "kgmid": "/g/11dx92030z",
+ "name": "ΑΝΔΡΙΑΝΑΚΗΣ ΕΥΣΤΑΘΙΟΣ",
+ "category": "Store",
+ "categories": [
+  "Store"
+ ],
+ "address": "Nikiou 16, Athina 105 60",
+ "address_local": "Νικίου 16, Αθήνα 105 60",
+ "lat": 37.9783861,
+ "lng": 23.7284988,
+ "distance_m": 58.1,
+ "rating": 4.9,
+ "review_count": 27,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3cadbe7877:0x2a6f95056bc4bf19?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=3057826522523287321",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "ELag3uF_LPH2UwGHpR7M1A",
+  "pano_type_code": 0,
+  "pano_lat": 37.97846394968912,
+  "pano_lng": 23.72845070509163,
+  "heading": 154.01413,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ELag3uF_LPH2UwGHpR7M1A&cb_client=search.gws-prod.grass&w=211&h=120&yaw=154.01413&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 9.6,
+  "bearing_pano_to_place": 154.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=ELag3uF_LPH2UwGHpR7M1A&heading=154.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 9.6 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "fabric store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 1,
+  "5": 25
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNJOGRTX2FREAE",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "8 years ago",
+   "date": "2018-11-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNJOGRTX2FREAE!2m1!1s0x0:0x2a6f95056bc4bf19!3m1!1s2@1:CIHM0ogKEICAgICI8dS_aQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ2dWVLNVpBEAE",
+   "stars": 4,
+   "text": "Πολύ εξυπηρετικοί και γνώστες του μαξιλαριού.",
+   "text_en": "Very helpful and knowledgeable about the pillow.",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-10-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ2dWVLNVpBEAE!2m1!1s0x0:0x2a6f95056bc4bf19!3m1!1s2@1:CIHM0ogKEICAgID6ueK5ZA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNsNGREUnhRRRAB",
+   "stars": 5,
+   "text": "Perfect service, good quality and good prices. We let them make all our fabric for the boat. Very polite and uncomplicated service. Highly recommended!",
+   "text_en": "Perfect service, good quality and good prices. We let them make all our fabric for the boat. Very polite and uncomplicated service. Highly recommended!",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-11-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNsNGREUnhRRRAB!2m1!1s0x0:0x2a6f95056bc4bf19!3m1!1s2@1:CIHM0ogKEICAgICl4dDRxQE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VOTFJ6czdBZzlMR2dRRRAB",
+   "stars": 5,
+   "text": "They did an excellent job! They helped us repair a mattress topper with kindness and efficiency, and the price was fair. Highly recommended!",
+   "text_en": "They did an excellent job! They helped us repair a mattress topper with kindness and efficiency, and the price was fair. Highly recommended!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-05-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VOTFJ6czdBZzlMR2dRRRAB!2m1!1s0x0:0x2a6f95056bc4bf19!3m1!1s2@1:CIHM0ogKENLRzs7Ag9LGgQE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you very much the review! ",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ5dk1pdkhBEAE",
+   "stars": 5,
+   "text": "Top",
+   "text_en": "Top",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-03-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ5dk1pdkhBEAE!2m1!1s0x0:0x2a6f95056bc4bf19!3m1!1s2@1:CIHM0ogKEICAgID9vMivHA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tvM2IzSjFjRUp3TFRrNFEwMXlSRk5RV1RCT01tYxAB",
+   "stars": 5,
+   "text": "Excellent service",
+   "text_en": "Excellent service",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tvM2IzSjFjRUp3TFRrNFEwMXlSRk5RV1RCT01tYxAB!2m1!1s0x0:0x2a6f95056bc4bf19!3m1!1s2@1:CAIQACodChtycF9oOko3b3J1cEJwLTk4Q01yRFNQWTBOMmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSRlEwcHhWSFF4Y1RSNmNWYzRjMDAwV2pOdmIyYxAB",
+   "stars": 5,
+   "text": "Οχι μόνο 5 αστέρια!!!\nΑλλά 10'.\nΗ συνεργασία μου τον κύριο Στάθη ήταν ανέλπιστα εξαιρετική χωρίς να έχω προηγούμενη συνεργασία και συστάσεις για τις υπηρεσίες και ούτε γνώριζα το κατάστημα για τις παροχές του.\nΤο ανακάλυψα τυχαία ψάχνοντας για γέμισμα μαξιλαριών και Οχι μόνο έραψα και θήκες για ξαπλώστρες και για μαξιλάρια σε λογική τιμή.\nΑυτό που με έκανε να αξιολογήσω και να ασκήσω κριτική είναι η εξυπηρέτηση από τη μεριά του κυρίου Στάθη που όταν πήγα στο κατάστημα για να παραλάβω είδα τον όγκο και προβληματίστηκα πώς θα τα μεταφέρω από το κατάστημα στο μετρό και μετά στον ελαιώνα όπου είχα σταθμεύσει το αυτοκίνητό μου .\nΟ ίδιος μου πρότεινε να φέρω το αυτοκίνητό μου στη συμβολή Αθήνας και Βύσσης να τον συναντήσω μεταφέροντας εκεί τα πράγματά μου.\nΜε μία ηρεμία και ένα χαμόγελο.\nΕίμαι ευγνώμων δεν έχω λόγια.\nΧίλια ευχαριστώ για την εξυπηρέτηση για την ποιότητα  της δουλειάς σας.\nΣυνεχίστε έτσι με φιλότιμο.",
+   "text_en": "Not only 5 stars!!!\nBut 10'.\nMy cooperation with Mr. Stathis was unexpectedly excellent without having had previous cooperation and recommendations for the services and I did not even know the store for its services.\nI discovered it by chance while looking for pillow filling and Not only did I sew covers for sun loungers and pillows at a reasonable price.\nWhat made me evaluate and criticize is the service from Mr. Stathis that when I went to the store to pick up I saw the volume and wondered how I would transport them from the store to the metro and then to the olive grove where I had parked my car.\nHe suggested that I bring my car to the intersection of Athens and Vyssa to meet him and transport my things there.\nWith a calmness and a smile.\nI am grateful beyond words.\nThank you very much for your service and the quality of your work.\nKeep up the good work.",
+   "language": "el",
+   "date_relative": "5 months ago",
+   "date": "2026-06-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSRlEwcHhWSFF4Y1RSNmNWYzRjMDAwV2pOdmIyYxAB!2m1!1s0x0:0x2a6f95056bc4bf19!3m1!1s2@1:CAIQACodChtycF9oOlRFQ0pxVHQxcTR6cVc4c000WjNvb2c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Ευχαριστώ πάρα πολύ για τα καλά σας λόγια. ",
+    "date_relative": "5 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNJOGRTX2FREAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ2dWVLNVpBEAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNsNGREUnhRRRAB",
+   "ChdDSUhNMG9nS0VOTFJ6czdBZzlMR2dRRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ5dk1pdkhBEAE"
+  ],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNsNGREUnhRRRAB",
+   "ChdDSUhNMG9nS0VOTFJ6czdBZzlMR2dRRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ5dk1pdkhBEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tvM2IzSjFjRUp3TFRrNFEwMXlSRk5RV1RCT01tYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSRlEwcHhWSFF4Y1RSNmNWYzRjMDAwV2pOdmIyYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.381401+00:00"
+}

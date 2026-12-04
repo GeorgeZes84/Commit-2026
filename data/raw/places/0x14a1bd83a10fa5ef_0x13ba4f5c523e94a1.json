@@ -1,0 +1,56 @@
+{
+ "feature_id": "0x14a1bd83a10fa5ef:0x13ba4f5c523e94a1",
+ "place_id": "ChIJ76UPoYO9oRQRoZQ-UlxPuhM",
+ "cid": "1421535890324231329",
+ "kgmid": "/g/11p2sj6h3s",
+ "name": "M,Y OURYAKHEIL Mini market",
+ "category": "Meal delivery",
+ "categories": [
+  "Meal delivery"
+ ],
+ "address": "Agiou Markou 5, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 5, Αθήνα 105 60",
+ "lat": 37.978012299999996,
+ "lng": 23.7292029,
+ "distance_m": 67.7,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd83a10fa5ef:0x13ba4f5c523e94a1?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=1421535890324231329",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "KAlmY01IxbqxPYPzFiaHmw",
+  "pano_type_code": 0,
+  "pano_lat": 37.977989803853994,
+  "pano_lng": 23.72926132584757,
+  "heading": 296.08023,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KAlmY01IxbqxPYPzFiaHmw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=296.08023&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.7,
+  "bearing_pano_to_place": 296.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KAlmY01IxbqxPYPzFiaHmw&heading=296.1&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.7 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: deli"
+  ]
+ },
+ "found_by": [
+  "mini market"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:32:58.261954+00:00"
+}

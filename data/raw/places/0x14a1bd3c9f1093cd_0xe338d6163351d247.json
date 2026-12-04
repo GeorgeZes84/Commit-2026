@@ -1,0 +1,223 @@
+{
+ "feature_id": "0x14a1bd3c9f1093cd:0xe338d6163351d247",
+ "place_id": "ChIJzZMQnzy9oRQRR9JRMxbWOOM",
+ "cid": "16373071836144063047",
+ "kgmid": "/g/12m9b0hfp",
+ "name": "Apostolakos Ch. & Son",
+ "category": "Clothing store",
+ "categories": [
+  "Clothing store",
+  "Shoe store"
+ ],
+ "address": "Agiou Markou 11, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 11, Αθήνα 105 60",
+ "lat": 37.978289499999995,
+ "lng": 23.7291511,
+ "distance_m": 36.5,
+ "rating": 4.5,
+ "review_count": 42,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c9f1093cd:0xe338d6163351d247?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=16373071836144063047",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "R6ysIDr9bL5KYZk8EoXZ9Q",
+  "pano_type_code": 0,
+  "pano_lat": 37.97834960254349,
+  "pano_lng": 23.72919322939321,
+  "heading": 208.92119,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=R6ysIDr9bL5KYZk8EoXZ9Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=208.92119&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.6,
+  "bearing_pano_to_place": 208.9,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R6ysIDr9bL5KYZk8EoXZ9Q&heading=208.9&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.6 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "clothing store",
+  "shoe store"
+ ],
+ "star_distribution": {
+  "1": 3,
+  "2": 1,
+  "3": 3,
+  "4": 2,
+  "5": 33
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNady1QbW1nRRAB",
+   "stars": 1,
+   "text": "Ούτε ένα αστέρι ήθελα να βάλω. Δεν έχει ευγενικό προσωπικό",
+   "text_en": "I didn't even want to give it one star. It doesn't have polite staff.",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-09-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNady1QbW1nRRAB!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CIHM0ogKEICAgICZw-PmmgE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Hello Mr Hernandez. Are you sure that you visited our store? Our store is located in 11 Agiou Markou str. and we are selling women clothing. There are some other stores with the brand “Apostolakos”, but they are not related to our store. We remain at your disposal!",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1NWZHRVNREAE",
+   "stars": 1,
+   "text": "Τον Ιούλιο είχα πάει δοκίμασα ενα φόρεμα το οποίο το αγόρασα το αφήνω για επιδιόρθωση πηγαίνω στην πρώτη για να το πάρω υποτίθεται το φόρεμα ήταν ελαττωματικά διορθωμένα 15 μέρες πέρασαν από τότε το αφήνω πηγαίνω τώρα πάλι μετά από δύο εβδομάδες 20 μέρες για την ακρίβεια 25 το φόρεμα ήταν πάλι τρισάθλιο το κόστος ήτανε στα 168 ευρώ από τα οποία είχα αφήσει τα 70 προκαταβολή και επειδή το φόρεμα ήταν τρισάθλιο και περίμενα και μισή ώρα περίπου για να μου το διορθώσουν από δύο φορές εν τέλει  εγώ δεν  🤬🤬🤬🤬 έμεινα ικανοποιημένη από το αποτέλεσμα και δεν πήρα το φόρεμα και τους είπα αν θέλει να μου κάνει μία καλύτερη τιμή να το πάω στη δική μου μοδίστρα και από τα 168 μου πάει να πληρώσει 160 ευρώ γελάμε ή κλαίμε απαράδεκτη🤬🤬🤬",
+   "text_en": "In July I went and tried on a dress that I bought, I left it for repair, I went to the first one to pick it up, supposedly the dress was defectively repaired, 15 days have passed since then I left it, I go again now after two weeks, 20 days to be exact, 25, the dress was again wretched, the cost was 168 euros, of which I had left 70 as a deposit, and because the dress was wretched and I waited about half an hour for them to fix it for me twice, in the end I was not 🤬🤬🤬🤬 satisfied with the result and did not take the dress and told them if they want to give me a better price to take it to my own dressmaker and out of 168 I have to pay 160 euros, are we laughing or crying, unacceptable🤬🤬🤬",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2022-08-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR1NWZHRVNREAE!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CIHM0ogKEICAgIDu5fGESQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Είμαστε συνήθως γνωστοί για την εξαιρετική εξυπηρέτηση των πελατών μας, δίνοντας πάντα βάση στη λεπτομερεια, την ποιότητα και τη συνέπεια και ως προς τους πελάτες μας, αλλά και ως προς τις παραδόσεις μεταποιημένων ενδυμάτων στις οποιες πρώτο λόγο έχει ο πελατης μας ως προς την ημερομηνία και την ώρα που τον εξυπηρετεί. Λυπόμαστε πραγματικά που η εμπειρία σας δεν ήταν αντάξια των προσδοκιών σας.",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tRMlVIbE5Xazk1UjNWQk9XRnNWMVJFU1c1dmNsRRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a year ago",
+   "date": "2025-08-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tRMlVIbE5Xazk1UjNWQk9XRnNWMVJFU1c1dmNsRRAB!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CAIQACodChtycF9oOkQ2UHlNWk95R3VBOWFsV1RESW5vclE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURBNEtqVld3EAE",
+   "stars": 2,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "9 years ago",
+   "date": "2017-05-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURBNEtqVld3EAE!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CIHM0ogKEICAgIDA4KjVWw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURPbUlHbW13RRAB",
+   "stars": 3,
+   "text": "Η εξυπηρέτηση από την πωλήτρια ήταν πολύ καλή. Μου ζητηθηκε να το αφησω 18 μέρες για να γίνει επιδιόρθωση (στενεμα κ κοντημα). Δυστυχώς,  ο τρόπος που έγινε το στενεμα υποδηλώνει είτε άγνοια από μοδιστρικη, είτε ξεπέτα να φεύγει  Το έδωσα σε μοδίστρα να το φτιάξει όπως έπρεπε.",
+   "text_en": "The service from the seller was very good. I was asked to leave it for 18 days for repairs (tightening and shortening). Unfortunately, the way the narrowing was done indicates either ignorance on the part of the seamstress, or she was just getting away with it. I gave it to a seamstress to fix it properly.",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2022-06-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURPbUlHbW13RRAB!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CIHM0ogKEICAgIDOmIGmmwE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλημέρα σας! Ο χρόνος αναμονής για την επιδιόρθωση των ρούχων είναι στις δύο εβδομάδες λόγω μεγάλου φόρτου εργασίας και κατόπιν πάντα σε συννενόηση με τους πελάτες μας, γιατί στην περίπτωση που κάποια πελάτισσα μας δεν διαθέτει αυτό το χρόνο προσπαθούμε πάντα να εξυπηρετήσουμε στον χρόνο που την εξυπηρετεί. Αυτό φυσικά δεν σημαίνει ότι δεν δίνεται η απαιτούμενη προσοχή στο κάθε ρούχο από τη μοδίστρα μας. Λυπούμαστε πραγματικά που δεν μείνατε ικανοποιημένη από το στένεμα, αλλά θα ήταν προτιμότερο για εμάς να επικοινωνούσατε μαζί μας για να δούμε τι ήταν αυτό που σας δυσαρέστησε και να βρουμε μαζί τη λύση πριν προβείτε σε κάποια άλλη μοδίστρα. Σας ευχαριστούμε πολύ και παραμένουμε στη διάθεση σας για ότι άλλο χρειαστείτε!",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tabllsbGFaM2t4TkRCalltVmxhbEZDVmtoM1EwRRAB",
+   "stars": 5,
+   "text": "Έχω ψωνίσει αρκετές φορές για την μητέρα μου από αυτό το κατάστημα και πραγματικά τόσο το προσωπικό, όσο και η ποιότητα των ρούχων είναι εξαιρετική!",
+   "text_en": "I have shopped for my mother several times from this store and both the staff and the quality of the clothes are truly excellent!",
+   "language": "el",
+   "date_relative": "10 months ago",
+   "date": "2026-01-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tabllsbGFaM2t4TkRCalltVmxhbEZDVmtoM1EwRRAB!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CAIQACodChtycF9oOkZnYllaZ3kxNDBjYmVlalFCVkh3Q0E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ που εμπιστεύεστε το κατάστημα μας και είναι χαρά μας να σας εξυπηρετούμε κάθε φορά που μας επισκέπτεστε!",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURlalBidzJ3RRAB",
+   "stars": 5,
+   "text": "Ήταν η καλύτερη εξυπηρέτηση που είχα ποτέ μου. Όλο το προσωπικό ευγενέστατο και πρόθυμο να με βοηθήσει να επιλέξω το φόρεμα που ήθελα. Χρειαζόμουν κάποιες επιδιορθώσεις και αμέσως ήρθε η μοδίστρα του καταστήματος, η οποία το έφτιαξε σαν να είχε ραφτεί για εμένα.. δεν χρειάστηκε να ψάξω και να πληρώσω από μόνη μου κάποια κυρία γιατί ήταν συμπεριλαμβανομένο στην τιμή. Εννοείται αγαπημένος προορισμός από εδώ και πέρα!!",
+   "text_en": "It was the best service I've ever had. The entire staff was very kind and willing to help me choose the dress I wanted. I needed some repairs and the store's seamstress came immediately, who made it as if it had been sewn for me.. I didn't have to look for and pay for a lady myself because it was included in the price. Of course, a favorite destination from now on!!",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2022-10-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURlalBidzJ3RRAB!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CIHM0ogKEICAgIDejPbw2wE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTUR3NFlmckd3EAE",
+   "stars": 5,
+   "text": "Ευχαριστούμε που βρίσκουμε εύκολα σε εσάς κομψά, υπέροχα ρούχα ,ειδικά για γάμο κ βάπτιση.Μοντερνα ρούχα,υπέροχα χρώματα κ τέλεια εξυπηρέτηση.Συνεχιστε να μας ντύνετε.Εμη Δημητρίου,Κορίνα Περιμένη ,Πόπη Καραγκούνη",
+   "text_en": "Thank you for making it easy for us to find elegant, wonderful clothes, especially for weddings and baptisms. Modern clothes, wonderful colors and perfect service. Keep dressing us. Emi Dimitriou, Korina Perimeni, Popi Karagouni",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-03-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTUR3NFlmckd3EAE!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CIHM0ogKEICAgMDw4YfrGw%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ για την εμπιστοσύνη και την προτίμηση που έχετε πάντα στο κατάστημα μας και που αφιερώσατε χρόνο για να μας γράψετε όλα αυτά τα υπέροχα λόγια!",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURSbGFualRBEAE",
+   "stars": 5,
+   "text": "Φοβερό Κατάστημα!! Απίστευτη Ποικιλία σε φορέματα με εξαιρετική ποιότητα! Οι Κοπέλες πολύ εξυπηρετικές και η μοδίστρα καταπληκτική! Σας ευχαριστώ πολύ για την άψογη εξυπηρέτηση! Σίγουρα θα σας επισκεφτώ σύντομα ξανά!",
+   "text_en": "Awesome Store!! Incredible Variety of dresses with excellent quality! The girls are very helpful and the seamstress is amazing! Thank you very much for the excellent service! I will definitely visit you again soon!",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-04-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURSbGFualRBEAE!2m1!1s0x0:0xe338d6163351d247!3m1!1s2@1:CIHM0ogKEICAgIDRlanjTA%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ! Στη διάθεση σας πάντα!",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNady1QbW1nRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUR1NWZHRVNREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tRMlVIbE5Xazk1UjNWQk9XRnNWMVJFU1c1dmNsRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURBNEtqVld3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURPbUlHbW13RRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tabllsbGFaM2t4TkRCalltVmxhbEZDVmtoM1EwRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURlalBidzJ3RRAB",
+   "ChZDSUhNMG9nS0VJQ0FnTUR3NFlmckd3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURPbUlHbW13RRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURSbGFualRBEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.366943+00:00"
+}

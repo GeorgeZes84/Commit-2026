@@ -1,0 +1,139 @@
+{
+ "feature_id": "0x14a1bd3b7cbc2a41:0xe0df1b0c32255352",
+ "place_id": "ChIJQSq8fDu9oRQRUlMlMgwb3-A",
+ "cid": "16203699723497198418",
+ "kgmid": "/g/11g0dh1dwt",
+ "name": "DAICHRISTOS EYAGGELOS",
+ "category": "Electronics store",
+ "categories": [
+  "Electronics store"
+ ],
+ "address": "Leocharous 15, Athina 105 60",
+ "address_local": "Λεωχάρους 15, Αθήνα 105 60",
+ "lat": 37.9785141,
+ "lng": 23.729893399999998,
+ "distance_m": 70.9,
+ "rating": 4.3,
+ "review_count": 13,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b7cbc2a41:0xe0df1b0c32255352?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=16203699723497198418",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "s1Fg1O1AhLF6iNAFIbyUAA",
+  "pano_type_code": 0,
+  "pano_lat": 37.978510763563534,
+  "pano_lng": 23.72993893049308,
+  "heading": 275.35873,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=s1Fg1O1AhLF6iNAFIbyUAA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=275.35873&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 4.0,
+  "bearing_pano_to_place": 275.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=s1Fg1O1AhLF6iNAFIbyUAA&heading=275.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 4.0 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "electronics store"
+ ],
+ "star_distribution": {
+  "1": 2,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 10
+ },
+ "reviews_skipped_reason": "only 13 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ4M1l2WjdBRRAB",
+   "stars": 5,
+   "text": "the store has excellent service and high-quality products. everything i bought from there is long-lasting and hasn't show any malfunctions.",
+   "text_en": "the store has excellent service and high-quality products. everything i bought from there is long-lasting and hasn't show any malfunctions.",
+   "language": "en",
+   "date_relative": "6 years ago",
+   "date": "2020-07-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQ4M1l2WjdBRRAB!2m1!1s0x0:0xe0df1b0c32255352!3m1!1s2@1:CIHM0ogKEICAgID83YvZ7AE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5TFRUTjVUMTkxVEd0VU9HeEpZV3BXY0hsQ2JuYxAB",
+   "stars": 1,
+   "text": "Πανάκριβο!\nΠήγα ανυποψίαστος να αγοράσω μια απλή λάμπα, η οποία σε γνωστή αλυσίδα κοστίζει 4€, και εδώ μου την χρέωσαν 8€, δηλαδή διπλάσια τιμή. OK μια διαφορά 1-2€   θα το δεχόμουν αλλά διπλάσια τιμή???\nΑνέβασα και την απόδειξη για όποιον θέλει να δει.\nΑς πρόσεχα που δεν έκανα πρώτα μια σύγκριση τιμών.🙄",
+   "text_en": "Expensive!\nI went unsuspectingly to buy a simple lamp, which costs 4€ in a well-known chain, and here they charged me 8€, that is, double the price. OK, a difference of 1-2€ I would accept it, but double the price???\nI also uploaded the receipt for anyone who wants to see.\nLet me be careful that I didn't do a price comparison first.🙄",
+   "language": "el",
+   "date_relative": "10 months ago",
+   "date": "2026-01-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5TFRUTjVUMTkxVEd0VU9HeEpZV3BXY0hsQ2JuYxAB!2m1!1s0x0:0xe0df1b0c32255352!3m1!1s2@1:CAIQACodChtycF9oOk9LTTN5T191TGtUOGxJYWpWcHlCbnc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WRllXSlRaakZvTTB4clpVeGZUR0V3WkMxaFlWRRAB",
+   "stars": 1,
+   "text": "Πολύ ακριβές τιμές σε σχέση με την αγορά. Σε αρκετά προϊόντα η διαφορά είναι αισθητή, δεν θα το ξαναπροτιμήσω.",
+   "text_en": "Very expensive prices compared to the market. In several products the difference is noticeable, I will not prefer it again.",
+   "language": "el",
+   "date_relative": "9 months ago",
+   "date": "2026-02-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WRllXSlRaakZvTTB4clpVeGZUR0V3WkMxaFlWRRAB!2m1!1s0x0:0xe0df1b0c32255352!3m1!1s2@1:CAIQACodChtycF9oOnVFYWJTZjFoM0xrZUxfTGEwZC1hYVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNIamYzODZnRRAB",
+   "stars": 5,
+   "text": "Το κατάστημα του κ. Δαϊχρήστου μοιάζει μικρό, αλλά φαίνεται να έχει ό,τι χρειάζεται κανείς. Πήγα πρόσφατα να αγοράσω 4 λαμπτήρες για ένα φωτιστικό που ήρθε από την Αμερική και οι λαμπτήρες που διάλεξα δεν ταίριαζαν. Με μεγάλη προθυμία,  κ. Δαιχρήστος έφερε άλλους λαμπτήρες στο σπίτι μου την επομένη. Ούτε και αυτοί ταίριαζαν και ο κ. Δαϊχρήστος ευγενέστατα μας έδωσε τα χρήματα μας πίσω. Πρόκειται όχι μόνο για εξαιρετικό επαγγελματία, αλλά και για ένα έντιμο και φιλότιμο άνθρωπο.  Θα προτιμήσουμε το κατάστημά του για οποιαδήποτε ανάγκη έχουμε στον τομέα των φωτιστικών. Η προσωπική του εξυπηρέτηση δεν έχει καμμία σχέση με την απρόσωπη αντιμετώπιση του πελάτη από τους γίγαντες σαν την ΙΚΕΑ και την LEROY MERLIN",
+   "text_en": "Mr. Daichristos's store looks small, but it seems to have everything one needs. I recently went to buy 4 bulbs for a lamp that came from America and the bulbs I chose did not fit. With great willingness, Mr. Daichristos brought other bulbs to my house the next day. They did not fit either and Mr. Daichristos very kindly gave us our money back. He is not only an excellent professional, but also an honest and caring person. We will prefer his store for any need we have in the lighting sector. His personal service has nothing to do with the impersonal treatment of the customer by giants like IKEA and LEROY MERLIN",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-09-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNIamYzODZnRRAB!2m1!1s0x0:0xe0df1b0c32255352!3m1!1s2@1:CIHM0ogKEICAgICHjf386gE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNQNVkzRXJ3RRAB",
+   "stars": 5,
+   "text": "Εξαιρετικός επαγγελματίας, μεγάλη ποικιλία σε χαμηλές τιμές. Άμεση εξυπηρέτηση από έναν αξιόλογο άνθρωπο που σέβεται την δουλειά και τους πελάτες του.",
+   "text_en": "Excellent professional, wide variety at low prices. Prompt service from a remarkable man who respects his work and his customers.",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-11-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNQNVkzRXJ3RRAB!2m1!1s0x0:0xe0df1b0c32255352!3m1!1s2@1:CIHM0ogKEICAgICP5Y3ErwE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUQ4M1l2WjdBRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5TFRUTjVUMTkxVEd0VU9HeEpZV3BXY0hsQ2JuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25WRllXSlRaakZvTTB4clpVeGZUR0V3WkMxaFlWRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNIamYzODZnRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNQNVkzRXJ3RRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:33:04.759101+00:00"
+}

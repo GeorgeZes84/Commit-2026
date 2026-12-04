@@ -1,0 +1,184 @@
+{
+ "feature_id": "0x14a1bd2a24238bd5:0x43822670a4b4f587",
+ "place_id": "ChIJ1YsjJCq9oRQRh_W0pHAmgkM",
+ "cid": "4864492812755072391",
+ "kgmid": "/g/11x6ff57vm",
+ "name": "Flambé Athens Kitchen",
+ "category": "Takeout restaurant",
+ "categories": [
+  "Takeout restaurant",
+  "Greek restaurant"
+ ],
+ "address": "Miltiadou 7, Athina 105 60",
+ "address_local": "Μιλτιάδου 7, Αθήνα 105 60",
+ "lat": 37.9785464,
+ "lng": 23.729508,
+ "distance_m": 37.0,
+ "rating": 5,
+ "review_count": 80,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd2a24238bd5:0x43822670a4b4f587?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=4864492812755072391",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "vpH12xeKCBiu8I79aakqTw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97868575430706,
+  "pano_lng": 23.72948413738555,
+  "heading": 172.3085,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vpH12xeKCBiu8I79aakqTw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=172.3085&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 15.6,
+  "bearing_pano_to_place": 172.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vpH12xeKCBiu8I79aakqTw&heading=172.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 15.6 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant"
+  ]
+ },
+ "found_by": [
+  "restaurants",
+  "cafe"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 79
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aSmVYSjVlVXBFV0hWalFVMTJOV2RMUVhCNFJYYxAB",
+   "stars": 1,
+   "text": "Πηρα μεσω mystery pot  μια προσφορα αδιαφορο φαγητο  δε με ενθουσιασε  δεν θα αγοραζα ξανα",
+   "text_en": "I got an offer through mystery pot, indifferent food, I wasn't excited, I wouldn't buy again",
+   "language": "el",
+   "date_relative": "10 months ago",
+   "date": "2026-01-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21aSmVYSjVlVXBFV0hWalFVMTJOV2RMUVhCNFJYYxAB!2m1!1s0x0:0x43822670a4b4f587!3m1!1s2@1:CAIQACodChtycF9oOmZJeXJ5eUpEWHVjQU12NWdLQXB4RXc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα σας,\n\nΠαρατηρούμε ότι το προφίλ σας στο Google δεν περιλαμβάνει άλλες αξιολογήσεις, γεγονός που, σε συνδυασμό με το περιεχόμενο και τη βαθμολογία της συγκεκριμένης κριτικής, αλλά και τον τρόπο με τον οποίο \"μας επιλέξατε\", δημιουργεί εύλογα ερωτήματα ως προς το πλαίσιο στο οποίο έγινε.\n\nΗ παραγγελία σας πραγματοποιήθηκε μέσω της εφαρμογής Mystery Pot, όπου ο χρήστης αποδέχεται συνειδητά ότι θα παραλάβει 3 τυχαίες μερίδες, σε τιμή κόστους, στο κλείσιμο του καταστήματος και αναλόγως τη διαθεσιμότητα, εξυπηρετώντας στη μείωση της σπατάλης τροφίμων. Η χρήση της συγκεκριμένης υπηρεσίας προϋποθέτει την αποδοχή της τυχαιότητας και της λογικής της προσφοράς. Το να εκφράζετε δυσαρέσκεια για το περιεχόμενο μιας τέτοιας παραγγελίας, μέσω Google Review, είναι καταχρηστικό και παραπλανητικό για το κοινό.\n\nΑκόμη πιο προβληματική, είναι η βαθμολόγηση 1/5 στην εξυπηρέτηση και 1/5 στην ατμόσφαιρα, καθώς:\n\n· εξυπηρετηθήκατε με ευγένεια, επαγγελματισμό και εγκαρδιότητα, όπως όλοι οι πελάτες μας,\n\n· αυτό αποδεικνύεται από το σύνολο των υπόλοιπων κριτικών μας,\n\n· δεν υπήρξε καμία εμπειρία χώρου που να δικαιολογεί αξιολόγηση «ατμόσφαιρας», δεδομένου ότι πρόκειται για παραγγελία προσφοράς take away, μέσω εφαρμογής.\n\nΗ συγκεκριμένη κριτική δεν αφορά πραγματική εμπειρία εστίασης και δεν αντικατοπτρίζει τη συνολική ποιότητα ή τις υπηρεσίες της επιχείρησής μας, αλλά σχετίζεται αποκλειστικά με τη φύση μιας τυχαίας προσφοράς, την οποία επιλέξατε γνωρίζοντας εκ των προτέρων τους όρους της. Τέτοιου είδους αξιολογήσεις πλήττουν άδικα μικρές επιχειρήσεις και δεν εξυπηρετούν τον σκοπό των Google Reviews.\n\nΣας καλούμε να επιδείξετε στοιχειώδη σεβασμό προς την επιχείρησή μας και να αφαιρέσετε την κριτική, η οποία δεν αντικατοπτρίζει την πραγματικότητα ούτε τις υπηρεσίες μας.\n\nFlambé Athens Kitchen team",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTURvM291YTlBRRAB",
+   "stars": 5,
+   "text": "This to-go spot is a lunchtime lifesaver in the heart of Athens. It offers delicious traditional Greek meals, home-cooked with fresh ingredients. The service is super friendly, and the prices are great. Highly recommended, whether you're a local working nearby like us or a traveller looking for authentic Greek food.",
+   "text_en": "This to-go spot is a lunchtime lifesaver in the heart of Athens. It offers delicious traditional Greek meals, home-cooked with fresh ingredients. The service is super friendly, and the prices are great. Highly recommended, whether you're a local working nearby like us or a traveller looking for authentic Greek food.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-04-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTURvM291YTlBRRAB!2m1!1s0x0:0x43822670a4b4f587!3m1!1s2@1:CIHM0ogKEICAgMDo3oua9AE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you so much for your wonderful feedback! We’re always happy to serve both locals and travellers, with love!\n\nFlambé Athens Kitchen team",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VOcVN5UGVfZzVTRmtnRRAB",
+   "stars": 5,
+   "text": "This cozy family-run kitchen in Athens serves up authentic, homemade Greek dishes full of flavour and heart. The prices are very reasonable and the service is incredibly friendly. A true local gem we’ll definitely order from again!",
+   "text_en": "This cozy family-run kitchen in Athens serves up authentic, homemade Greek dishes full of flavour and heart. The prices are very reasonable and the service is incredibly friendly. A true local gem we’ll definitely order from again!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-06-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VOcVN5UGVfZzVTRmtnRRAB!2m1!1s0x0:0x43822670a4b4f587!3m1!1s2@1:CIHM0ogKENqSyPe_g5SFkgE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you so much for your kind words and support! We’re so happy you enjoyed the food and felt the warmth we put into every dish. Looking forward to cooking for you again soon!\n\nFlambé Athens Kitchen team",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJbklnOGZQdnZxdktBEAE",
+   "stars": 5,
+   "text": "Delicious original Greek food with high quality ingredients and great seevice.\nYou’ll find it at the end of an arcade which offers a much needed cool shadow during summers months.",
+   "text_en": "Delicious original Greek food with high quality ingredients and great seevice.\nYou’ll find it at the end of an arcade which offers a much needed cool shadow during summers months.",
+   "language": "en",
+   "date_relative": "Edited a year ago",
+   "date": "2025-05-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJbklnOGZQdnZxdktBEAE!2m1!1s0x0:0x43822670a4b4f587!3m1!1s2@1:CIHM0ogKEInIg8fPvvqvKA%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you so much for your kind words and detailed feedback! We're happy you enjoyed both the food and the atmosphere of our little spot in the arcade. Looking forward to welcoming you again!\n\nFlambé Athens Kitchen team",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNveEkyNmJREAE",
+   "stars": 5,
+   "text": "A little gem in the heart of Athens with quality, home made food. The place is modern, clean, with polite service and great prices. They also accept orders directly via WhatsApp. Highly recommended!",
+   "text_en": "A little gem in the heart of Athens with quality, home made food. The place is modern, clean, with polite service and great prices. They also accept orders directly via WhatsApp. Highly recommended!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-04-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTUNveEkyNmJREAE!2m1!1s0x0:0x43822670a4b4f587!3m1!1s2@1:CIHM0ogKEICAgMCoxI26bQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you so much! We’re thrilled you enjoyed the food and service! We’re always here for you!\n\nFlambé Athens Kitchen team",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sdlZYUkhObEoxY0U1SmVrTXlSR3BaVEdoRmFYYxAB",
+   "stars": 5,
+   "text": "The perfect lunch break. Delicious food and wonderful people! In a city that often feels impersonal, this hidden gem offers a true sense of warmth.",
+   "text_en": "The perfect lunch break. Delicious food and wonderful people! In a city that often feels impersonal, this hidden gem offers a true sense of warmth.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sdlZYUkhObEoxY0U1SmVrTXlSR3BaVEdoRmFYYxAB!2m1!1s0x0:0x43822670a4b4f587!3m1!1s2@1:CAIQACodChtycF9oOnlvVXRHNlJ1cE5JekMyRGpZTGhFaXc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "We're truly touched by your words. Thank you!\n\nFlambé Athens Kitchen team",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21aSmVYSjVlVXBFV0hWalFVMTJOV2RMUVhCNFJYYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnTURvM291YTlBRRAB",
+   "ChdDSUhNMG9nS0VOcVN5UGVfZzVTRmtnRRAB",
+   "ChZDSUhNMG9nS0VJbklnOGZQdnZxdktBEAE",
+   "ChZDSUhNMG9nS0VJQ0FnTUNveEkyNmJREAE"
+  ],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnTURvM291YTlBRRAB",
+   "ChdDSUhNMG9nS0VOcVN5UGVfZzVTRmtnRRAB",
+   "ChZDSUhNMG9nS0VJbklnOGZQdnZxdktBEAE",
+   "ChZDSUhNMG9nS0VJQ0FnTUNveEkyNmJREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sdlZYUkhObEoxY0U1SmVrTXlSR3BaVEdoRmFYYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.367880+00:00"
+}

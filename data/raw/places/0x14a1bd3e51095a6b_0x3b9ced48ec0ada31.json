@@ -1,0 +1,146 @@
+{
+ "feature_id": "0x14a1bd3e51095a6b:0x3b9ced48ec0ada31",
+ "place_id": "ChIJa1oJUT69oRQRMdoK7EjtnDs",
+ "cid": "4295569042058172977",
+ "kgmid": "/g/11s19pyhqj",
+ "name": "Authentic",
+ "category": "Dress store",
+ "categories": [
+  "Dress store"
+ ],
+ "address": "Agiou Markou 15, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 15, Αθήνα 105 60",
+ "lat": 37.9783926,
+ "lng": 23.7290451,
+ "distance_m": 25.1,
+ "rating": 4.8,
+ "review_count": 13,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3e51095a6b:0x3b9ced48ec0ada31?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=4295569042058172977",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "xfO6X0s8SqpCWV-8JxDDHw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97843312291174,
+  "pano_lng": 23.729147014594574,
+  "heading": 243.2386,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xfO6X0s8SqpCWV-8JxDDHw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=243.2386&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 10.0,
+  "bearing_pano_to_place": 243.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xfO6X0s8SqpCWV-8JxDDHw&heading=243.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 10.0 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops",
+  "clothing store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 12
+ },
+ "reviews_skipped_reason": "only 13 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUREaG9qNEJnEAE",
+   "stars": 5,
+   "text": "It would be nice if it was possible to buy clothes on the website with shipping to Poland",
+   "text_en": "It would be nice if it was possible to buy clothes on the website with shipping to Poland",
+   "language": "en",
+   "date_relative": "Edited a year ago",
+   "date": "2024-04-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUREaG9qNEJnEAE!2m1!1s0x0:0x3b9ced48ec0ada31!3m1!1s2@1:CIHM0ogKEICAgIDDhoj4Bg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205a2MwUjRlRXhrY1hrelZGTlhiRUZxYUZsWFUyYxAB",
+   "stars": 5,
+   "text": "Εξαιρετικά ρούχα σε πολύ καλές τιμές!Τα κορίτσια ευγενέστατα!",
+   "text_en": "Excellent clothes at very good prices! The girls are very kind!",
+   "language": "el",
+   "date_relative": "4 months ago",
+   "date": "2026-07-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205a2MwUjRlRXhrY1hrelZGTlhiRUZxYUZsWFUyYxAB!2m1!1s0x0:0x3b9ced48ec0ada31!3m1!1s2@1:CAIQACodChtycF9oOm9kc0R4eExkcXkzVFNXbEFqaFlXU2c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNSNVpEd1p3EAE",
+   "stars": 5,
+   "text": "Το καλύτερο μαγαζί στο κέντρο, ψωνίζω χρόνια και για μένα και για τις κόρες μου! Ωραία ρούχα, εξαιρετική εξυπηρέτηση, πολύ καλές τιμές!",
+   "text_en": "The best store in the center, I've been shopping for years for myself and my daughters! Nice clothes, excellent service, very good prices!",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-04-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNSNVpEd1p3EAE!2m1!1s0x0:0x3b9ced48ec0ada31!3m1!1s2@1:CIHM0ogKEICAgICR5ZDwZw%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VMX2EwSUxtNDlhbmN3EAE",
+   "stars": 5,
+   "text": "Πάντα τα ρούχα τους τέλεια και οικονομικά.Τα κορίτσια ευγενεστατα και εξυπηρετικά!!Δέκα με τόνο!!!",
+   "text_en": "Their clothes are always perfect and affordable. The girls are polite and helpful!! Ten out of ten!!!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-05-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VMX2EwSUxtNDlhbmN3EAE!2m1!1s0x0:0x3b9ced48ec0ada31!3m1!1s2@1:CIHM0ogKEL_a0ILm49ancw%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ για τα καλά σας λόγια !",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ1eHBLY3lBRRAB",
+   "stars": 5,
+   "text": "Καλησπέρα σας.\nΕξαιρετικά ρούχα και σε μεγέθη που καλύπτουν και plus size!\nΠολύ καλή σχέση ποιότητας - τιμής!\nΕξυπηρετήθηκα σήμερα από την Αδαμαντία(κατάστημα Αγ. Μάρκου) που είναι ΕΚΠΛΗΚΤΙΚΉ!\nΣιγουρα θα σας ξαναεπισκεφθώ!",
+   "text_en": "Good evening.\nExcellent clothes and in sizes that cover plus size!\nVery good value for money!\nI was served today by Adamantia (Agios Markos store) which is AMAZING!\nI will definitely visit you again!",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-10-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQ1eHBLY3lBRRAB!2m1!1s0x0:0x3b9ced48ec0ada31!3m1!1s2@1:CIHM0ogKEICAgID5xpKcyAE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ για τα καλά σας λόγια !",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnSUREaG9qNEJnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT205a2MwUjRlRXhrY1hrelZGTlhiRUZxYUZsWFUyYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNSNVpEd1p3EAE",
+   "ChZDSUhNMG9nS0VMX2EwSUxtNDlhbmN3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUQ1eHBLY3lBRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:04.419310+00:00"
+}

@@ -1,0 +1,245 @@
+{
+ "feature_id": "0x14a1bd19d860366b:0x2d5f685b953400c0",
+ "place_id": "ChIJazZg2Bm9oRQRwAA0lVtoXy0",
+ "cid": "3269446597048795328",
+ "kgmid": "/g/11nk0fyywd",
+ "name": "FETA ME MELI",
+ "category": "Dessert shop",
+ "categories": [
+  "Dessert shop",
+  "Vegetarian restaurant"
+ ],
+ "address": "Miltiadou 22, Athina 105 60",
+ "address_local": "Μιλτιάδου 22, Αθήνα 105 60",
+ "lat": 37.978429,
+ "lng": 23.728306,
+ "distance_m": 72.2,
+ "rating": 4.9,
+ "review_count": 602,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd19d860366b:0x2d5f685b953400c0?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=3269446597048795328",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "QeQPj1emABNhTCURqJaRVQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.978405944157736,
+  "pano_lng": 23.728358275361916,
+  "heading": 299.22144,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QeQPj1emABNhTCURqJaRVQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=299.22144&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.3,
+  "bearing_pano_to_place": 299.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QeQPj1emABNhTCURqJaRVQ&heading=299.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,shop"
+  ]
+ },
+ "found_by": [
+  "fast food",
+  "ice cream"
+ ],
+ "star_distribution": {
+  "1": 2,
+  "2": 2,
+  "3": 5,
+  "4": 31,
+  "5": 563
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21velRUVjRTVFUzYTIxelpVOXJOblZWU2poSlkwRRAB",
+   "stars": 1,
+   "text": "Too expensive for what they offer. If you want to try something like cheese with honey, you’re better off going to a traditional Greek taverna",
+   "text_en": "Too expensive for what they offer. If you want to try something like cheese with honey, you’re better off going to a traditional Greek taverna",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21velRUVjRTVFUzYTIxelpVOXJOblZWU2poSlkwRRAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOmozTTV4STU3a21zZU9rNnVVSjhJY0E%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your feedback we completely respect your opinion regarding the price. Our concept is not intended to replicate a traditional Greek taverna experience, but to offer carefully selected, high quality products and combinations in a different setting. We completely understand that this may not be what everyone is looking for. And fortunately Athens has plenty of options to suit every taste 🫶🇬🇷",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xZMWFVczNRVGRKWXpSdldESjJXRTAzYVZNellrRRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "2 months ago",
+   "date": "2026-09-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xZMWFVczNRVGRKWXpSdldESjJXRTAzYVZNellrRRAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOlY1aUs3QTdJYzRvWDJ2WE03aVMzYkE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re sorry to see one star ratings without any additional feedback. We always welcome constructive comments, as they help us to understand what could have been done differently 🙏🏻🫶🏻",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psTVV6bDNkMkZ2TWxCWkxXTmFaak41Y1ZOMFgxRRAB",
+   "stars": 2,
+   "text": "Feta basic neanche una delle migliori con un prezzo particolarmente alto per 4 pezzetti di feta. La stella in più è per il loro the homemade  saporito.",
+   "text_en": "Basic feta isn't even the best, with a particularly high price for four pieces of feta. The extra star goes to their tasty homemade tea.",
+   "language": "it",
+   "date_relative": "3 months ago",
+   "date": "2026-09-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psTVV6bDNkMkZ2TWxCWkxXTmFaak41Y1ZOMFgxRRAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOjlMUzl3d2FvMlBZLWNaZjN5cVN0X1E%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We appreciate your honest feedback and honestly feel bad to hear you didn’t like it! But it’s totally ok! We’re glad you enjoyed the tee 🫶💕",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xab1luSjRlV0ZwWjNoUGJGbFNiRzlhTTFVNFltYxAB",
+   "stars": 2,
+   "text": "Δεν μας αρεσε.",
+   "text_en": "We didn't like it.",
+   "language": "el",
+   "date_relative": "3 months ago",
+   "date": "2026-08-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xab1luSjRlV0ZwWjNoUGJGbFNiRzlhTTFVNFltYxAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOlZoYnJ4eWFpZ3hPbFlSbG9aM1U4Ymc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xndFZIWjFVR2hVWjB4eWVtWklRVGgwUjBoMVJXYxAB",
+   "stars": 3,
+   "text": "The pie was delicious for sure, but... when you open a place around a single product, doesn't that product have to be well thought out and intricately designed? At least I would expect infused honey flavors instead of just putting crushed red pepper flakes or lemon zest on the pie. We like the drinks more. Unfortunately overpriced and overhyped. It's okay to try once or twice, yet there's nothing calling me back there.",
+   "text_en": "The pie was delicious for sure, but... when you open a place around a single product, doesn't that product have to be well thought out and intricately designed? At least I would expect infused honey flavors instead of just putting crushed red pepper flakes or lemon zest on the pie. We like the drinks more. Unfortunately overpriced and overhyped. It's okay to try once or twice, yet there's nothing calling me back there.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xndFZIWjFVR2hVWjB4eWVtWklRVGgwUjBoMVJXYxAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOlgtVHZ1UGhUZ0xyemZIQTh0R0h1RWc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for taking the time to share your feedback!\n\nWe actually couldn't agree more that a concept built around a signature product requires a great deal of thought, research and attention to detail.\n\nOur Feta Me Meli is the result of extensive research and countless tastings, from carefully selecting our feta from the southern slopes of Mount Olympus to choosing the right phyllo and developing our honey flavors.\n\nOur flavored honeys are indeed prepared through a slow infusion process, while the visible chili flakes and lemon zest are added as a finishing touch when serving.\n\nNevertheless, your feedback is valuable to us, especially if the infused flavors did not come through as distinctly as we intended.\n\nWe're happy you enjoyed the pie and our drinks, and we truly appreciate you giving our concept a try. 💛",
+    "date_relative": "a week ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsRWFHaFpWRmhSVUZWamNXdFBORTR6TlRWdWNGRRAB",
+   "stars": 5,
+   "text": "This place is awesome! Small little spot with small menu but their items are so yummy and fresh. They make everything right in front of you! If you’re gluten free you can try the yogurt w/ salt, EVOO & honeycomb. Staff were great and inviting!!",
+   "text_en": "This place is awesome! Small little spot with small menu but their items are so yummy and fresh. They make everything right in front of you! If you’re gluten free you can try the yogurt w/ salt, EVOO & honeycomb. Staff were great and inviting!!",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsRWFHaFpWRmhSVUZWamNXdFBORTR6TlRWdWNGRRAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOllEaGhZVFhRUFVjcWtPNE4zNTVucFE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "We’re so glad you enjoyed it! Thank you for sharing your experience and supporting us 🫶🏻🙏🏻",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t3NGFsWjZPRUpLWkZCWlJVeEZOemxSYTNGSU4xRRAB",
+   "stars": 5,
+   "text": "So good I had to come back the next day…twice !!!! What a great snack. Feta with honey, sesame and lemon zest is so good. Justin and the guys really took care of us. What a great bunch of people there. One of the best bites I’ve had this whole summer and in Greece. Highly recommend !",
+   "text_en": "So good I had to come back the next day…twice !!!! What a great snack. Feta with honey, sesame and lemon zest is so good. Justin and the guys really took care of us. What a great bunch of people there. One of the best bites I’ve had this whole summer and in Greece. Highly recommend !",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t3NGFsWjZPRUpLWkZCWlJVeEZOemxSYTNGSU4xRRAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOkw4alZ6OEJKZFBZRUxFNzlRa3FIN1E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "We are so happy you enjoyed it \nThank you so much for sending your experience and supporting us that means a lot to us🙏🫶",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xFMllXaFFhWG95VkZKVGQzRXRlR1pOTUZSaUxXYxAB",
+   "stars": 5,
+   "text": "Great little fried feta snack for in between.\nA bit on the pricy side for “just” for pieces but nonetheless delicious.\n\nWe’ve got the spicy one, and it’s totally doable for about everyone. The honey really tones done the spice.\n\nWe’ve waited about 5 minutes for our order, seats are spare tho.",
+   "text_en": "Great little fried feta snack for in between.\nA bit on the pricy side for “just” for pieces but nonetheless delicious.\n\nWe’ve got the spicy one, and it’s totally doable for about everyone. The honey really tones done the spice.\n\nWe’ve waited about 5 minutes for our order, seats are spare tho.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xFMllXaFFhWG95VkZKVGQzRXRlR1pOTUZSaUxXYxAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOlE2YWhQaXoyVFJTd3EteGZNMFRiLWc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "We’re glad you enjoyed it! Thank you so much for sharing your experience and supporting us 🙏💕",
+    "date_relative": "a week ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSaE16TXhSRGxwVWtScVVqbEtVMmxFYWxOclEwRRAB",
+   "stars": 5,
+   "text": "Feta Me Meli was seriously worth the hype and the wait! It was definitely my favorite snack I've tried in Greece. The texture was phenomenal!! The phyllo was so crispy and the feta inside was so gooey; so delicious! I tried the Lemon Honey ( which was my favorite )  and the Spicy Honey. Both very good! A must try for sure.",
+   "text_en": "Feta Me Meli was seriously worth the hype and the wait! It was definitely my favorite snack I've tried in Greece. The texture was phenomenal!! The phyllo was so crispy and the feta inside was so gooey; so delicious! I tried the Lemon Honey ( which was my favorite )  and the Spicy Honey. Both very good! A must try for sure.",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pSaE16TXhSRGxwVWtScVVqbEtVMmxFYWxOclEwRRAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOjRhMzMxRDlpUkRqUjlKU2lEalNrQ0E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much Andi! We truly appreciate you taking the time to share your experience and supporting us! We’re glad you enjoyed it🫶🏻🙏💕",
+    "date_relative": "a week ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4blRucDRRV1ZNWjIxWmRVeFJSbWxWVjBwWmNIYxAB",
+   "stars": 5,
+   "text": "OMG! I waited to taste this dish, and it didn't disappoint. Sweet and savory, soft and crunchy, hot and cold. Great balance. The lemon one was so yummy.\nThe hibiscus cold tea was so refreshing",
+   "text_en": "OMG! I waited to taste this dish, and it didn't disappoint. Sweet and savory, soft and crunchy, hot and cold. Great balance. The lemon one was so yummy.\nThe hibiscus cold tea was so refreshing",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t4blRucDRRV1ZNWjIxWmRVeFJSbWxWVjBwWmNIYxAB!2m1!1s0x0:0x2d5f685b953400c0!3m1!1s2@1:CAIQACodChtycF9oOkxnTnp4QWVMZ21ZdUxRRmlVV0pZcHc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for stopping by and showing us some love! Hope to see you again soon! 🍯",
+    "date_relative": "a week ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21velRUVjRTVFUzYTIxelpVOXJOblZWU2poSlkwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xZMWFVczNRVGRKWXpSdldESjJXRTAzYVZNellrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2psTVV6bDNkMkZ2TWxCWkxXTmFaak41Y1ZOMFgxRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xab1luSjRlV0ZwWjNoUGJGbFNiRzlhTTFVNFltYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xndFZIWjFVR2hVWjB4eWVtWklRVGgwUjBoMVJXYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xsRWFHaFpWRmhSVUZWamNXdFBORTR6TlRWdWNGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t3NGFsWjZPRUpLWkZCWlJVeEZOemxSYTNGSU4xRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xFMllXaFFhWG95VkZKVGQzRXRlR1pOTUZSaUxXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pSaE16TXhSRGxwVWtScVVqbEtVMmxFYWxOclEwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t4blRucDRRV1ZNWjIxWmRVeFJSbWxWVjBwWmNIYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.398312+00:00"
+}

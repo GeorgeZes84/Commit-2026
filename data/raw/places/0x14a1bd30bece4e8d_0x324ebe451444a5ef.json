@@ -1,0 +1,139 @@
+{
+ "feature_id": "0x14a1bd30bece4e8d:0x324ebe451444a5ef",
+ "place_id": "ChIJjU7OvjC9oRQR76VEFEW-TjI",
+ "cid": "3625043953981892079",
+ "kgmid": "/g/11vxcbrj8n",
+ "name": "Orrhaon Athens Apartments",
+ "category": "Property administration service",
+ "categories": [
+  "Property administration service"
+ ],
+ "address": "Miltiadou 17, Athina 105 60",
+ "address_local": "Μιλτιάδου 17, Αθήνα 105 60",
+ "lat": 37.978564299999995,
+ "lng": 23.7288003,
+ "distance_m": 26.4,
+ "rating": 4.5,
+ "review_count": 14,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd30bece4e8d:0x324ebe451444a5ef?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=3625043953981892079",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "oYdMVjtw7AE_oZDHNUDnDQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.9785818994302,
+  "pano_lng": 23.72876431232653,
+  "heading": 121.826096,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oYdMVjtw7AE_oZDHNUDnDQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=121.826096&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 3.7,
+  "bearing_pano_to_place": 121.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oYdMVjtw7AE_oZDHNUDnDQ&heading=121.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 3.7 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: service"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 1,
+  "3": 0,
+  "4": 0,
+  "5": 12
+ },
+ "reviews_skipped_reason": "only 14 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ObGQzYzFiMEptT1ZrNWFUZFROa2RZWVY5RGIxRRAB",
+   "stars": 1,
+   "text": "Terrible experience – Bed bugs and no refund or proper response\n\nWe stayed at this hotel in Athens for two nights, and unfortunately, it seriously affected the rest of our holiday in Greece.\n\nWe were bitten by bed bugs all over our bodies, and we actually saw the bed bugs in the bed. After reporting the situation to the hotel staff, they moved us to another room for the second night. However, the damage had already been done.\n\nWe had to spend money on creams and treatments for the bites, and we suffered from itching and discomfort throughout the rest of our trip around Greece, which really affected our holiday.\n\nAfter our stay, we contacted the hotel several times requesting a refund or some form of compensation for what happened and the additional expenses we incurred. Not only have they refused to offer us any refund, but they have now stopped replying to our messages altogether.\n\nWe genuinely had no intention of posting a negative review, as we wanted to give the hotel the opportunity to resolve the situation privately. However, given their lack of response and willingness to take responsibility, we feel we have no other choice but to share our experience.\n\nFinding bed bugs in a hotel bed is completely unacceptable, but the way the hotel has handled our complaint afterwards is just as disappointing.\n\nWe would definitely not recommend staying here.",
+   "text_en": "Terrible experience – Bed bugs and no refund or proper response\n\nWe stayed at this hotel in Athens for two nights, and unfortunately, it seriously affected the rest of our holiday in Greece.\n\nWe were bitten by bed bugs all over our bodies, and we actually saw the bed bugs in the bed. After reporting the situation to the hotel staff, they moved us to another room for the second night. However, the damage had already been done.\n\nWe had to spend money on creams and treatments for the bites, and we suffered from itching and discomfort throughout the rest of our trip around Greece, which really affected our holiday.\n\nAfter our stay, we contacted the hotel several times requesting a refund or some form of compensation for what happened and the additional expenses we incurred. Not only have they refused to offer us any refund, but they have now stopped replying to our messages altogether.\n\nWe genuinely had no intention of posting a negative review, as we wanted to give the hotel the opportunity to resolve the situation privately. However, given their lack of response and willingness to take responsibility, we feel we have no other choice but to share our experience.\n\nFinding bed bugs in a hotel bed is completely unacceptable, but the way the hotel has handled our complaint afterwards is just as disappointing.\n\nWe would definitely not recommend staying here.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ObGQzYzFiMEptT1ZrNWFUZFROa2RZWVY5RGIxRRAB!2m1!1s0x0:0x324ebe451444a5ef!3m1!1s2@1:CAIQACodChtycF9oOnNld3c1b0JmOVk5aTdTNkdYYV9Db1E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VNRFVtNnFVenZiMmtnRRAB",
+   "stars": 5,
+   "text": "Amazing service! The host was very kind, responsive, and helpful throughout the entire process. Truly appreciated the professional and friendly approach.",
+   "text_en": "Amazing service! The host was very kind, responsive, and helpful throughout the entire process. Truly appreciated the professional and friendly approach.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-06-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VNRFVtNnFVenZiMmtnRRAB!2m1!1s0x0:0x324ebe451444a5ef!3m1!1s2@1:CIHM0ogKEMDUm6qUzvb2kgE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ScVMwczFSM05FUzNwV1VqVlVkbVJUWTNnMGMzYxAB",
+   "stars": 5,
+   "text": "Für das was man bezahlt ist es wirklich ein gutes Apartment. Es war alles sauber, als wir angekommen waren. Das Bett war bequem und es gab sogar Netflix auf dem Fernsehern. Es ist sehr zentral gelegen. Es gab einen kleinen Mängel, dass der WC Sitz lose war, aber ansonsten war alles super.",
+   "text_en": "For the price, it's a really good apartment. Everything was clean when we arrived. The bed was comfortable, and there was even Netflix on the TVs. It's very centrally located. There was one minor issue: the toilet seat was loose, but otherwise, everything was great.",
+   "language": "de",
+   "date_relative": "2 months ago",
+   "date": "2026-09-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21ScVMwczFSM05FUzNwV1VqVlVkbVJUWTNnMGMzYxAB!2m1!1s0x0:0x324ebe451444a5ef!3m1!1s2@1:CAIQACodChtycF9oOmRqS0s1R3NES3pWUjVUdmRTY3g0c3c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCWlVtWjVZMEZFU2w5V1YyMVRjVGRoT1RSaVNsRRAB",
+   "stars": 2,
+   "text": "Επειδή έκανα την κράτηση μου τηλεφωνικός μπορώ να αφήσω μόνο εδώ σχόλιο. Το μόνο που αξίζει είναι η τοποθεσία. Αρχικά και το μεγαλύτερο μας πρόβλημα είναι το στρώμα και το κρεβάτι το οποίο είναι σαν ντιβάνι, άβολο και σκληρό, μου προκάλεσε επιπλέον φρικτούς πόνους στην μέση. Μου χάλασε όλη την ξεκούραση και την διάθεση των διακοπών μας. Επίσης στο ντουζ τα νερά πέφτουν όλα έξω με αποτέλεσμα να χρειάζεται να σφουγγαρίζουμε ξανά και ξανά. Υπάρχει και μια ζημιά στην μπαταρία του μπάνιου που φαίνεται να είναι επικίνδυνη. Τέλος η κουζίνα δεν έχει εστίες οπότε πρακτικά είναι άχρηστη. Καθαριότητα δεν διαθέτει ενδιάμεσα εκτός αν χρεωθεί επιπλέον 30€. Για εμάς που είχαμε διαμονή 6 βράδυα ήταν καταστροφικό.",
+   "text_en": "Because I made my reservation by phone I can only leave a comment here. The only thing that is worth it is the location. Initially, our biggest problem is the mattress and the bed which is like a sofa, uncomfortable and hard, it also caused me terrible back pain. It ruined all my rest and the mood of our vacation. Also in the shower the water all falls out, resulting in having to mop again and again. There is also damage to the bathroom battery which seems to be dangerous. Finally, the kitchen has no hobs so it is practically useless. There is no cleaning in between unless an additional €30 is charged. For us who had a 6 night stay it was disastrous.",
+   "language": "el",
+   "date_relative": "7 months ago",
+   "date": "2026-04-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCWlVtWjVZMEZFU2w5V1YyMVRjVGRoT1RSaVNsRRAB!2m1!1s0x0:0x324ebe451444a5ef!3m1!1s2@1:CAIQACodChtycF9oOlBZUmZ5Y0FESl9WV21TcTdhOTRiSlE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURyMksyOGNBEAE",
+   "stars": 5,
+   "text": "Evie ha sido un anfitriona de 10. El apartamento está muy bien situado, recien reformado y tiene todo lo necesario para dos personas. Evie ha estado siempre pendiente y nos ha ayudado en todo lo que hemos necesitado. Tuvimos la suerte de poder hacer el chek-in antes y el check-out más tarde por temas de horario de avión y la anfitriona no nos puso ningún problema, es más, siempre pendiente de nosotros. Nos dejó unos detalles de bienvenida también y nos ha respondido enseguida a nuestras dudas.Si algún día vuelvo a Atenas, no dudaré en volver a quedarme en este apartamento, lo recomiendo al 100%. Justo debajo del edificio hay una cervecería, muy recomendable también. No dudéis en alojaros en este lugar, no os defraudará.",
+   "text_en": "Evie was an absolutely fantastic host. The apartment is very well located, recently renovated, and has everything you need for two people. Evie was always attentive and helped us with everything we needed. We were lucky enough to be able to check in early and check out late due to flight schedules, and our host didn't give us any trouble at all; in fact, she was always looking out for us. She even left us some welcome gifts and answered our questions right away. If I ever return to Athens, I won't hesitate to stay in this apartment again; I highly recommend it. There's a brewery right below the building, which I also highly recommend. Don't hesitate to stay here; you won't be disappointed.",
+   "language": "es",
+   "date_relative": "2 years ago",
+   "date": "2024-07-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURyMksyOGNBEAE!2m1!1s0x0:0x324ebe451444a5ef!3m1!1s2@1:CIHM0ogKEICAgIDr2K28cA%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25ObGQzYzFiMEptT1ZrNWFUZFROa2RZWVY5RGIxRRAB",
+   "ChdDSUhNMG9nS0VNRFVtNnFVenZiMmtnRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21ScVMwczFSM05FUzNwV1VqVlVkbVJUWTNnMGMzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xCWlVtWjVZMEZFU2w5V1YyMVRjVGRoT1RSaVNsRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURyMksyOGNBEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:20.524742+00:00"
+}

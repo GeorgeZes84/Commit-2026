@@ -1,0 +1,228 @@
+{
+ "feature_id": "0x14a1bd3cc18910f1:0xf8cd55345f31ccf1",
+ "place_id": "ChIJ8RCJwTy9oRQR8cwxXzRVzfg",
+ "cid": "17928079375055572209",
+ "kgmid": "/g/11clsh1vcs",
+ "name": "ΔΗΜΗΤΡΗΣ ΚΑΡΑΒΕΛΗΣ",
+ "category": "Fabric store",
+ "categories": [
+  "Fabric store"
+ ],
+ "address": "ΜΙΛΤΙΑΔΟΥ 21, Miltiadou str, 21, Athina 105 60",
+ "address_local": "ΜΙΛΤΙΑΔΟΥ 21, Μιλτιάδου str, 21, Αθήνα 105 60",
+ "lat": 37.978412,
+ "lng": 23.7286161,
+ "distance_m": 47.7,
+ "rating": 4.8,
+ "review_count": 79,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3cc18910f1:0xf8cd55345f31ccf1?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=17928079375055572209",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "EJR-HNSUQ3w2x6rriGDn4g",
+  "pano_type_code": 0,
+  "pano_lat": 37.978503783525376,
+  "pano_lng": 23.728556754113484,
+  "heading": 152.99036,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EJR-HNSUQ3w2x6rriGDn4g&cb_client=search.gws-prod.grass&w=211&h=120&yaw=152.99036&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 11.5,
+  "bearing_pano_to_place": 153.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EJR-HNSUQ3w2x6rriGDn4g&heading=153.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 11.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "fabric store"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 1,
+  "3": 2,
+  "4": 4,
+  "5": 71
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCcldtRTFVREV4VG10YU5uTkdXbXA1YlcxaVNWRRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a year ago",
+   "date": "2025-07-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCcldtRTFVREV4VG10YU5uTkdXbXA1YlcxaVNWRRAB!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CAIQACodChtycF9oOjBrWmE1UDExTmtaNnNGWmp5bW1iSVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCb3ZxUjd3RRAB",
+   "stars": 2,
+   "text": "Υπέροχα υφάσματα σε καλές τιμές και ευγένεια",
+   "text_en": "Wonderful fabrics at good prices and courtesy",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2022-12-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNCb3ZxUjd3RRAB!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CIHM0ogKEICAgICBovqR7wE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNteUxmaHV3RRAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "4 years ago",
+   "date": "2021-12-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNteUxmaHV3RRAB!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CIHM0ogKEICAgICmyLfhuwE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ4MDU2UmZ3EAE",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "6 years ago",
+   "date": "2020-07-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ4MDU2UmZ3EAE!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CIHM0ogKEICAgID8056Rfw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR5cGVXZVpnEAE",
+   "stars": 4,
+   "text": "Δεν γμωρίζω το κατάστημα, δείτε ένα γκράφιτι σε ΚΑΦΑΟ κοντά",
+   "text_en": "I don't give a damn about the store, see a graffiti on a KAFAO nearby",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-03-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR5cGVXZVpnEAE!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CIHM0ogKEICAgIDypeWeZg%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNwbE03STZnRRAB",
+   "stars": 5,
+   "text": "Found this shop on Google when I was at home in England. It had good reviews, so I visited it when I was in Athens. It was just as the reviews said... very nice shop and very helpful (English speaking) staff.  I bought fabric and they gave me a small discount, maybe because I came all the way from England especially. Thanks 😊",
+   "text_en": "Found this shop on Google when I was at home in England. It had good reviews, so I visited it when I was in Athens. It was just as the reviews said... very nice shop and very helpful (English speaking) staff.  I bought fabric and they gave me a small discount, maybe because I came all the way from England especially. Thanks 😊",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-07-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNwbE03STZnRRAB!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CIHM0ogKEICAgICplM7I6gE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much!",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNPcHRDM1JREAE",
+   "stars": 5,
+   "text": "Oh my goodness, where to begin? I never had such a positive interaction in a small business in my life! I stopped by ΔΗΜΗΤΡΗΣ ΚΑΡΑΒΕΛΗΣ last week with my fiancé while we were in Athens. I heard that Athens had a lot of great fabric stores, and this one came up when I searched for one. From the moment I walked in, they treated me like an old friend. I went specifically to purchase fabric for my wedding dress, and the wonderful owner and assistant suggested I visit the equally wonderful store down the street for lace, then come back so they could match the lace to the fabric. When I walked back in, they had a lot of white fabrics to choose from! They made the whole process easy, fun, and a wonderful memory to have of our trip to Greece. I can't wait to show them the finished dress next year! ευχαριστώ! :-)",
+   "text_en": "Oh my goodness, where to begin? I never had such a positive interaction in a small business in my life! I stopped by ΔΗΜΗΤΡΗΣ ΚΑΡΑΒΕΛΗΣ last week with my fiancé while we were in Athens. I heard that Athens had a lot of great fabric stores, and this one came up when I searched for one. From the moment I walked in, they treated me like an old friend. I went specifically to purchase fabric for my wedding dress, and the wonderful owner and assistant suggested I visit the equally wonderful store down the street for lace, then come back so they could match the lace to the fabric. When I walked back in, they had a lot of white fabrics to choose from! They made the whole process easy, fun, and a wonderful memory to have of our trip to Greece. I can't wait to show them the finished dress next year! ευχαριστώ! :-)",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-06-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNPcHRDM1JREAE!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CIHM0ogKEICAgICOptC3RQ%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21JMlNETnVXRGwxT1d0dk1FVXdUMUpLV0RWTGJrRRAB",
+   "stars": 5,
+   "text": "Καταπληκτικά υφάσματα που παρήγγειλα για να κανω χριστουγεννιατικα στολίδια!! Πολύ καλή εξυπηρέτηση! Και μεσα σε 1-2 μερες τα παρέλαβα!!",
+   "text_en": "Amazing fabrics that I ordered to make Christmas ornaments!! Very good service! And within 1-2 days I received them!!",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21JMlNETnVXRGwxT1d0dk1FVXdUMUpLV0RWTGJrRRAB!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CAIQACodChtycF9oOmI2SDNuWDl1OWtvMEUwT1JKWDVLbkE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxb1RXaFFiV1pRU1RVM1lWQlVabTlFUjJ0VlZGRRAB",
+   "stars": 5,
+   "text": "Μεγάλη ποικιλία και επαγγελματισμός. Τους εξήγησα τι ήθελα και με κατατοπισαμ πλήρως. Μου κάνανε και πολύ καλή τιμή!",
+   "text_en": "Great variety and professionalism. I explained what I wanted and they fully explained it to me. They also gave me a very good price!",
+   "language": "el",
+   "date_relative": "5 months ago",
+   "date": "2026-06-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxb1RXaFFiV1pRU1RVM1lWQlVabTlFUjJ0VlZGRRAB!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CAIQACodChtycF9oOk1oTWhQbWZQSTU3YVBUZm9ER2tVVFE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Ευχαριστούμε πολύ!",
+    "date_relative": "5 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tJdFFUWjNPVXB3UWtOcWFITlRVRU4yTFRGYWFsRRAB",
+   "stars": 5,
+   "text": "Οι επιλογές στα υφάσματα είναι πάρα πολλές και πολύ ωραίες! Η ποιότητα τους άψογη.\nΚάτι που επίσης ξεχωρίζει είναι η ευγένεια του Ανέστη και η εξυπηρετικότητα του!\nΜείναμε πολύ ευχαριστημένες και εννοείται ότι προτείνουμε το κατάστημα!\nΕυχαριστούμε πολύ!",
+   "text_en": "The fabric choices are many and very beautiful! Their quality is impeccable.\nSomething that also stands out is Anestis' kindness and helpfulness!\nWe were very pleased and of course we recommend the store!\nThank you very much!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-11-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tJdFFUWjNPVXB3UWtOcWFITlRVRU4yTFRGYWFsRRAB!2m1!1s0x0:0xf8cd55345f31ccf1!3m1!1s2@1:CAIQACodChtycF9oOkItQTZ3OUpwQkNqaHNTUEN2LTFaalE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πάρα πολύ!!",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCcldtRTFVREV4VG10YU5uTkdXbXA1YlcxaVNWRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNCb3ZxUjd3RRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNteUxmaHV3RRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ4MDU2UmZ3EAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUR5cGVXZVpnEAE"
+  ],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNwbE03STZnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNPcHRDM1JREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT21JMlNETnVXRGwxT1d0dk1FVXdUMUpLV0RWTGJrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2sxb1RXaFFiV1pRU1RVM1lWQlVabTlFUjJ0VlZGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tJdFFUWjNPVXB3UWtOcWFITlRVRU4yTFRGYWFsRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.374847+00:00"
+}

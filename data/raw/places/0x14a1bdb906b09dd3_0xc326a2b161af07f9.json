@@ -1,0 +1,94 @@
+{
+ "feature_id": "0x14a1bdb906b09dd3:0xc326a2b161af07f9",
+ "place_id": "ChIJ052wBrm9oRQR-QevYbGiJsM",
+ "cid": "14062105769242724345",
+ "kgmid": "/g/11vbrpfc3r",
+ "name": "Georgoulias Theodore-NTANY-Θ Γεωργούλιας",
+ "category": "Clothing store",
+ "categories": [
+  "Clothing store"
+ ],
+ "address": "Miltiadou 10, Athina 105 60",
+ "address_local": "Μιλτιάδου 10, Αθήνα 105 60",
+ "lat": 37.9787004,
+ "lng": 23.72917,
+ "distance_m": 11.5,
+ "rating": 5,
+ "review_count": 2,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdb906b09dd3:0xc326a2b161af07f9?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=14062105769242724345",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "vqMx8VS5_i1Hj_CIxzSgoQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.97867586807103,
+  "pano_lng": 23.729137753475314,
+  "heading": 46.038204,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vqMx8VS5_i1Hj_CIxzSgoQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=46.038204&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 3.9,
+  "bearing_pano_to_place": 46.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vqMx8VS5_i1Hj_CIxzSgoQ&heading=46.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 3.9 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "reviews_skipped_reason": "only 2 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KalRFaEJZblpsTnpkeWRURnBUV3hGV1RoWU5VRRAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "3 months ago",
+   "date": "2026-08-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KalRFaEJZblpsTnpkeWRURnBUV3hGV1RoWU5VRRAB!2m1!1s0x0:0xc326a2b161af07f9!3m1!1s2@1:CAIQACodChtycF9oOmJjTEhBYnZlNzdydTFpTWxFWThYNUE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25reGIydzViazQwVDIxd1IxZGxhR0ZzVnpSck1FRRAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "11 months ago",
+   "date": "2025-12-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25reGIydzViazQwVDIxd1IxZGxhR0ZzVnpSck1FRRAB!2m1!1s0x0:0xc326a2b161af07f9!3m1!1s2@1:CAIQACodChtycF9oOnkxb2w5bk40T21wR1dlaGFsVzRrMEE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21KalRFaEJZblpsTnpkeWRURnBUV3hGV1RoWU5VRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25reGIydzViazQwVDIxd1IxZGxhR0ZzVnpSck1FRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:40.343145+00:00"
+}

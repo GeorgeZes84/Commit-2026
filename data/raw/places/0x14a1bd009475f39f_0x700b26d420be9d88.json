@@ -1,0 +1,230 @@
+{
+ "feature_id": "0x14a1bd009475f39f:0x700b26d420be9d88",
+ "place_id": "ChIJn_N1lAC9oRQRiJ2-INQmC3A",
+ "cid": "8073589449516031368",
+ "kgmid": "/g/11h7bg480f",
+ "name": "Aida βαπτιστικά 🌸",
+ "category": "Children's clothing store",
+ "categories": [
+  "Children's clothing store"
+ ],
+ "address": "Agiou Markou 15, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 15, Αθήνα 105 60",
+ "lat": 37.978395,
+ "lng": 23.7290195,
+ "distance_m": 25.3,
+ "rating": 4.9,
+ "review_count": 134,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd009475f39f:0x700b26d420be9d88?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8073589449516031368",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "xfO6X0s8SqpCWV-8JxDDHw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97843312291174,
+  "pano_lng": 23.729147014594574,
+  "heading": 249.20224,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xfO6X0s8SqpCWV-8JxDDHw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=249.20224&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 12.0,
+  "bearing_pano_to_place": 249.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xfO6X0s8SqpCWV-8JxDDHw&heading=249.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 12.0 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 3,
+  "2": 0,
+  "3": 3,
+  "4": 1,
+  "5": 127
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4VFVVZEhRVFJOWkRKV1RGcGtVRlY1VXpRM2JYYxAB",
+   "stars": 1,
+   "text": "Τι να προ το πώ για την συγκεκριμένη εξυπηρέτιση ,θέλαμε εξαρχείς συγκεκριμένα πράγματα και οταν πήγαμε 3 μερες πριν την βάπτιση να παραλάβουμε ηταν τα περισσότερα λάθος ,μια ζυτήσαμε μανίκια  κοντά στο ρουχαλάκι τα οποια μας ειπαν οτι γίνεται να φτιαχτουν στην αρχή και δεν φτιάχτικαν, μετά μας έδωσαν λάθος νούμερο παππούτσια και αλλο σχέδιο απο αυτο που είχαμε επιλέξει γιατι πείραν την απόφαση εκ καταστήματος οτι το συγκεκριμένο σχέδιο ταιριάζει  με το ρούχο ..\nΟι κάλτσες απο την αλλη χειμωνιάτικες για τώρα το καλοκαίρι και στο τελος οταν πηγε η κουμπάρα να παραλάβει και μας ειχαν πει οτι θα στολιζε ενα τσαντάκι ως δώρο για την μικρή , που αυτο ήταν αστόλιστο στην τελική της πούλησαν πνεύμα οτι και καλά πως κάνετε ετσι αυτο το παίρνετε δώρο.. μα περισσότερο απογοητευμένη με τις πετσέτες και τα λαδόπανα που με το πρωτο πλύσιμο στο χέρι φύγαν ολα τα κεντητά που θα επρεπε να ειναι αυτονόητο εφόσον πρεπει να καθαριστούν μετά το μυστήριο έπρεπε να ειναι ΡΑΜΜΕΝΑ και οχι ΚΟΛΛΗΜΕΝΑ!!!!και δεν ζητήσαμε και καποια έκπτωση!!!Κακή προτίμιση καταστήματος μα πάνω απο όλα εξυπηρετησης δεν το συστήνω...😟",
+   "text_en": "What can I say about this particular service, we wanted specific things from the beginning and when we went 3 days before the baptism to pick it up, most of them were wrong, one time we sewed sleeves near the dress which they told us could be made at the beginning and they didn't, then they gave us the wrong size shoes and a different design than the one we had chosen because they had decided in the store that the specific design matches the dress..\nThe socks from the other winter ones for now in the summer and in the end when the maid of honor went to pick it up and they had told us that she would decorate a bag as a gift for the little one, which was undecorated in the end they sold her the spirit that well how do you do it so you get this as a gift.. but more disappointed with the towels and oilcloths that with the first hand wash All the embroidery was gone, which should have been obvious since it had to be cleaned after the ceremony, it should have been SEWN and not GLUED!!!! and we didn't ask for any discount!!! Bad store preference but above all service I don't recommend it...😟",
+   "language": "el",
+   "date_relative": "4 months ago",
+   "date": "2026-07-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t4VFVVZEhRVFJOWkRKV1RGcGtVRlY1VXpRM2JYYxAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CAIQACodChtycF9oOkxTUUdHQTRNZDJWTFpkUFV5UzQ3bXc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Λυπούμαστε που δεν μείνατε ικανοποιημένη και κάνετε κρητική ξανά από άλλον λογαριασμό. Ωστόσο, προς αποκατάσταση της αλήθειας, θα θέλαμε να διευκρινίσουμε ορισμένα σημεία.\nΤα προϊόντα παραλήφθηκαν από το κατάστημά μας, ελέγχθηκαν από εσάς πριν την παραλαβή και δεν διατυπώθηκε κάποια ένσταση εκείνη τη στιγμή.\nΌσον αφορά το λαδόπανο και τις πετσέτες, από την πρώτη στιγμή ενημερώνουμε όλους τους πελάτες μας ότι κεντημένο είναι μόνο το όνομα. Τα υπόλοιπα διακοσμητικά στοιχεία είναι εφαρμογές και όχι κεντήματα, κάτι που γνωστοποιείται εξαρχής και δεν αποκρύπτεται ποτέ.Επίσης, το τσαντάκι αποτελεί δώρο του πακέτου και διατίθεται με συγκεκριμένο στολισμό. Παρόλα αυτά, ανταποκριθήκαμε στο επιπλέον αίτημά σας και προχωρήσαμε σε πρόσθετο στολισμό χωρίς επιβάρυνση.\nΣεβόμαστε κάθε κριτική όταν ανταποκρίνεται στα πραγματικά γεγονότα. Για τον λόγο αυτό θεωρούμε σημαντικό να αποσαφηνίζονται οι πληροφορίες, ώστε οι μελλοντικοί πελάτες να έχουν μια αντικειμενική εικόνα της εξυπηρέτησης που προσφέρουμε.",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsTlFsTjJTSGgxTkdkUGRGQkJkbko1Y1U1NllXYxAB",
+   "stars": 1,
+   "text": "Πολύ ωραία βαπτιστικά και σχέδια. Θα θέλαμε όμως την ημέρα της βάπτισης το φόρεμα να κάνει στη μικρή αλλιώς ποιο το νόημα. Τόσα λεφτά κρίμα. Το φόρεμα ήταν μικρο, το φερμουάρ δε κούμπωνε και ήταν επίσης πολύ κοντό για το σχέδιο του. Σαν να μην έφτανε αυτό στο ένα λεπτό που φόρεσε το παιδί τα παπούτσια φύγανε και τα δύο φιογκακια. Επισης το μαρτυρικό της νονάς με το που το φόρεσε ξεφλουδίστηκε και δεν έγραφε πια νονά από το πρώτο λεπτό. Τελευταίο και εξίσου σημαντικό μη πάτε με διπλό όνομα βάπτισης γιατί χρεώνεται έξτρα στη πετσέτα!!! Ειναι ένα μυστήριο που θες να το θυμάσαι, σίγουρα όχι για την έλλειψη επαγγελματισμού των κυριών που φρόντισαν τα βαπτιστικά. Πραγματικά λυπάμαι. Να προσθέσω ότι τα μέτρα είχαν δοθεί σωστά και με αέρα.",
+   "text_en": "Very nice baptismal dresses and designs. But on the day of the baptism, we would like the dress to fit the little one, otherwise what's the point. So much money, what a shame. The dress was small, the zipper wouldn't close and it was also too short for its design. As if that wasn't enough, the minute the child put it on, both bows came off. Also, the godmother's baptismal certificate peeled off as soon as she put it on and didn't say godmother from the first minute. Last and equally important, don't go with a double baptismal name because it's charged extra on the towel!!! It's a mystery you want to remember, certainly not because of the lack of professionalism of the ladies who took care of the baptismal dresses. I'm really sorry. I should add that the measurements were given correctly and with air.",
+   "language": "el",
+   "date_relative": "Edited 7 months ago",
+   "date": "2026-05-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsTlFsTjJTSGgxTkdkUGRGQkJkbko1Y1U1NllXYxAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CAIQACodChtycF9oOklNQlN2SHh1NGdPdFBBdnJ5cU56YWc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Ευχαριστούμε πολύ ",
+    "date_relative": "6 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sSVNGOWphSE5EYWkxT1lXczJaR1ZPYXpNd1JGRRAB",
+   "stars": 1,
+   "text": "Δεν προτείνω το μαγαζί για κανένα λόγο κοροϊδεύουν τον κόσμο...πήγε η αδερφή μου έκλεισε τα βαφτιστικα και όταν πήγε η νονά να τα πάρει της έδωσαν αλλά και πούλαγαν και πνεύμα.... Είχαμε πει να κεντησουν λουλούδια στα σεντόνια και μόλις τα πληναμε στο χέρι έφυγαν όλα από πάνω γιατί απλά τα είχαν κολλήσει.... απαράδεκτη τελείως....και πολλά άλλα...ούτε το ένα αστέρι δεν αξίζουν",
+   "text_en": "I do not recommend the shop for any reason, they are making fun of people... my sister went and closed the baptismal certificates and when the godmother went to get them they gave her but they also sold spirits.... We had asked them to embroider flowers on the sheets and as soon as we washed them by hand, they all came off because they were simply stuck to them.... completely unacceptable.... and many more... they do not deserve even one star",
+   "language": "el",
+   "date_relative": "5 months ago",
+   "date": "2026-06-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sSVNGOWphSE5EYWkxT1lXczJaR1ZPYXpNd1JGRRAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CAIQACodChtycF9oOnlISF9jaHNDai1OYWs2ZGVOazMwRFE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Λυπούμαστε που μείνατε δυσαρεστημένοι, ωστόσο οφείλουμε να αποκαταστήσουμε ορισμένα πραγματικά περιστατικά. Τα βαφτιστικά δεν σας στάλθηκαν ούτε παραδόθηκαν χωρίς προηγούμενη έγκριση.Η αγορά πραγματοποιήθηκε αφού τα είδατε από κοντά και τα επιλέξατε εσείς οι ίδιοι στο κατάστημα μας. Δεν δόθηκε τίποτα με το ζόρι. \nΕπίσης το λουλούδι που αναφέρετε δεν αποτελεί κέντημα, αλλά χειροποίητο διακοσμητικό στοιχείο το οποίο τοποθετείται πάνω στο λαδοπανο, όπως ακριβώς σας είχε παρουσιαστεί και συμφωνηθεί κατά την παραγγελία.\nΣεβόμαστε κάθε κρητική όταν ανταποκρίνεται στα πραγματικά γεγονότα, όμως δεν μπορούμε να συμφωνήσουμε με ισχυρισμούς που δεν ανταποκρίνονται στην πραγματικότητα.\nΠαραμένουμε πάντα στην διάθεση των πελατών μας!",
+    "date_relative": "5 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tzeVpITTVlbkp1VGxWalMzbDJkbWc1VlZOUmJIYxAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a year ago",
+   "date": "2025-09-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tzeVpITTVlbkp1VGxWalMzbDJkbWc1VlZOUmJIYxAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CAIQACodChtycF9oOksyZHM5enJuTlVjS3l2dmg5VVNRbHc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε ",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQycmVDdTh3RRAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "4 years ago",
+   "date": "2022-05-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQycmVDdTh3RRAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CIHM0ogKEICAgID2reCu8wE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστώ !",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURibUxYaWhBRRAB",
+   "stars": 5,
+   "text": "What an amazing experience!!\nYou girls are the best! ❤️",
+   "text_en": "What an amazing experience!!\nYou girls are the best! ❤️",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-08-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURibUxYaWhBRRAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CIHM0ogKEICAgIDbmLXihAE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Ευχαριστούμε πολύ🥰",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkU1VGZzJZMGsyVG1JMVpWOW1NaTFzUkZCVWNHYxAB",
+   "stars": 5,
+   "text": "Πήραμε από εκεί τα βαφτιστικά της μικρής μας.Παρόλο που είμαστε σε νησί, η εξυπηρέτηση ήταν άψογη και άμεση (εδώ αξίζει να σημειωθεί ότι για τους ανθρώπους του καταστήματος όλο αυτό συνέπεσε με μια περίοδο πένθους και παρόλαυτα, δεν υπήρξε καμία μα καμία διαφορά στον επαγγελματισμό, ήταν πάντα εκεί διαθέσιμοι ακόμα και τις δύσκολες τους μέρες).Χρειάστηκε να αλλάξουμε νούμερο στο ρουχαλακι και πάλι μας έδωσαν το ελεύθερο να κρατήσουμε και τα δύο νούμερα για ασφάλεια μέχρι να ολοκληρωθεί η βάφτιση.Αν ετοιμάζετε βάφτιση, εμπιστευτείτε τους, αξίζει!",
+   "text_en": "We got our little girl's baptismal dresses from there. Even though we are on an island, the service was impeccable and prompt (it is worth noting here that for the people at the store this all coincided with a period of mourning and despite this, there was no difference in professionalism, they were always there available even on their difficult days). We needed to change the size of the dress and again they gave us the freedom to keep both sizes for safety until the baptism was completed. If you are preparing a baptism, trust them, it is worth it!",
+   "language": "el",
+   "date_relative": "6 months ago",
+   "date": "2026-05-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkU1VGZzJZMGsyVG1JMVpWOW1NaTFzUkZCVWNHYxAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CAIQACodChtycF9oOkdSUFg2Y0k2TmI1ZV9mMi1sRFBUcGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Μας συγκινείτε 🙏.Ευχαριστούμε πάρα πολύ για την εμπιστοσύνη και την προτίμηση 🥰",
+    "date_relative": "6 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTURvczlPX2xRRRAB",
+   "stars": 5,
+   "text": "Εξαιρετική εξυπηρέτηση και υπέροχα προϊόντα! Ήρθαμε από τη Γερμανία για να αγοράσουμε βαπτιστικό φόρεμα και παπουτσάκια και μείναμε απόλυτα ικανοποιημένοι. Όλα ήταν υπέροχα, άριστης ποιότητας και με μεγάλη προσοχή στη λεπτομέρεια. Το προσωπικό ήταν πολύ ευγενικό και εξυπηρετικό. Το προτείνουμε ανεπιφύλακτα!",
+   "text_en": "Excellent service and wonderful products! We came from Germany to buy a christening dress and shoes and were completely satisfied. Everything was wonderful, excellent quality and with great attention to detail. The staff was very kind and helpful. We highly recommend it!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-04-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTURvczlPX2xRRRAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CIHM0ogKEICAgMDos9O_lQE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Ευχαριστούμε πάρα πολύ ❤️",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201SlNteDZRbnBVYlZsVlRFbzJVazU0T1dwRGNsRRAB",
+   "stars": 5,
+   "text": "Καλησπέρα,\nΠήραμε τα βαπτιστικά της μικρής Αριάδνης μας από το Αida Vaptistika...κ το πακέτο ήταν υπέροχο🥰.\nΠοιότητα, τιμή, ευελιξία κ προσαρμογή σε όλες τις απαιτήσεις μας.\nΕυχαριστούμε για την δουλειά που κάνατε κ την εξαιρετική εξυπηρέτηση σας.\nΤο συνιστούμε σε όλους, με κλειστά τα μάτια 👍🏼",
+   "text_en": "Good evening,\nWe got our little Ariadne's baptismal certificate from Aida Vaptistika...and the package was wonderful🥰.\nQuality, price, flexibility and adaptation to all our requirements.\nThank you for the work you did and your excellent service.\nWe recommend it to everyone, with our eyes closed 👍🏼",
+   "language": "el",
+   "date_relative": "4 months ago",
+   "date": "2026-08-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201SlNteDZRbnBVYlZsVlRFbzJVazU0T1dwRGNsRRAB!2m1!1s0x0:0x700b26d420be9d88!3m1!1s2@1:CAIQACodChtycF9oOm5JSmx6QnpUbVlVTEo2Uk54OWpDclE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Ευχαριστούμε πάρα πολύ για την προτίμηση και τη εμπιστοσύνη 🙏❤️",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2t4VFVVZEhRVFJOWkRKV1RGcGtVRlY1VXpRM2JYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tsTlFsTjJTSGgxTkdkUGRGQkJkbko1Y1U1NllXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sSVNGOWphSE5EYWkxT1lXczJaR1ZPYXpNd1JGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tzeVpITTVlbkp1VGxWalMzbDJkbWc1VlZOUmJIYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUQycmVDdTh3RRAB"
+  ],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSURibUxYaWhBRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkU1VGZzJZMGsyVG1JMVpWOW1NaTFzUkZCVWNHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t4VFVVZEhRVFJOWkRKV1RGcGtVRlY1VXpRM2JYYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnTURvczlPX2xRRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT201SlNteDZRbnBVYlZsVlRFbzJVazU0T1dwRGNsRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.359851+00:00"
+}

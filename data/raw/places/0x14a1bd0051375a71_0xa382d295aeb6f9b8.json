@@ -1,0 +1,139 @@
+{
+ "feature_id": "0x14a1bd0051375a71:0xa382d295aeb6f9b8",
+ "place_id": "ChIJcVo3UQC9oRQRuPm2rpXSgqM",
+ "cid": "11782211115477825976",
+ "kgmid": "/g/11zhwt5gpx",
+ "name": "SUN MARCO APARTMENTS IN ATHENS",
+ "category": "Homestay",
+ "categories": [
+  "Homestay"
+ ],
+ "address": "Agiou Markou 11, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 11, Αθήνα 105 60",
+ "lat": 37.978355199999996,
+ "lng": 23.7291053,
+ "distance_m": 28.9,
+ "rating": 4.7,
+ "review_count": 18,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd0051375a71:0xa382d295aeb6f9b8?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=11782211115477825976",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "R6ysIDr9bL5KYZk8EoXZ9Q",
+  "pano_type_code": 0,
+  "pano_lat": 37.97834960254349,
+  "pano_lng": 23.72919322939321,
+  "heading": 274.62924,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=R6ysIDr9bL5KYZk8EoXZ9Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=274.62924&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.7,
+  "bearing_pano_to_place": 274.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R6ysIDr9bL5KYZk8EoXZ9Q&heading=274.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 1,
+  "evidence": [
+   "pano 7.7 m from place pin (<=25 m)",
+   "category neither clearly storefront nor office"
+  ]
+ },
+ "found_by": [
+  "hotel"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 4,
+  "5": 13
+ },
+ "reviews_skipped_reason": "only 18 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w4M09FRnpZa1ZaUkROeVVXNUdMWFJsTFZsc1pYYxAB",
+   "stars": 4,
+   "text": "Newly renovated apartments, all looks absolutely amazing, well equipped, great service through WhatsApp which was very helpful and close to everything! The only thing that could have been better was the pillows on the bed, but other than that, a big 9.5 out of 10!! We already recommended the place to some friends and strangers in the restaurant 😁",
+   "text_en": "Newly renovated apartments, all looks absolutely amazing, well equipped, great service through WhatsApp which was very helpful and close to everything! The only thing that could have been better was the pillows on the bed, but other than that, a big 9.5 out of 10!! We already recommended the place to some friends and strangers in the restaurant 😁",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w4M09FRnpZa1ZaUkROeVVXNUdMWFJsTFZsc1pYYxAB!2m1!1s0x0:0xa382d295aeb6f9b8!3m1!1s2@1:CAIQACodChtycF9oOl83OEFzYkVZRDNyUW5GLXRlLVlsZXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SZlFrNW9URlJQTUZOSVozaGZNRTUwVEZWd2VYYxAB",
+   "stars": 5,
+   "text": "nice apartment in walking distance to everything you would like to see",
+   "text_en": "nice apartment in walking distance to everything you would like to see",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25SZlFrNW9URlJQTUZOSVozaGZNRTUwVEZWd2VYYxAB!2m1!1s0x0:0xa382d295aeb6f9b8!3m1!1s2@1:CAIQACodChtycF9oOnRfQk5oTFRPMFNIZ3hfME50TFVweXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GNlluSkVaRXhKUVZkR1lrRk1abFJQVjJFNFNuYxAB",
+   "stars": 5,
+   "text": "Amazing!!",
+   "text_en": "Amazing!!",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GNlluSkVaRXhKUVZkR1lrRk1abFJQVjJFNFNuYxAB!2m1!1s0x0:0xa382d295aeb6f9b8!3m1!1s2@1:CAIQACodChtycF9oOnF6YnJEZExJQVdGYkFMZlRPV2E4Snc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SQlpGTjVkazF2ZG5oTlpVMWxPVmRsV0RKRVRYYxAB",
+   "stars": 4,
+   "text": "L'emplacement est absolument idéal dans un quartier piéton et vivant, à 15/20 mns à pieds de l'Acropole.\nL'entrée est surprenante mais la chambre est confortable.\nLe petit déjeuner n'est pas sur place et n'est pas terrible.\nSinon je recommande le rapport qualité prix.",
+   "text_en": "The location is absolutely ideal in a lively pedestrian area, a 15-20 minute walk from the Acropolis.\n\nThe entrance is unusual, but the room is comfortable.\nBreakfast isn't served on-site and isn't great.\n\nOtherwise, I recommend it for its value for money.",
+   "language": "fr",
+   "date_relative": "a month ago",
+   "date": "2026-10-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SQlpGTjVkazF2ZG5oTlpVMWxPVmRsV0RKRVRYYxAB!2m1!1s0x0:0xa382d295aeb6f9b8!3m1!1s2@1:CAIQACodChtycF9oOmRBZFN5dk1vdnhNZU1lOVdlWDJETXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pFeWQyeDVSVWhwVGtORVpXbE5WMG90V25kaGVrRRAB",
+   "stars": 4,
+   "text": "Ottimo appartamento: in zona centrale, ampio a sufficienza per due persone, con molti comfort e pulito. Peccato sia situato in un edificio non proprio ben tenuto (la galleria d'ingresso e i primi due piani di scale sono fatiscenti).\nSe prendete la colazione inclusa, viene servita in un bar lì vicino quindi non comodissimo rispetto ad un hotel ma, d'altra parte, è un appartamento quindi ben venga la possibilità di averla.\nChiare e precise le istruzioni per arrivare ed accedere. Via WhatsApp rispondo subito.\nConsigliato",
+   "text_en": "Excellent apartment: centrally located, spacious enough for two people, with plenty of amenities and clean. It's a shame it's located in a poorly maintained building (the entrance gallery and the first two flights of stairs are dilapidated).\nIf you book breakfast, it's served at a nearby café, so it's not exactly convenient compared to a hotel. But then again, it's an apartment, so the option is welcome.\nThe instructions for arriving and accessing the apartment were clear and precise. I responded promptly via WhatsApp.\nRecommended",
+   "language": "it",
+   "date_relative": "7 months ago",
+   "date": "2026-04-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pFeWQyeDVSVWhwVGtORVpXbE5WMG90V25kaGVrRRAB!2m1!1s0x0:0xa382d295aeb6f9b8!3m1!1s2@1:CAIQACodChtycF9oOjEyd2x5RUhpTkNEZWlNV0otWndhekE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2w4M09FRnpZa1ZaUkROeVVXNUdMWFJsTFZsc1pYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25SZlFrNW9URlJQTUZOSVozaGZNRTUwVEZWd2VYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25GNlluSkVaRXhKUVZkR1lrRk1abFJQVjJFNFNuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21SQlpGTjVkazF2ZG5oTlpVMWxPVmRsV0RKRVRYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pFeWQyeDVSVWhwVGtORVpXbE5WMG90V25kaGVrRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:34.065169+00:00"
+}

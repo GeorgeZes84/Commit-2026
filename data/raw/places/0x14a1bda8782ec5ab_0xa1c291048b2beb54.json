@@ -1,0 +1,234 @@
+{
+ "feature_id": "0x14a1bda8782ec5ab:0xa1c291048b2beb54",
+ "place_id": "ChIJq8UueKi9oRQRVOsriwSRwqE",
+ "cid": "11656038234289072980",
+ "kgmid": "/g/11x65wj4t7",
+ "name": "Dinette Downtown Athens",
+ "category": "Health food restaurant",
+ "categories": [
+  "Health food restaurant",
+  "Açaí shop",
+  "Coffee shop",
+  "Juice shop"
+ ],
+ "address": "Miltiadou 11, Athina 105 60",
+ "address_local": "Μιλτιάδου 11, Αθήνα 105 60",
+ "lat": 37.9785932,
+ "lng": 23.7292785,
+ "distance_m": 16.3,
+ "rating": 4.7,
+ "review_count": 58,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bda8782ec5ab:0xa1c291048b2beb54?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=11656038234289072980",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "D3S_SrdtV-U1euEZwb1CuQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.97867909242478,
+  "pano_lng": 23.72925151995867,
+  "heading": 166.10214,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=D3S_SrdtV-U1euEZwb1CuQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=166.10214&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 9.8,
+  "bearing_pano_to_place": 166.1,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D3S_SrdtV-U1euEZwb1CuQ&heading=166.1&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 9.8 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,coffee,shop"
+  ]
+ },
+ "found_by": [
+  "restaurants",
+  "cafe",
+  "coffee shop",
+  "fast food",
+  "gym"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 2,
+  "3": 2,
+  "4": 3,
+  "5": 50
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201b1VFRlBNMnRYVG01T01rOXNkR1JyVjJGbWJIYxAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 months ago",
+   "date": "2026-04-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201b1VFRlBNMnRYVG01T01rOXNkR1JyVjJGbWJIYxAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOm5oUEFPM2tXTm5OMk9sdGRrV2FmbHc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsVGQwWllUWHBRU25STWIwRXhXV04wU3pWNFowRRAB",
+   "stars": 2,
+   "text": "We came to get breakfast here at 10:00 in the morning. The place was already open for 2 hours. We ordered the Acai classic bowl, but when we got it, all the fruit and parts of the Acai were still frozen. That’s really bad for a breakfast place.",
+   "text_en": "We came to get breakfast here at 10:00 in the morning. The place was already open for 2 hours. We ordered the Acai classic bowl, but when we got it, all the fruit and parts of the Acai were still frozen. That’s really bad for a breakfast place.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-10-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsVGQwWllUWHBRU25STWIwRXhXV04wU3pWNFowRRAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOllTd0ZYTXpQSnRMb0ExWWN0SzV4Z0E%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Good morning, and thank you for your honest feedback.\n\nWe're sorry your Açaí Classic didn't live up to expectations. Our açaí base is served chilled with a thick, sorbet-like texture, which is how a real açaí bowl should taste. But hard, icy pieces in the base and frozen fruit on top are not acceptable, and that's on us.\n\nWe've shared this with our team and are reviewing our morning prep so every bowl is consistent from the moment we open.\n\nWe'd be glad to welcome you back and show you what our Açaí Classic is really like. Just send us a message or mention this review on your next visit, and it's on us.\n\nWarm regards,\nThe Dinette Team.",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaU1ZreHJaMjF2VFZKMVEzRTNUMEpsWTNwcFpXYxAB",
+   "stars": 2,
+   "text": "Το πιο άνοστο tortilla wrap που έχω φάει στη ζωή μου. Για την ακρίβεια που δεν έχω φάει, καθώς μετά τις πρώτες 2 μπουκιές το πέταξα. Το smoothie καλύτερο αλλά κι αυτό αρκετά άγευστο… κρίμα.\n\nΥΓ. Σε συνέχεια της απάντησης σας που φανταζόμουν ότι θα ήταν κάπως έτσι, ως επαγγελματίες της εστίασης θα έπρεπε να γνωρίζετε ότι οι «καθαρές πρώτες ύλες» δεν σημαίνει ότι είναι άνοστες ή βαρετές, εφόσον είναι φρέσκες και ποιοτικές. Απεναντίας θα έλεγα. Για να παρήγγειλα από το κατάστημα σας, προφανώς μου αρέσει κι έχω δοκιμάσει πολλές φορές υγιεινές επιλογές φαγητού που σας πληροφορώ ότι μπορούν να είναι πολύ νόστιμες και καθόλου βαρετές.",
+   "text_en": "The most tasteless tortilla wrap I have ever eaten. To be precise, I haven’t eaten one, as I threw it away after the first 2 bites. The smoothie was better but also quite tasteless… shame.\n\nPS. Following on from your answer, which I imagined would be something like this, as catering professionals you should know that “clean ingredients” do not mean they are tasteless or boring, as long as they are fresh and of high quality. On the contrary, I would say. In order to order from your store, I obviously like and have tried many times healthy food options that I inform you can be very tasty and not boring at all.",
+   "language": "el",
+   "date_relative": "Edited a year ago",
+   "date": "2025-08-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xaU1ZreHJaMjF2VFZKMVEzRTNUMEpsWTNwcFpXYxAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOlZSVkxrZ21vTVJ1Q3E3T0JlY3ppZWc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Ελένη ευχαριστούμε για την κριτική! \nΕίναι κατανοητό, η απουσία γλυκαντικών και η επιλογή καθαρών α’ υλών για τις παρασκευές μας, να τις κάνει να φαίνονται για πολλούς βαρετές και άνοστες.\nΩστόσο κάθε προϊόν μας εξυπηρετεί κάποιο «διατροφικό» σκοπό, με αποτέλεσμα να θυσιάζεται κάποιες φορές η γεύση για κάποιους.\nΚαι πάλι σ ευχαριστούμε που εκφράστηκες και θα μας βοηθήσεις σίγουρα να βελτιωθούμε! ",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWb01qZzBaekJPTWxGQlVUaE1ValpNUWt0SWRtYxAB",
+   "stars": 3,
+   "text": "Matcha de très mauvaise qualité, poudre de préparation conservée dans un récipient transparent (alors que le matcha se conserve à l’abri de la lumière) déçue par ce dernier\n\nBowl bon mais je trouve dommage que tout soit servît dans des récipients à emporter car l’enseigne se veut bonne pour le corps, ce serait bien d’être bon pour la planète aussi :)",
+   "text_en": "The matcha was of very poor quality; the powder was stored in a transparent container (even though matcha should be kept away from light). I was disappointed.\n\nThe bowl was good, but I think it's a shame that everything is served in takeaway containers. The brand claims to be good for your health, so it would be nice to be good for the planet too :)",
+   "language": "fr",
+   "date_relative": "a year ago",
+   "date": "2025-10-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWb01qZzBaekJPTWxGQlVUaE1ValpNUWt0SWRtYxAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOlVoMjg0ZzBOMlFBUThMUjZMQktIdmc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you so much for your feedback 🌿\nWe’re truly sorry that your experience didn’t fully meet your expectations.\nOur matcha is stored in a transparent container but always inside a closed cabinet, away from light, to preserve its quality.\nAs for the packaging, we completely understand your point. We’re already working on introducing reusable serving options so our wellness philosophy aligns even more with our eco-friendly values 🌎💚\nYour feedback helps us grow — thank you again!",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sWU5XUjVUbEpFVTI5VmFGVXliREZCVW1kdmJXYxAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a year ago",
+   "date": "2025-08-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sWU5XUjVUbEpFVTI5VmFGVXliREZCVW1kdmJXYxAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOmlYNWR5TlJEU29VaFUybDFBUmdvbWc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thanks for the review ✌🏽",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pka2NVOTROVlEzWkZGc2IwaEVMV05zY1dwd05HYxAB",
+   "stars": 5,
+   "text": "I often order from dinette through Wolt, and I’ve been in the store itself and it’s super nice! The staff are so so friendly, when I’m in store they’re always super sweet and ready to help and when I order, they always write sweet little notes on my bag! I’ve also purchased lots of their sweet treats for my friends and they are always amazed by how I’ve managed to source delicious AND healthy treats in athens! :)\n\nI think their sweet treats are some of the best in Athens, their acai bowls are also super delicious. My favourite products are definitely the date snickers bar- it’s so creamy and rich, I’m absolutely addicted!- the energy balls- are really good value and are always fresh (I’ve been a refined sugar free vegan for many years and often I find bliss balls to be super dry and a bit crap- not at dinette though!), and I also love their bitter chocolate bar! They’re the perfect sweet treats and I will always be a repeat customer! So glad dinette has so many options for a vegan gal like me that are actually amazing!",
+   "text_en": "I often order from dinette through Wolt, and I’ve been in the store itself and it’s super nice! The staff are so so friendly, when I’m in store they’re always super sweet and ready to help and when I order, they always write sweet little notes on my bag! I’ve also purchased lots of their sweet treats for my friends and they are always amazed by how I’ve managed to source delicious AND healthy treats in athens! :)\n\nI think their sweet treats are some of the best in Athens, their acai bowls are also super delicious. My favourite products are definitely the date snickers bar- it’s so creamy and rich, I’m absolutely addicted!- the energy balls- are really good value and are always fresh (I’ve been a refined sugar free vegan for many years and often I find bliss balls to be super dry and a bit crap- not at dinette though!), and I also love their bitter chocolate bar! They’re the perfect sweet treats and I will always be a repeat customer! So glad dinette has so many options for a vegan gal like me that are actually amazing!",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pka2NVOTROVlEzWkZGc2IwaEVMV05zY1dwd05HYxAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOjdkcU94NVQ3ZFFsb0hELWNscWpwNGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Marie, thank you so much for this lovely review! 🥰 We're so happy you enjoy our treats, and the notes on your bag are our favourite part too. See you soon, in store or on Wolt! 🫶🏽 – The Dinette team",
+    "date_relative": "2 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxMFp6Vk1ORVZVWVhrMGFsZEJPWEZ0ZWtwM1ZFRRAB",
+   "stars": 5,
+   "text": "The food looked exactly like in the photos! The service was super friendly and welcoming, and everything was made from great, high-quality ingredients. I’d definitely recommend it!",
+   "text_en": "The food looked exactly like in the photos! The service was super friendly and welcoming, and everything was made from great, high-quality ingredients. I’d definitely recommend it!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxMFp6Vk1ORVZVWVhrMGFsZEJPWEZ0ZWtwM1ZFRRAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOk10ZzVMNEVUYXk0aldBOXFtekp3VEE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much Orsi! 😍\nLooking forward to seeing you soon 😁",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5eFpqbElaRlZLVUhkc1IzcFZhRzFJV0RkNlYzYxAB",
+   "stars": 5,
+   "text": "Very good Acaii Bowl and Freddo Cappuccino",
+   "text_en": "Very good Acaii Bowl and Freddo Cappuccino",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5eFpqbElaRlZLVUhkc1IzcFZhRzFJV0RkNlYzYxAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOk9xZjlIZFVKUHdsR3pVaG1IWDd6V3c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much Jenny 😍",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twWlprTjBVV3hVYUdkR2F6SjJZMmhmVkZOcFJFRRAB",
+   "stars": 5,
+   "text": "Is the most amazing acai i have tried, literally found it by accident and had to come twice",
+   "text_en": "Is the most amazing acai i have tried, literally found it by accident and had to come twice",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twWlprTjBVV3hVYUdkR2F6SjJZMmhmVkZOcFJFRRAB!2m1!1s0x0:0xa1c291048b2beb54!3m1!1s2@1:CAIQACodChtycF9oOkpZZkN0UWxUaGdGazJ2Y2hfVFNpREE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you Melida! 😍",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT201b1VFRlBNMnRYVG01T01rOXNkR1JyVjJGbWJIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xsVGQwWllUWHBRU25STWIwRXhXV04wU3pWNFowRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xaU1ZreHJaMjF2VFZKMVEzRTNUMEpsWTNwcFpXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xWb01qZzBaekJPTWxGQlVUaE1ValpNUWt0SWRtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21sWU5XUjVUbEpFVTI5VmFGVXliREZCVW1kdmJXYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pka2NVOTROVlEzWkZGc2IwaEVMV05zY1dwd05HYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xsVGQwWllUWHBRU25STWIwRXhXV04wU3pWNFowRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2sxMFp6Vk1ORVZVWVhrMGFsZEJPWEZ0ZWtwM1ZFRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5eFpqbElaRlZLVUhkc1IzcFZhRzFJV0RkNlYzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2twWlprTjBVV3hVYUdkR2F6SjJZMmhmVkZOcFJFRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.356329+00:00"
+}

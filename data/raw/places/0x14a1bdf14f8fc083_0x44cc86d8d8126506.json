@@ -1,0 +1,179 @@
+{
+ "feature_id": "0x14a1bdf14f8fc083:0x44cc86d8d8126506",
+ "place_id": "ChIJg8CPT_G9oRQRBmUS2NiGzEQ",
+ "cid": "4957485555724215558",
+ "kgmid": "/g/11s4wj69gw",
+ "name": "Athens Living Museum",
+ "category": "Tourist attraction",
+ "categories": [
+  "Tourist attraction",
+  "Performing arts theater"
+ ],
+ "address": "Praxitelous 40, Athina 105 60",
+ "address_local": "Πραξιτέλους 40, Αθήνα 105 60",
+ "lat": 37.9792304,
+ "lng": 23.7293469,
+ "distance_m": 71.9,
+ "rating": 5,
+ "review_count": 163,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdf14f8fc083:0x44cc86d8d8126506?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=4957485555724215558",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "fcZEU8Nuo7mg04kLrJNuqw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97918008160241,
+  "pano_lng": 23.72931316994233,
+  "heading": 27.828262,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=27.828262&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.3,
+  "bearing_pano_to_place": 27.9,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=27.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 6.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: theater"
+  ]
+ },
+ "found_by": [
+  "tourist attraction",
+  "museum"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 2,
+  "5": 161
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20wdFJUVlBTbDlwYWtGaFlXcGxjWFZqYVhwbGEzYxAB",
+   "stars": 4,
+   "text": "Mostly directed at kids, but still a fun activity. The actor was really good! He managed to engage the audience and was super funny.",
+   "text_en": "Mostly directed at kids, but still a fun activity. The actor was really good! He managed to engage the audience and was super funny.",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-04-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20wdFJUVlBTbDlwYWtGaFlXcGxjWFZqYVhwbGEzYxAB!2m1!1s0x0:0x44cc86d8d8126506!3m1!1s2@1:CAIQACodChtycF9oOm0tRTVPSl9pakFhYWplcXVjaXpla3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN1aGVEWDB3RRAB",
+   "stars": 4,
+   "text": "The murder mystery show was great! The actors were very interactive and family friendly. They made sure to include everyone and made everyone laugh. Very fun evening entertainment.",
+   "text_en": "The murder mystery show was great! The actors were very interactive and family friendly. They made sure to include everyone and made everyone laugh. Very fun evening entertainment.",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-08-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN1aGVEWDB3RRAB!2m1!1s0x0:0x44cc86d8d8126506!3m1!1s2@1:CIHM0ogKEICAgICuheDX0wE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aUFRYRk5OamQ1TmxreFZrWkVlRmd3VW5jeGRXYxAB",
+   "stars": 5,
+   "text": "Micheal delivered wonderful performance, we had immersive experience with the fascinating vivid characters of each suspects. My 10-year-old kid and I enjoyed it very much.",
+   "text_en": "Micheal delivered wonderful performance, we had immersive experience with the fascinating vivid characters of each suspects. My 10-year-old kid and I enjoyed it very much.",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aUFRYRk5OamQ1TmxreFZrWkVlRmd3VW5jeGRXYxAB!2m1!1s0x0:0x44cc86d8d8126506!3m1!1s2@1:CAIQACodChtycF9oOnZPTXFNNjd5NlkxVkZEeFgwUncxdWc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CT2NsUndWRTFHU1RKa2RXZGxWWGRJUzNWSGNXYxAB",
+   "stars": 5,
+   "text": "We had an amazing time at the Five Dishes Around Greece show!!! Food was delicious and actor was amazing!",
+   "text_en": "We had an amazing time at the Five Dishes Around Greece show!!! Food was delicious and actor was amazing!",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CT2NsUndWRTFHU1RKa2RXZGxWWGRJUzNWSGNXYxAB!2m1!1s0x0:0x44cc86d8d8126506!3m1!1s2@1:CAIQACodChtycF9oOnBOclRwVE1GSTJkdWdlVXdIS3VHcWc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkTVpGbzJkWGQyUjA1Vk1WbE5lVVY1V0dWUmRtYxAB",
+   "stars": 5,
+   "text": "Saw The Odyssey performed by just three people and it was one of the best things I have ever seen. Cozy atmosphere, great music and best of all the actors. They were incredible. They stayed behind after the show for pictures and just to talk. Amazing experience!",
+   "text_en": "Saw The Odyssey performed by just three people and it was one of the best things I have ever seen. Cozy atmosphere, great music and best of all the actors. They were incredible. They stayed behind after the show for pictures and just to talk. Amazing experience!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkTVpGbzJkWGQyUjA1Vk1WbE5lVVY1V0dWUmRtYxAB!2m1!1s0x0:0x44cc86d8d8126506!3m1!1s2@1:CAIQACodChtycF9oOkdMZFo2dXd2R05VMVlNeUV5WGVRdmc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWNGRVdHJlVkYxYVdSa09DMUJZVjkxWTBOQmVWRRAB",
+   "stars": 5,
+   "text": "We went to \"Who killed Callimachos?\".\nWas a great show. Lots of fun interaction with audience. Definitely recommend.",
+   "text_en": "We went to \"Who killed Callimachos?\".\nWas a great show. Lots of fun interaction with audience. Definitely recommend.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pWNGRVdHJlVkYxYVdSa09DMUJZVjkxWTBOQmVWRRAB!2m1!1s0x0:0x44cc86d8d8126506!3m1!1s2@1:CAIQACodChtycF9oOjV4dUtreVF1aWRkOC1BYV91Y0NBeVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGUmNWTlpWalJ3UmsxbVFWRnpPR0ZFVFRVNExWRRAB",
+   "stars": 5,
+   "text": "My partner and I came for the “5 Dishes of Greece” dinner and show. It was a really special and delicious evening. Each dish was paired with a story of that part of Greece and we met a “unique” person from each city. Would definitely recommend this experience to anyone visiting Athens!",
+   "text_en": "My partner and I came for the “5 Dishes of Greece” dinner and show. It was a really special and delicious evening. Each dish was paired with a story of that part of Greece and we met a “unique” person from each city. Would definitely recommend this experience to anyone visiting Athens!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGUmNWTlpWalJ3UmsxbVFWRnpPR0ZFVFRVNExWRRAB!2m1!1s0x0:0x44cc86d8d8126506!3m1!1s2@1:CAIQACodChtycF9oOlFRcVNZVjRwRk1mQVFzOGFETTU4LVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT20wdFJUVlBTbDlwYWtGaFlXcGxjWFZqYVhwbGEzYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN1aGVEWDB3RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25aUFRYRk5OamQ1TmxreFZrWkVlRmd3VW5jeGRXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25CT2NsUndWRTFHU1RKa2RXZGxWWGRJUzNWSGNXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkTVpGbzJkWGQyUjA1Vk1WbE5lVVY1V0dWUmRtYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25aUFRYRk5OamQ1TmxreFZrWkVlRmd3VW5jeGRXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25CT2NsUndWRTFHU1RKa2RXZGxWWGRJUzNWSGNXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkTVpGbzJkWGQyUjA1Vk1WbE5lVVY1V0dWUmRtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pWNGRVdHJlVkYxYVdSa09DMUJZVjkxWTBOQmVWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGUmNWTlpWalJ3UmsxbVFWRnpPR0ZFVFRVNExWRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.393409+00:00"
+}

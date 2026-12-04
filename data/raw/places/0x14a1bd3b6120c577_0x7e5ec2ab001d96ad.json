@@ -1,0 +1,89 @@
+{
+ "feature_id": "0x14a1bd3b6120c577:0x7e5ec2ab001d96ad",
+ "place_id": "ChIJd8UgYTu9oRQRrZYdAKvCXn4",
+ "cid": "9105929536286856877",
+ "kgmid": "/g/11yfbh0d6t",
+ "name": "Central apartment on pedestrian street by GHH",
+ "category": "Lodging",
+ "categories": [
+  "Lodging",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.978671999999996,
+ "lng": 23.7292633,
+ "distance_m": 16.1,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b6120c577:0x7e5ec2ab001d96ad?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=9105929536286856877",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "D3S_SrdtV-U1euEZwb1CuQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.97867909242478,
+  "pano_lng": 23.72925151995867,
+  "heading": 127.336365,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=D3S_SrdtV-U1euEZwb1CuQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=127.336365&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 1.3,
+  "bearing_pano_to_place": 127.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D3S_SrdtV-U1euEZwb1CuQ&heading=127.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 1.3 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: vacation,lodging"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJdmRuZDdnejdUSzV3RRAB",
+   "stars": null,
+   "text": "😊: The host was exceptional. Very quick at responding and organising transfers. Thank you..",
+   "text_en": "😊: The host was exceptional. Very quick at responding and organising transfers. Thank you..",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-30",
+   "url": "https://www.booking.com/hotel/gr/central-apartment-on-pedestrian-street.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-6027971_review-5348162157&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-6027971_grp-3_gendate-20261125&tab=4&rid=5348162157",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VPVENwSWFHLVpleWd3RRAB",
+   "stars": null,
+   "text": "😊: The house was clean. Instructions were clear we checked-in easily and the host was very helpful. Neighbourhood is so nice as a family we didn’t have any problem and there is a crowded restaurant downstairs made us feels safe. We had everything we need such as washing mashine, kitchen equipments etc..\n😢: At weekends a loud music was coming from restaurant downstairs. The windows could be more insulated and the elevator could really use a repair. Since most of them wasn’t the host’s mistake i didn’t break much points..",
+   "text_en": "😊: The house was clean. Instructions were clear we checked-in easily and the host was very helpful. Neighbourhood is so nice as a family we didn’t have any problem and there is a crowded restaurant downstairs made us feels safe. We had everything we need such as washing mashine, kitchen equipments etc..\n😢: At weekends a loud music was coming from restaurant downstairs. The windows could be more insulated and the elevator could really use a repair. Since most of them wasn’t the host’s mistake i didn’t break much points..",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-11-16",
+   "url": "https://www.booking.com/hotel/gr/central-apartment-on-pedestrian-street.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-6027971_review-5104098439&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-6027971_grp-3_gendate-20261128&tab=4&rid=5104098439",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJdmRuZDdnejdUSzV3RRAB",
+   "ChdDSUhNMG9nS0VPVENwSWFHLVpleWd3RRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:50.912601+00:00"
+}

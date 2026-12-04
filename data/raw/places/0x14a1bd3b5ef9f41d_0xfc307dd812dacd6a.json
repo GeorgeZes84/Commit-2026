@@ -1,0 +1,41 @@
+{
+ "feature_id": "0x14a1bd3b5ef9f41d:0xfc307dd812dacd6a",
+ "place_id": "ChIJHfT5Xju9oRQRas3aEth9MPw",
+ "cid": "18172162863422688618",
+ "kgmid": "/g/1vvw_st4",
+ "name": "Agiou Markou",
+ "category": null,
+ "categories": [],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9786721,
+ "lng": 23.7290043,
+ "distance_m": 10.2,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5ef9f41d:0xfc307dd812dacd6a?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=18172162863422688618",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "Agiou Markou"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:30:37.407802+00:00"
+}

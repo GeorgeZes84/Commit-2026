@@ -1,0 +1,94 @@
+{
+ "feature_id": "0x14a1bdca60a042dd:0xb8be865ad150c103",
+ "place_id": "ChIJ3UKgYMq9oRQRA8FQ0VqGvrg",
+ "cid": "13312225273170673923",
+ "kgmid": "/g/11pd2_qcjn",
+ "name": "Tassos Jewellery",
+ "category": "Jewelry store",
+ "categories": [
+  "Jewelry store"
+ ],
+ "address": "Leocharous 8, Athina 105 62",
+ "address_local": "Λεωχάρους 8, Αθήνα 105 62",
+ "lat": 37.978282199999995,
+ "lng": 23.729948999999998,
+ "distance_m": 83.5,
+ "rating": 5,
+ "review_count": 2,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdca60a042dd:0xb8be865ad150c103?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=13312225273170673923",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "L1btv2HmpBYlDh3wTJebuw",
+  "pano_type_code": 0,
+  "pano_lat": 37.978242328152234,
+  "pano_lng": 23.729905063900496,
+  "heading": 40.985794,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=L1btv2HmpBYlDh3wTJebuw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=40.985794&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.9,
+  "bearing_pano_to_place": 41.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=L1btv2HmpBYlDh3wTJebuw&heading=41.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.9 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "jewelry store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "reviews_skipped_reason": "only 2 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNUaXZpaTB3RRAB",
+   "stars": 5,
+   "text": "Πολύ ωραία σχέδια και ιδιαίτερη προσοχή και αγάπη στην κατασκευή..\nΕυχαριστούμε πολύ!!",
+   "text_en": "Very nice designs and special attention and love in the construction..\nThank you very much!!",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-05-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNUaXZpaTB3RRAB!2m1!1s0x0:0xb8be865ad150c103!3m1!1s2@1:CIHM0ogKEICAgICTivii0wE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKa1pHZWpBRRAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "3 years ago",
+   "date": "2023-06-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNKa1pHZWpBRRAB!2m1!1s0x0:0xb8be865ad150c103!3m1!1s2@1:CIHM0ogKEICAgICJkZGejAE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNUaXZpaTB3RRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNKa1pHZWpBRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:33:33.919847+00:00"
+}

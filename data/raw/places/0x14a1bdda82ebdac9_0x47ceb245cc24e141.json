@@ -1,0 +1,139 @@
+{
+ "feature_id": "0x14a1bdda82ebdac9:0x47ceb245cc24e141",
+ "place_id": "ChIJydrrgtq9oRQRQeEkzEWyzkc",
+ "cid": "5174269034742735169",
+ "kgmid": "/g/11nqbgzj6y",
+ "name": "XRISOSPILIOTISA",
+ "category": "Gift shop",
+ "categories": [
+  "Gift shop"
+ ],
+ "address": "Agiou Markou 27, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 27, Αθήνα 105 60",
+ "lat": 37.9792742,
+ "lng": 23.728688599999998,
+ "distance_m": 81.5,
+ "rating": 5,
+ "review_count": 5,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdda82ebdac9:0x47ceb245cc24e141?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=5174269034742735169",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "_m_4f3kBIRF6KLww4p5qqQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.979237378314146,
+  "pano_lng": 23.72866852322248,
+  "heading": 23.262814,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_m_4f3kBIRF6KLww4p5qqQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=23.262814&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 4.5,
+  "bearing_pano_to_place": 23.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=_m_4f3kBIRF6KLww4p5qqQ&heading=23.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 4.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: shop"
+  ]
+ },
+ "found_by": [
+  "gift shop"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 5
+ },
+ "reviews_skipped_reason": "only 5 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kSGIyRlhPQzF1V0ROSmIwVkRiMjUwYmpoZlgxRRAB",
+   "stars": 5,
+   "text": "Exceptional service. Special thanks to the french speaker staff member. Really professional.",
+   "text_en": "Exceptional service. Special thanks to the french speaker staff member. Really professional.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kSGIyRlhPQzF1V0ROSmIwVkRiMjUwYmpoZlgxRRAB!2m1!1s0x0:0x47ceb245cc24e141!3m1!1s2@1:CAIQACodChtycF9oOndHb2FXOC1uWDNJb0VDb250bjhfX1E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWaGFtTjVaVmxTWTJWSU1tWmlkRE5HTjE5RVNFRRAB",
+   "stars": 5,
+   "text": "Εκεί γύρω υπάρχουν πολλά καταστήματα με είδη Θρησκευτικής λατρείας & είναι ανεξήγητο πως τα προσπέρασα όλα και έμεινα σ' αυτό του Μιχάλη, ένα κατάστημα που κρατάει ακομα την παλιά, καλή παράδωση της ανθρώπινης επαφής με τον πελάτη!..\n\nΤο κσταστημα λοιπόν (που δεν ειναι εξεραιτικο απο μόνο του), είναι ο άνθρωπος που το λειτουργεί ο Μιχάλης (& η ομάδα του), ο οποίος είναι απίστευτα ευγενικός, προσιτός προς όλους υποδεχοντας τον κόσμο με καλοσύνη, ηρεμία και πραγματικό ενδιαφέρον (ακόμα και σε αλόθρησκους τουρίστες) και πρόθυμος να εξυπηρετήσει τον κόσμο με υπομονή και χαμογελο,..\nΣε κάνει να νιώθεις άνετα από την πρώτη στιγμή και σου εξηγεί τα πάντα με λεπτομέρεια, ειλικρινές ενδιαφέρον και σεβασμό στην ιερότητα των ειδων που διαθέτει, χωρίς καμιά πίεση για  αγορά!..\nΕντύπωση μου εκανε ή \"ευχή\" που σου δωριζει (με 3 κερακια & λιγο λιβανι), με τις εικόνες ..\n\nΦεύγεις μόνο έχοντας βρει αυτό που έψαχνες, αλλα και με την καλύτερη διάθεση από την όμορφη επικοινωνία και με μία σιωπηλή υποσχεση \"θα ξανάρθω\"..\n\nΣυνχαρητήρια για τον επαγγελματισμό και την ανθρωπιά..\n\nΥ/Γ.\nΑν εχετε την περιέργεια να διαπιστώσετε όσα ειπώθηκαν, περάστε μία βόλτα απο το κατάστημα!..",
+   "text_en": "There are many shops around there with religious items & it is inexplicable how I passed them all and stayed at Michalis's, a shop that still keeps the old, good tradition of human contact with the customer!..\n\nSo the real deal (which is not exceptional in itself), is the man who runs it, Michalis (& his team), who is incredibly kind, approachable to everyone, welcoming people with kindness, calmness and real interest (even to non-religious tourists) and willing to serve people with patience and a smile,..\nHe makes you feel comfortable from the first moment and explains everything to you in detail, with sincere interest and respect for the sacredness of the items he has, without any pressure to buy!..\nI was impressed by the \"wish\" he gives you (with 3 candles & a little incense), with the icons ..\n\nYou leave alone having found what you were looking for, but also in the best mood from the beautiful communication and with a silent promise \"I will come again\"..\n\nCongratulations for the professionalism and humanity..\n\nY/G.\nIf you are curious to see what was said, take a walk through the store!..",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pWaGFtTjVaVmxTWTJWSU1tWmlkRE5HTjE5RVNFRRAB!2m1!1s0x0:0x47ceb245cc24e141!3m1!1s2@1:CAIQACodChtycF9oOjVhamN5ZVlSY2VIMmZidDNGN19ESEE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ObGVsTmZNV05QTTI5U1IwUkdhWFEwVVRrNGNtYxAB",
+   "stars": 5,
+   "text": "Πολύ καλό μαγαζί, εξαιρετικές τιμές, φιλική εξυπηρέτηση!!!!",
+   "text_en": "Very good shop, excellent prices, friendly service!!!!",
+   "language": "el",
+   "date_relative": "Edited 2 months ago",
+   "date": "2026-06-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ObGVsTmZNV05QTTI5U1IwUkdhWFEwVVRrNGNtYxAB!2m1!1s0x0:0x47ceb245cc24e141!3m1!1s2@1:CAIQACodChtycF9oOnNlelNfMWNPM29SR0RGaXQ0UTk4cmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5dFVHOU5ha0owT0VocFQwcDJjRzlQU1hkT2IzYxAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "3 months ago",
+   "date": "2026-09-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5dFVHOU5ha0owT0VocFQwcDJjRzlQU1hkT2IzYxAB!2m1!1s0x0:0x47ceb245cc24e141!3m1!1s2@1:CAIQACodChtycF9oOk9tUG9NakJ0OEhpT0p2cG9PSXdOb3c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kQlIxbFpMWEZNZG5CallWOVVhRXREV1RWU2FIYxAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "4 months ago",
+   "date": "2026-07-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21kQlIxbFpMWEZNZG5CallWOVVhRXREV1RWU2FIYxAB!2m1!1s0x0:0x47ceb245cc24e141!3m1!1s2@1:CAIQACodChtycF9oOmdBR1lZLXFMdnBjYV9UaEtDWTVSaHc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25kSGIyRlhPQzF1V0ROSmIwVkRiMjUwYmpoZlgxRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pWaGFtTjVaVmxTWTJWSU1tWmlkRE5HTjE5RVNFRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25ObGVsTmZNV05QTTI5U1IwUkdhWFEwVVRrNGNtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5dFVHOU5ha0owT0VocFQwcDJjRzlQU1hkT2IzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21kQlIxbFpMWEZNZG5CallWOVVhRXREV1RWU2FIYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:33:30.273187+00:00"
+}
