@@ -1,13 +1,16 @@
 <!doctype html>
 <html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AUA — Η εμπειρία του Αθηναίου ταξιτζή</title><link rel="stylesheet" href="/style.css"><link href="https://api.mapbox.com/mapbox-gl-js/v3.9.4/mapbox-gl.css" rel="stylesheet"><script defer src="https://api.mapbox.com/mapbox-gl-js/v3.9.4/mapbox-gl.js"></script><script type="module" src="/app.js"></script></head>
 <body><button type="button" id="fullscreen" class="fs-toggle" aria-pressed="false" aria-label="Πλήρης οθόνη" title="Πλήρης οθόνη (F)" hidden><svg class="fs-enter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="fs-exit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button><main><header><span class="brand">AUA<span class="dot">.</span></span><span class="tag">Η ΧΕΙΡΟΤΕΡΗ ΔΙΑΔΡΟΜΗ. ΟΙ ΚΑΛΥΤΕΡΕΣ ΙΣΤΟΡΙΕΣ.</span></header>
-<section id="home">
-<div class="stage"><div class="scene booking-scene">
-<div class="screen booking-screen">
-<div class="screen-brand">AUA<span>.</span></div>
-<div class="booking-map"><span>Αθήνα</span><a class="credit" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a></div>
+<section id="home" class="home">
+<div class="home-art" aria-hidden="true"></div>
+<div class="home-body">
+<div class="home-intro"><div class="home-brand">AUA<span>.</span></div><p class="home-tag">Η ΧΕΙΡΟΤΕΡΗ ΔΙΑΔΡΟΜΗ. ΟΙ ΚΑΛΥΤΕΡΕΣ ΙΣΤΟΡΙΕΣ.</p></div>
+<div class="home-card">
+<div class="eyebrow">ΝΕΑ ΔΙΑΔΡΟΜΗ</div><h1>Πού πάμε;</h1>
 <form id="create"><label>Παραλαβή</label><p id="origin"></p><label for="destination">Προορισμός</label><select id="destination" required></select><label for="hostName">Το όνομά σου</label><input id="hostName" maxlength="30" required placeholder="Οικοδεσπότης" autocomplete="nickname"><label id="accessLabel" hidden>Κωδικός οικοδεσπότη<input id="accessCode" type="password" autocomplete="off"></label><button>Κλείσε διαδρομή →</button></form>
-</div></div></div><div class="home-actions"><button type="button" class="secondary" id="scanQr">Σάρωση QR με κάμερα</button><button type="button" class="secondary" id="joinInstead">Μπες με κωδικό</button></div><p id="setupStatus" class="muted"></p></section>
+<div class="home-actions"><button type="button" class="secondary" id="scanQr">Σάρωση QR με κάμερα</button><button type="button" class="secondary" id="joinInstead">Μπες με κωδικό</button></div>
+<p id="setupStatus" class="muted"></p>
+</div></div></section>
 <section id="join" class="panel" hidden><div class="eyebrow">ΜΠΕΣ ΣΤΗ ΔΙΑΔΡΟΜΗ</div><h1>Κάτσε πίσω.</h1><form id="joinForm"><label for="code">Κωδικός δωματίου</label><input id="code" maxlength="4" minlength="4" pattern="[A-Za-z]{4}" required placeholder="ABCD" autocapitalize="characters"><label for="name">Το όνομά σου</label><input id="name" maxlength="30" required placeholder="Επιβάτης"><button>Μπες στο ταξί →</button></form><button class="secondary" id="scanFromJoin" type="button">Σάρωση QR με κάμερα</button><button class="secondary" id="backHome">Θέλω να ξεκινήσω εγώ διαδρομή</button></section>
 <dialog id="scanner" class="overlay-dialog"><div class="overlay-card"><div class="eyebrow">ΣΑΡΩΣΗ QR</div><h2>Στόχευσε τον κωδικό του δωματίου</h2><video id="scanVideo" playsinline muted></video><canvas id="scanCanvas" hidden></canvas><p id="scanStatus" class="muted">Ζητάμε πρόσβαση στην κάμερα…</p><label class="file-pick secondary">Ή διάλεξε φωτογραφία QR<input id="scanFile" type="file" accept="image/*" capture="environment" hidden></label><button type="button" class="secondary" id="closeScanner">Κλείσιμο</button></div></dialog>
 <dialog id="qrDialog" class="overlay-dialog"><div class="overlay-card"><div class="eyebrow">ΚΑΛΕΣΕ ΕΠΙΒΑΤΕΣ</div><h2>Σκάναρε ή γράψε τον κωδικό</h2><img id="qrLarge" alt="QR για να μπεις στη διαδρομή"><strong id="qrDialogCode"></strong><p id="qrDialogLink" class="muted"></p><button type="button" class="secondary" id="closeQr">Κλείσιμο</button></div></dialog>
