@@ -99,6 +99,32 @@ test("story mode without LLM returns a full fallback story", async () => {
   assert.equal(story.beats.length, places.length + 2);
 });
 
+test("ride session: narrate, answer a question about the current place, resume, finish", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const calls = [];
+  const agent = createDriverAgent({
+    complete: async (messages) => {
+      calls.push(messages[1].content);
+      return JSON.stringify({ text: "Ωραία ερώτηση φίλε μου, αλλά εγώ ξέρω καλύτερα από τον χάρτη.", contextType: "fictional", usedCommentIds: [] });
+    }
+  });
+  // Story beats come from the mock story; answers go through the (stubbed) LLM.
+  agent.generateStory = createDriverAgent().generateStory;
+  const ride = createRideSession({ agent, places: places.slice(0, 2) });
+  const { beat } = await ride.start();
+  assert.equal(beat.kind, "intro");
+  assert.equal((await ride.next()).kind, "poi");
+  const answer = await ride.ask("Είναι καλός ο καφές εδώ;");
+  assert.equal(answer.kind, "answer");
+  assert.match(calls[0], new RegExp(places[0].picks[0].review_id)); // current place's comments are passed
+  assert.match(calls[0], /Είναι καλός ο καφές/);
+  assert.equal((await ride.next()).kind, "poi"); // resumes where it was
+  assert.equal((await ride.next()).kind, "arrival");
+  assert.equal(await ride.next(), null);
+  assert.ok(ride.done);
+  assert.deepEqual(ride.history.filter((h) => h.speaker === "passenger").map((h) => h.text), ["Είναι καλός ο καφές εδώ;"]);
+});
+
 test("validateOutput forces non-fictional type when a comment is used", () => {
   const r = validateOutput({ text: "Μια κυρία γράφει στο ίντερνετ ότι τα παπούτσια τα φόρεσε ελέφαντας.", contextType: "fictional", usedCommentIds: ["x"] }, new Set(["x"]));
   assert.equal(r.ok, true);

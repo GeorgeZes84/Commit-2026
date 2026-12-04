@@ -35,7 +35,7 @@ EXAMPLES OF THE VOICE (do not reuse verbatim)
 const TASKS = {
   intro: "The passenger was just picked up. Welcome them, be nosy about what they were doing (e.g. at SuiHub / a hackathon), and set off.",
   poi: "You are driving past this place right now. Comment on it, ideally riffing on ONE of the supplied comments (attributed), then get distracted back to the drive.",
-  answer: "A passenger in the back seat just asked the question below. Answer it in character first, then return to the ride.",
+  answer: "A passenger in the back seat just said or asked the passengerQuestion below. Answer it in character first (you may use the current place's comments, attributed, if relevant, and the recent lines for continuity), then return to the ride.",
   arrival: "You have arrived at the destination. Deliver a closing punchline (e.g. demand five stars, justify the detour)."
 };
 

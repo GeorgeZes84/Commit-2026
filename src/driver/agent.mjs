@@ -60,7 +60,8 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
   async function generate(input = {}) {
     const kind = KINDS.includes(input.kind) ? input.kind : "poi";
     const place = input.place ?? null;
-    const comments = kind === "poi" ? selectComments(input.comments ?? place?.picks ?? place?.reviews ?? []) : [];
+    // Answers may also lean on the current place's reviews ("is the food good there?").
+    const comments = kind === "poi" || kind === "answer" ? selectComments(input.comments ?? place?.picks ?? place?.reviews ?? []) : [];
     const question = kind === "answer" && input.question ? String(input.question).replace(/\s+/g, " ").trim().slice(0, MAX_QUESTION_CHARS) : null;
     const base = { id: newId(), kind, ...(place?.id || place?.place_id ? { poiId: String(place.id ?? place.place_id) } : {}) };
 
