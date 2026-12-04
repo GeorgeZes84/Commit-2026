@@ -92,7 +92,7 @@ main:has(#home:not([hidden]), #host:not([hidden])){max-width:1480px;padding:0 0 
 .screen-brand{background:#222324;text-align:center;color:#fff4d9;font-style:italic;letter-spacing:-.05em;font-weight:900;font-size:clamp(18px,2.4cqw,38px);padding:.16em}
 .screen-brand span{color:#fac346}
 .booking-map{position:relative;flex:1 0 30px;background:url("/img/athens-map.webp") center/cover}
-.booking-map span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#ab1931;color:white;padding:3px 8px;border-radius:16px;font-weight:bold}
+.booking-map span{position:absolute;top:50%;left:50%;transform:translate(-50%,-100%);background:#ab1931;color:white;padding:3px 8px;border-radius:16px;font-weight:bold}
 .credit{position:absolute;bottom:0;right:0;font:10px/1.2 system-ui;background:#fff9;color:#363023}
 .booking-screen form,.trip-progress{padding:5%;gap:.3em}
 .booking-screen #origin{display:block;font-size:inherit;padding:0;margin:0 0 .4em;border:0;background:none}
@@ -133,3 +133,5 @@ main:has(#home:not([hidden]), #host:not([hidden])){max-width:1480px;padding:0 0 
 @media(prefers-reduced-motion:reduce){.moving .driver-layer{animation:none}}
 .route-credit{font-size:8px}
 #fallbackMap[hidden] ~ .route-credit{display:none}
+
+.booking-map span::after{content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#ab1931}

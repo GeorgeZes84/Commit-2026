@@ -49,7 +49,10 @@ function renderMap(route,progress){
  const basemap=$("routeBasemap");
  basemap.setAttribute("x",west);basemap.setAttribute("y",north);
  basemap.setAttribute("width",east-west);basemap.setAttribute("height",south-north);
- $("routePath").setAttribute("points",g.map(c=>xy(c).join(",")).join(" "));const [x,y]=xy(pt);$("taxiDot").setAttribute("cx",x);$("taxiDot").setAttribute("cy",y);
+ $("routePath").setAttribute("points",g.map(c=>xy(c).join(",")).join(" "));const [x,y]=xy(pt);
+ $("rideTaxi").setAttribute("transform",`translate(${x} ${y})`);
+ const [endX,endY]=xy(g[g.length-1]);
+ $("destinationPin").setAttribute("transform",`translate(${endX} ${endY})`);
  if(mapRoute!==route.destination.id){mapRoute=route.destination.id;$("poiDots").replaceChildren();for(const poi of route.pois){const [px,py]=xy(poi.coord),n=document.createElementNS("http://www.w3.org/2000/svg","circle");n.setAttribute("cx",px);n.setAttribute("cy",py);n.setAttribute("r",6);n.setAttribute("fill","#dc1232");n.setAttribute("stroke","#fffdf8");n.setAttribute("stroke-width",2);$("poiDots").append(n);}}
 }
 function stopAudio(){rest();clearTimeout(speechTimeout);if(sound){sound.pause();URL.revokeObjectURL(sound.src);sound=null;}if("speechSynthesis" in window)speechSynthesis.cancel();}
