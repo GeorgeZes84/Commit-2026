@@ -81,3 +81,55 @@ footer{margin-top:25px;text-align:center;color:var(--muted);font-size:12px}
 @media(max-width:750px){main{padding:0 12px 12px}.dashboard{display:flex;flex-direction:column}.mapbox{height:260px}.room{width:100%}.tag{font-size:10px;margin-left:0;flex-basis:100%}.panel{padding:18px}.hero{width:calc(100% + 36px);margin:-18px -18px 16px}.avatar{width:76px;height:76px}}
 
 #kostas{background:#ddd url("/kostas.jpg") 0 0 / 400% 400% no-repeat}
+
+/* Interactive screens sit inside the painted handsets. */
+body:has(#home:not([hidden]), #host:not([hidden])) header{display:none}
+main:has(#home:not([hidden]), #host:not([hidden])){max-width:1480px;padding:0 0 16px}
+.scene{position:relative;isolation:isolate;overflow:hidden;container-type:inline-size;background-color:#38291f}
+.booking-scene,.ride-scene{aspect-ratio:16/9}
+.booking-scene{background-image:url("/img/booking.jpg");background-size:100% 100%}
+.screen{background:#fffcf5;color:#201d1a;display:flex;flex-direction:column;position:absolute;overflow:auto;scrollbar-width:thin;border-radius:6% / 3%;line-height:1.2}
+.screen-brand{background:#222324;text-align:center;color:#fff4d9;font-style:italic;letter-spacing:-.05em;font-weight:900;font-size:clamp(18px,2.4cqw,38px);padding:.16em}
+.screen-brand span{color:#fac346}
+.booking-map{position:relative;flex:1 0 30px;background:url("/img/athens-map.webp") center/cover}
+.booking-map span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#ab1931;color:white;padding:3px 8px;border-radius:16px;font-weight:bold}
+.credit{position:absolute;bottom:0;right:0;font:10px/1.2 system-ui;background:#fff9;color:#363023}
+.booking-screen form,.trip-progress{padding:5%;gap:.3em}
+.booking-screen #origin{display:block;font-size:inherit;padding:0;margin:0 0 .4em;border:0;background:none}
+.booking-screen #origin::before{display:none}
+.booking-screen label,.trip-progress label{font-size:.8em}
+.screen select,.screen input,.screen button{padding:.55em;font-size:inherit;border-radius:8px}
+.booking-screen button{margin-top:.45em}
+#home .home-actions{flex-direction:row;justify-content:center;flex-wrap:wrap;margin:15px}
+#home .home-actions button{width:auto}
+#setupStatus{text-align:center;padding:0 12px}
+.ride-art{position:absolute;inset:0;background:url("/img/ride.jpg") center/100% 100%}
+.ride-phase{padding:4% 5% 0;font-weight:800;font-size:.8em}
+.ride-screen h2{padding:2% 5%;font-size:1.18em}
+.ride-screen .mapbox{height:auto;flex:1;min-height:44px;background:#ebe3d0;border:0;border-radius:0;box-shadow:none}
+.ride-screen .overlay{font-size:8px;top:auto;bottom:2px;left:2px;padding:2px 6px}
+.trip-progress progress{display:block;margin:4px 0}
+#host .dashboard{padding:16px;grid-template-columns:1.6fr 1fr}
+#host .room{grid-row:auto}
+#host .ride{min-height:0}
+.speaker{display:flex;align-items:center;gap:12px}
+.speaker .avatar{width:50px;height:50px;border-width:2px}
+.stage{overflow:hidden;background:#38291f}
+.booking-screen{left:38.6%;top:9.6%;width:25%;height:82.5%;font-size:clamp(14px,1.3cqw,20px)}
+.ride-screen{left:20.55%;top:2.5%;width:20.35%;height:62.6%;font-size:clamp(13px,1.4cqw,20px)}
+.driver-layer{position:absolute;inset:0;background:inherit;background-image:url("/img/ride.jpg");background-size:100% 100%;clip-path:polygon(0 87%,100% 40%,100% 100%,0 100%);transform-origin:70% 80%}
+#jaw{position:absolute;left:61.24%;top:68.12%;width:9.57%;height:10.63%;transform:rotate(15deg);mask-image:radial-gradient(ellipse,#000 48%,transparent 73%)}
+.moving .driver-layer{animation:driving-sway 3s ease-in-out infinite alternate}
+@keyframes driving-sway{to{transform:translateY(.22%) rotate(.24deg) scale(1.007)}}
+@media(max-width:850px){
+ .booking-scene,.ride-scene{left:50%;transform:translateX(-50%)}
+ .booking-scene{width:max(100%,820px)}
+ .ride-scene{width:max(100%,550px)}
+}
+@media(max-width:750px){
+ #host .dashboard{padding:10px}
+ .ride-screen .overlay{display:none}
+}
+@media(prefers-reduced-motion:reduce){.moving .driver-layer{animation:none}}
+.route-credit{font-size:8px}
+#fallbackMap[hidden] ~ .route-credit{display:none}

@@ -18,8 +18,44 @@ export function mouth(chars, i) {
   return 1;
 }
 
+// Crop in the painting's native 1672 × 941 coordinates. The lip line slopes 15°.
+const jaw = document.getElementById("jaw");
+const surface = jaw.getContext("2d");
+const portrait = new Image();
+const poses = [];
+portrait.onload = () => {
+  const crop = document.createElement("canvas");
+  crop.width = jaw.width;
+  crop.height = jaw.height;
+  const painter = crop.getContext("2d");
+  painter.translate(80, 50);
+  painter.rotate(-Math.PI / 12);
+  painter.drawImage(portrait, -1104, -691);
+  // Move the painted lower lip, tapering displacement at both mouth corners.
+  for (const opening of [0, 4, 12, 8]) {
+    const tile = document.createElement("canvas");
+    tile.width = crop.width;
+    tile.height = crop.height;
+    const ctx = tile.getContext("2d");
+    ctx.drawImage(crop, 0, 0);
+    ctx.fillStyle = "#51271c";
+    for (let x = 25; x < 135; x++) {
+      const curve = Math.sin(Math.PI * (x - 25) / 110);
+      const offset = Math.round(opening * curve);
+      if (!offset) continue;
+      const seam = Math.round(49 + 2 * curve);
+      ctx.fillRect(x, seam, 1, offset);
+      ctx.drawImage(crop, x, seam, 1, 100-seam, x, seam+offset, 1, 100-seam-offset);
+    }
+    poses.push(tile);
+  }
+};
+portrait.src = "/img/ride.jpg";
+
 let frame;
 function pose(row, col) {
+  if (col && poses[col]) surface.drawImage(poses[col], 0, 0);
+  else surface.clearRect(0, 0, jaw.width, jaw.height);
   document.getElementById("kostas").style.backgroundPosition = (col*100/3)+"% "+(row*100/3)+"%";
 }
 export function rest() {
