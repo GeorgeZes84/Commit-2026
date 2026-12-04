@@ -233,3 +233,21 @@ test("the driver passes reviews on as «Κάποιος μου είπε» and tha
   assert.equal(line.source, "llm");
   assert.match(line.text, /^Κάποιος μου είπε/);
 });
+
+test("the persona asks for Athenian taxi-driver slang in every line, and the canned lines use it", async () => {
+  const { SYSTEM_PROMPT, TAXI_SLANG, MAX_LINE_CHARS } = await import("../src/driver/persona.mjs");
+  const { fallbackText } = await import("../src/driver/fallback.mjs");
+  assert.match(SYSTEM_PROMPT, /ATHENIAN TAXI-DRIVER SLANG/);
+  for (const word of [...TAXI_SLANG.address, ...TAXI_SLANG.fillers]) assert.ok(SYSTEM_PROMPT.includes(word), word);
+  const terms = [...TAXI_SLANG.address, ...TAXI_SLANG.fillers, ...TAXI_SLANG.trade.flatMap((t) => t.replace(/\(.*\)/, "").split("/"))]
+    .map((t) => t.trim().replace(/[;;]$/, "").toLowerCase()).filter(Boolean);
+  for (const kind of ["intro", "poi", "answer", "arrival"]) {
+    for (let seed = 0; seed < 3; seed++) {
+      for (const placeName of [undefined, "Μπαρ"]) {
+        const text = fallbackText(kind, { placeName, seed });
+        assert.ok(terms.some((t) => text.toLowerCase().includes(t)), "no slang in: " + text);
+        assert.ok(text.length <= MAX_LINE_CHARS, text);
+      }
+    }
+  }
+});
