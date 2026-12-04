@@ -1,0 +1,107 @@
+# data/
+
+## Use this file: `worst_reviews.json`
+
+The lowest-rated Google Maps reviews of 120 places within 1.5 km of SuiHub Athens
+(37.978615, 23.729095): 3,690 reviews with text, 3,587 of them 1-2 star. It is the
+material the taxi driver riffs on when the ride passes a place. About 4.6 MB.
+
+### Schema
+
+```
+{
+  "meta":   { center, radius_m, source, selection, notes[], counts{} },
+  "places": [ { place fields..., "reviews": [ review, ... ] } ]
+}
+```
+
+Places are sorted by distance from SuiHub. Reviews within a place are sorted by
+stars (lowest first), then likes, then length.
+
+Example place, with one review:
+
+```json
+{
+  "place_id": "ChIJEyFQAQC9oRQRfI6vF09jiuc",
+  "name": "F* Smashing District",
+  "category": "Restaurant",
+  "address": "Miltiadou 11, Athina 105 60, Greece",
+  "lat": 37.9785932,
+  "lng": 23.7292785,
+  "distance_m": 16.3,
+  "rating": 4.6,
+  "review_count": 462,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=...&query_place_id=ChIJEyFQAQC9oRQRfI6vF09jiuc",
+  "street_view": { "pano_id": "...", "pano_lat": 37.97, "pano_lng": 23.72, "heading": 338.1, "street_view_url": "...", "thumbnail_url": "..." },
+  "reviews": [
+    {
+      "review_id": "Ci9DQUlRQUNv...",
+      "stars": 1,
+      "text_en": "Overpriced and extremely small portions.",
+      "text_original": "Πανάκριβο και υπερβολικά μικρές μερίδες.",
+      "language": "el",
+      "date": "2026-08-03",
+      "url": null,
+      "owner_reply": null,
+      "likes": 0
+    }
+  ]
+}
+```
+
+| Field | Notes |
+|---|---|
+| `distance_m` | Straight-line metres from SuiHub. |
+| `rating`, `review_count` | The place's overall Google rating and total review count. |
+| `street_view` | Object or `null`. Present for only 21 of 120 places. |
+| `text_en` | English translation where the review was in another language, otherwise the original. |
+| `text_original`, `language` | The review as written and its language code. |
+| `url` | Always `null`: per-review links are not returned with personal data switched off. Link to the place's `maps_url` instead. |
+| `owner_reply` | The business's reply, or `null`. |
+
+### Selection rule
+
+All 1,512 places found within 1.5 km were ranked by `review_count x (5 - rating)`,
+so big places with mediocre ratings come first. The top 100 by that score, plus 24 high-scoring
+places within 100 m of SuiHub from an earlier pass, were fetched (120 distinct places): the 30 lowest-rated
+reviews each (40 for the 24 nearby places). Star-only reviews with no text are
+dropped. Every place has at least 23 text reviews.
+
+### How it was produced
+
+1. `apify/candidates_1500m.json`: the 1,512 candidate places with coordinates,
+   distance, rating and review count.
+2. `apify/reviews_*.json`: raw output of the Apify actor
+   `compass/google-maps-reviews-scraper`, sorted lowest rating first, personal data off.
+3. `python3 scraper/build_dataset.py` merges those dumps into `worst_reviews.json`.
+   It is offline and safe to rerun.
+
+### Caveats
+
+- **Reviews are individual customers' claims, not facts.** The driver must attribute
+  them ("one reviewer says...") and never state them as true about a business. This is
+  a rule in the main README. Many reviews contain serious allegations (hygiene,
+  overcharging, rudeness, discrimination); prefer the harmless complaints.
+- No reviewer names, profile links or profile photos are stored. The raw dumps keep
+  the `reviewerUrl` / `reviewerPhotoUrl` keys, but every value is null. They do contain
+  `reviewImageUrls` (photos attached to reviews); these are not copied into
+  `worst_reviews.json`.
+- 103 reviews are 3-4 star, from places that have fewer than 30 bad reviews.
+- `street_view` is sparse (21 places, nearly all within about 100 m of SuiHub).
+  `null` means no reference was collected, not that the place is invisible from the street.
+- A few places are listed as closed or moved by their own reviewers (e.g. Kosta).
+- SuiHub itself is not in the dataset: it has 40 reviews, all 4-5 star, so there is
+  nothing to roast.
+
+## Do not use
+
+- `raw/places_STALE.json`, `raw/places_streetview_STALE.json`: from an earlier
+  scrape, with wrong Street View fields. The per-place files in `raw/places/` have
+  the corrected parse.
+- `raw/`, `raw_wide/`: leftovers of that earlier scrape, kept for reference only.
+
+## Retired scripts
+
+`scraper/prescrape.py` and `scraper/enumerate_wide.py` send requests to Google
+directly. They are retired. **Do not run them.** Only `scraper/build_dataset.py`
+should be run.
