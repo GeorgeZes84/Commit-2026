@@ -11,14 +11,21 @@
    "places": 22,
    "places_with_image": 22,
    "places_with_street_view_known": 22,
-   "curated_places": 21,
-   "total_picks": 102,
+   "curated_places": 22,
+   "total_picks": 106,
    "reviews": 717
   },
   "curated_files_loaded": [
    "part_1.json",
+   "part_10.json",
+   "part_11.json",
    "part_2.json",
-   "part_3.json"
+   "part_3.json",
+   "part_4.json",
+   "part_5.json",
+   "part_6.json",
+   "part_7.json",
+   "part_9.json"
   ],
   "notes": [
    "Reviews are individual customers' claims, not verified facts. Attribute them as such ('one reviewer says...'); never state them as true about a business.",
@@ -7297,8 +7304,41 @@
    "service_road_distance_m": 55.4,
    "on_road": true,
    "on_road_basis": "OSM-based estimate: drivable tertiary 'Evripidou' 4 m away",
-   "curated": false,
-   "picks": [],
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNxak43YkVnEAE",
+     "stars": 3,
+     "quote": "paying extra for a balcony that's only 1 meter long by 0.5 meters wide and overlooks dilapidated buildings is excessive",
+     "hook": "Premium balcony: half a square metre of ruin view",
+     "funny": 4,
+     "date": "2021-05-29"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURVbVpXVk5nEAE",
+     "stars": 2,
+     "quote": "There is no parking, not even a sample, we had no Wi-Fi, the view was of some abandoned buildings",
+     "hook": "Not even a sample of parking",
+     "funny": 4,
+     "date": "2019-08-28"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhOHNYREpREAE",
+     "stars": 4,
+     "quote": "the breakfast portions are limited to the number of guests; you can't get more if you want a little extra. 😬",
+     "hook": "Breakfast rationed strictly one per human",
+     "funny": 3,
+     "date": "2021-07-27"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OTmFWRnpkMHBEV1hBeGMxcHRRbVEwWjNsWE4zYxAB",
+     "stars": 2,
+     "quote": "you have to go to another building to get to the rooftop and breakfast",
+     "hook": "Breakfast requires a commute to another building",
+     "funny": 3,
+     "date": "2025-09-28"
+    }
+   ],
    "reviews": [
     {
      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ2N292OGJ3EAE",

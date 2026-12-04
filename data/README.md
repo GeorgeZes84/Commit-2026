@@ -1,7 +1,7 @@
 # data/
 
-> **Which file do I use?** For the demo, `places_ready.json` (54 drivable places with Street View, an image
-> link and curated picks only). For every field and the raw reviews, `app_places.json` (120 places).
+> **Which file do I use?** For the demo, `places_ready.json` (293 drivable places with Street View, an image
+> link and curated picks only). For every field and the raw reviews, `app_places.json` (396 places).
 > `worst_reviews.json` below is the raw source the others are built from: do not feed it to the driver unfiltered.
 > The app does not serve `data/`: copy what you need under `public/`, add an API route, or import it server-side.
 
