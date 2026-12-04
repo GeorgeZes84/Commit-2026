@@ -53,8 +53,9 @@ The roast material (Google Maps reviews of places within 1.5 km of SuiHub) is on
 
 | Path | What it is |
 |---|---|
-| `data/places_ready.json` | **USE THIS for the demo.** 54 places on a drivable road, with a Street View panorama within 30 m and an image link. Curated funny picks only (264 picks: `quote`, `hook`, `funny` score); no raw reviews. |
-| `data/app_places.json` | All 120 places with every field: `image_url`, `on_road`, `road_point`, `street_view_check`, `picks` (589) and the raw `reviews` (3,690). |
+| `data/places_ready.json` | **USE THIS for the demo.** 293 places on a drivable road, with a Street View panorama within 30 m and an image link. Curated funny picks only (1,341 picks: `quote`, `hook`, `funny` score); no raw reviews. |
+| `data/app_places.json` | All 396 places with every field: `image_url`, `on_road`, `road_point`, `street_view_check`, `picks` (1,676) and the raw `reviews` (10,304). |
+| `data/routes/` | Generated taxi routes in the section 6 `RideRoute` shape plus extras (`suihub_to_parliament.json`: SuiHub to the Hellenic Parliament, 10 POIs with picks, full road geometry; `.geojson` twin for geojson.io). Built offline by `python3 scraper/build_route.py` from `places_ready.json` and the OSM cache. |
 | `data/app_places_drivable.json`, `data/app_places_streetview.json` | Filtered views of the same structure: 54 places with `on_road: true`; 21 places with an older Street View reference. |
 | `data/worst_reviews.json` | Raw lowest-rated reviews per place (120 places, 3,690 reviews, 3,587 of them 1-2 star). Contains serious allegations: do not feed it to the driver unfiltered. |
 | `data/curated/` | Hand-picked picks per place (`part_1.json` to `part_3.json`). |
