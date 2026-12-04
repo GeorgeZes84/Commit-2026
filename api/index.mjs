@@ -1,0 +1,39 @@
+import { randomBytes, randomInt } from "node:crypto";
+import QRCode from "qrcode";
+import {get,put,BlobPreconditionFailedError} from "@vercel/blob";
+import {Room} from "../src/room.mjs";
+import {config,makeRoute,driverLine,speech} from "../src/providers.mjs";
+const fail=(msg,status=400)=>Object.assign(Error(msg),{status});
+const token=()=>randomBytes(24).toString("hex");
+const shared=()=>Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+const pathname=code=>"aua/rooms/"+code+".json";
+const serialize=r=>JSON.stringify({...r,players:[...r.players]});
+const load=async code=>{const x=await get(pathname(code),{access:"private",useCache:false});if(!x||!x.stream)throw fail("Το δωμάτιο δεν βρέθηκε",404);const data=JSON.parse(await new Response(x.stream).text());if(Date.now()-data.created>7200000)throw fail("Το δωμάτιο έληξε",404);const r=Object.assign(new Room(data.code,data.hostToken,data.route,data.created),data,{players:new Map(data.players)});return {r,etag:x.blob.etag};};
+const save=(r,etag)=>put(pathname(r.code),serialize(r),{access:"private",addRandomSuffix:false,contentType:"application/json",...(etag?{allowOverwrite:true,ifMatch:etag}:{allowOverwrite:false})});
+const value=(v,n)=>typeof v==="string"?v.trim().replace(/[\x00-\x1f\x7f]/g," ").slice(0,n):"";
+const send=(res,status,data)=>{res.status(status);res.setHeader("Cache-Control","private, no-store");return res.json(data);};
+async function mutate(code,fn){for(let i=0;i<5;i++){const {r,etag}=await load(code),before=serialize(r);const result=await fn(r);if(before===serialize(r))return result;try{await save(r,etag);return result;}catch(e){if(!(e instanceof BlobPreconditionFailedError))throw e;}}throw fail("Το δωμάτιο είναι απασχολημένο· δοκίμασε ξανά",409);}
+function requireHost(req,r){if(req.headers.authorization!=="Bearer "+r.hostToken)throw fail("Χρειάζεται πρόσβαση οικοδεσπότη",403);}
+function player(req,r){const id=req.headers.authorization?.replace(/^Bearer /,"");if(!id||!r.players.has(id))throw fail("Μπες πρώτα στο ταξί",403);return id;}
+function advance(r){r.tick(Date.now());if(r.pending&&r.pending.kind!=="passenger"){const p=r.pending;return {id:p.id,kind:p.kind};}return null;}
+export default async function handler(req,res){try{
+const u=new URL(req.url,"https://localhost");let p=u.searchParams.get("path")||req.query?.path||u.pathname.replace(/^\/api\//,"");if(Array.isArray(p))p=p.join("/");p=String(p).replace(/^\//,"");const m=req.method;
+if(p==="config"&&m==="GET"){const c=config();return send(res,200,{...c,sharedStorage:shared(),hostCodeRequired:shared()&&(c.hostCodeRequired||c.llmConfigured||c.ttsConfigured)});}
+if(!shared())throw fail("Δεν έχει ρυθμιστεί κοινόχρηστη αποθήκευση· χρησιμοποίησε τη δοκιμαστική λειτουργία για έναν χρήστη",503);
+const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
+if(p==="rooms"&&m==="POST"){
+const c=config();if((c.llmConfigured||c.ttsConfigured)&&!process.env.HOST_ACCESS_CODE)throw fail("Όρισε κωδικό οικοδεσπότη πριν ενεργοποιήσεις τις πληρωμένες υπηρεσίες",503);
+if(process.env.HOST_ACCESS_CODE&&input.accessCode!==process.env.HOST_ACCESS_CODE)throw fail("Λάθος κωδικός οικοδεσπότη",403);
+const route=await makeRoute(input.destinationId);const alphabet="ABCDEFGHJKLMNPQRSTUVWXYZ";let r;
+for(let i=0;i<8;i++){const code=Array.from({length:4},()=>alphabet[randomInt(alphabet.length)]).join("");try{const x=await get(pathname(code),{access:"private",useCache:false});if(x)continue;r=new Room(code,token(),route);await save(r);break;}catch(e){if(i===7)throw e;r=null;}}
+if(!r)throw fail("Δεν βρέθηκε διαθέσιμο δωμάτιο",503);const base=process.env.PUBLIC_BASE_URL||"https://"+req.headers.host;const joinUrl=new URL("/?join="+r.code,base).href;return send(res,201,{code:r.code,hostToken:r.hostToken,joinUrl,qr:await QRCode.toDataURL(joinUrl,{margin:2,width:256}),state:r.view(true)});}
+const match=p.match(/^rooms\/([A-Z]{4})\/(join|state|start|question|select|ack|audio)$/i);if(!match)throw fail("Not found",404);const code=match[1].toUpperCase(),action=match[2];
+if(action==="audio"&&m==="GET"){const {r}=await load(code);requireHost(req,r);const l=r.line;if(!l||String(l.id)!==u.searchParams.get("line"))throw fail("Line expired",404);const clip=await speech(l);res.setHeader("Cache-Control","no-store");if(!clip)return res.status(204).end();res.setHeader("Content-Type","audio/mpeg");return res.status(200).send(clip);}
+if(action==="state"&&m==="GET"){const {r}=await load(code);if(req.headers.authorization!=="Bearer "+r.hostToken)return send(res,200,r.view(false,player(req,r)));}
+const result=await mutate(code,r=>{if(action==="join"&&m==="POST"){const name=value(input.name,30);if(!name)throw fail("Γράψε ένα όνομα");const id=token();r.addPlayer(id,name);return {playerToken:id,state:r.view(false,id)};}if(action==="question"&&m==="POST"){const id=player(req,r),text=value(input.text,180);if(!text)throw fail("Γράψε μια ερώτηση");return {id:r.submit(id,input.windowId,text,Date.now())};}requireHost(req,r);
+if(action==="start"&&m==="POST")r.start(Date.now());else if(action==="select"&&m==="POST")r.select(input.id);else if(action==="ack"&&m==="POST")r.ack(input.lineId,Date.now());else if(action!=="state"||m!=="GET")throw fail("Method not allowed",405);
+const pending=advance(r);
+if(pending&&r.inflight!==pending.id){r.inflight=pending.id;r.generationStarted=Date.now();return {generate:pending,context:r};}if(pending&&Date.now()-r.generationStarted>15000){r.resolve(pending.id,"Φίλε μου, συνεχίζουμε.","mock-fallback",Date.now());}return {state:r.view(true)};});
+if(result.generate){const p=result.generate;const line=await driverLine(p.kind,result.context);const view=await mutate(code,r=>{r.resolve(p.id,line.text,line.source,Date.now());return r.view(true);});return send(res,200,view);}
+return send(res,action==="join"?201:200,result.state&&!result.playerToken?result.state:result);
+}catch(e){return send(res,e.status||500,{error:e.status?e.message:"Το αίτημα απέτυχε. Έλεγξε την αποθήκευση και τις ρυθμίσεις του project."});}}
