@@ -1,4 +1,4 @@
-import { randomBytes, randomInt } from "node:crypto";
+import { randomBytes, randomInt, timingSafeEqual } from "node:crypto";
 import QRCode from "qrcode";
 import {get,put,BlobPreconditionFailedError} from "@vercel/blob";
 import {Room} from "../src/room.mjs";
@@ -6,6 +6,10 @@ import {config,makeRoute,driverLine,speech} from "../src/providers.mjs";
 const fail=(msg,status=400)=>Object.assign(Error(msg),{status});
 const token=()=>randomBytes(24).toString("hex");
 const shared=()=>Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+// Solo demo voice: without shared storage the ride runs in the browser, so the host's browser sends each line here.
+// Only enabled with a host access code, so strangers cannot spend ElevenLabs credits through the public site.
+const soloVoice=()=>!shared()&&Boolean(process.env.ELEVENLABS_API_KEY&&process.env.ELEVENLABS_DRIVER_VOICE_ID&&process.env.HOST_ACCESS_CODE);
+const hostCodeOk=v=>{const a=Buffer.from(String(v??"")),b=Buffer.from(process.env.HOST_ACCESS_CODE||"");return b.length>0&&a.length===b.length&&timingSafeEqual(a,b);};
 const pathname=code=>"aua/rooms/"+code+".json";
 const serialize=r=>JSON.stringify({...r,players:[...r.players]});
 const load=async code=>{const x=await get(pathname(code),{access:"private",useCache:false});if(!x||!x.stream)throw fail("Το δωμάτιο δεν βρέθηκε",404);const data=JSON.parse(await new Response(x.stream).text());if(Date.now()-data.created>7200000)throw fail("Το δωμάτιο έληξε",404);const r=Object.assign(new Room(data.code,data.hostToken,data.route,data.created),data,{players:new Map(data.players)});return {r,etag:x.blob.etag};};
@@ -18,7 +22,8 @@ function player(req,r){const id=req.headers.authorization?.replace(/^Bearer /,""
 function advance(r){r.tick(Date.now());if(r.pending&&r.pending.kind!=="passenger"){const p=r.pending;return {id:p.id,kind:p.kind};}return null;}
 export default async function handler(req,res){try{
 const u=new URL(req.url,"https://localhost");let p=u.searchParams.get("path")||req.query?.path||u.pathname.replace(/^\/api\//,"");if(Array.isArray(p))p=p.join("/");p=String(p).replace(/^\//,"");const m=req.method;
-if(p==="config"&&m==="GET"){const c=config();return send(res,200,{...c,sharedStorage:shared(),hostCodeRequired:shared()&&(c.hostCodeRequired||c.llmConfigured||c.ttsConfigured)});}
+if(p==="config"&&m==="GET"){const c=config();return send(res,200,{...c,sharedStorage:shared(),soloVoice:soloVoice(),hostCodeRequired:(shared()&&(c.hostCodeRequired||c.llmConfigured||c.ttsConfigured))||soloVoice()});}
+if(p==="speak"&&m==="POST"){if(!soloVoice())throw fail("Η φωνή ElevenLabs δεν είναι διαθέσιμη",404);const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);if(input.check===true)return send(res,200,{ok:true});const text=value(input.text,320);if(!text)throw fail("Δεν υπάρχει κείμενο για ομιλία");const clip=await speech({role:input.role==="passenger"?"passenger":"driver",text});res.setHeader("Cache-Control","no-store");if(!clip)return res.status(204).end();res.setHeader("Content-Type","audio/mpeg");return res.status(200).send(clip);}
 if(!shared())throw fail("Δεν έχει ρυθμιστεί κοινόχρηστη αποθήκευση· χρησιμοποίησε τη δοκιμαστική λειτουργία για έναν χρήστη",503);
 const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
 if(p==="rooms"&&m==="POST"){
