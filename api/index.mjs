@@ -81,12 +81,12 @@ await save(r);
 const base=process.env.PUBLIC_BASE_URL||"https://"+req.headers.host;
 const assets=await joinAssets(session.code,base);
 return send(res,201,{code:r.code,hostToken:member,playerToken:member,joinUrl:assets.joinUrl,qr:assets.qr,label:session.label,state:r.view(true,member)});}
-const match=p.match(/^rooms\/([A-Z]{4})\/(join|state|start|question|select|ack|audio)$/i);if(!match)throw fail("Not found",404);const code=match[1].toUpperCase(),action=match[2];
+const match=p.match(/^rooms\/([A-Z]{4})\/(join|state|start|question|select|next|ack|audio)$/i);if(!match)throw fail("Not found",404);const code=match[1].toUpperCase(),action=match[2];
 if(!isKnownSession(code))throw fail("Άγνωστος κωδικός δωματίου",404);
 if(action==="audio"&&m==="GET"){const {r}=await load(code);requireMember(req,r);const l=r.line;if(!l||String(l.id)!==u.searchParams.get("line"))throw fail("Line expired",404);const timed=u.searchParams.get("timing")==="1";const clip=await speech(l,timed);res.setHeader("Cache-Control","no-store");if(!clip)return res.status(204).end();if(timed)return send(res,200,clip);res.setHeader("Content-Type","audio/mpeg");return res.status(200).send(clip);}
 if(action==="state"&&m==="GET"){const {r}=await load(code);const id=requireMember(req,r);return send(res,200,r.view(true,id));}
 const result=await mutate(code,r=>{if(action==="join"&&m==="POST"){const name=value(input.name,30);if(!name)throw fail("Γράψε ένα όνομα");const id=token();r.addPlayer(id,name);return {playerToken:id,hostToken:id,state:r.view(true,id)};}if(action==="question"&&m==="POST"){const id=requireMember(req,r),text=value(input.text,180);if(!text)throw fail("Γράψε μια ερώτηση");return {id:r.submit(id,input.windowId,text,Date.now())};}requireMember(req,r);
-if(action==="start"&&m==="POST")r.start(Date.now());else if(action==="select"&&m==="POST")r.select(input.id);else if(action==="ack"&&m==="POST")r.ack(input.lineId,Date.now());else if(action!=="state"||m!=="GET")throw fail("Method not allowed",405);
+if(action==="start"&&m==="POST")r.start(Date.now());else if(action==="select"&&m==="POST")r.select(input.id);else if(action==="next"&&m==="POST")r.next(Date.now());else if(action==="ack"&&m==="POST")r.ack(input.lineId,Date.now());else if(action!=="state"||m!=="GET")throw fail("Method not allowed",405);
 const pending=advance(r);
 if(pending&&r.inflight!==pending.id){r.inflight=pending.id;r.generationStarted=Date.now();return {generate:pending,context:r};}if(pending&&Date.now()-r.generationStarted>15000){r.resolve(pending.id,"Φίλε μου, συνεχίζουμε.","mock-fallback",Date.now());}return {state:r.view(true)};});
 if(result.generate){const p=result.generate;const line=await driverLine(p.kind,result.context);const view=await mutate(code,r=>{r.resolve(p.id,line.text,line.source,Date.now());return r.view(true);});return send(res,200,view);}

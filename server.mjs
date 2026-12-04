@@ -57,7 +57,7 @@ const server=http.createServer(async(req,res)=>{
    if(process.env.HOST_ACCESS_CODE&&req.headers["x-host-code"]!==process.env.HOST_ACCESS_CODE)throw fail("Λάθος κωδικός οικοδεσπότη",403);
    if(await driverApi.handle(req,res,{url,send,readBody:body}))return;
   }
-  const match=p.match(/^\/api\/rooms\/([A-Z]{4})\/(join|state|start|question|select|ack|audio)$/i);
+  const match=p.match(/^\/api\/rooms\/([A-Z]{4})\/(join|state|start|question|select|next|ack|audio)$/i);
   if(!match)throw fail("Not found",404);
   const code=match[1].toUpperCase();
   if(!isKnownSession(code))throw fail("Άγνωστος κωδικός δωματίου",404);
@@ -68,6 +68,7 @@ const server=http.createServer(async(req,res)=>{
   authMember(req,r);
   if(action==="start"&&m==="POST"){r.start(Date.now());pump(r);return send(res,200,r.view(true));}
   if(action==="select"&&m==="POST"){const input=await body(req);r.select(input.id);return send(res,200,r.view(true));}
+  if(action==="next"&&m==="POST"){r.next(Date.now());pump(r);return send(res,200,r.view(true));}
   if(action==="ack"&&m==="POST"){const input=await body(req);r.ack(input.lineId,Date.now());pump(r);return send(res,200,r.view(true));}
   if(action==="audio"&&m==="GET"){const line=r.line;if(!line||String(line.id)!==url.searchParams.get("line"))throw fail("Line expired",404);const timed=url.searchParams.get("timing")==="1";const key=r.code+":"+line.id+":"+timed;if(!audio.has(key))audio.set(key,speech(line,timed));const clip=await audio.get(key);if(!clip){res.writeHead(204,{"Cache-Control":"no-store"});return res.end();}if(timed){res.writeHead(200,{"Content-Type":"application/json","Cache-Control":"no-store"});return res.end(JSON.stringify(clip));}res.writeHead(200,{"Content-Type":"audio/mpeg","Cache-Control":"no-store"});return res.end(clip);}
   throw fail("Method not allowed",405);
