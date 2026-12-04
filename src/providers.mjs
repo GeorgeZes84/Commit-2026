@@ -44,8 +44,8 @@ export async function driverLine(kind,room){
  const line=await driverAgent.generate({kind,place:poi,comments:kind==="poi"?(poi?.picks??poi?.comments??poi?.reviews??[]):[],question:kind==="answer"?room.selected?.text:null,destination:room.route.destination?.name??null,recent:room.previous.slice(-4),seed:room.index});
  return {text:line.text,source:line.source==="llm"?"openai":line.source==="mock"?"mock":"mock-fallback",contextType:line.contextType,usedCommentIds:line.usedCommentIds};
 }
-export async function speech(line){
+export async function speech(line, timed = false){
  const voice=line.role==="passenger"?env.ELEVENLABS_PASSENGER_VOICE_ID:env.ELEVENLABS_DRIVER_VOICE_ID;
  if(!voice||!env.ELEVENLABS_API_KEY)return null;
- try{const res=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(voice)+"?output_format=mp3_44100_128",{method:"POST",headers:{"xi-api-key":env.ELEVENLABS_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({text:line.text,model_id:env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2"}),signal:AbortSignal.timeout(10000)});if(!res.ok)return null;return Buffer.from(await res.arrayBuffer());}catch{return null;}
+ try{const res=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(voice)+(timed ? "/with-timestamps" : "")+"?output_format=mp3_44100_128",{method:"POST",headers:{"xi-api-key":env.ELEVENLABS_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({text:line.text,model_id:env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2"}),signal:AbortSignal.timeout(10000)});if(!res.ok)return null;return timed ? await res.json() : Buffer.from(await res.arrayBuffer());}catch{return null;}
 }

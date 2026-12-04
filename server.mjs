@@ -26,7 +26,7 @@ function pump(r){
  driverLine(p.kind,r).then(result=>r.resolve(p.id,result.text,result.source,Date.now())).catch(()=>r.resolve(p.id,"Φίλε μου, συνεχίζουμε.","mock-fallback",Date.now()));
 }
 const timer=setInterval(()=>{const now=Date.now();for(const [id,r] of rooms){if(now-r.created>7200000){rooms.delete(id);for(const k of audio.keys())if(k.startsWith(id+":"))audio.delete(k);}else pump(r);}for(const [k,v] of rate)if(now>v.until)rate.delete(k);},200);timer.unref();
-const staticFiles={"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/demo.mjs":["demo.mjs","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"],"/img/hero.jpg":["img/hero.jpg","image/jpeg"],"/img/driver.jpg":["img/driver.jpg","image/jpeg"],"/img/taxi.svg":["img/taxi.svg","image/svg+xml"]};
+const staticFiles={"/img/booking.jpg":["img/booking.jpg","image/jpeg"],"/img/ride.jpg":["img/ride.jpg","image/jpeg"],"/img/athens-map.webp":["img/athens-map.webp","image/webp"],"/kostas.mjs":["kostas.mjs","text/javascript"],"/kostas.jpg":["kostas.jpg","image/jpeg"],"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/demo.mjs":["demo.mjs","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"],"/img/hero.jpg":["img/hero.jpg","image/jpeg"],"/img/driver.jpg":["img/driver.jpg","image/jpeg"],"/img/taxi.svg":["img/taxi.svg","image/svg+xml"]};
 const server=http.createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,"http://localhost"),p=url.pathname,m=req.method;
@@ -50,7 +50,7 @@ const server=http.createServer(async(req,res)=>{
   if(action==="start"&&m==="POST"){r.start(Date.now());pump(r);return send(res,200,r.view(true));}
   if(action==="select"&&m==="POST"){const input=await body(req);r.select(input.id);return send(res,200,r.view(true));}
   if(action==="ack"&&m==="POST"){const input=await body(req);r.ack(input.lineId,Date.now());pump(r);return send(res,200,r.view(true));}
-  if(action==="audio"&&m==="GET"){const line=r.line;if(!line||String(line.id)!==url.searchParams.get("line"))throw fail("Line expired",404);const key=r.code+":"+line.id;if(!audio.has(key))audio.set(key,speech(line));const clip=await audio.get(key);if(!clip){res.writeHead(204,{"Cache-Control":"no-store"});return res.end();}res.writeHead(200,{"Content-Type":"audio/mpeg","Cache-Control":"no-store"});return res.end(clip);}
+  if(action==="audio"&&m==="GET"){const line=r.line;if(!line||String(line.id)!==url.searchParams.get("line"))throw fail("Line expired",404);const timed=url.searchParams.get("timing")==="1";const key=r.code+":"+line.id+":"+timed;if(!audio.has(key))audio.set(key,speech(line,timed));const clip=await audio.get(key);if(!clip){res.writeHead(204,{"Cache-Control":"no-store"});return res.end();}if(timed){res.writeHead(200,{"Content-Type":"application/json","Cache-Control":"no-store"});return res.end(JSON.stringify(clip));}res.writeHead(200,{"Content-Type":"audio/mpeg","Cache-Control":"no-store"});return res.end(clip);}
   throw fail("Method not allowed",405);
  }catch(e){if(!res.headersSent)send(res,e.status||400,{error:e.status?e.message:(e.message?.startsWith("fetch")?"Provider unavailable":String(e.message||"Request failed").slice(0,200))});else res.end();}
 });
