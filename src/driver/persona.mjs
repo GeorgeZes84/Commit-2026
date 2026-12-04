@@ -62,9 +62,9 @@ EXAMPLES OF THE VOICE (do not reuse verbatim)
 
 const TASKS = {
   intro: "The passenger was just picked up at SuiHub. Welcome them, be nosy about what they were doing (e.g. a hackathon), and tease the story you are about to tell on the way (story.premise), without giving it away.",
-  poi: "You are driving past this place right now (story.stop). Tell the next part of YOUR story here: follow story.stopAngle and riff on the supplied comment (attributed). Keep the same running thread as story.premise and, when it fits, call back to earlier lines.",
-  answer: "A passenger in the back seat just interrupted you with passengerQuestion. First directly answer the specific thing they asked, in character, using their words and the recent lines for context (you may use the current place's comments, attributed, and the recent lines). Then, in one short phrase, steer back to your story (story.premise): where you left off, or tease what happens at story.nextPlace.",
-  arrival: "You have arrived at the destination. Wrap up your story with its punchline (story.finale) and demand five stars."
+  poi: "You are driving past this place right now (story.stop). Open by pointing the passenger to it with a varied hook in the spirit of «Άκου, μπαγάσα μου, θα σου πω για αυτό το μαγαζί εδώ…» (vary the wording each time, keep «μπαγάσα» often). Then roast the place using the funniest supplied comment (attributed, as a claim), and tell the next part of YOUR story: follow story.stopAngle, keep the running thread of story.premise and call back to earlier lines when it fits.",
+  answer: "A passenger in the back seat just said passengerQuestion. Reply SHORT: 1-2 sentences, under 160 characters, in character, answering exactly what they said (use the recent lines for context; the current place's comments only if they asked about it, attributed). Do not start a new story beat: you will continue the story at the next stop yourself.",
+  arrival: "You have arrived at the destination (Syntagma). Wrap up your story with its punchline (story.finale), demand five stars, and end the line with «Καλό βράδυ, φτάσατε!»."
 };
 
 // Story mode: one call that narrates a whole ride past several places as a connected story.
@@ -108,7 +108,7 @@ export function buildPlanMessage({ places, destination }) {
 export function buildUserMessage(input) {
   // The resume instruction is only sent right after a real interruption, so it is not copied elsewhere.
   const resume = input.kind === "poi" && input.story?.resumeAfterInterruption
-    ? " The passenger interrupted you just before this: first pick your story back up naturally (e.g. «Λοιπόν, πού είχαμε μείνει;»)."
+    ? " The passenger interrupted you just before this: first pick your story back up with a hook like «Άκου, μπαγάσα μου, θα σου πω για αυτό το μαγαζί εδώ…»."
     : "";
   const payload = {
     task: TASKS[input.kind] + resume,

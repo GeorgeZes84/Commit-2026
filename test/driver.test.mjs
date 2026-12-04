@@ -139,7 +139,7 @@ test("ride session: plan story, tell it stop by stop, answer an interruption, re
   assert.ok(calls[0].plan); // plans first
   assert.match(calls[1].user, /κουνιάδος/); // intro knows the story premise
   const stop1 = await ride.next();
-  assert.deepEqual({ ...stop1.stop, placeId: undefined }, { number: 1, of: 2, name: stops[0].name, placeId: undefined });
+  assert.deepEqual({ ...stop1.stop, placeId: undefined, routeProgress: undefined }, { number: 1, of: 2, name: stops[0].name, placeId: undefined, routeProgress: undefined });
   assert.match(calls[2].user, new RegExp(stops[0].picks[1].review_id)); // the chosen comment
   assert.doesNotMatch(calls[2].user, new RegExp(stops[0].picks[0].review_id)); // ...and only that one
   assert.match(calls[2].user, /πρώτο σοκ/); // the planned angle
@@ -247,8 +247,16 @@ test("validateOutput trims an over-long line at the last whole sentence", () => 
 
 test("resume instruction is only sent right after an interruption", async () => {
   const { buildUserMessage } = await import("../src/driver/persona.mjs");
-  assert.doesNotMatch(buildUserMessage({ kind: "poi", story: { premise: "x" } }), /πού είχαμε μείνει/);
-  assert.match(buildUserMessage({ kind: "poi", story: { premise: "x", resumeAfterInterruption: true } }), /πού είχαμε μείνει/);
+  assert.doesNotMatch(buildUserMessage({ kind: "poi", story: { premise: "x" } }), /interrupted you/);
+  assert.match(buildUserMessage({ kind: "poi", story: { premise: "x", resumeAfterInterruption: true } }), /interrupted you/);
+  assert.match(buildUserMessage({ kind: "poi" }), /μπαγάσα μου/); // every stop opens with the hook
+  assert.match(buildUserMessage({ kind: "answer", question: "γιατί;" }), /SHORT/);
+});
+
+test("the arrival line always ends the ride with «Καλό βράδυ, φτάσατε!»", async () => {
+  const agent = createDriverAgent({ complete: async () => JSON.stringify({ text: "Σύνταγμα, αρχηγέ. Πέντε αστέρια.", contextType: "fictional", usedCommentIds: [] }) });
+  assert.match((await agent.generate({ kind: "arrival" })).text, /Καλό βράδυ, φτάσατε!$/);
+  assert.match((await createDriverAgent().generate({ kind: "arrival" })).text, /Καλό βράδυ, φτάσατε!/);
 });
 
 test("validateOutput forces non-fictional type when a comment is used", () => {

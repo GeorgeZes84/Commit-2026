@@ -69,7 +69,7 @@ export function createRideSession({ agent, places = [], destination = null, stat
     remember("driver", line.text, s.kind, line.id);
     return {
       ...line,
-      stop: s.kind === "poi" ? { number: stopNumber(i), of: places.length, name: s.place.name, placeId: line.poiId ?? null } : null
+      stop: s.kind === "poi" ? { number: stopNumber(i), of: places.length, name: s.place.name, placeId: line.poiId ?? null, routeProgress: s.place.routeProgress ?? null } : null
     };
   }
 

@@ -64,6 +64,10 @@ export function validateOutput(raw, allowedIds) {
   return { ok: true, line: { text, contextType, usedCommentIds: used } };
 }
 
+// The ride always ends with the same goodbye, even if the model forgets it.
+const GOODBYE = "Καλό βράδυ, φτάσατε!";
+const closing = (kind, text) => (kind === "arrival" && !/φτάσατε/i.test(text) ? `${text.replace(/\s+$/, "")} ${GOODBYE}` : text);
+
 export function createDriverAgent({ complete = null, logger = null } = {}) {
   async function generate(input = {}) {
     const kind = KINDS.includes(input.kind) ? input.kind : "poi";
@@ -110,7 +114,7 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
         logger?.warn?.("[driver-agent] rejected LLM output:", result.reason);
         return fallback("fallback", result.reason);
       }
-      return { ...base, ...result.line, source: "llm" };
+      return { ...base, ...result.line, text: closing(kind, result.line.text), source: "llm" };
     } catch (err) {
       logger?.warn?.("[driver-agent] LLM error:", err?.message);
       return fallback("fallback", "llm-error");
