@@ -47,6 +47,29 @@
 
 **Access and current state:** The team provided the GitHub, FigJam and Drive links. The ChatGPT Space was created and its content verified, but other teammates have not yet been granted access. The resources are linked, not automatically synchronized. No production assets have been created or supplied yet. Repository contents, third-party API permissions, quotas, and sponsor requirements have not been independently verified. Do not assume the repository is empty, the service accounts are configured, or the reported startup credits are unlimited in practice. Never put API keys in the shared Markdown, GitHub commits, client bundle, or design board.
 
+## Review data — what is where
+
+The roast material (Google Maps reviews of places within 1.5 km of SuiHub) is on `main`. Full details: [data/README.md](data/README.md).
+
+| Path | What it is |
+|---|---|
+| `data/places_ready.json` | **USE THIS for the demo.** 54 places on a drivable road, with a Street View panorama within 30 m and an image link. Curated funny picks only (264 picks: `quote`, `hook`, `funny` score); no raw reviews. |
+| `data/app_places.json` | All 120 places with every field: `image_url`, `on_road`, `road_point`, `street_view_check`, `picks` (589) and the raw `reviews` (3,690). |
+| `data/app_places_drivable.json`, `data/app_places_streetview.json` | Filtered views of the same structure: 54 places with `on_road: true`; 21 places with an older Street View reference. |
+| `data/worst_reviews.json` | Raw lowest-rated reviews per place (120 places, 3,690 reviews, 3,587 of them 1-2 star). Contains serious allegations: do not feed it to the driver unfiltered. |
+| `data/curated/` | Hand-picked picks per place (`part_1.json` to `part_3.json`). |
+| `data/apify/` | Raw Apify dumps (`reviews_*.json`), the candidate list (`candidates_1500m.json`) and the Street View check (`streetview/`). |
+| `data/osm/` | Cached OpenStreetMap roads (`roads_1700m.json`). © OpenStreetMap contributors, ODbL. |
+| `data/raw/places/` | Per-place Street View references from an early scrape (139 files). |
+| `scraper/build_dataset.py`, `scraper/build_app_data.py`, `scraper/fetch_osm_roads.py` | Offline builders (only `fetch_osm_roads.py` uses the network, once, to fill the road cache). |
+
+Rebuild: `python3 scraper/build_dataset.py`, then `python3 scraper/build_app_data.py` (after `python3 scraper/fetch_osm_roads.py` if `data/osm/roads_1700m.json` is missing).
+
+- Key on `place_id` / `review_id`, never on array position: more places are being appended.
+- Reviews are individual customers' claims. The driver must attribute them ("one reviewer says..."), never state them as fact.
+- `image_url` is hotlinked from Google's image CDN and untested; it may stop working.
+- `data/` is NOT served by the app as deployed: Vercel serves only `public/`, and `server.mjs` serves only whitelisted `public/` files. To use the data, the app needs a copy under `public/`, an API route, or a server-side import.
+
 ## 2. Product vision
 
 AUA is an **interactive comedy simulator**, not a serious navigation service. The player experiences an exaggerated Greek taxi ride without having to leave their house. The map provides a real geographic backdrop, the AI driver provides the entertainment, and the passenger provides the unpredictable input.
