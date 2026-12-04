@@ -79,3 +79,5 @@ footer{margin-top:25px;text-align:center;color:var(--muted);font-size:12px}
 .mapboxgl-marker.taxi-marker,.taxi-marker{width:46px;height:28px;background:url(/img/taxi.svg) center/contain no-repeat;filter:drop-shadow(0 2px 3px #1c223355)}
 
 @media(max-width:750px){main{padding:0 12px 12px}.dashboard{display:flex;flex-direction:column}.mapbox{height:260px}.room{width:100%}.tag{font-size:10px;margin-left:0;flex-basis:100%}.panel{padding:18px}.hero{width:calc(100% + 36px);margin:-18px -18px 16px}.avatar{width:76px;height:76px}}
+
+#kostas{background:#ddd url("/kostas.jpg") 0 0 / 400% 400% no-repeat}
