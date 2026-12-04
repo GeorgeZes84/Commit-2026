@@ -51,4 +51,9 @@ Run npm run check and npm test. Unit tests cover timer, duplicate and late submi
 
 ## Vercel deployment
 
-The web frontend and serverless API are deployed from this branch. Private Vercel Blob storage is required for cross-device rooms. The API uses uncached private reads and ETag conditional updates; expired rooms become inaccessible after two hours. Blob storage is not a high-throughput session database; for production replace with a dedicated Redis/Postgres adapter, add cleanup and abuse limits. Solo/browser-only demo mode has been removed. Local `npm start` keeps rooms in process memory using the predefined session pool. Vercel deployments require `BLOB_READ_WRITE_TOKEN` for shared rooms across devices. Paid provider calls require HOST_ACCESS_CODE. Connect a dedicated private Blob store to the Vercel project and redeploy. Do not reuse another app's storage without explicit approval. 
+The web frontend and serverless API are deployed from this branch. Cross-device rooms (QR join) need shared storage, chosen in `src/roomstore.mjs`:
+
+- **Upstash Redis (recommended, free tier).** In the Vercel project: Storage → Create Database → Upstash (Redis) → Free, connect it to the project, redeploy. Vercel injects `KV_REST_API_URL`/`KV_REST_API_TOKEN` (`UPSTASH_REDIS_REST_URL`/`UPSTASH_REDIS_REST_TOKEN` also work). Each room is one hash with a version; writes use a compare-and-set Lua script, and keys expire after about two hours. The free tier's 500k commands/month covers many demo rides.
+- **Vercel Blob** (used when Redis is not set, via `BLOB_READ_WRITE_TOKEN`). Uncached private reads and ETag conditional updates. Not recommended on the Hobby plan: every screen polls the room every 0.7 s, so the 10k reads / 2k writes per month run out after a few rides and Blob then stays blocked for 30 days.
+
+With neither, the Vercel site runs the single-browser ride (no QR). Local `npm start` keeps rooms in process memory using the predefined session pool. In shared mode with paid providers configured, creating a room requires HOST_ACCESS_CODE. Do not reuse another app's storage without explicit approval. 
