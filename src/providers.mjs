@@ -3,6 +3,7 @@ import {createDriverAgent} from "./driver/agent.mjs";
 import {openAIChat} from "./driver/llm.mjs";
 import {fallbackText} from "./driver/fallback.mjs";
 import {fetchRoute} from "./supabase.mjs";
+import {readFileSync} from "node:fs";
 const env=process.env;
 const destinations=[
  {id:"monastiraki",name:"Μοναστηράκι",coord:[23.7257,37.9763]},
@@ -46,9 +47,15 @@ async function supabaseRoute(){
  catch(e){console.warn("Supabase route unavailable, using the built-in route: "+(abort.signal.aborted?"timeout":e?.message||"error"));return null;}
  finally{clearTimeout(timer);}
 }
+// The real route shipped in the repo (same shape as the Supabase row), used when Supabase is not configured.
+export function builtinRoute(){
+ try{return {...routeFromSupabase(JSON.parse(readFileSync(new URL("../data/routes/suihub_to_parliament.json",import.meta.url),"utf8"))),source:"builtin"};}
+ catch(e){console.warn("Built-in route unavailable: "+(e?.message||"error"));return null;}
+}
 export async function makeRoute(destinationId){
  const destination=destinations.find(d=>d.id===destinationId);if(!destination)throw Error("Διάλεξε προορισμό μέσα στη ζώνη της Αθήνας");
  const stored=await supabaseRoute();if(stored)return stored;
+ const local=builtinRoute();if(local)return local;
  const coords=[origin,...waypointList.map(p=>p.coord),destination.coord];
  const fixture={origin:coords[0],destination,geometry:coords,pois:waypointList.map((p,i)=>({...p,progress:(i+1)/(coords.length-1)})),source:"fixture"};
  const token=env.MAPBOX_SERVER_TOKEN||env.MAPBOX_PUBLIC_TOKEN;if(!token)return fixture;
