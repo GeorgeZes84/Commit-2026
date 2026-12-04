@@ -1,0 +1,151 @@
+{
+ "feature_id": "0x14a1bd3602e06a41:0xc38335aff8ddbd82",
+ "place_id": "ChIJQWrgAja9oRQRgr3d-K81g8M",
+ "cid": "14088163089255873922",
+ "kgmid": "/g/11h55d3xsy",
+ "name": "CG Stores - Kolokotroni 48",
+ "category": "Shoe store",
+ "categories": [
+  "Shoe store"
+ ],
+ "address": "Kolokotroni 48, Athina 105 60",
+ "address_local": "Κολοκοτρώνη 48, Αθήνα 105 60",
+ "lat": 37.977774499999995,
+ "lng": 23.7293997,
+ "distance_m": 97.2,
+ "rating": 3.1,
+ "review_count": 199,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3602e06a41:0xc38335aff8ddbd82?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=14088163089255873922",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "37JxTFZIZyZlH4vQeBK8Iw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97770264771338,
+  "pano_lng": 23.729453085416395,
+  "heading": 329.6402,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=37JxTFZIZyZlH4vQeBK8Iw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=329.6402&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 9.3,
+  "bearing_pano_to_place": 329.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=37JxTFZIZyZlH4vQeBK8Iw&heading=329.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 9.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shoe store"
+ ],
+ "star_distribution": {
+  "1": 77,
+  "2": 12,
+  "3": 12,
+  "4": 17,
+  "5": 81
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21FeU1YUTVNMlJJVFZWdlFtRldhVkZqTVZoRmIwRRAB",
+   "stars": 1,
+   "text": "The staff at this shoe store was incredibly rude. I visited because the prices seemed reasonable, but when I entered, I was met with unwelcoming behavior. Despite this, I decided to purchase a pair of shoes. I found a shoe that I liked and began searching for my size. However, the staff informed me that I couldn’t open the boxes. I politely requested assistance, but they completely ignored my request. I approached the cashier, who also ignored me. Frustrated, I went upstairs to ask another lady for help. She told me that I had to wait for 5 minutes, even though she was just on her phone. Ultimately, I decided not to buy anything.",
+   "text_en": "The staff at this shoe store was incredibly rude. I visited because the prices seemed reasonable, but when I entered, I was met with unwelcoming behavior. Despite this, I decided to purchase a pair of shoes. I found a shoe that I liked and began searching for my size. However, the staff informed me that I couldn’t open the boxes. I politely requested assistance, but they completely ignored my request. I approached the cashier, who also ignored me. Frustrated, I went upstairs to ask another lady for help. She told me that I had to wait for 5 minutes, even though she was just on her phone. Ultimately, I decided not to buy anything.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21FeU1YUTVNMlJJVFZWdlFtRldhVkZqTVZoRmIwRRAB!2m1!1s0x0:0xc38335aff8ddbd82!3m1!1s2@1:CAIQACodChtycF9oOmEyMXQ5M2RITVVvQmFWaVFjMVhFb0E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WV2NHdE9Va2hZYlc5dExVOU5lVkprTnpKZlVsRRAB",
+   "stars": 1,
+   "text": "Extremely dissapointing store.The shoes are cheaply made and fall  apart quickly , the place is poorly maintained and unhygienic and the overall shopping experience was unpleasant also the shoes have a stronge plastic smell. REALLY I DONT KNOW WHO SHOPS THERE.I wish i had never gone to this store honestly the worst shopping experience i've ever had.",
+   "text_en": "Extremely dissapointing store.The shoes are cheaply made and fall  apart quickly , the place is poorly maintained and unhygienic and the overall shopping experience was unpleasant also the shoes have a stronge plastic smell. REALLY I DONT KNOW WHO SHOPS THERE.I wish i had never gone to this store honestly the worst shopping experience i've ever had.",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21WV2NHdE9Va2hZYlc5dExVOU5lVkprTnpKZlVsRRAB!2m1!1s0x0:0xc38335aff8ddbd82!3m1!1s2@1:CAIQACodChtycF9oOmVWcGtOUkhYbW9tLU9NeVJkNzJfUlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2paS1NESnhkbGRMTjIxMWNWUlFkR3h0VDJFeE5GRRAB",
+   "stars": 1,
+   "text": "That was the first worst shoe store experience i have ever had in my life. We were looking at shoes and really wanted to buy some, but one of the two saleswoman, a small woman with dark circles under her eyes, SHOUTED AND YELLED at us when we went downstairs and opened the boxes to check the right shoes, YELLING at us not to open them. Mind you, it doesn’t say anywhere, nor were we told, that we should not open the boxes. This is ABSOLUTELY not how you treat customers!!!!!!!!!!!!!!!!",
+   "text_en": "That was the first worst shoe store experience i have ever had in my life. We were looking at shoes and really wanted to buy some, but one of the two saleswoman, a small woman with dark circles under her eyes, SHOUTED AND YELLED at us when we went downstairs and opened the boxes to check the right shoes, YELLING at us not to open them. Mind you, it doesn’t say anywhere, nor were we told, that we should not open the boxes. This is ABSOLUTELY not how you treat customers!!!!!!!!!!!!!!!!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2paS1NESnhkbGRMTjIxMWNWUlFkR3h0VDJFeE5GRRAB!2m1!1s0x0:0xc38335aff8ddbd82!3m1!1s2@1:CAIQACodChtycF9oOjZKSDJxdldLN211cVRQdGxtT2ExNFE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oUGRHTlliV2RzTXpWbWVqUkJSMjB0WHpNNGNFRRAB",
+   "stars": 1,
+   "text": "Worst costumer’s service I’ve experienced staff was rude and should fix their attitude",
+   "text_en": "Worst costumer’s service I’ve experienced staff was rude and should fix their attitude",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-11-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25oUGRHTlliV2RzTXpWbWVqUkJSMjB0WHpNNGNFRRAB!2m1!1s0x0:0xc38335aff8ddbd82!3m1!1s2@1:CAIQACodChtycF9oOnhPdGNYbWdsMzVmejRBR20tXzM4cEE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQzcHFmTXZRRRAB",
+   "stars": 1,
+   "text": "Very dishonest store. I placed an order online. I did not receive my products because the store canceled my order and did not even refund my money.",
+   "text_en": "Very dishonest store. I placed an order online. I did not receive my products because the store canceled my order and did not even refund my money.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-11-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQzcHFmTXZRRRAB!2m1!1s0x0:0xc38335aff8ddbd82!3m1!1s2@1:CIHM0ogKEICAgID3pqfMvQE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21FeU1YUTVNMlJJVFZWdlFtRldhVkZqTVZoRmIwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21WV2NHdE9Va2hZYlc5dExVOU5lVkprTnpKZlVsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2paS1NESnhkbGRMTjIxMWNWUlFkR3h0VDJFeE5GRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25oUGRHTlliV2RzTXpWbWVqUkJSMjB0WHpNNGNFRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUQzcHFmTXZRRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21FeU1YUTVNMlJJVFZWdlFtRldhVkZqTVZoRmIwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21WV2NHdE9Va2hZYlc5dExVOU5lVkprTnpKZlVsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2paS1NESnhkbGRMTjIxMWNWUlFkR3h0VDJFeE5GRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25oUGRHTlliV2RzTXpWbWVqUkJSMjB0WHpNNGNFRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUQzcHFmTXZRRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.417375+00:00"
+}

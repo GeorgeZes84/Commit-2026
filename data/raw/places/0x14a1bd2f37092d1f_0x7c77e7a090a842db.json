@@ -1,0 +1,146 @@
+{
+ "feature_id": "0x14a1bd2f37092d1f:0x7c77e7a090a842db",
+ "place_id": "ChIJHy0JNy-9oRQR20KokKDnd3w",
+ "cid": "8968891859739362011",
+ "kgmid": "/g/11fj_02g1k",
+ "name": "L-style bagstore",
+ "category": "Bag shop",
+ "categories": [
+  "Bag shop",
+  "Shopping mall"
+ ],
+ "address": "Agiou Markou 21, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 21, Αθήνα 105 60",
+ "lat": 37.9787811,
+ "lng": 23.728891899999997,
+ "distance_m": 25.7,
+ "rating": 4.7,
+ "review_count": 11,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd2f37092d1f:0x7c77e7a090a842db?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8968891859739362011",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "zzT8OtQzh1xi1u7roIccbA",
+  "pano_type_code": 0,
+  "pano_lat": 37.9788256159955,
+  "pano_lng": 23.728913398272315,
+  "heading": 200.86615,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zzT8OtQzh1xi1u7roIccbA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=200.86615&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.3,
+  "bearing_pano_to_place": 200.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zzT8OtQzh1xi1u7roIccbA&heading=200.9&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: shop"
+  ]
+ },
+ "found_by": [
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 1,
+  "3": 0,
+  "4": 0,
+  "5": 10
+ },
+ "reviews_skipped_reason": "only 11 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNvejlXOXl3RRAB",
+   "stars": 5,
+   "text": "Visited this place a short while back. The staff are extremely friendly, helpful and polite.\n\nThe collection of bags are just great. There are so many to choose from.\n\nIf you can't find anything there and then, the staff are more than willing to discuss options.\n\nI found the prices to be very reasonable. In fact many bags seem reduced even though they appear to be of good quality and build.\n\nThe staff do not pressure you in any way to buy. In fact you are encouraged to browse and just take your time.\n\nYou can even take photos of the bags (as I did) in order to show someone who was unable to purchase there and then.\n\nI highly recommend this bag shop and also recommend repeated visits.\n\nIf you have the time I recommend you just browse to your heats content as my girlfriend did.\n\nShe even walked away with three bags which she was very pleased with and she's used on a number of occasions.\n\nGo see for yourself what a nice place this is.",
+   "text_en": "Visited this place a short while back. The staff are extremely friendly, helpful and polite.\n\nThe collection of bags are just great. There are so many to choose from.\n\nIf you can't find anything there and then, the staff are more than willing to discuss options.\n\nI found the prices to be very reasonable. In fact many bags seem reduced even though they appear to be of good quality and build.\n\nThe staff do not pressure you in any way to buy. In fact you are encouraged to browse and just take your time.\n\nYou can even take photos of the bags (as I did) in order to show someone who was unable to purchase there and then.\n\nI highly recommend this bag shop and also recommend repeated visits.\n\nIf you have the time I recommend you just browse to your heats content as my girlfriend did.\n\nShe even walked away with three bags which she was very pleased with and she's used on a number of occasions.\n\nGo see for yourself what a nice place this is.",
+   "language": "en",
+   "date_relative": "7 years ago",
+   "date": "2019-03-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNvejlXOXl3RRAB!2m1!1s0x0:0x7c77e7a090a842db!3m1!1s2@1:CIHM0ogKEICAgICoz9W9ywE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwRGNucGpaM2xoUVZneFdFbzJha1JZWVVGTVJXYxAB",
+   "stars": 5,
+   "text": "Το καλύτερο μαγαζί για τσάντες στο κέντρο με μεγάλη ποικιλία .Τι να πώ βέβαια για την γλυκειά και ευγενέστατη Βιολέττα.Περνάω να της πω μία καλημέρα ακόμη κι αν δεν ψωνίσω.Κάτι λέει αυτό...βέβαια",
+   "text_en": "The best bag store in the center with a wide variety. What can I say about the sweet and kind Violetta. I stop by to say good morning to her even if I don't shop. That says something... of course",
+   "language": "el",
+   "date_relative": "6 months ago",
+   "date": "2026-05-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwRGNucGpaM2xoUVZneFdFbzJha1JZWVVGTVJXYxAB!2m1!1s0x0:0x7c77e7a090a842db!3m1!1s2@1:CAIQACodChtycF9oOlpDcnpjZ3lhQVgxWEo2akRYYUFMRWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURMczhtUmRnEAE",
+   "stars": 2,
+   "text": "Πήρα μια τσάντα παλαιότερα και ήταν οκ & σχετικά ανθεκτική για τα χρήματα της.\nΠήρα μια τσάντα πριν έναν μήνα ξέβαψε η αλυσίδα της και συνεχώς βγάζει το μαύρο χρώμα της επάνω μου.Τι να πω 🙄\nΝτροπή!\n\nEdit: Ευχαριστώ για τη διάθεση αντικατάστασης.Αλλά μόλις χθες την πέταξα έβγαζε όλο το μαύρο χρώμα της επάνω μου,γινόμουν ρεζίλι.",
+   "text_en": "I got a bag before and it was ok & relatively durable for the money.\nI got a bag a month ago, the chain came off and it keeps showing its black color on me. What can I say 🙄\nShame!\n\nEdit: Thanks for the replacement offer. But as soon as I threw it away yesterday, it kept showing all its black color on me, I was embarrassed.",
+   "language": "el",
+   "date_relative": "Edited 2 years ago",
+   "date": "2024-06-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURMczhtUmRnEAE!2m1!1s0x0:0x7c77e7a090a842db!3m1!1s2@1:CIHM0ogKEICAgIDLs8mRdg%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Δεν πειράζει που την πετάξατε .. Εγώ δεν έχω εικόνα πια τσάντα ήταν επειδή δεν είχα  άλλη τέτοια  περίπτωση από πελάτισσα . Να αντικατασταθεί πάραυτα ..",
+    "date_relative": "Edited 2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQxdzVPZWRBEAE",
+   "stars": 5,
+   "text": "Τι να πω γι' αυτό το μαγαζί.  Μεγάλη γκάμα σε τσάντες. Από την πιο μικρή μέχρι την πιο μεγάλη και για όλες τις περιστάσεις. Οι τιμές δε , οι καλύτερες !!!!!",
+   "text_en": "What can I say about this store. Wide range of bags. From the smallest to the largest and for all occasions. The prices are the best!!!!!",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-01-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQxdzVPZWRBEAE!2m1!1s0x0:0x7c77e7a090a842db!3m1!1s2@1:CIHM0ogKEICAgID1w5OedA%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ !",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURmanA2MWRREAE",
+   "stars": 5,
+   "text": "Μεγάλη ποικιλία, ευχάριστο περιβάλλον με καταπληκτικές τιμές και άψογη εξυπηρέτηση. Συγχαρητήρια στο προσωπικό!",
+   "text_en": "Great variety, pleasant environment with amazing prices and impeccable service. Congratulations to the staff!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-01-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURmanA2MWRREAE!2m1!1s0x0:0x7c77e7a090a842db!3m1!1s2@1:CIHM0ogKEICAgIDfjp61dQ%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNvejlXOXl3RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xwRGNucGpaM2xoUVZneFdFbzJha1JZWVVGTVJXYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURMczhtUmRnEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUQxdzVPZWRBEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSURmanA2MWRREAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:14.109223+00:00"
+}

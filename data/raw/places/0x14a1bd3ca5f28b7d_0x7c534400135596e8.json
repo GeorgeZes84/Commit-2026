@@ -1,0 +1,58 @@
+{
+ "feature_id": "0x14a1bd3ca5f28b7d:0x7c534400135596e8",
+ "place_id": "ChIJfYvypTy9oRQR6JZVEwBEU3w",
+ "cid": "8958578850885113576",
+ "kgmid": "/g/11ydysg20w",
+ "name": "Athens Smart Apartments",
+ "category": "House",
+ "categories": [
+  "House",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9782295,
+ "lng": 23.728362999999998,
+ "distance_m": 77.2,
+ "rating": 2.935,
+ "review_count": 25,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3ca5f28b7d:0x7c534400135596e8?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8958578850885113576",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "t9D9jzhAUWSiBvboSCLygw",
+  "pano_type_code": 0,
+  "pano_lat": 37.9782407370135,
+  "pano_lng": 23.728443895436246,
+  "heading": 260.01584,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=t9D9jzhAUWSiBvboSCLygw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=260.01584&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.2,
+  "bearing_pano_to_place": 260.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t9D9jzhAUWSiBvboSCLygw&heading=260.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 7.2 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: vacation"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": null,
+ "reviews": [],
+ "review_ids_by_sort": {
+  "lowest": [],
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:30:30.403266+00:00"
+}

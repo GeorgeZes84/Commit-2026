@@ -1,0 +1,132 @@
+{
+ "feature_id": "0x14a1bd3eb437070d:0x64d50f586e603c72",
+ "place_id": "ChIJDQc3tD69oRQRcjxgblgP1WQ",
+ "cid": "7265730446315502706",
+ "kgmid": "/g/11qrpzr1q5",
+ "name": "Kiss The Frog Studio",
+ "category": "Jewelry designer",
+ "categories": [
+  "Jewelry designer",
+  "Jewelry store",
+  "Wholesale jeweler"
+ ],
+ "address": "Praxitelous 37, Athina 105 60",
+ "address_local": "Πραξιτέλους 37, Αθήνα 105 60",
+ "lat": 37.9792528,
+ "lng": 23.7290988,
+ "distance_m": 70.9,
+ "rating": 5,
+ "review_count": 4,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3eb437070d:0x64d50f586e603c72?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=7265730446315502706",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "EcL3Xj2vXKtoiJxHarmW7A",
+  "pano_type_code": 0,
+  "pano_lat": 37.97923937395547,
+  "pano_lng": 23.729225915692385,
+  "heading": 277.6393,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EcL3Xj2vXKtoiJxHarmW7A&cb_client=search.gws-prod.grass&w=211&h=120&yaw=277.6393&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 11.2,
+  "bearing_pano_to_place": 277.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=EcL3Xj2vXKtoiJxHarmW7A&heading=277.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 11.2 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "jewelry store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 4
+ },
+ "reviews_skipped_reason": "only 4 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNCMW9YWll3EAE",
+   "stars": 5,
+   "text": "Δεν έχω λόγια για αυτά τα πανέμορφα κομψοτεχνήματα!!!!\nΔέχτηκα δώρα από αυτόν τον απίστευτο 🐸 που με κάνουν να νιώθω 👑👑👑!!!!!\nΣυγχαρητήρια στους δημιουργούς πάντα τόσο προσεγμένα και καλόγουστα κοσμήματα να φτιάχνετε!!!!",
+   "text_en": "I have no words for these beautiful creations!!!!\nI received gifts from this incredible 🐸 that make me feel 👑👑👑!!!!!\nCongratulations to the creators, you always make such thoughtful and tasteful jewelry!!!!",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2022-12-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNCMW9YWll3EAE!2m1!1s0x0:0x64d50f586e603c72!3m1!1s2@1:CIHM0ogKEICAgICB1oXZYw%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "ευχαριστούμε πολύ πολύ για τα καλά σας λόγια!\n",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xvNWFGOWhORWhrZGsxM1prdElaWGM1YTFOMGJsRRAB",
+   "stars": 5,
+   "text": "Υπέροχα , ιδιαίτερα κοσμήματα με άψογες λεπτομέρειες",
+   "text_en": "Wonderful, special jewelry with impeccable details",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-08-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvNWFGOWhORWhrZGsxM1prdElaWGM1YTFOMGJsRRAB!2m1!1s0x0:0x64d50f586e603c72!3m1!1s2@1:CAIQACodChtycF9oOlo5aF9hNEhkdk13ZktIZXc5a1N0blE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURlN3JiSzd3RRAB",
+   "stars": 5,
+   "text": "Bellissimi gioielli e grande attenzione al cliente con piccole ma graditissime coccole.",
+   "text_en": "Beautiful jewels and great customer attention with small but very welcome pampering.",
+   "language": "it",
+   "date_relative": "4 years ago",
+   "date": "2022-10-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURlN3JiSzd3RRAB!2m1!1s0x0:0x64d50f586e603c72!3m1!1s2@1:CIHM0ogKEICAgIDe7rbK7wE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much Francesca!🙏",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURaOThYQURnEAE",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "3 years ago",
+   "date": "2023-10-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURaOThYQURnEAE!2m1!1s0x0:0x64d50f586e603c72!3m1!1s2@1:CIHM0ogKEICAgIDZ98XADg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNCMW9YWll3EAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xvNWFGOWhORWhrZGsxM1prdElaWGM1YTFOMGJsRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURlN3JiSzd3RRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURaOThYQURnEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:33:00.849004+00:00"
+}

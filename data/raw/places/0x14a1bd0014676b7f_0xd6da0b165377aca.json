@@ -1,0 +1,177 @@
+{
+ "feature_id": "0x14a1bd0014676b7f:0xd6da0b165377aca",
+ "place_id": "ChIJf2tnFAC9oRQRyno3ZbGgbQ0",
+ "cid": "967606178722314954",
+ "kgmid": "/g/11x5n54svx",
+ "name": "Athens Smart Apartments",
+ "category": "Holiday apartment",
+ "categories": [
+  "Holiday apartment"
+ ],
+ "address": "Nikiou 11, Athina 105 60",
+ "address_local": "Νικίου 11, Αθήνα 105 60",
+ "lat": 37.978242699999996,
+ "lng": 23.7284144,
+ "distance_m": 72.6,
+ "rating": 3.3,
+ "review_count": 24,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd0014676b7f:0xd6da0b165377aca?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=967606178722314954",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "t9D9jzhAUWSiBvboSCLygw",
+  "pano_type_code": 0,
+  "pano_lat": 37.9782407370135,
+  "pano_lng": 23.728443895436246,
+  "heading": 274.76834,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=t9D9jzhAUWSiBvboSCLygw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=274.76834&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 2.6,
+  "bearing_pano_to_place": 274.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=t9D9jzhAUWSiBvboSCLygw&heading=274.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 2.6 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: apartment,holiday"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": {
+  "1": 9,
+  "2": 1,
+  "3": 1,
+  "4": 1,
+  "5": 12
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ONVNGUkhiRFpVU0RNeFZWZGhjVlF4VFhWaGJGRRAB",
+   "stars": 1,
+   "text": "Avoid this place.\nExcept the location that was really good everything else wasn't.\n- First you have one price on Booking and another one aside from them\n- They give complementary cookies and bread that has expired date of consumption\n- They have glass door on the toilet so if you go with someone rather than your partner forget about privacy\n- the wifi was not working at all",
+   "text_en": "Avoid this place.\nExcept the location that was really good everything else wasn't.\n- First you have one price on Booking and another one aside from them\n- They give complementary cookies and bread that has expired date of consumption\n- They have glass door on the toilet so if you go with someone rather than your partner forget about privacy\n- the wifi was not working at all",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21ONVNGUkhiRFpVU0RNeFZWZGhjVlF4VFhWaGJGRRAB!2m1!1s0x0:0xd6da0b165377aca!3m1!1s2@1:CAIQACodChtycF9oOmN5SFRHbDZUSDMxVVdhcVQxTXVhbFE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCMGFFNVZaekI2VlY5MVJFazBWa2RqVURWSWJrRRAB",
+   "stars": 1,
+   "text": "This is an absolutely terrible place. We stood at the entrance for over an hour, and nobody let us in. The access code was incorrect, and the keypad was burnt and disgusting. In the end, we had no choice but to leave and find another hotel.",
+   "text_en": "This is an absolutely terrible place. We stood at the entrance for over an hour, and nobody let us in. The access code was incorrect, and the keypad was burnt and disgusting. In the end, we had no choice but to leave and find another hotel.",
+   "language": "en",
+   "date_relative": "4 weeks ago",
+   "date": "2026-11-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCMGFFNVZaekI2VlY5MVJFazBWa2RqVURWSWJrRRAB!2m1!1s0x0:0xd6da0b165377aca!3m1!1s2@1:CAIQACodChtycF9oOjB0aE5VZzB6VV91REk0VkdjUDVIbkE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taRlkxZFZlbTl4ZFVWUVZGUTJXa0pHV0ROWWMwRRAB",
+   "stars": 1,
+   "text": "The internet wasn't working for all 6 days, they were saying they will fix it but they didn't. The accomodation is not matching the images. The bathroom door and the beds weren't good. Don't recommend end this place.",
+   "text_en": "The internet wasn't working for all 6 days, they were saying they will fix it but they didn't. The accomodation is not matching the images. The bathroom door and the beds weren't good. Don't recommend end this place.",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taRlkxZFZlbTl4ZFVWUVZGUTJXa0pHV0ROWWMwRRAB!2m1!1s0x0:0xd6da0b165377aca!3m1!1s2@1:CAIQACodChtycF9oOkZFY1dVem9xdUVQVFQ2WkJGWDNYc0E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCUVZGUkpYM0ptTlRSVlQydG9TVU5CTnpoMmQzYxAB",
+   "stars": 1,
+   "text": "⚠️ Scam Alert ⚠️\nThis place is a fraud. After booking and paying in full through Booking.com, I was contacted via WhatsApp and told I had to pay an additional €84 through an external link in order to receive the door code. This was never mentioned in the listing and is completely unacceptable. The property owner is dishonest and tries to extort extra money from guests. Stay away!",
+   "text_en": "⚠️ Scam Alert ⚠️\nThis place is a fraud. After booking and paying in full through Booking.com, I was contacted via WhatsApp and told I had to pay an additional €84 through an external link in order to receive the door code. This was never mentioned in the listing and is completely unacceptable. The property owner is dishonest and tries to extort extra money from guests. Stay away!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-08-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCUVZGUkpYM0ptTlRSVlQydG9TVU5CTnpoMmQzYxAB!2m1!1s0x0:0xd6da0b165377aca!3m1!1s2@1:CAIQACodChtycF9oOlBQVFRJX3JmNTRVT2toSUNBNzh2d3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VMYV8wSWFNeHVtaGZBEAE",
+   "stars": 1,
+   "text": "Scammers. I made a reservation through Booking. To confirm it, the accommodation required me to pay 50% of the total amount. I later cancelled the reservation within the allowed timeframe, but they haven’t refunded the charge. They are not answering my emails.",
+   "text_en": "Scammers. I made a reservation through Booking. To confirm it, the accommodation required me to pay 50% of the total amount. I later cancelled the reservation within the allowed timeframe, but they haven’t refunded the charge. They are not answering my emails.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-05-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VMYV8wSWFNeHVtaGZBEAE!2m1!1s0x0:0xd6da0b165377aca!3m1!1s2@1:CIHM0ogKELa_0IaMxumhfA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25admNITlVWMnMwZUZwT2J6RnJhMG81WjFCemRYYxAB",
+   "stars": 5,
+   "text": "We stayed for a few days at Athens Smart Apartments and our experience was amazing. The apartment was very clean , fully equipped with all the necessary amenities and the communication with the staff was excellent. Also, the location it's a great asset as it is in the heart of the main city center!\nWithout a doubt we recommend it and we'll be happy to book again with them!",
+   "text_en": "We stayed for a few days at Athens Smart Apartments and our experience was amazing. The apartment was very clean , fully equipped with all the necessary amenities and the communication with the staff was excellent. Also, the location it's a great asset as it is in the heart of the main city center!\nWithout a doubt we recommend it and we'll be happy to book again with them!",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-04-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25admNITlVWMnMwZUZwT2J6RnJhMG81WjFCemRYYxAB!2m1!1s0x0:0xd6da0b165377aca!3m1!1s2@1:CAIQACodChtycF9oOnZvcHNUV2s0eFpObzFra0o5Z1BzdXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkUWVXaERSVE5VVmpkVmRqUndVR05UWjJwVVQzYxAB",
+   "stars": 5,
+   "text": "Lovely central apartments in the heart of Athens. Sparkling clean with amazing breakfast and high-speed Wi-Fi.",
+   "text_en": "Lovely central apartments in the heart of Athens. Sparkling clean with amazing breakfast and high-speed Wi-Fi.",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkUWVXaERSVE5VVmpkVmRqUndVR05UWjJwVVQzYxAB!2m1!1s0x0:0xd6da0b165377aca!3m1!1s2@1:CAIQACodChtycF9oOkdQeWhDRTNUVjdVdjRwUGNTZ2pUT3c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21ONVNGUkhiRFpVU0RNeFZWZGhjVlF4VFhWaGJGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCMGFFNVZaekI2VlY5MVJFazBWa2RqVURWSWJrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2taRlkxZFZlbTl4ZFVWUVZGUTJXa0pHV0ROWWMwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xCUVZGUkpYM0ptTlRSVlQydG9TVU5CTnpoMmQzYxAB",
+   "ChZDSUhNMG9nS0VMYV8wSWFNeHVtaGZBEAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25admNITlVWMnMwZUZwT2J6RnJhMG81WjFCemRYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21ONVNGUkhiRFpVU0RNeFZWZGhjVlF4VFhWaGJGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCMGFFNVZaekI2VlY5MVJFazBWa2RqVURWSWJrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkUWVXaERSVE5VVmpkVmRqUndVR05UWjJwVVQzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2taRlkxZFZlbTl4ZFVWUVZGUTJXa0pHV0ROWWMwRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.399970+00:00"
+}

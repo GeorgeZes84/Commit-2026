@@ -1,0 +1,227 @@
+{
+ "feature_id": "0x14a1bd3c976f4d6d:0x7c68ec5308c081cc",
+ "place_id": "ChIJbU1vlzy9oRQRzIHACFPsaHw",
+ "cid": "8964674899654246860",
+ "kgmid": "/g/11gdsmwv_x",
+ "name": "Theiko Athens",
+ "category": "Brunch restaurant",
+ "categories": [
+  "Brunch restaurant",
+  "Coffee shop",
+  "Health food restaurant"
+ ],
+ "address": "Agiou Markou 1, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 1, Αθήνα 105 60",
+ "lat": 37.977828599999995,
+ "lng": 23.7291796,
+ "distance_m": 87.8,
+ "rating": 4.3,
+ "review_count": 399,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c976f4d6d:0x7c68ec5308c081cc?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8964674899654246860",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "uyCzXcTnXMX2QqI1K_VByw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97771536147573,
+  "pano_lng": 23.729224826149107,
+  "heading": 342.52792,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uyCzXcTnXMX2QqI1K_VByw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=342.52792&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 13.2,
+  "bearing_pano_to_place": 342.5,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uyCzXcTnXMX2QqI1K_VByw&heading=342.5&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 13.2 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,coffee,shop"
+  ]
+ },
+ "found_by": [
+  "coffee shop"
+ ],
+ "star_distribution": {
+  "1": 35,
+  "2": 5,
+  "3": 25,
+  "4": 61,
+  "5": 273
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwVVVqaFFRemczVGpOcWMxWm9Sa3hJU2xCVlkwRRAB",
+   "stars": 1,
+   "text": "Coffee was fine, yogurt was tasty.\n\nOn our way to the taxi to the airport, my sister asked if she could quickly use the restroom before we left. They refused — unless she bought something. So she ordered a coffee and yogurt, but even then, the man insisted she couldn’t use the toilet until after she actually paid.\n\nSuch cold and inhumane behavior. This happened around 8:15 p.m., when the place was completely empty and not a single person was passing by. Shame on you, Theiko. People should support businesses that value basic human decency over money.",
+   "text_en": "Coffee was fine, yogurt was tasty.\n\nOn our way to the taxi to the airport, my sister asked if she could quickly use the restroom before we left. They refused — unless she bought something. So she ordered a coffee and yogurt, but even then, the man insisted she couldn’t use the toilet until after she actually paid.\n\nSuch cold and inhumane behavior. This happened around 8:15 p.m., when the place was completely empty and not a single person was passing by. Shame on you, Theiko. People should support businesses that value basic human decency over money.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwVVVqaFFRemczVGpOcWMxWm9Sa3hJU2xCVlkwRRAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CAIQACodChtycF9oOlpUUjhQQzg3TjNqc1ZoRkxISlBVY0E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WV00xUnZRelk1YUU5d1VYbENPR2wyTjBKMVFuYxAB",
+   "stars": 1,
+   "text": "Staff is not polite or competent. They gave us our coffee with liquid dripping down the side, and picked the wrong food items from the cabinet.",
+   "text_en": "Staff is not polite or competent. They gave us our coffee with liquid dripping down the side, and picked the wrong food items from the cabinet.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WV00xUnZRelk1YUU5d1VYbENPR2wyTjBKMVFuYxAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CAIQACodChtycF9oOnVWM1RvQzY5aE9wUXlCOGl2N0J1Qnc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your review. We regret that your order and service fell short of your expectations. Getting orders right and treating people kindly are important to us.",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205dVgwcHBOVlYyU1ZOeUxVRTFaRlpIVm5KbVluYxAB",
+   "stars": 1,
+   "text": "Second time I get the wrong order from this store\nYesterday I ordered from efood a salad with salmon and a sandwich and I got a toast and a club sandwich,the wrong order was cold even that I was hungry I couldn't eat it the food was in the bag for 1 hour\nI hope they improve their order accuracy and delivery quality in the future",
+   "text_en": "Second time I get the wrong order from this store\nYesterday I ordered from efood a salad with salmon and a sandwich and I got a toast and a club sandwich,the wrong order was cold even that I was hungry I couldn't eat it the food was in the bag for 1 hour\nI hope they improve their order accuracy and delivery quality in the future",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205dVgwcHBOVlYyU1ZOeUxVRTFaRlpIVm5KbVluYxAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CAIQACodChtycF9oOm9uX0ppNVV2SVNyLUE1ZFZHVnJmYnc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN4Z3AzZS1nRRAB",
+   "stars": 1,
+   "text": "20min wait for a poor espresso, despite the shop being empty.\n\nUpdate following owner's response: I ordered at the counter and sat down to wait (as instructed by staff). I sat for 20 minutes before asking where my coffee was since I could see the counter & no coffee had been made.\nI understand it's self service, but I don't expect to have to ask multiple times for my coffee",
+   "text_en": "20min wait for a poor espresso, despite the shop being empty.\n\nUpdate following owner's response: I ordered at the counter and sat down to wait (as instructed by staff). I sat for 20 minutes before asking where my coffee was since I could see the counter & no coffee had been made.\nI understand it's self service, but I don't expect to have to ask multiple times for my coffee",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-05-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN4Z3AzZS1nRRAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CIHM0ogKEICAgICxgp3e-gE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα Gareth M το κατάστημα μας δεν διαθέτει service και αναγράφετε στα τραπέζια και στο εσωτερικό χώρο! Το καταστημα μας είναι Τake away! 20 λεπτά για ένα εσπρέσο ειναι αδύνατον εκτός και είχαν προτεραιότητα άλλοι πελάτες! Θα χαρούμε να σας ξαναδούμε! ",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURrZzhxZldBEAE",
+   "stars": 1,
+   "text": "We sat inside and were ready to give 5 stars until two beggars were allowed to walk into the restaurant ask for money and pull a paper over my daughters phone and stole it. Don’t understand why the owners of this place don’t train their workers to stop these obvious thieves from entering their restaurant. Makes you wonder if they were involved...",
+   "text_en": "We sat inside and were ready to give 5 stars until two beggars were allowed to walk into the restaurant ask for money and pull a paper over my daughters phone and stole it. Don’t understand why the owners of this place don’t train their workers to stop these obvious thieves from entering their restaurant. Makes you wonder if they were involved...",
+   "language": "en",
+   "date_relative": "7 years ago",
+   "date": "2019-07-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURrZzhxZldBEAE!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CIHM0ogKEICAgIDkg8qfWA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKSU9UbGxNMDVQVjB4WVVVSnNaMlpJVkUxak4yYxAB",
+   "stars": 5,
+   "text": "Lovely brunch at Theiko. We tried the scrambled eggs with salmon- very delicious 👌🏻",
+   "text_en": "Lovely brunch at Theiko. We tried the scrambled eggs with salmon- very delicious 👌🏻",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKSU9UbGxNMDVQVjB4WVVVSnNaMlpJVkUxak4yYxAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CAIQACodChtycF9oOjJIOTllM05PV0xYUUJsZ2ZIVE1jN2c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214V1NtUlJXbXhNVms5UVdqRnJaM1ZTVUVvM1JGRRAB",
+   "stars": 5,
+   "text": "Looking for sandwiches in Athens and happened upon this place.  What a great discovery!  Sandwiches were gigantic!  Way bigger than expected. Had one chicken salad and one sausage. Could not finish it!  Sausage sandwich had some farm style cheese on it that made the sandwich nice and creamy. Also something on there that made it a tiny bit spicy and that went so well with the creamy aspect of the cheese. Woman at the register very friendly and helpful with the menu too!",
+   "text_en": "Looking for sandwiches in Athens and happened upon this place.  What a great discovery!  Sandwiches were gigantic!  Way bigger than expected. Had one chicken salad and one sausage. Could not finish it!  Sausage sandwich had some farm style cheese on it that made the sandwich nice and creamy. Also something on there that made it a tiny bit spicy and that went so well with the creamy aspect of the cheese. Woman at the register very friendly and helpful with the menu too!",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-05-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214V1NtUlJXbXhNVms5UVdqRnJaM1ZTVUVvM1JGRRAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CAIQACodChtycF9oOmxWSmRRWmxMVk9QWjFrZ3VSUEo3RFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sVVJEQldTMlpYTmpocWVFeEtYMDAzU0dWWlkwRRAB",
+   "stars": 5,
+   "text": "The first time a had one of these sandwichs was in zante and it blew my mind the quality the size and the taste was out of this world..... ive had most of the items off the menu but my favourite overall is the athena chicken... now I found the same sandwich shop in Athens the sandwich hasn't changed the taste the quality its a local small sandwich shop that packs a punch . There is nothing like this on any high street.. if you love amazing fresh food that will change your take on just a sandwich well this is the place.\n\nThe price is below what I think they are worth  for the quality.\nThe staff are lovely and friendly  too 10/10 if you are in anthems or zante call off for not just a sandwich but a experience.",
+   "text_en": "The first time a had one of these sandwichs was in zante and it blew my mind the quality the size and the taste was out of this world..... ive had most of the items off the menu but my favourite overall is the athena chicken... now I found the same sandwich shop in Athens the sandwich hasn't changed the taste the quality its a local small sandwich shop that packs a punch . There is nothing like this on any high street.. if you love amazing fresh food that will change your take on just a sandwich well this is the place.\n\nThe price is below what I think they are worth  for the quality.\nThe staff are lovely and friendly  too 10/10 if you are in anthems or zante call off for not just a sandwich but a experience.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sVVJEQldTMlpYTmpocWVFeEtYMDAzU0dWWlkwRRAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CAIQACodChtycF9oOnlURDBWS2ZXNjhqeExKX003SGVZY0E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xZelIzcGxWVlJFTmpkM1oxbDVWVFpCVkU0MVpXYxAB",
+   "stars": 5,
+   "text": "Went for a grab and go sandwich but ended up sitting down because  the sandwich was huge. I had the Athena chicken. It was super tasty but  really really filling! Very generous portion!  Also, the service was great. They explained everything and the person making the sandwich offered  all sorts of alternatives.\nI found it great and I certainly didn't experience any bad customer service. In fact I had the opposite, great customer service! A really good place to grab a quick sandwich lunch. It's not a full on restaurant but definitely a place to try.",
+   "text_en": "Went for a grab and go sandwich but ended up sitting down because  the sandwich was huge. I had the Athena chicken. It was super tasty but  really really filling! Very generous portion!  Also, the service was great. They explained everything and the person making the sandwich offered  all sorts of alternatives.\nI found it great and I certainly didn't experience any bad customer service. In fact I had the opposite, great customer service! A really good place to grab a quick sandwich lunch. It's not a full on restaurant but definitely a place to try.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xZelIzcGxWVlJFTmpkM1oxbDVWVFpCVkU0MVpXYxAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CAIQACodChtycF9oOlYzR3plVVRENjd3Z1l5VTZBVE41ZWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pFMmNqUklRalZQY1V0WVpHNHdXazFYY0U5NVJuYxAB",
+   "stars": 5,
+   "text": "The best cappuccino freddo that I had in my life! I highly recommend cappuccino freddo salted caramel - it’s insane! ❤️‍🔥 Greek breakfast- delicious!",
+   "text_en": "The best cappuccino freddo that I had in my life! I highly recommend cappuccino freddo salted caramel - it’s insane! ❤️‍🔥 Greek breakfast- delicious!",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pFMmNqUklRalZQY1V0WVpHNHdXazFYY0U5NVJuYxAB!2m1!1s0x0:0x7c68ec5308c081cc!3m1!1s2@1:CAIQACodChtycF9oOjE2cjRIQjVPcUtYZG4wWk1XcE95Rnc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your generous words and recommendation! We’re delighted you enjoyed the salted caramel cappuccino freddo and Greek breakfast.",
+    "date_relative": "2 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xwVVVqaFFRemczVGpOcWMxWm9Sa3hJU2xCVlkwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25WV00xUnZRelk1YUU5d1VYbENPR2wyTjBKMVFuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT205dVgwcHBOVlYyU1ZOeUxVRTFaRlpIVm5KbVluYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN4Z3AzZS1nRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURrZzhxZldBEAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pKSU9UbGxNMDVQVjB4WVVVSnNaMlpJVkUxak4yYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT214V1NtUlJXbXhNVms5UVdqRnJaM1ZTVUVvM1JGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sVVJEQldTMlpYTmpocWVFeEtYMDAzU0dWWlkwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xZelIzcGxWVlJFTmpkM1oxbDVWVFpCVkU0MVpXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pFMmNqUklRalZQY1V0WVpHNHdXazFYY0U5NVJuYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.406923+00:00"
+}

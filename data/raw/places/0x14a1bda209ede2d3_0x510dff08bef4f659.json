@@ -1,0 +1,151 @@
+{
+ "feature_id": "0x14a1bda209ede2d3:0x510dff08bef4f659",
+ "place_id": "ChIJ0-LtCaK9oRQRWfb0vgj_DVE",
+ "cid": "5840604704797947481",
+ "kgmid": "/g/11vf1p75t1",
+ "name": "Υφάσματα Μόδας",
+ "category": "Fabric store",
+ "categories": [
+  "Fabric store"
+ ],
+ "address": "Agiou Markou 16, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 16, Αθήνα 105 60",
+ "lat": 37.9782487,
+ "lng": 23.729419999999998,
+ "distance_m": 49.7,
+ "rating": 5,
+ "review_count": 26,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bda209ede2d3:0x510dff08bef4f659?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=5840604704797947481",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "loge2y0C4Lljy509UcpVHg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97826402137595,
+  "pano_lng": 23.72923299772361,
+  "heading": 95.92456,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=loge2y0C4Lljy509UcpVHg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=95.92456&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 16.5,
+  "bearing_pano_to_place": 95.9,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=loge2y0C4Lljy509UcpVHg&heading=95.9&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 16.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "fabric store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 26
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGdk1uZFNiVlZPYTNjNFVEWnNPV1JxWWkxcGNrRRAB",
+   "stars": 5,
+   "text": "Αν και έχω ψωνίσει μόνο ηλεκτρονικά και δεν έχω επισκεφθεί το φυσικό κατάστημα, ένιωσα τη ζεστασιά και την καλή διάθεση από την πρώτη στιγμή. Η επικοινωνία ήταν άψογη, τα υφάσματα ήρθαν στην ώρα τους και η ποιότητα ήταν ακριβώς όπως τη φανταζόμουν. Είναι υπέροχο να νιώθεις τόση ασφάλεια σε online αγορές!",
+   "text_en": "Although I have only shopped online and have not visited the physical store, I felt the warmth and good mood from the first moment. The communication was impeccable, the fabrics arrived on time and the quality was exactly as I imagined. It is wonderful to feel so safe when shopping online!",
+   "language": "el",
+   "date_relative": "5 months ago",
+   "date": "2026-07-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGdk1uZFNiVlZPYTNjNFVEWnNPV1JxWWkxcGNrRRAB!2m1!1s0x0:0x510dff08bef4f659!3m1!1s2@1:CAIQACodChtycF9oOkFvMndSbVVOa3c4UDZsOWRqYi1pckE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pjNU0zWjJZVTVEU3pKMmJVeGFkbXRvZUhobFZVRRAB",
+   "stars": 5,
+   "text": "Ευγενική εξυπηρέτηση, οικονομικες τιμες και εξαιρετική ποιοτητα το καθιστούν  απο τα καλύτερα \"υφασματαδικα\" πανελλαδικα. Παραγγέλνω συχνά απο τα περισσότερα και τα τελευταία 2 χρόνια που το ανακαλυψα, εχω προσανατολισει σχεδόν αποκλειστικά τις αγορες μου απο αυτο το κατάστημα. Ακόμα και το γεγονός οτι υπαρχει χρεωση μεταφορικών για Κρήτη, ειναι η πιο οικονομική σε σχέση με άλλες επιχειρήσεις του ιδιου τομεα, επειδη σου δινει επιλογες αποστολής απο διάφορες κούριερ, αναλογα αυτη που σε εξυπηρετεί. Δεν το αλλαζω με τίποτα!",
+   "text_en": "Courteous service, affordable prices and excellent quality make it one of the best \"fabric stores\" nationwide. I order often from most of them and in the last 2 years since I discovered it, I have oriented my purchases almost exclusively from this store. Even the fact that there is a shipping charge for Crete, it is the most economical compared to other businesses in the same sector, because it gives you shipping options from various couriers, depending on the one that serves you. I wouldn't change it for anything!",
+   "language": "el",
+   "date_relative": "5 months ago",
+   "date": "2026-07-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pjNU0zWjJZVTVEU3pKMmJVeGFkbXRvZUhobFZVRRAB!2m1!1s0x0:0x510dff08bef4f659!3m1!1s2@1:CAIQACodChtycF9oOjc5M3Z2YU5DSzJ2bUxadmtoeHhlVUE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wcVgwaFVVR1Z5TFROclYyd3lObFEzTkVkUVNuYxAB",
+   "stars": 5,
+   "text": "Το καλύτερο κατάστημα με υφάσματα στην Αθήνα,ο Θοδωρής εξυπηρετικός κι ευγενεστατος πάντα,πολύ καλές τιμές!!!!",
+   "text_en": "The best fabric store in Athens, Thodoris is always helpful and polite, very good prices!!!!",
+   "language": "el",
+   "date_relative": "2 months ago",
+   "date": "2026-09-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wcVgwaFVVR1Z5TFROclYyd3lObFEzTkVkUVNuYxAB!2m1!1s0x0:0x510dff08bef4f659!3m1!1s2@1:CAIQACodChtycF9oOmpqX0hUUGVyLTNrV2wyNlQ3NEdQSnc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURWdW9xQUpBEAE",
+   "stars": 5,
+   "text": "καλύτερη ποιότητα και τιμή σε όλη την Αττική. Βοήθεια και υποστήριξη από το προσωπικό.",
+   "text_en": "best quality and price in all of Attica. Help and support from the staff.",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2023-12-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURWdW9xQUpBEAE!2m1!1s0x0:0x510dff08bef4f659!3m1!1s2@1:CIHM0ogKEICAgIDVuoqAJA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkSFltUk9WVjlJU21aNFIxWkdVRVZKVmt0dmVGRRAB",
+   "stars": 5,
+   "text": "Πολύ ευγενικό προσωπικό, πρόθυμο να σε κατατοπίσει,πολύ καλές τιμές και ποιότητα.",
+   "text_en": "Very polite staff, willing to inform you, very good prices and quality.",
+   "language": "el",
+   "date_relative": "5 months ago",
+   "date": "2026-07-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkSFltUk9WVjlJU21aNFIxWkdVRVZKVmt0dmVGRRAB!2m1!1s0x0:0x510dff08bef4f659!3m1!1s2@1:CAIQACodChtycF9oOkdHYmROVV9ISmZ4R1ZGUEVJVktveFE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tGdk1uZFNiVlZPYTNjNFVEWnNPV1JxWWkxcGNrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pjNU0zWjJZVTVEU3pKMmJVeGFkbXRvZUhobFZVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21wcVgwaFVVR1Z5TFROclYyd3lObFEzTkVkUVNuYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURWdW9xQUpBEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkSFltUk9WVjlJU21aNFIxWkdVRVZKVmt0dmVGRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tGdk1uZFNiVlZPYTNjNFVEWnNPV1JxWWkxcGNrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pjNU0zWjJZVTVEU3pKMmJVeGFkbXRvZUhobFZVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21wcVgwaFVVR1Z5TFROclYyd3lObFEzTkVkUVNuYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURWdW9xQUpBEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkSFltUk9WVjlJU21aNFIxWkdVRVZKVmt0dmVGRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.377176+00:00"
+}

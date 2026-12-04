@@ -1,0 +1,234 @@
+{
+ "feature_id": "0x14a1bd3b6af5d3b5:0xe87f8a7928300aad",
+ "place_id": "ChIJtdP1aju9oRQRrQowKHmKf-g",
+ "cid": "16753261391811447469",
+ "kgmid": "/g/11b6s8hj1k",
+ "name": "Εκκλησιαστικά Ειδη Μερμηγκα Αννα Θ",
+ "category": "Church supply store",
+ "categories": [
+  "Church supply store"
+ ],
+ "address": "Evripidou 9, Athina 105 61",
+ "address_local": "Ευριπίδου 9, Αθήνα 105 61",
+ "lat": 37.9794896,
+ "lng": 23.7292272,
+ "distance_m": 97.9,
+ "rating": 4.8,
+ "review_count": 71,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b6af5d3b5:0xe87f8a7928300aad?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=16753261391811447469",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "DUIavgPRNVds2DK6221ldg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97954373725776,
+  "pano_lng": 23.729204760393422,
+  "heading": 161.92761,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DUIavgPRNVds2DK6221ldg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=161.92761&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.3,
+  "bearing_pano_to_place": 161.9,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DUIavgPRNVds2DK6221ldg&heading=161.9&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 6.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store,church"
+  ]
+ },
+ "found_by": [
+  "church"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 5,
+  "4": 3,
+  "5": 63
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNzdzl1TUdREAE",
+   "stars": 3,
+   "text": "Ενημερωμένο Παρ ότι μικρό. Βρήκα καλό λιβάνι και καρβουνακια σε πολύ καλή τιμή. Θα ξαναπάω.",
+   "text_en": "Updated Despite being small. I found good incense and charcoal at a very good price. I will go again.",
+   "language": "el",
+   "date_relative": "6 years ago",
+   "date": "2020-02-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNzdzl1TUdREAE!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgICsw9uMGQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ, με μεγάλη μάς χαρά να σας εξυπηρετήσουμε ξανά!",
+    "date_relative": "6 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMwMS1paF93RRAB",
+   "stars": 3,
+   "text": "Καλο",
+   "text_en": "Good",
+   "language": "el",
+   "date_relative": "7 years ago",
+   "date": "2019-10-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUMwMS1paF93RRAB!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgIC01-ih_wE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkUGNucHFaSFZyZEVkME1rOUVNMnQwUVVSRlRHYxAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a year ago",
+   "date": "2025-08-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkUGNucHFaSFZyZEVkME1rOUVNMnQwUVVSRlRHYxAB!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CAIQACodChtycF9oOldPcnpqZHVrdEd0Mk9EM2t0QURFTGc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNHeTVlMUxREAE",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "5 years ago",
+   "date": "2021-11-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNHeTVlMUxREAE!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgICGy5e1LQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ!",
+    "date_relative": "5 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNLcGNPTDRnRRAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "5 years ago",
+   "date": "2021-04-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNLcGNPTDRnRRAB!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgICKpcOL4gE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNwb3ItSUxREAE",
+   "stars": 5,
+   "text": "Helpful staff.\nGreat stock of Candles and ecclesiastical supplies",
+   "text_en": "Helpful staff.\nGreat stock of Candles and ecclesiastical supplies",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-07-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNwb3ItSUxREAE!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgICpor-ILQ%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ για την κριτική σας!\nΘα χαρούμε να σας ξαναδούμε. ",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNHbXYydjNnRRAB",
+   "stars": 5,
+   "text": "Εξαιρετική προσέγγιση - οικογενειακό κλίμα - ταχύτατη εξυπηρέτηση και μεγάλη ποικιλία!",
+   "text_en": "Excellent approach - family atmosphere - fast service and great variety!",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-10-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNHbXYydjNnRRAB!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgICGmv2v3gE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Ευχαριστούμε θερμά,θα χαρούμε να σας δούμε ξανά στο κατάστημα μας!",
+    "date_relative": "5 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUROMjZHblVnEAE",
+   "stars": 5,
+   "text": "Μεγάλη ποικιλία προϊόντων, ευγενικοί και πολύ εξυπηρετικοί άνθρωποι. Σίγουρα θα το επισκεφτώ ξανά.",
+   "text_en": "Great variety of products, kind and very helpful people. I will definitely visit again.",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-01-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUROMjZHblVnEAE!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgIDN26GnUg%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ, θα χαρούμε να σας εξυπηρετήσουμε ξανά. ",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNfM2VlSkFnEAE",
+   "stars": 5,
+   "text": "Άριστη εξυπηρέτηση, ποικιλία προϊόντων και πολύ ευγενικό προσωπικό πάντα με χαμόγελο.",
+   "text_en": "Excellent service, variety of products and very polite staff always with a smile.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-01-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNfM2VlSkFnEAE!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgIC_3eeJAg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNWeEt6Z0dREAE",
+   "stars": 5,
+   "text": "Απίστευτοι άνθρωποι,  ειλικρινείς, ευχάριστοι, χαμογελαστοί, άριστοι επαγγελματίες,  γνώστες του αντικειμένου και ταυτόχρονα ευλαβείς, τεράστια ποικιλία ποιοτικών προϊόντων,  πολύ καλές τιμές, νιώθω πολύ χαρούμενος που βρήκα αυτό το κατάστημα αφού πλέον εξοικονομώ,  χρόνο, χρήμα και ουσία. Δεν το αλλάζω με κανένα άλλο  πλέον και το συνιστώ παντού ανεπιφύλακτα.  Συγχαρητήρια!",
+   "text_en": "Incredible people, honest, pleasant, smiling, excellent professionals, knowledgeable about the subject and at the same time respectful, huge variety of quality products, very good prices, I feel very happy to have found this store since now I save time, money and substance. I would not change it for anyone else now and I recommend it everywhere unreservedly. Congratulations!",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2023-12-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNWeEt6Z0dREAE!2m1!1s0x0:0xe87f8a7928300aad!3m1!1s2@1:CIHM0ogKEICAgICVxKzgGQ%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ για τα καλά σας λόγια, θα χαρούμε να σας ξαναδούμε στο κατάστημα μας!",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNzdzl1TUdREAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUMwMS1paF93RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xkUGNucHFaSFZyZEVkME1rOUVNMnQwUVVSRlRHYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNHeTVlMUxREAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNLcGNPTDRnRRAB"
+  ],
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNwb3ItSUxREAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNHbXYydjNnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUROMjZHblVnEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNfM2VlSkFnEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNWeEt6Z0dREAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.424239+00:00"
+}

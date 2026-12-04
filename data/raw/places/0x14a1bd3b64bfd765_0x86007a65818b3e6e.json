@@ -1,0 +1,135 @@
+{
+ "feature_id": "0x14a1bd3b64bfd765:0x86007a65818b3e6e",
+ "place_id": "ChIJZde_ZDu9oRQRbj6LgWV6AIY",
+ "cid": "9655852177466015342",
+ "kgmid": "/g/11txqnr4l9",
+ "name": "Athens Historic Centre Renovated Apartments - Apartment with Balcony",
+ "category": "Apartment",
+ "categories": [
+  "Apartment",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.978710199999995,
+ "lng": 23.72962,
+ "distance_m": 47.2,
+ "rating": 4.4572167,
+ "review_count": 97,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b64bfd765:0x86007a65818b3e6e?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=9655852177466015342",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "oteYBMePKn3vP04-LBaDBQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.978689041349206,
+  "pano_lng": 23.729602261965184,
+  "heading": 33.37243,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oteYBMePKn3vP04-LBaDBQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=33.37243&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 2.8,
+  "bearing_pano_to_place": 33.5,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oteYBMePKn3vP04-LBaDBQ&heading=33.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 2.8 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: apartment,vacation"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VOdmpzWW5xdnRiX3ZBRRAB",
+   "stars": null,
+   "text": "Consigliatissimo per gruppi numerosi Pros: Appartamenti molto belli e spaziosi, di recente ristrutturazione, ben arredati e in posizione ottima e centrale, a due passi da metro Monastiraki e dalla metro Panepistimio, dotati di tutti i servizi.\nGabriel ci ha supportati in tutto ed è sempre stato disponibile per qualsiasi richiesta. Nei dintorni dell’appartamento ci sono negozi e ristorante di ogni genere.",
+   "text_en": "Consigliatissimo per gruppi numerosi Pros: Appartamenti molto belli e spaziosi, di recente ristrutturazione, ben arredati e in posizione ottima e centrale, a due passi da metro Monastiraki e dalla metro Panepistimio, dotati di tutti i servizi.\nGabriel ci ha supportati in tutto ed è sempre stato disponibile per qualsiasi richiesta. Nei dintorni dell’appartamento ci sono negozi e ristorante di ogni genere.",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-06-02",
+   "url": "https://voyabay.com/rentals/lp656436f1?utm_source=google&utm_medium=hotel_center&utm_campaign=visit_site",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJeVJ3WXVZdXBiY3V3RRAB",
+   "stars": null,
+   "text": "Gabriel is the perfect host. His friendly, helpful guidance and assistance was much appreciated. Pros: These lovely apartments were the perfect base for all our activities in Athens.",
+   "text_en": "Gabriel is the perfect host. His friendly, helpful guidance and assistance was much appreciated. Pros: These lovely apartments were the perfect base for all our activities in Athens.",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-31",
+   "url": "https://voyabay.com/rentals/lp656436f1?utm_source=google&utm_medium=hotel_center&utm_campaign=visit_site",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VNanR1YmVFdXR1MzBnRRAB",
+   "stars": null,
+   "text": "MISVISENDE BESKRIVELSE AF LEJLIGHEDEN - SOM I VIRKELIGHEDEN ER 2 LEJLIGHEDER Cons: At beskrivelsen af lejligheden var misvisende. \nTroede at vi havde booket en stor lejlighed hvor vi alle 6 kunne bo - det var hvad der stod i beskrivelsen.\nI virkeligheden var det 2 separate lejligheder på hver sin etage.\nDet der betød noget for os var at vi kunne bo i samme lejlighed - hvad vi så ikke kom til.",
+   "text_en": "MISVISENDE BESKRIVELSE AF LEJLIGHEDEN - SOM I VIRKELIGHEDEN ER 2 LEJLIGHEDER Cons: At beskrivelsen af lejligheden var misvisende. \nTroede at vi havde booket en stor lejlighed hvor vi alle 6 kunne bo - det var hvad der stod i beskrivelsen.\nI virkeligheden var det 2 separate lejligheder på hver sin etage.\nDet der betød noget for os var at vi kunne bo i samme lejlighed - hvad vi så ikke kom til.",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-04-28",
+   "url": "https://voyabay.com/rentals/lp656436f1?utm_source=google&utm_medium=hotel_center&utm_campaign=visit_site",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJdWRyZl94MHU2eFN3EAE",
+   "stars": null,
+   "text": "Stedet godt men lejlighed middelmådig til prisen. Vil ikke anbefales Pros: Beliggenheden \nTilpas stor lejlighed til 5 personer Cons: SoveSofa elendig ubrugbar\nIngen var varmt vand i to dage. \nKøkkenvandhane i stykker. \nToilebræt, bruser, stegepande i stykker. \nIngen skuffer til tøj. \nManglede velkomstpakke, toiletartikler manglede. \nListen uendelig.",
+   "text_en": "Stedet godt men lejlighed middelmådig til prisen. Vil ikke anbefales Pros: Beliggenheden \nTilpas stor lejlighed til 5 personer Cons: SoveSofa elendig ubrugbar\nIngen var varmt vand i to dage. \nKøkkenvandhane i stykker. \nToilebræt, bruser, stegepande i stykker. \nIngen skuffer til tøj. \nManglede velkomstpakke, toiletartikler manglede. \nListen uendelig.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-28",
+   "url": "https://voyabay.com/rentals/lp656436f1?utm_source=google&utm_medium=hotel_center&utm_campaign=visit_site",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VOYkg3TjcyLV8yWkl3EAE",
+   "stars": null,
+   "text": "Σίγουρα δεν θα ξαναέρθω Pros: Η τοποθεσία Cons: Βρώμικα τα κάγκελα στο μπαλκόνι με πάχνη σκόνης πάνω του, μαξιλάρια πολύ άβολα , τα δύο από τα τέσσερα Aircontision δεν δούλευαν , δεν μπορούσαμε να κοιμηθούμε από τη ζ στη στη μια κρεβατοκάμαρα και το χειρότερο μόνο κρύο νερό είχε χαλαρή ο θερμοσίφωνας! Μια τηλεόραση στο δωμάτιο δεν δουλεύει",
+   "text_en": "Σίγουρα δεν θα ξαναέρθω Pros: Η τοποθεσία Cons: Βρώμικα τα κάγκελα στο μπαλκόνι με πάχνη σκόνης πάνω του, μαξιλάρια πολύ άβολα , τα δύο από τα τέσσερα Aircontision δεν δούλευαν , δεν μπορούσαμε να κοιμηθούμε από τη ζ στη στη μια κρεβατοκάμαρα και το χειρότερο μόνο κρύο νερό είχε χαλαρή ο θερμοσίφωνας! Μια τηλεόραση στο δωμάτιο δεν δουλεύει",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-13",
+   "url": "https://voyabay.com/rentals/lp656436f1?utm_source=google&utm_medium=hotel_center&utm_campaign=visit_site",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VOdmpzWW5xdnRiX3ZBRRAB",
+   "ChdDSUhNMG9nS0VJeVJ3WXVZdXBiY3V3RRAB",
+   "ChdDSUhNMG9nS0VNanR1YmVFdXR1MzBnRRAB",
+   "ChZDSUhNMG9nS0VJdWRyZl94MHU2eFN3EAE",
+   "ChZDSUhNMG9nS0VOYkg3TjcyLV8yWkl3EAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.374038+00:00"
+}

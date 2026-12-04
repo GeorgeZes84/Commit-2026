@@ -1,0 +1,219 @@
+{
+ "feature_id": "0x14a1bd3b63f9d8bb:0x4d5330f97669c588",
+ "place_id": "ChIJu9j5Yzu9oRQRiMVpdvkwU00",
+ "cid": "5571851011979068808",
+ "kgmid": "/g/1tsyxvj_",
+ "name": "Taxiarchis Chatzianagnostou Bros SA",
+ "category": "Wholesale jeweler",
+ "categories": [
+  "Wholesale jeweler",
+  "Fashion accessories store",
+  "Import export company"
+ ],
+ "address": "Miltiadou 7, 2nd Floor, Athina 105 60",
+ "address_local": "Μιλτιάδου 7, 2nd Floor, Αθήνα 105 60",
+ "lat": 37.9784556,
+ "lng": 23.7295575,
+ "distance_m": 44.2,
+ "rating": 4.4,
+ "review_count": 115,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b63f9d8bb:0x4d5330f97669c588?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=5571851011979068808",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "oteYBMePKn3vP04-LBaDBQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.978689041349206,
+  "pano_lng": 23.729602261965184,
+  "heading": 188.59494,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oteYBMePKn3vP04-LBaDBQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=188.59494&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 26.3,
+  "bearing_pano_to_place": 188.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oteYBMePKn3vP04-LBaDBQ&heading=188.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": -1,
+  "evidence": [
+   "pano 26.3 m from place pin (>25 m)",
+   "category looks like a storefront/venue: store",
+   "address mentions a floor"
+  ]
+ },
+ "found_by": [
+  "jewelry store",
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 12,
+  "2": 0,
+  "3": 6,
+  "4": 11,
+  "5": 86
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kcWFXRXlTelZCZEUxcWNreDZhalF3VEdSdlFXYxAB",
+   "stars": 1,
+   "text": "Η αξιολόγηση δεν έχει να κάνει με τα αξεσουάρ…. Πήγαμε στο συγκεκριμένο κατάστημα  να βρούμε υλικά για τσάντες τα οποία δεν είχαν. Μας εξυπηρέτησαν διάφορα άτομα ( στο 2ο όροφο) και καταλήκάμε  στο βάθος του ορόφου όπου μας εξυπηρέτησε μια νέα κοπέλα και μια πιο ηλικιωμένη . Παρά πολύ ευγενικές και κάθισαν μαζί μας και αφιέρωσαν χρόνο να βρούμε άλλο κατάστημα με τα υλικά που ψάχνουμε. Λίγοι άνθρωποι το κάνουν αυτό σε καταστήματα…. και ενώ τις έχουμε ευχαριστήσει και αποχωρούμε , στεκόμαστε για λίγο στην έξοδο και ακούμε ξαφνικά μια γυναίκα ( λογικά η ιδιοκτήτρια) να φωνάζει ότι υπάρχουμε 2 κύριοι που δεν έχουν εξυπηρετηθεί και όταν λέμε φώναζε εννοούμε φώναζε σε υψηλά ντεσιμπέλ. Ηρθε αμέσως η πιο ηλικιωμένη γυναίκα και από πίσω και η νεαρή  να μας εξυπηρετήσουν επίσης ξανά ευγενέστατα και εννοείτε της είπαμε πάλι ευχαριστώ απαντώντας στην ιδιοκτήτρια πόσο αγενής είναι , η οποία απάντησε και σε εμάς αγενέστατα , και εννοείτε πήρε την απάντηση της .",
+   "text_en": "The rating has nothing to do with the accessories…. We went to this particular store to find materials for bags that they didn’t have. We were served by various people (on the 2nd floor) and we ended up at the bottom of the floor where we were served by a young girl and an older one. They were very polite and sat with us and took the time to find another store with the materials we were looking for. Few people do this in stores…. and while we have thanked them and are leaving, we stand for a while at the exit and suddenly hear a woman (probably the owner) shouting that there are 2 gentlemen who have not been served and when we say shouted, we mean shouted at high decibels. The older woman came immediately and from behind the young woman to serve us again very politely and you mean we said thank you again in response to the owner saying how rude she was, who responded to us very rudely too, and you mean she got her answer.",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kcWFXRXlTelZCZEUxcWNreDZhalF3VEdSdlFXYxAB!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CAIQACodChtycF9oOndqaWEySzVBdE1qckx6ajQwTGRvQWc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNkNU1pZkdREAE",
+   "stars": 1,
+   "text": "Το ένα αστεράκι είναι και πολύ για βαθμολογία.\nΑγένεια και ένταση από τις υπάλληλους.\nΑπαντήσεις με αγένεια και χλεύη.\nΚαι ένα Κυνήγι κατά πόδας αν είμαστε 2 άτομα ή ένα ένα λες και η πρόθεση μας ήταν να κάνουμε κάτι κακο στο χώρο τους.\nΕπαγγελματίες είμαστε όλοι και λυπάμαι πολύ γτ συνεργάζομαι με το κατάστημα πάρα πολλά χρόνια.\nΕπαναξιολόγιστε τι σημαίνει ευγένεια και εξυπηρέτηση.\nΑπαράδεκτο.",
+   "text_en": "One star is too much for a rating.\nRudeness and tension from the employees.\nRude and mocking responses.\nAnd a chase on foot if we are 2 people or one by one as if our intention was to do something bad in their place.\nWe are all professionals and I am very sorry because I have been working with the store for many years.\nReevaluate what politeness and service mean.\nUnacceptable.",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-02-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNkNU1pZkdREAE!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CIHM0ogKEICAgICd5MifGQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Λυπούμεθα για αυτό, αλλά απευθυνόμαστε για επαγγελματίες. Τωρα 2 - 2 σε ενα χώρο που ολα ειναι εκτεθειμένα , βεβαίως υπάρχει επίβλεψη και επίσης ειμαστε περήφανοι που έχουμε το ανάλογο αριθμό προσωπικού για να βοηθάει κάθε πελάτη. ",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ5eF9ELWNREAE",
+   "stars": 1,
+   "text": "Αγενείς στο ταμείο. Ο χαιρετισμός, τα ευχαριστώ/παρακαλώ άγνωστα. Δε μου έδωσαν καμία σημασία κι έπρεπε να ενοχλήσω εγώ για να γυρίσουν να με κοιτάξουν. Δεν ξέρω πώς κρατούν τέτοιες υπαλλήλους. Οι πωλήτριες πολύ καλές",
+   "text_en": "Rude at the cash register. The greeting, thank you/please are unknown. They didn't pay any attention to me and I had to bother them to turn around and look at me. I don't know how they keep employees like that. The saleswomen are very good",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-03-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ5eF9ELWNREAE!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CIHM0ogKEICAgID9x_D-cQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Ευχαριστούμε για τον χρόνο που διαθέσατε ,να συντάξετε τη κριτική σας για το κατάστημά μας. Η εικόνα που έχουμε είναι εντελώς διαφορετική- οι κοπέλες στο ταμείο σπεύδουν να εξυπηρετήσουν, ενώ παράλληλα απαντούν στις δικές σας τηλεφωνικές κλήσεις, ετοιμάζουν παραγγελίες και αποστολές και λύνουν κάθε είδους προβλημα σχετικό με το ταμείο. Όλα αυτά γίνονται ταυτόχρονα και χρειάζονται μεγάλη συγκέντρωση για να γίνουν κι οι λογαριασμοί σωστά. Αν σας φάνηκε πως δεν σας \"δίνουν καμία σημασία\", δούλευαν, δεν χάζευαν. Ειδικά σε αυτή την θέση, οι κοπέλες δεν αφήνουν λεπτό το πόστο τους αν δεν έχουν εξυπηρετηθεί όλοι, οπότε μας εκπλήσσει το παράπονό σας. Αν κρίνετε πως αξίζει στην επιχείρηση 1 αστεράκι επειδή δεν σας έκαναν τον λογαριασμό αμέσως και δεν ακούστηκε από το τζάμι υγιεινής το 'ευχαριστώ', (γιατί αποκλείεται να μην σας ευχαρίστησαν), είμαστε στην διάθεσή σας να μας υποδείξετε την κοπέλα και τη μέρα και ώρα που συνέβησε αυτό. Αν πάλι απορείτε πώς \"κρατάμε\" τέτοιες υπαλλήλους και αξιώνετε έμμεσα την απόλυσή τους, μάλλον κάτι άλλο συνέβη που σας εκνεύρισε, το οποίο είμαστε πρόθυμοι να ακούσουμε και σε συνεργασία μαζί σας να βελτιώσουμε την εξυπηρέτηση και την συνολική εμπειρία σας στο κατάστημά μας. Εκ της διευθύνσεως, ευχαριστούμε.",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURCdXFELXhRRRAB",
+   "stars": 1,
+   "text": "Απαράδεκτη η συμπεριφορά των εργαζομένων, αγενής σε ακολουθούν διαρκώς όπου και να πας λες και πρόκειται να τους κλέψεις. Πολύ κακή εμπειρία. Τέτοιες επιχειρήσεις δεν θα έπρεπε να υπάρχουν! Λυπάμαι πολύ!",
+   "text_en": "The behavior of the employees is unacceptable, rude, they constantly follow you wherever you go as if you are going to rob them. Very bad experience. Such businesses should not exist! I am very sorry!",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-01-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURCdXFELXhRRRAB!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CIHM0ogKEICAgIDBuqD-xQE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Κύριε Σκουλικαράκη,\nΗ επιχείρηση αυτή ειναι απο το 1955. Δεν ειναι σημερινή και εχουμε αποκτήσει την ανάλογη εμπειρία ετσι ωστε να κρίνουμε πως πρέπει να εξυπηρετούμε τους πελάτες μας. Κάθε κριτική μας βοηθάει ώστε να εξελιχθούμε σαν εταιρεία. Το προσωπικό μας έχει ως αρμοδιότητες, εκτός απο τα να γεμίζει τα ράφια, να ειναι κοντά στους πελάτες και να τους βοηθάει ή να τους προτείνει κάτι αλλο, που ισως θέλουν αλλά δεν το βλεπουν. \nΠως θα σας φαινόταν αν ηταν 2 μόνο υπάληλοι και οι πελάτες να αυτοσερβιριζόντουσαν; Πάλι θα παραπονιόσασταν.\nΕπίσης τα πράγματά μας ειναι πολύ ευκολο να κλαπούν. Για αυτό και αυτη η παραπανίσια οχληση απο μεριάς μας. Στό σχόλιό δεν αναφέρατε τήν απρεπή συμπεριφορά σας στην εργαζόμενη. Αν δεν σας αρέσει κάτι μπορείτε να καλέσετε τον υπεύθυνο και να μην τα βάζετε με την εργαζόμενη που στέκεται ορθια 7 ωρες.  Τωρα αν επρεπε να υπάρχει αυτή η επιχείρηση ειναι απόφαση των χιλιάδων αλλων πελατών μας και οχι δικό σας.\n",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTURRcTdLRGZREAE",
+   "stars": 1,
+   "text": "Ακριβό πολύ και δεν έχει μεγάλη ποικιλία!",
+   "text_en": "Very expensive and doesn't have much variety!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-03-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTURRcTdLRGZREAE!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CIHM0ogKEICAgMDQq7KDfQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Για αρχή θα θέλαμε να το ενημερώσουμε όλους τους φίλους και συνεργάτες μας. Η εταιρεία μας πουλάει ΜΟΝΟ χονδρική. Η εν λόγω κυρία, αν μας επισκέφτηκε, πρέπει να ήρθε  για λιανική γιατί, δεν είναι καν επαγγελματίας και επειδη την απορρίψανε , ειπε ας τους βάλω ενα αστερακι, αν και δεν τους γνωρίζω. Κυρία μου , απο αυτή την επιχείρηση συντηρούνται 55 εργαζόμενοι. Με αυτή την δυσφήμηση που κάνετε , επειδή δεν σας εγινε το χατήρι ζημιώνεται η προσπάθεια πολλών ανθρώπων.  Αν είστε αργόσχολη, βρείτε κάτι να κάνετε χρήσιμο στη ζωή σας. Δεν ειναι ολα ενα αστείο.",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN1cXFiaTFBRRAB",
+   "stars": 5,
+   "text": "Excellent service!\nI love this place!!",
+   "text_en": "Excellent service!\nI love this place!!",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-07-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN1cXFiaTFBRRAB!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CIHM0ogKEICAgICuqqbi1AE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNQNWRYZTFBRRAB",
+   "stars": 5,
+   "text": "Πολύ πλούσια συλλογή σε υλικά για κοσμήματα, γούρια, κατασκευές ημιπολύτιμους λίθους κλπ. .για χονδρική πώληση.\nΕυγενεστατο και εξυπηρετικό προσωπικό. Ψωνίζω πολλά χρόνια και είμαι πολύ ευχαριστημένη!",
+   "text_en": "Very rich collection of materials for jewelry, charms, constructions, semi-precious stones, etc. for wholesale.\nPolite and helpful staff. I have been shopping for many years and I am very happy!",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-11-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNQNWRYZTFBRRAB!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CIHM0ogKEICAgICP5dXe1AE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkeldFazBTVXRhVmsxWk5EY3hkRU5XTWtaQlJtYxAB",
+   "stars": 5,
+   "text": "Τα πιο χρήσιμα υλικά και εργαλεία σε απόλυτα βολικό eshop.  Εύκολο να παραγγείλεις,  γρήγορα τα περνεις",
+   "text_en": "The most useful materials and tools in a completely convenient eshop. Easy to order, fast delivery",
+   "language": "el",
+   "date_relative": "4 months ago",
+   "date": "2026-08-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkeldFazBTVXRhVmsxWk5EY3hkRU5XTWtaQlJtYxAB!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CAIQACodChtycF9oOldzWEk0SUtaVk1ZNDcxdENWMkZBRmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OM1dtaFlRMUJFZUhSM1pHRjVjMWMxTURsVFltYxAB",
+   "stars": 4,
+   "text": "Πολύ μεγάλη ποικιλία σε αλυσίδες! Εξαιρετική η κυρία Μαριάνα στον 2ο όροφο! Με εξυπηρέτησε άψογα! Η αλήθεια είναι ότι είχα έρθει άλλες δύο φορές στο παρελθόν στο κατάστημα αλλά έφυγα χωρίς να πραγματοποιήσω αγορές γιατί δεν μου άρεσε η συμπεριφορά των ανθρώπων που έτυχε να με εξυπηρετήσουν. Αυτή την φορά αγόρασα αρκετά προϊόντα τα οποία μου άρεσαν.\nΥ.Γ. Ήμουν έτοιμη να φύγω και αυτή την φορά όταν άκουσα την κυρία Ε. από τον δεύτερο όροφο να μιλά με μεγάλη αγένεια και επιθετικότητα σε μια από τις συναδέλφους της. Σε καμία περίπτωση δεν αρμόζει αυτή η συμπεριφορά σε επαγγελματίες.",
+   "text_en": "Very wide variety of chains! Mrs. Marianna on the 2nd floor is excellent! She served me perfectly! The truth is that I had come to the store twice before but I left without making any purchases because I did not like the behavior of the people who happened to serve me. This time I bought several products that I liked.\nP.S. I was ready to leave this time too when I heard Mrs. E. from the second floor speaking very rudely and aggressively to one of her colleagues. Under no circumstances is this behavior appropriate for professionals.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-07-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OM1dtaFlRMUJFZUhSM1pHRjVjMWMxTURsVFltYxAB!2m1!1s0x0:0x4d5330f97669c588!3m1!1s2@1:CAIQACodChtycF9oOnN3WmhYQ1BEeHR3ZGF5c1c1MDlTYmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25kcWFXRXlTelZCZEUxcWNreDZhalF3VEdSdlFXYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNkNU1pZkdREAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ5eF9ELWNREAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURCdXFELXhRRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnTURRcTdLRGZREAE"
+  ],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUN1cXFiaTFBRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25kcWFXRXlTelZCZEUxcWNreDZhalF3VEdSdlFXYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNQNWRYZTFBRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xkeldFazBTVXRhVmsxWk5EY3hkRU5XTWtaQlJtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25OM1dtaFlRMUJFZUhSM1pHRjVjMWMxTURsVFltYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.372077+00:00"
+}

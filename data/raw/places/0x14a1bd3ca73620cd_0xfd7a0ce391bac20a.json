@@ -1,0 +1,56 @@
+{
+ "feature_id": "0x14a1bd3ca73620cd:0xfd7a0ce391bac20a",
+ "place_id": "ChIJzSA2pzy9oRQRCsK6keMMev0",
+ "cid": "18264925410296513034",
+ "kgmid": "/g/11h0llb3b",
+ "name": "Karastratis, D., & Co. O.E.",
+ "category": "Lawyer",
+ "categories": [
+  "Lawyer"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9783604,
+ "lng": 23.7287207,
+ "distance_m": 43.3,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3ca73620cd:0xfd7a0ce391bac20a?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=18264925410296513034",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "FfXXstGYQLaiCKHlMeef0g",
+  "pano_type_code": 0,
+  "pano_lat": 37.97854251959744,
+  "pano_lng": 23.728659716071768,
+  "heading": 165.20541,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FfXXstGYQLaiCKHlMeef0g&cb_client=search.gws-prod.grass&w=360&h=120&yaw=165.20541&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 20.9,
+  "bearing_pano_to_place": 165.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FfXXstGYQLaiCKHlMeef0g&heading=165.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 20.9 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: lawyer"
+  ]
+ },
+ "found_by": [
+  "lawyer"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:32:13.451673+00:00"
+}

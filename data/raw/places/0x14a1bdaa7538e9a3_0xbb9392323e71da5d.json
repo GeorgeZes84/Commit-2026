@@ -1,0 +1,248 @@
+{
+ "feature_id": "0x14a1bdaa7538e9a3:0xbb9392323e71da5d",
+ "place_id": "ChIJo-k4daq9oRQRXdpxPjKSk7s",
+ "cid": "13516307651162659421",
+ "kgmid": "/g/11fd6t377_",
+ "name": "Tales of Ales",
+ "category": "Bar",
+ "categories": [
+  "Bar"
+ ],
+ "address": "Miltiadou 19, Athina 105 60",
+ "address_local": "Μιλτιάδου 19, Αθήνα 105 60",
+ "lat": 37.9785335,
+ "lng": 23.7286859,
+ "distance_m": 37.0,
+ "rating": 4.9,
+ "review_count": 1457,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdaa7538e9a3:0xbb9392323e71da5d?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=13516307651162659421",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "CIHM0ogKEICAgIC8j5H6JA",
+  "pano_type_code": 10,
+  "pano_lat": 37.97857786729611,
+  "pano_lng": 23.72862712053332,
+  "heading": 133.76999,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwqSLImJyVUGINFAiLK7OckFuN9wFmCHg7YmJF8XFnVyf43wTwReuRWJ_DhhCsbFwNLPDjXCRzaFZ57WJRu5G0-j65OQ59UwfAUKZWJxQhtiQmO4mZ8NYcarVxIBOt3bIJmiWw=w211-h120-k-no-pi-0-ya133.76999-ro-0-fo100",
+  "label": "Street View",
+  "pano_distance_m": 7.1,
+  "bearing_pano_to_place": 133.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgIC8j5H6JA&heading=133.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.1 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: bar"
+  ]
+ },
+ "found_by": [
+  "coffee shop",
+  "bar",
+  "cocktail bar"
+ ],
+ "star_distribution": {
+  "1": 7,
+  "2": 4,
+  "3": 11,
+  "4": 65,
+  "5": 1370
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNEaS1DOGp3RRAB",
+   "stars": 1,
+   "text": "So expensive!! We tried 2 IPAs there and paid 20 euros! There is not even a service there, it’s a self-service place. There are so many other places in Athens where you can try craft beer and IPAs. Not recommend at all. Total rip off.",
+   "text_en": "So expensive!! We tried 2 IPAs there and paid 20 euros! There is not even a service there, it’s a self-service place. There are so many other places in Athens where you can try craft beer and IPAs. Not recommend at all. Total rip off.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-04-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNEaS1DOGp3RRAB!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CIHM0ogKEICAgICDi-C8jwE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Hello. First of all, all the prices are on the screen, above the taps. It's the taplist, and we hide nothing. You can clearly see the prices and select the beers of your choice and budget. Some beers are cheap, others can be more expensive. Obviously, you chose the expensive one. No one forced you to do so. We are a wallet-friendly establishment, and only a few beers of our taplist are on the pricey side. Besides that, what seems to be the problem with the self-service? There is an abundance of shops around the globe that are self-service. It is well known. We are extremely helpful and pretty knowledgeable, when it comes to the recommendation of a beer. Your critique it's utterly wrong and unjust, so we ask you to remove it. Good day.",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOVWRIaHJUM0ZwV21SclpUSTBlamg1TkRSWU1IYxAB",
+   "stars": 1,
+   "text": "Staff lied. Don't go here they can't be trusted. \"Cheapest beer around €4 per can\". At the supermarket €1.50. Liar liar pants on fire",
+   "text_en": "Staff lied. Don't go here they can't be trusted. \"Cheapest beer around €4 per can\". At the supermarket €1.50. Liar liar pants on fire",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOVWRIaHJUM0ZwV21SclpUSTBlamg1TkRSWU1IYxAB!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CAIQACodChtycF9oOkNUdHhrT3FpWmRrZTI0ejh5NDRYMHc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Hello there. Never in the history of craft beers, does a quality beer cost 1,50€. Never. Period. There is a reason that a quality craft beer can be a bit more expensive (but not too expensive), and that has to do with the ingredients. All the ingredients used for a craft beer are of the highest quality possible. That's why these beers taste and smell far better than your run-of-the-mill super market beers, that usually taste like piss. Hands down, we are one the cheapest beer places in the center of Athens, and you can ask anyone and/or you can do your research. On the other hand, if you want to indulge yourself by drinking blunt, tasteless beers, be our guest, and pick a beer from a super market shelf. There is a plethora of choices out there. Cheers, mate!",
+    "date_relative": "5 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNGMDhDR0NBEAE",
+   "stars": 1,
+   "text": "I frequently visit this place because they have my favourite beer. But every time is more expensive. The last time was 1,70 euros more expensive than the price of their website! And this happens even for take away beers. So be careful of their \"extra charges\".",
+   "text_en": "I frequently visit this place because they have my favourite beer. But every time is more expensive. The last time was 1,70 euros more expensive than the price of their website! And this happens even for take away beers. So be careful of their \"extra charges\".",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-11-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNGMDhDR0NBEAE!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CIHM0ogKEICAgICF08CGCA%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα, η τιμή που λέτε για οποία και αν είναι αυτή η μπύρα είναι η τιμή του Eshop,δηλ τιμή που σας στέλνουμε στο σπίτι σας,την μπύρα και την πίνετε εκεί, στον χώρο μας που είναι μπαρ, το ρευμα, νερό, τηλέφωνο υπαλλήλους, κάπως πρέπει ομως να πληρωθούν .Γιατί δεν \nμας το είπατε οταν ήρθατε στο μαγαζί? Παρα βάζετε ενα αστέρι για τα αυτονόητα. Αν μας πείτε ποσό αγοράζετε την μπύρα την συγκεκριμένη σε άλλο μπαρ θα \nσας την δίνουμε τόσο και λιγότερο.\n\nΣας ευχαριστούμε πολύ ",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNYLUpuMUh3EAE",
+   "stars": 1,
+   "text": "Η γνώμη μου είναι : \" Απλά όχι...\"\nΝα ξεκινήσουμε με το ότι το μαγαζί είναι:\n1) Self service\n2) Πολύ ακριβό...\n3) Δεν δίνει ξηρούς καρπούς...\nΕίναι 3 φάουλ που δεν συνδυάζονται μεταξύ τους...\nΔεν γνωρίζαμε ότι το μαγαζί είναι Self service, αλλά αυτό δεν μας πείραξε αρχικά, έπειτα αφού πήραμε από 2 μπύρες ο κάθε ένας οι οποίες κόστιζαν 5€ 330ml η κάθε μία, περιμέναμε κάποιο ξηρό καρπό ή κάτι έστω, όταν λοιπόν ρωτήσαμε :\n\" Υπάρχει κανένας ξηρός καρπός?? \"\nΗ απάντηση ήταν:\n\" Έχει το περίπτερο να αγοράσεις, αλλιώς πουλάμε πατατάκια \"\nΕπομένως εγώ προσωπικά δεν βρίσκω κάποιο λόγο να πάει κάποιος...\nΔεν το συνιστώ...",
+   "text_en": "My opinion is: \"Just no...\"\nLet's start with the fact that the shop is:\n1) Self service\n2) Very expensive...\n3) It doesn't serve nuts...\nThese are 3 fouls that don't go together...\nWe didn't know that the shop was Self service, but that didn't bother us at first, then after we got 2 beers each which cost 5€ 330ml each, we were expecting some nuts or something, so when we asked:\n\"Is there any nuts??\"\nThe answer was:\n\"Does the kiosk have any for you to buy, otherwise we sell chips\"\nSo I personally don't see any reason for anyone to go...\nI don't recommend it...",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-10-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNYLUpuMUh3EAE!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CIHM0ogKEICAgICX-Jn1Hw%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα. Πολλές επιχειρήσεις είναι self service, και αυτό μόνο αρνητικό δεν μπορεί να είναι από μόνο του. Επίσης, αν σας φαίνεται ακριβή μια ποιοτική μπύρα των 5€, τότε μάλλον δεν έχετε και ιδιαιτέρως σαφή εικόνα για το πόσο κακά προϊόντα κυκλοφορούν εκεί έξω, που κοστίζουν τόσο, αλλά και πολύ ακριβότερα. Όσον αφορά για τη μη ύπαρξη ξηρών καρπών, αυτό είναι προσωπική μας επιλογή, και δεν σχετίζεται στο ελάχιστο με τις ποιοτικές μπύρες, αλλά και τη σωστή και ανθρωποκεντρική εξυπηρέτηση που προσφέρουμε. Αλλά εντάξει, δεν είναι όλα για όλους. Ως εκ τούτου, καλή καρδιά, αγαπητέ. Cheers!",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ1aHZMMWl3RRAB",
+   "stars": 1,
+   "text": "Απλά τραγικοί 15’ περίμενα με 8 άτομα πελάτες και δεν συγκινήθηκε κανείς να έρθει για παραγγελία.\nEdit:\nΣας φώναξα για παραγγελία όταν σας κοιτούσα επίμονα και μου έκανε νεύμα ο barman θεωρώντας ότι θα έρθει. Μετά από ώρα βγαίνει έξω με βλέπει αλλά πάλι δεν συγκινείται. Ήταν τόσος κόπος να μου πει ότι είναι self service ώστε να μην περιμένω τσάμπα και να έρθω να παραγγείλω; Πριν φύγω τσέκαρα εξω αν έχει πουθενά πινακίδα για self sevice για να μην είμαι άδικος. Οποτε αυτά για περί άδικης αξιολόγησης εκεί που σας πέρνει…. Τέλος θα έπρεπε να σας ξέρω; Δεν το κατάλαβα αυτό δηλαδή! Έχετε την υποχρέωση να ενημερώσετε έναν νέο πελάτη και όχι να γνωρίζουμε πριν έρθουμε. Λυπάμαι πραγματικά για αυτό το σχόλίο σας!\nEdit 7.11\nΚαι συνεχίζω να λέω οτι είστε τραγικοί και θα προσθέσω και ψεύτες. Επίσης δεν καταλαβαίνω γιατί κάνατε edit όλο το αρχικό σχόλιό σας και δεν προσθέσατε αυτά που έχετε να πείτε. Έχετε σβήσει και αλλάξει όλη την αρχική σας τοποθέτηση. Μπράβο!!! Τίμιο!!! Δεν μπήκε ούτε βγήκε κανένας με μπίρα στο χέρι όσο ήμουν εκεί. Είμαι πάντα πολύ προσεκτικός πριν κάνω κάποια κίνηση για να μην είμαι άδικος!! Τώρα για τον αν έκανα νόημα και αν απαντήσατε σε αυτό, μάλλον θα πρέπει να το κοιτάξετε λίγο αυτό!! Όλοι οι λογικοί άνθρωποι κάνουν νόημα σε barman ή σερβιτόρο για να παραγγείλουν. Όταν βγήκατε έξω και με είδατε εσείς δεν σκεφτήκατε καν οτι δεν έχω καταλάβει οτι είστε self servies; Αλλά για εσάς είναι εύκολο να ρήξετε την ευθύνη αλλού! Η κατσίκα του γείτονα... μάλιστα..!! Έχω κάνει τόσες αξιολογήσεις είτε θετικές είτε αρνητικές. Η κοινή λογική λέει οπου υπάρχει πρόβλημα αφήνουμε αρνητική. Δεν σας ξέρω καν προσωπικά. Αλλά εσείς είστε ''ΘΕΟΣ'' χωρίς λάθη, σε όλα τέλειοι, γιατί έχετε όπως λέτε 700 κριτικές θετικές.\nΤέλος αντί να λάβετε αυτή την αξιολόγηση ως μια ευκαιρία να διορθώσετε ένα πράμα και να γίνετε καλύτεροι, κάτσατε και βγάλατε χολή. Συνεχίστε έτσι...!!!",
+   "text_en": "Just a tragic 15’ I waited with 8 customers and no one was moved to come and order.\nEdit:\nI called you to order when I was staring at you and the barman nodded to me, thinking that he would come. After an hour he comes out, sees me but still doesn’t move. Was it such a hassle to tell me that it’s self-service so that I wouldn’t have to wait for nothing and come and order? Before I left, I checked outside to see if there was a sign for self-service anywhere so that I wouldn’t be unfair. So all this about unfair evaluation where it takes you…. Finally, I should know you? I didn’t understand that! You have the obligation to inform a new customer and not to know before we come. I’m really sorry for this comment of yours!\nEdit 7.11\nAnd I keep saying that you are tragic and I will also add liars. I also don't understand why you edited your entire original comment and didn't add what you have to say. You have deleted and changed your entire original post. Well done!!! Honest!!! No one came in or came out with a beer in their hand while I was there. I am always very careful before making any move so as not to be unfair!! Now about whether I made a gesture and if you responded to it, you should probably look into this a bit!! All reasonable people make a gesture to a barman or waiter to order. When you went out and saw me, didn't you even think that I didn't understand that you are self-service? But for you it is easy to shift the blame elsewhere! The neighbor's goat... indeed..!! I have made so many reviews, whether positive or negative. Common sense says that where there is a problem, we leave a negative one. I don't even know you personally. But you are ''GOD'' without mistakes, perfect in everything, because you have, as you say, 700 positive reviews.\nFinally, instead of taking this review as an opportunity to fix something and become better, you sat down and vented your bile. Keep it up...!!!",
+   "language": "el",
+   "date_relative": "Edited 3 years ago",
+   "date": "2023-10-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQ1aHZMMWl3RRAB!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CIHM0ogKEICAgID5hvL1iwE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα. Προφανώς, δεν ξέρετε που ήρθατε. Πολύ άδικη και αναληθής η κριτική σας, διότι δεν έχουμε σερβιτόρο,είμαστε self service. Λέτε οτι κάνατε νεύμα και οτι σας κάναμε νεύμα, οτι θα έρθουμε, κατι δηλαδή που δεν το κάνουμε!!Στο ιδιο διάστημα μπήκαν και βγήκαν τουλάχιστον 4-5 άνθρωποι, με μπύρα στο χέρι, δεν σκεφτήκατε καν οτι είμαστε self service, θα μπορούσατε να έρθετε να ρωτησετε τουλάχιστον, αλλα προφανώς σας ήταν πιο εύκολο να κάνετε κακή κριτική, με χαρακτηρισμούς τύπου \"όπου\nσας περνει\" \"απλά τραγικοί\" κτλ .Το οτι περιμένει εξω κάποιος σε ενα τεράστιο παγκο για μεγάλη παρέα φανταστηκαμε ότι περιμένετε παρέα και θα έρθετε να παραγγείλετε, κατι συνηθισμένο στο μαγαζί μας. Αλλα το να πέθανει η κατσίκα του γείτονα είναι το εύκολο να κάνουμε μια κριτική κακή. Ο κόσμος που θα διαβάσει την κριτική θα καταλάβει οταν δει τις άλλες 700+ κριτικές. Σας παρακαλούμε να αφαιρέσετε την κριτική σας, διότι πολύ απλά δεν βγαίνουμε να πάρουμε παραγγελία. Κάνετε τον κόπο να ξανάρθετε, ώστε να σας αλλάξουμε τη γνώμη.",
+    "date_relative": "Edited 3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ORVh6a3dWMHRJZW5GelpYUm5aVXBPUlhkTlgxRRAB",
+   "stars": 5,
+   "text": "As a food scientist I really appreciate a good tastings menu. What makes this beer tasting exceptional is the service. I visited this place every night during my stay in Athens and observed as one would sitting on the bar. Every drink served was accompanied with a conversation, whether it a regular or a wayfarer. I met 3 gentlemen during my visits, who were the showrunners, their passion for the art was exceptional. I tend to have a positive outlook towards life but this place is a must visit if you want to taste more than just you have before. The selection and recommendations are exquisite. Trust your bartender during the visit. Cheers to the team behind the show!",
+   "text_en": "As a food scientist I really appreciate a good tastings menu. What makes this beer tasting exceptional is the service. I visited this place every night during my stay in Athens and observed as one would sitting on the bar. Every drink served was accompanied with a conversation, whether it a regular or a wayfarer. I met 3 gentlemen during my visits, who were the showrunners, their passion for the art was exceptional. I tend to have a positive outlook towards life but this place is a must visit if you want to taste more than just you have before. The selection and recommendations are exquisite. Trust your bartender during the visit. Cheers to the team behind the show!",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ORVh6a3dWMHRJZW5GelpYUm5aVXBPUlhkTlgxRRAB!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CAIQACodChtycF9oOnNEXzkwV0tIenFzZXRnZUpORXdNX1E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Dear Atharva, we can't thank you enough for your larger-than-life review! We love what we are doing, and we are more than happy that it shows. Until we meet again. Cheers!",
+    "date_relative": "3 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oMVJXZHBjVUZSTXpGRlEwUjFVMk5YYUZOWmJWRRAB",
+   "stars": 5,
+   "text": "If you love properly curated, hard to find, top tier craft beer, with superb service and great tunes, this is your new home. Best bar in Athens.",
+   "text_en": "If you love properly curated, hard to find, top tier craft beer, with superb service and great tunes, this is your new home. Best bar in Athens.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25oMVJXZHBjVUZSTXpGRlEwUjFVMk5YYUZOWmJWRRAB!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CAIQACodChtycF9oOnh1RWdpcUFRMzFFQ0R1U2NXaFNZbVE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Cannot thank you enough for your kind words, dear David! We love what we are doing, and we are more than happy that it shows. Until we meet again. Cheers!",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkQ1FrNUJUVVJPTWxsa1VWZFZaVUpXTURWeVVYYxAB",
+   "stars": 5,
+   "text": "We visited Tales of Ales on our 2003 trip to Athens and again last week and we enjoyed it even more this time! Great friendly staff, amazing beers (my husband was in heaven), great seats. A perfect little beer bar!",
+   "text_en": "We visited Tales of Ales on our 2003 trip to Athens and again last week and we enjoyed it even more this time! Great friendly staff, amazing beers (my husband was in heaven), great seats. A perfect little beer bar!",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkQ1FrNUJUVVJPTWxsa1VWZFZaVUpXTURWeVVYYxAB!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CAIQACodChtycF9oOkdCQk5BTUROMllkUVdVZUJWMDVyUXc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Dear Hannah, we can't thank you enough for your beautiful review. We are more than happy that you had a nice time in our small beer den! Thank you for your support. Until we meet again, cheers!",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OeFFsbzJja0ZUUVhCWlZVWnlkMmRYTm14VFoyYxAB",
+   "stars": 5,
+   "text": "Craft beer bar with 12 Greek beers on tap. I had the Fragos'ko from Mikonu Brewing, a fruit beer in name only and the Koryfo out of Corfu. Both very refreshing and enjoyable on a typical steamy Athens night. Great vibe with friendly staff and sociable clientele. Totally local crowd.",
+   "text_en": "Craft beer bar with 12 Greek beers on tap. I had the Fragos'ko from Mikonu Brewing, a fruit beer in name only and the Koryfo out of Corfu. Both very refreshing and enjoyable on a typical steamy Athens night. Great vibe with friendly staff and sociable clientele. Totally local crowd.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OeFFsbzJja0ZUUVhCWlZVWnlkMmRYTm14VFoyYxAB!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CAIQACodChtycF9oOmNxQlo2ckFTQXBZVUZyd2dXNmxTZ2c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank a tons, laddie!",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KU2FuUXhUekpKYXpWa1JIaEJRMWhJTW05Nk1tYxAB",
+   "stars": 4,
+   "text": "Must visit bar when going to Athens. With a quality selection of beers on tap and more in the fridge, Tales of Ales have something for anyone. Go for the beer flight and enjoy it while watching the life of the busy street in the varm Athen evening.",
+   "text_en": "Must visit bar when going to Athens. With a quality selection of beers on tap and more in the fridge, Tales of Ales have something for anyone. Go for the beer flight and enjoy it while watching the life of the busy street in the varm Athen evening.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-09-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25KU2FuUXhUekpKYXpWa1JIaEJRMWhJTW05Nk1tYxAB!2m1!1s0x0:0xbb9392323e71da5d!3m1!1s2@1:CAIQACodChtycF9oOnJSanQxTzJJazVkRHhBQ1hIMm96Mmc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you a great deal, laddie! We love what we're doing, and we are more than happy that it shows. Cheers!",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNEaS1DOGp3RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tOVWRIaHJUM0ZwV21SclpUSTBlamg1TkRSWU1IYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNGMDhDR0NBEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNYLUpuMUh3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUQ1aHZMMWl3RRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25ORVh6a3dWMHRJZW5GelpYUm5aVXBPUlhkTlgxRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25oMVJXZHBjVUZSTXpGRlEwUjFVMk5YYUZOWmJWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkQ1FrNUJUVVJPTWxsa1VWZFZaVUpXTURWeVVYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21OeFFsbzJja0ZUUVhCWlZVWnlkMmRYTm14VFoyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25KU2FuUXhUekpKYXpWa1JIaEJRMWhJTW05Nk1tYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.368823+00:00"
+}

@@ -1,0 +1,140 @@
+{
+ "feature_id": "0x14a1bdc3d13094ff:0xbf7b9445d1f88d16",
+ "place_id": "ChIJ_5Qw0cO9oRQRFo340UWUe78",
+ "cid": "13797784910976027926",
+ "kgmid": "/g/11ssx8m4x1",
+ "name": "Bettas Fashion Elements",
+ "category": "Wholesale jeweler",
+ "categories": [
+  "Wholesale jeweler"
+ ],
+ "address": "Praxitelous 23, Athina 105 62",
+ "address_local": "Πραξιτέλους 23, Αθήνα 105 62",
+ "lat": 37.9785854,
+ "lng": 23.729975099999997,
+ "distance_m": 77.2,
+ "rating": 5,
+ "review_count": 17,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdc3d13094ff:0xbf7b9445d1f88d16?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=13797784910976027926",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "WlBlGo1UtfHur_QRSA_RMg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97865003662281,
+  "pano_lng": 23.730016106366286,
+  "heading": 196.17076,
+  "pitch": -1.6463999999999999,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WlBlGo1UtfHur_QRSA_RMg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=196.17076&pitch=1.6463982&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 8.0,
+  "bearing_pano_to_place": 206.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=WlBlGo1UtfHur_QRSA_RMg&heading=196.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 8.0 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: wholesal"
+  ]
+ },
+ "found_by": [
+  "jewelry store",
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 17
+ },
+ "reviews_skipped_reason": "only 17 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CME5taEdNRzVSWVdSMmRYcGlkREJrVkRONlNYYxAB",
+   "stars": 5,
+   "text": "Πρώτη φορά μπήκα σήμερα στο κατάστημα και ομολογώ ότι είχα τις καλύτερες εντυπώσεις και από τα κορίτσια και από τον κύριο.\nΕυγενικοί άνθρωποι και χαμογελαστοί,κάτι που έχουμε ανάγκη σίγουρα όλοι.\nΕννοείται πως θα ξαναπάω!!!",
+   "text_en": "I went to the store for the first time today and I must admit that I had the best impressions from both the girls and the gentleman.\nPolite and smiling people, something we all definitely need.\nOf course I will go back!!!",
+   "language": "el",
+   "date_relative": "8 months ago",
+   "date": "2026-04-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CME5taEdNRzVSWVdSMmRYcGlkREJrVkRONlNYYxAB!2m1!1s0x0:0xbf7b9445d1f88d16!3m1!1s2@1:CAIQACodChtycF9oOnB0NmhGMG5RYWR2dXpidDBkVDN6SXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wcVEyRk5ha3RUWVdoQ1IweEhYMmRKWlVsV2MwRRAB",
+   "stars": 5,
+   "text": "Χαίρομαι να εξυπηρετούμε από τα κορίτσια και έναν κύριο εκεί  όλα αυτά αυτά τα χρόνια!\nΤέλεια ενεργεια,πάντα με το χαμόγελο ,  όμορφα υλικά για κοσμήματα , τέλεια εξυπηρέτηση πάντα με αγάπη γιαυτο που κάνουν, νιώθεις όμορφα κάθε φορά που ψωνίζεις!\nΜπράβο κορίτσια μακάρι να ήταν όλοι έτσι στην εξυπηρέτηση!",
+   "text_en": "I am happy to be served by the girls and a gentleman there all these years!\nPerfect energy, always with a smile, beautiful materials for jewelry, perfect service always with love for what they do, you feel beautiful every time you shop!\nWell done girls, I wish everyone was like this in service!",
+   "language": "el",
+   "date_relative": "11 months ago",
+   "date": "2025-12-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wcVEyRk5ha3RUWVdoQ1IweEhYMmRKWlVsV2MwRRAB!2m1!1s0x0:0xbf7b9445d1f88d16!3m1!1s2@1:CAIQACodChtycF9oOmpqQ2FNaktTYWhCR0xHX2dJZUlWc0E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xJeVdFOUNNM2QyTVhoVWNGWlNhbXd0U0VkTldXYxAB",
+   "stars": 5,
+   "text": "Εχω επισκεφθεί και ψωνίσει αρκετές φορές τον τελευταίο χρόνο, μπορώ να πω οτι έχω βρει καλές τιμές,  οι κοπέλες ειναι πάρα πολύ ευγενικές, εξυπηρετικες και χαμογελαστες, και ο κύριος στο ταμείο επίσης πολύ ευγενικός. Στο κατάστημα βρήκα όμορφα υλικά για τις δημιουργίες μου.  Το συνιστώ ανεπιφύλακτα!!!!!",
+   "text_en": "I have visited and shopped there several times in the last year, I can say that I have found good prices, the girls are very kind, helpful and smiling, and the gentleman at the cashier is also very kind. In the store I found beautiful materials for my creations. I highly recommend it!!!!!",
+   "language": "el",
+   "date_relative": "8 months ago",
+   "date": "2026-03-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xJeVdFOUNNM2QyTVhoVWNGWlNhbXd0U0VkTldXYxAB!2m1!1s0x0:0xbf7b9445d1f88d16!3m1!1s2@1:CAIQACodChtycF9oOlIyWE9CM3d2MXhUcFZSamwtSEdNWWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ReVFYUkpTRlpYZUZscVIyUnNOa1owU25nd2VGRRAB",
+   "stars": 5,
+   "text": "Το προσωπικό στο κατάστημα είναι ότι καλύτερο έχω συναντήσει στο κέντρο μακράν η καλύτερη εξυπηρέτηση χωρίς να σε πιέζουν και με ευγένεια σε αντίθεση με γειτονιά καταστήματα του ίδιου είδους που δεν σε αφήνουν να πάρεις ανασα.\nΜπράβο και στον γλυκύτατο ιδιοκτήτη, σίγουρα θα το προτιμήσω ξανά!",
+   "text_en": "The staff at the store is the best I have encountered in the center by far, the best service without pushing you and with kindness unlike neighborhood stores of the same type that don't let you take a breath.\nBravo to the sweet owner too, I will definitely prefer it again!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-11-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ReVFYUkpTRlpYZUZscVIyUnNOa1owU25nd2VGRRAB!2m1!1s0x0:0xbf7b9445d1f88d16!3m1!1s2@1:CAIQACodChtycF9oOnQyQXRJSFZXeFlqR2RsNkZ0SngweFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURuaWZQVUZnEAE",
+   "stars": 5,
+   "text": "Υπεροχα υλικά και κοσμηματα\nΚαταπληκτικά εξυπηρετικα και πάντα πρόθημα τα κορίτσια ❤️❤️",
+   "text_en": "Great materials and jewelry\nThe girls are amazingly helpful and always willing ❤️❤️",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-10-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURuaWZQVUZnEAE!2m1!1s0x0:0xbf7b9445d1f88d16!3m1!1s2@1:CIHM0ogKEICAgIDnifPUFg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25CME5taEdNRzVSWVdSMmRYcGlkREJrVkRONlNYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21wcVEyRk5ha3RUWVdoQ1IweEhYMmRKWlVsV2MwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xJeVdFOUNNM2QyTVhoVWNGWlNhbXd0U0VkTldXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25ReVFYUkpTRlpYZUZscVIyUnNOa1owU25nd2VGRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURuaWZQVUZnEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:33:21.984787+00:00"
+}

@@ -1,0 +1,57 @@
+{
+ "feature_id": "0x14a1bd3c9f75fff1:0x38bbcd1024be02d",
+ "place_id": "ChIJ8f91nzy9oRQRLeBLAtG8iwM",
+ "cid": "255505409749278765",
+ "kgmid": "/g/11wp6sdkfj",
+ "name": "Triple A - Family hospitality Near Ermou - FREE Parking!",
+ "category": "Apartment",
+ "categories": [
+  "Apartment",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9782906,
+ "lng": 23.7291393,
+ "distance_m": 36.3,
+ "rating": 5,
+ "review_count": 1,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c9f75fff1:0x38bbcd1024be02d?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=255505409749278765",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "R6ysIDr9bL5KYZk8EoXZ9Q",
+  "pano_type_code": 0,
+  "pano_lat": 37.97834960254349,
+  "pano_lng": 23.72919322939321,
+  "heading": 215.75711,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=R6ysIDr9bL5KYZk8EoXZ9Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=215.75711&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 8.1,
+  "bearing_pano_to_place": 215.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R6ysIDr9bL5KYZk8EoXZ9Q&heading=215.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 8.1 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: apartment,vacation"
+  ]
+ },
+ "found_by": [
+  "parking"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 1 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:32:00.204778+00:00"
+}

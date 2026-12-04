@@ -1,0 +1,44 @@
+{
+ "feature_id": "0x14a1bd3c9ce02a4b:0x8e1005aaf82dc165",
+ "place_id": "ChIJSyrgnDy9oRQRZcEt-KoFEI4",
+ "cid": "10236688184879464805",
+ "kgmid": "/g/11_0m19xfx",
+ "name": "The Athens Luminous Suite - One-Bedroom Apartment",
+ "category": "House",
+ "categories": [
+  "House",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.978168499999995,
+ "lng": 23.7297096,
+ "distance_m": 73.3,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c9ce02a4b:0x8e1005aaf82dc165?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=10236688184879464805",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:33:10.793543+00:00"
+}

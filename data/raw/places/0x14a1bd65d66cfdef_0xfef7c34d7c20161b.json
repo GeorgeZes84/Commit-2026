@@ -1,0 +1,151 @@
+{
+ "feature_id": "0x14a1bd65d66cfdef:0xfef7c34d7c20161b",
+ "place_id": "ChIJ7_1s1mW9oRQRGxYgfE3D9_4",
+ "cid": "18372367942443603483",
+ "kgmid": "/g/11qs_273lw",
+ "name": "WOLFit Personal Training Studio Athens",
+ "category": "Personal trainer",
+ "categories": [
+  "Personal trainer"
+ ],
+ "address": "Agiou Markou 15, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 15, Αθήνα 105 60",
+ "lat": 37.9783926,
+ "lng": 23.7290451,
+ "distance_m": 25.1,
+ "rating": 5,
+ "review_count": 21,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd65d66cfdef:0xfef7c34d7c20161b?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=18372367942443603483",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "xfO6X0s8SqpCWV-8JxDDHw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97843312291174,
+  "pano_lng": 23.729147014594574,
+  "heading": 243.2386,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xfO6X0s8SqpCWV-8JxDDHw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=243.2386&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 10.0,
+  "bearing_pano_to_place": 243.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=xfO6X0s8SqpCWV-8JxDDHw&heading=243.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 1,
+  "evidence": [
+   "pano 10.0 m from place pin (<=25 m)",
+   "category neither clearly storefront nor office"
+  ]
+ },
+ "found_by": [
+  "gym"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 21
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsMWJEWjVhVUpEYzBKTFZsVkRRa0YyTTFkRVRIYxAB",
+   "stars": 5,
+   "text": "Sergios is truly great, he made workout nut just fun, but his insights and technical advices helped me a lot! Thank you!😊😊😊",
+   "text_en": "Sergios is truly great, he made workout nut just fun, but his insights and technical advices helped me a lot! Thank you!😊😊😊",
+   "language": "en",
+   "date_relative": "11 months ago",
+   "date": "2025-12-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tsMWJEWjVhVUpEYzBKTFZsVkRRa0YyTTFkRVRIYxAB!2m1!1s0x0:0xfef7c34d7c20161b!3m1!1s2@1:CAIQACodChtycF9oOkl1bDZ5aUJDc0JLVlVDQkF2M1dETHc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ2akxuR0N3EAE",
+   "stars": 5,
+   "text": "I like his approach to coaching. Recommended!",
+   "text_en": "I like his approach to coaching. Recommended!",
+   "language": "en",
+   "date_relative": "5 years ago",
+   "date": "2021-09-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ2akxuR0N3EAE!2m1!1s0x0:0xfef7c34d7c20161b!3m1!1s2@1:CIHM0ogKEICAgID6jLnGCw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNlOEpqYzZnRRAB",
+   "stars": 5,
+   "text": "Ο Σέργιος είναι ένας πολύ έμπειρος και συνεπής επαγγελματίας. Είναι σε θέση να ανταποκριθεί στο επίπεδο του κάθε γυμναζόμενου, ανεβάζοντας συνεχώς τον πήχυ. Μαζί του ξεπερνάς τις δυνατότητες που πίστευες ότι έχεις και βλέπεις αλλαγή στο σώμα σου. Και όλα αυτά σε ικανό χρονικό διάστημα και χωρίς τραυματισμούς.\nΈνα δοκιμαστικό μαζί του είναι η καλύτερη αρχή!",
+   "text_en": "Sergios is a very experienced and consistent professional. He is able to respond to the level of each trainee, constantly raising the bar. With him you surpass the possibilities you thought you had and see a change in your body. And all this in a sufficient period of time and without injuries.\nA trial session with him is the best start!",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2022-09-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNlOEpqYzZnRRAB!2m1!1s0x0:0xfef7c34d7c20161b!3m1!1s2@1:CIHM0ogKEICAgICe8Jjc6gE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURxa18tOWZREAE",
+   "stars": 5,
+   "text": "Ο Σέργιος είναι πραγματικός επαγγελματίας σε αυτό που κάνει. Πάντα με το χαμόγελο, με προσοχή στην λεπτομέρεια, συνεπείς, εμπνέει την αγάπη για τον αθλητισμό. Μέσα σε λίγους μήνες, είδα το σώμα μου να δυναμώνει και την ψυχολογία μου να ανεβαίνει. Το καλύτερο δώρο που μπορεί να κάνει κανείς στον εαυτό του!",
+   "text_en": "Sergios is a true professional at what he does. Always with a smile, with attention to detail, consistent, he inspires a love for sports. Within a few months, I saw my body getting stronger and my psychology rising. The best gift anyone can give themselves!",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-07-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURxa18tOWZREAE!2m1!1s0x0:0xfef7c34d7c20161b!3m1!1s2@1:CIHM0ogKEICAgIDqk_-9fQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURhXy1MNlJREAE",
+   "stars": 5,
+   "text": "Ο Sergios Linko Tsagkaris σε εμπνέει να αγαπήσεις τη γυμναστική και να την κάνεις μέρος της ζωής σου. Δουλεύει με προσεχτικό τρόπο το σώμα σου ανάλογα με τις ανάγκες και την εμπειρία σου και γρήγορα σε κάνει να ξεπεράσεις αυτά που νόμιζες πως είναι τα όριά σου, θέτοντας συνεχώς νέους στόχους. Δουλεύοντας μαζί του, τελικά περιμένεις πάντα με ανυπομονησία την επόμενη προπόνηση!",
+   "text_en": "Sergios Linko Tsagkaris inspires you to love fitness and make it a part of your life. He carefully works your body according to your needs and experience and quickly makes you overcome what you thought were your limits, constantly setting new goals. Working with him, you end up always looking forward to the next workout!",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-08-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURhXy1MNlJREAE!2m1!1s0x0:0xfef7c34d7c20161b!3m1!1s2@1:CIHM0ogKEICAgIDa_-L6RQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tsMWJEWjVhVUpEYzBKTFZsVkRRa0YyTTFkRVRIYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ2akxuR0N3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNlOEpqYzZnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURxa18tOWZREAE",
+   "ChZDSUhNMG9nS0VJQ0FnSURhXy1MNlJREAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tsMWJEWjVhVUpEYzBKTFZsVkRRa0YyTTFkRVRIYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ2akxuR0N3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNlOEpqYzZnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURxa18tOWZREAE",
+   "ChZDSUhNMG9nS0VJQ0FnSURhXy1MNlJREAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.359024+00:00"
+}

@@ -1,0 +1,206 @@
+{
+ "feature_id": "0x14a1bd05f97d54fb:0x8a680758154716b8",
+ "place_id": "ChIJ-1R9-QW9oRQRuBZHFVgHaIo",
+ "cid": "9973229449707460280",
+ "kgmid": "/g/11h5_vh3vs",
+ "name": "Anana Coffee & Food",
+ "category": "Vegetarian cafe and deli",
+ "categories": [
+  "Vegetarian cafe and deli",
+  "Coffee shop"
+ ],
+ "address": "Praxitelous 33, Athina 105 60",
+ "address_local": "Πραξιτέλους 33, Αθήνα 105 60",
+ "lat": 37.979075,
+ "lng": 23.729390499999997,
+ "distance_m": 57.3,
+ "rating": 4.2,
+ "review_count": 1848,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd05f97d54fb:0x8a680758154716b8?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=9973229449707460280",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "cafe",
+  "coffee shop",
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 176,
+  "2": 94,
+  "3": 127,
+  "4": 298,
+  "5": 1153
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sTU1XZHJOWGRYZGs1RE9WRjNhMkY0T0VSaFlWRRAB",
+   "stars": 1,
+   "text": "Me: Hi, can I have a cappuccino please?\n\nStaff: Sir, you need to get a seat first. I can't take your order before you get a seat.\n\nMe: Okay.\n\n*Finds a seat. Goes back to the counter. Queues for another 5 minutes.*\n\nMe: Hi, I have a seat now. Can I have a cappuccino?\n\nStaff: Sir, where are you seated? There you need to wait for the waitress to take your order. I can't take your order here.",
+   "text_en": "Me: Hi, can I have a cappuccino please?\n\nStaff: Sir, you need to get a seat first. I can't take your order before you get a seat.\n\nMe: Okay.\n\n*Finds a seat. Goes back to the counter. Queues for another 5 minutes.*\n\nMe: Hi, I have a seat now. Can I have a cappuccino?\n\nStaff: Sir, where are you seated? There you need to wait for the waitress to take your order. I can't take your order here.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sTU1XZHJOWGRYZGs1RE9WRjNhMkY0T0VSaFlWRRAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOnlMMWdrNXdXdk5DOVF3a2F4OERhYVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNwcmJmV0JREAE",
+   "stars": 1,
+   "text": "Nicely designed coffee place and thats it. Coffee is fine like in any other average coffee places. But food is a disgrace. Avocado sandwich that is served cold on cold slices of bread that comes from supermarket, oh common. Pay more attention to what you serve and not only to the way the place looks. This place is definitely overestimated and attracts customers because it was mentioned in lifestyle magazines, what a cliche. Im angry at myself that i got cheated so easily and I lost my breakfast in here. Hope you will improve in future as it is really not that difficult to serve proper breakfast these days.",
+   "text_en": "Nicely designed coffee place and thats it. Coffee is fine like in any other average coffee places. But food is a disgrace. Avocado sandwich that is served cold on cold slices of bread that comes from supermarket, oh common. Pay more attention to what you serve and not only to the way the place looks. This place is definitely overestimated and attracts customers because it was mentioned in lifestyle magazines, what a cliche. Im angry at myself that i got cheated so easily and I lost my breakfast in here. Hope you will improve in future as it is really not that difficult to serve proper breakfast these days.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-08-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNwcmJmV0JREAE!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CIHM0ogKEICAgICprbfWBQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKV1EyeEhhbmxxZEZKZlgyeFFZa0paTmtwM1RsRRAB",
+   "stars": 1,
+   "text": "The worst coffee by far that I had in Athens during the last two weeks. The stylish ambience does not make up for the bad coffee.  A pity. Take a look, make a picture and leave.",
+   "text_en": "The worst coffee by far that I had in Athens during the last two weeks. The stylish ambience does not make up for the bad coffee.  A pity. Take a look, make a picture and leave.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKV1EyeEhhbmxxZEZKZlgyeFFZa0paTmtwM1RsRRAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOlJWQ2xHanlqdFJfX2xQYkJZNkp3TlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WUWJVRjRZWFp1YVRaZmNWSjRjWHAzY0VOWVdrRRAB",
+   "stars": 1,
+   "text": "I had a really nice time in Athens till iI got there. Food was good, but upon reaching my hotel my stomach hurted like hell, and I spent the night in the toilet. Needles to say that this was the only food I ate that day. Your vacation time is important, you shan't flush it down like I did. Beware.",
+   "text_en": "I had a really nice time in Athens till iI got there. Food was good, but upon reaching my hotel my stomach hurted like hell, and I spent the night in the toilet. Needles to say that this was the only food I ate that day. Your vacation time is important, you shan't flush it down like I did. Beware.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-12-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WUWJVRjRZWFp1YVRaZmNWSjRjWHAzY0VOWVdrRRAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOnVQbUF4YXZuaTZfcVJ4cXp3cENYWkE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ac1RraHZSRWhTUkhGdWFXZHhNbnBrVFVkSFUxRRAB",
+   "stars": 1,
+   "text": "If I’m not welcome here, I would really prefer to know that before I spend my money. You could have made it clear and I would have avoided the uncomfortable experience of getting unfriendly service, confused looks just for not understanding your complicated seating and pricing system, and coffee served in cups that did not look properly cleaned. The hateful graffiti I saw in the restroom is part of your restaurant, and it is your responsibility to make sure such things are not written or displayed there.",
+   "text_en": "If I’m not welcome here, I would really prefer to know that before I spend my money. You could have made it clear and I would have avoided the uncomfortable experience of getting unfriendly service, confused looks just for not understanding your complicated seating and pricing system, and coffee served in cups that did not look properly cleaned. The hateful graffiti I saw in the restroom is part of your restaurant, and it is your responsibility to make sure such things are not written or displayed there.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-11-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21ac1RraHZSRWhTUkhGdWFXZHhNbnBrVFVkSFUxRRAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOmZsTkhvREhSRHFuaWdxMnpkTUdHU1E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WTGRtdDRabUUyVTE4MGFqUktjbDlHYkVWWmIzYxAB",
+   "stars": 5,
+   "text": "One word: yellow. Loved it. Came because it was recommended in the Guardian as one of the best breakfast places in Athens. I agree! I had the Shakshuka. It was fantastic. On the right side of spicy for breakfast. Great vibe. Nice friendly staff.",
+   "text_en": "One word: yellow. Loved it. Came because it was recommended in the Guardian as one of the best breakfast places in Athens. I agree! I had the Shakshuka. It was fantastic. On the right side of spicy for breakfast. Great vibe. Nice friendly staff.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WTGRtdDRabUUyVTE4MGFqUktjbDlHYkVWWmIzYxAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOnVLdmt4ZmE2U180ajRKcl9GbEVZb3c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGbFJTMXZRMjh4VW01c0xVdDViWEpETVRWR1NXYxAB",
+   "stars": 4,
+   "text": "Nice place to grab something small to eat. The place is spacious and really modern. The cinnamon roll was amazing, it's definitely what I recommend getting. The sandwich tho was a bit dry and difficult to eat, you could taste mostly the sourdough rather than the filling. Overall I recommend it",
+   "text_en": "Nice place to grab something small to eat. The place is spacious and really modern. The cinnamon roll was amazing, it's definitely what I recommend getting. The sandwich tho was a bit dry and difficult to eat, you could taste mostly the sourdough rather than the filling. Overall I recommend it",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGbFJTMXZRMjh4VW01c0xVdDViWEpETVRWR1NXYxAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOkFlRS1vQ28xUm5sLUt5bXJDMTVGSWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoV1dHTlFVSGxtZDJsdVMyTlRlVlZSVm5kS1lXYxAB",
+   "stars": 5,
+   "text": "Can't go wrong with amy of the coffee choice - amazing taste and texture.\nLove the high chair area with plugs to use your laptop or charge a bit your phone.",
+   "text_en": "Can't go wrong with amy of the coffee choice - amazing taste and texture.\nLove the high chair area with plugs to use your laptop or charge a bit your phone.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoV1dHTlFVSGxtZDJsdVMyTlRlVlZSVm5kS1lXYxAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOlhWWGNQUHlmd2luS2NTeVVRVndKYWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aT2MzSXhaa1ZwV0hsb1kwdDFNRGQyTWtWNGRGRRAB",
+   "stars": 5,
+   "text": "Our favourite coffee spot in Athens. Coffee is good, atmosphere is nice and everything we tried was delicious. If you go there on weekend it might be hard to find table but you dont wait much. Lovely place 🙌🏻",
+   "text_en": "Our favourite coffee spot in Athens. Coffee is good, atmosphere is nice and everything we tried was delicious. If you go there on weekend it might be hard to find table but you dont wait much. Lovely place 🙌🏻",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aT2MzSXhaa1ZwV0hsb1kwdDFNRGQyTWtWNGRGRRAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOnZOc3IxZkVpWHloY0t1MDd2MkV4dFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKSVprWnpWRU0wVlVKaUxXOXFUalF4UVVoeVRGRRAB",
+   "stars": 5,
+   "text": "Anana Coffee + Food is a lovely stop, especially if you are looking for desserts that are not overwhelmingly sweet. When we visited, there was a strawberry galette and it was delicious. The sugar level was perfectly balanced, which is rare in Athens where many desserts can feel too sweet for those who prefer lighter flavors. This place gets that balance just right.\n\nThe coffee was good, though I personally prefer my coffee a bit hotter. Still enjoyable, just a personal taste. It is generally quite crowded, which says a lot about how popular it is.\n\nThe café sits inside an old passage, and that historic setting adds a beautiful charm to the atmosphere. The slightly worn, vintage feel of the passage makes the whole experience even more special and cozy.",
+   "text_en": "Anana Coffee + Food is a lovely stop, especially if you are looking for desserts that are not overwhelmingly sweet. When we visited, there was a strawberry galette and it was delicious. The sugar level was perfectly balanced, which is rare in Athens where many desserts can feel too sweet for those who prefer lighter flavors. This place gets that balance just right.\n\nThe coffee was good, though I personally prefer my coffee a bit hotter. Still enjoyable, just a personal taste. It is generally quite crowded, which says a lot about how popular it is.\n\nThe café sits inside an old passage, and that historic setting adds a beautiful charm to the atmosphere. The slightly worn, vintage feel of the passage makes the whole experience even more special and cozy.",
+   "language": "en",
+   "date_relative": "9 months ago",
+   "date": "2026-02-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKSVprWnpWRU0wVlVKaUxXOXFUalF4UVVoeVRGRRAB!2m1!1s0x0:0x8a680758154716b8!3m1!1s2@1:CAIQACodChtycF9oOlJIZkZzVEM0VUJiLW9qTjQxQUhyTFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25sTU1XZHJOWGRYZGs1RE9WRjNhMkY0T0VSaFlWRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNwcmJmV0JREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKV1EyeEhhbmxxZEZKZlgyeFFZa0paTmtwM1RsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25WUWJVRjRZWFp1YVRaZmNWSjRjWHAzY0VOWVdrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21ac1RraHZSRWhTUkhGdWFXZHhNbnBrVFVkSFUxRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25WTGRtdDRabUUyVTE4MGFqUktjbDlHYkVWWmIzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tGbFJTMXZRMjh4VW01c0xVdDViWEpETVRWR1NXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xoV1dHTlFVSGxtZDJsdVMyTlRlVlZSVm5kS1lXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25aT2MzSXhaa1ZwV0hsb1kwdDFNRGQyTWtWNGRGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKSVprWnpWRU0wVlVKaUxXOXFUalF4UVVoeVRGRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.380630+00:00"
+}

@@ -1,0 +1,62 @@
+{
+ "feature_id": "0x14a1bd3b5d315487:0x7964b62dd90f9ef3",
+ "place_id": "ChIJh1QxXTu9oRQR854P2S22ZHk",
+ "cid": "8747316684291809011",
+ "kgmid": "/g/11p2_m558t",
+ "name": "Triple A - Golden Eight - On Aiolou Downtown - FREE Parking!",
+ "category": "Vacation Rental",
+ "categories": [
+  "Vacation Rental",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9790916,
+ "lng": 23.728952399999997,
+ "distance_m": 54.4,
+ "rating": 4.55,
+ "review_count": 517,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5d315487:0x7964b62dd90f9ef3?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8747316684291809011",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "parking"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VKbUY0NnpZakpYR2dRRRAB",
+   "stars": null,
+   "text": "😊: A great experience in Monastiraki - clean, tidy, modern, central !.",
+   "text_en": "😊: A great experience in Monastiraki - clean, tidy, modern, central !.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-24",
+   "url": "https://www.booking.com/hotel/gr/triple-a-golden-eight-on-aiolou-downtown-free-parking.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-13866512_review-5365143757&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-13866512_grp-0_gendate-20261125&tab=4&rid=5365143757",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VKbUY0NnpZakpYR2dRRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.377937+00:00"
+}

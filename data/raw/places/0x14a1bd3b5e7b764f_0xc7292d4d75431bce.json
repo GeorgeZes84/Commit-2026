@@ -1,0 +1,44 @@
+{
+ "feature_id": "0x14a1bd3b5e7b764f:0xc7292d4d75431bce",
+ "place_id": "ChIJT3Z7Xju9oRQRzhtDdU0tKcc",
+ "cid": "14351051498295860174",
+ "kgmid": "/g/11p35dxmmb",
+ "name": "Hephaestus by Heloni Apartments - Three-Bedroom Apartment",
+ "category": "House",
+ "categories": [
+  "House",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9787788,
+ "lng": 23.7289104,
+ "distance_m": 24.4,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5e7b764f:0xc7292d4d75431bce?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=14351051498295860174",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:31:02.385432+00:00"
+}

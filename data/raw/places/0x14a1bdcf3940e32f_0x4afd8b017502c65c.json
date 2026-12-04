@@ -1,0 +1,219 @@
+{
+ "feature_id": "0x14a1bdcf3940e32f:0x4afd8b017502c65c",
+ "place_id": "ChIJL-NAOc-9oRQRXMYCdQGL_Uo",
+ "cid": "5403627966288807516",
+ "kgmid": "/g/11ns5fh88f",
+ "name": "The Makers Athens",
+ "category": "Store",
+ "categories": [
+  "Store",
+  "Office supply wholesaler",
+  "Brunch restaurant"
+ ],
+ "address": "Praxitelous 37, Athina 105 60",
+ "address_local": "Πραξιτέλους 37, Αθήνα 105 60",
+ "lat": 37.9792443,
+ "lng": 23.7290754,
+ "distance_m": 70.0,
+ "rating": 4.6,
+ "review_count": 1677,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdcf3940e32f:0x4afd8b017502c65c?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=5403627966288807516",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "2XMzBSyXuOpSFoC69Nnf8Q",
+  "pano_type_code": 0,
+  "pano_lat": 37.97929320030305,
+  "pano_lng": 23.729134938821385,
+  "heading": 223.831,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2XMzBSyXuOpSFoC69Nnf8Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=223.831&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.5,
+  "bearing_pano_to_place": 223.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=2XMzBSyXuOpSFoC69Nnf8Q&heading=223.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,store"
+  ]
+ },
+ "found_by": [
+  "coffee shop",
+  "ice cream"
+ ],
+ "star_distribution": {
+  "1": 61,
+  "2": 45,
+  "3": 69,
+  "4": 196,
+  "5": 1306
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ3NThxQi1nRRAB",
+   "stars": 1,
+   "text": "I had high hopes for this place! It has a good vibe but the rice bowl I got was simply not good. I got the “rice bowl avo” and it was more like a cold rice salad. The toppings were pretty good : pickled radish,avacado, and egg. But I was expecting a warm meal. The presentation was nice but that was about it! Expensive for what you get.",
+   "text_en": "I had high hopes for this place! It has a good vibe but the rice bowl I got was simply not good. I got the “rice bowl avo” and it was more like a cold rice salad. The toppings were pretty good : pickled radish,avacado, and egg. But I was expecting a warm meal. The presentation was nice but that was about it! Expensive for what you get.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-08-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQ3NThxQi1nRRAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CIHM0ogKEICAgID758qB-gE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSSlFYSXpORFJyVkVobFZrcEhjaTFHWTNOS1dYYxAB",
+   "stars": 1,
+   "text": "This place may look fine on the surface, but one employee’s behavior is seriously damaging the restaurant’s reputation.\n\nDuring payment, the staff member pre-selected a 15% tip on the terminal without asking or explaining anything, then pressed “pay” before I could even see the screen.\nThis is not a mistake or confusion — it is a deliberate attempt to add extra charges in a way most customers wouldn’t immediately notice.\n\nIf this is done only to tourists, it is clearly discriminatory.\nIf it is done to everyone, then it is simply dishonest and unacceptable.\n\nOne employee’s actions are undermining the trust and credibility of the entire restaurant, and if management ignores this, the problem is already rooted inside.\n\nThroughout my time in Greece, I never encountered behavior like this.\nIt completely ruined what should have been a pleasant final meal.\n\nThis review is not just a complaint — it is a warning to other customers.",
+   "text_en": "This place may look fine on the surface, but one employee’s behavior is seriously damaging the restaurant’s reputation.\n\nDuring payment, the staff member pre-selected a 15% tip on the terminal without asking or explaining anything, then pressed “pay” before I could even see the screen.\nThis is not a mistake or confusion — it is a deliberate attempt to add extra charges in a way most customers wouldn’t immediately notice.\n\nIf this is done only to tourists, it is clearly discriminatory.\nIf it is done to everyone, then it is simply dishonest and unacceptable.\n\nOne employee’s actions are undermining the trust and credibility of the entire restaurant, and if management ignores this, the problem is already rooted inside.\n\nThroughout my time in Greece, I never encountered behavior like this.\nIt completely ruined what should have been a pleasant final meal.\n\nThis review is not just a complaint — it is a warning to other customers.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-11-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSSlFYSXpORFJyVkVobFZrcEhjaTFHWTNOS1dYYxAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CAIQACodChtycF9oOlRJQXIzNDRrVEhlVkpHci1GY3NKWXc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTURvOUx5czh3RRAB",
+   "stars": 1,
+   "text": "I ordered a scramled eggs with salmon Big mistake. The eggs wasn’t totally scramled and the salmon was not smoked.\nI have eaten lots of brunch places the last couple of days, this place isn’t it.",
+   "text_en": "I ordered a scramled eggs with salmon Big mistake. The eggs wasn’t totally scramled and the salmon was not smoked.\nI have eaten lots of brunch places the last couple of days, this place isn’t it.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-04-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTURvOUx5czh3RRAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CIHM0ogKEICAgMDo9Lys8wE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214c2RXNWFjVVF3VUVoWlMyZElTM0JMT0V4bllYYxAB",
+   "stars": 1,
+   "text": "Probably the most expensive breakfast in Athens and the most bland. There are so many better breakfast places in the area that won’t charge you £5.80.00 for a coffee. The eggs and waffles were bloody awful. We did come here 2 years ago and it was cheaper and the food was way better. It’s fallen off a cliff now. There is also a 10% service fee and the lowest tip is 20% which is INSANE because no other breakfast place asks for tips or charges a service fee. DONT WASTE YOUR MONEY OR TIME 🙏",
+   "text_en": "Probably the most expensive breakfast in Athens and the most bland. There are so many better breakfast places in the area that won’t charge you £5.80.00 for a coffee. The eggs and waffles were bloody awful. We did come here 2 years ago and it was cheaper and the food was way better. It’s fallen off a cliff now. There is also a 10% service fee and the lowest tip is 20% which is INSANE because no other breakfast place asks for tips or charges a service fee. DONT WASTE YOUR MONEY OR TIME 🙏",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214c2RXNWFjVVF3VUVoWlMyZElTM0JMT0V4bllYYxAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CAIQACodChtycF9oOmxsdW5acUQwUEhZS2dIS3BLOExnYXc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VMWGo0cXZfbnNTLWZREAE",
+   "stars": 1,
+   "text": "Nice restaurant but service was super bad. The waitress was cheeky and unfriendly. I waited 10 minutes for bread after my Omelette arrived. Instead of apologies I received excuses: \"it takes time to heat up the bread\". In addition a pricey location. There are far better breakfast locations.",
+   "text_en": "Nice restaurant but service was super bad. The waitress was cheeky and unfriendly. I waited 10 minutes for bread after my Omelette arrived. Instead of apologies I received excuses: \"it takes time to heat up the bread\". In addition a pricey location. There are far better breakfast locations.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-05-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VMWGo0cXZfbnNTLWZREAE!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CIHM0ogKELXj4qv_nsS-fQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWcGNHaDBXbk5sVG0xc04wdGlXVUZCWHpnMlZGRRAB",
+   "stars": 5,
+   "text": "Soooo delicious the waffle with eggs for breakfast! We asked extra egg and extra avocado and was enough but still soooo sooo delicious! Also the coffee is really nice! We ate here two times 🥰 would def come back",
+   "text_en": "Soooo delicious the waffle with eggs for breakfast! We asked extra egg and extra avocado and was enough but still soooo sooo delicious! Also the coffee is really nice! We ate here two times 🥰 would def come back",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWcGNHaDBXbk5sVG0xc04wdGlXVUZCWHpnMlZGRRAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CAIQACodChtycF9oOlVpcGh0WnNlTm1sN0tiWUFBXzg2VFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WUk1IVk9iM2hZYjFSTU9GWm1TV28zYW05d1RXYxAB",
+   "stars": 3,
+   "text": "Place has a nice vibe, food looks better than it is. Out of the 3 dishes, one was really good, the salmon sandwich. The poached eggs were OK , just filled up with too much green salad. The pancakes were not good. They were cooked with almond bitter which masked their taste, we did not eat it. My second coffee was forgotten. Overall I believe it is overpriced.",
+   "text_en": "Place has a nice vibe, food looks better than it is. Out of the 3 dishes, one was really good, the salmon sandwich. The poached eggs were OK , just filled up with too much green salad. The pancakes were not good. They were cooked with almond bitter which masked their taste, we did not eat it. My second coffee was forgotten. Overall I believe it is overpriced.",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21WUk1IVk9iM2hZYjFSTU9GWm1TV28zYW05d1RXYxAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CAIQACodChtycF9oOmVRMHVOb3hYb1RMOFZmSWo3am9wTWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25NdGVVaGpha05MT0hOT1QzZzVUbTFzUkc1eFIyYxAB",
+   "stars": 5,
+   "text": "The food at The Markers is delicious; everything was great. I ordered their most popular dish, the Avo Waffle, and the flavor was excellent.\nHowever, I have one important suggestion: the dish should come with an egg, or at least offer the option to add one, even if it costs a little extra. I saw in older review photos that it used to be served this way, and it definitely needs it to be a more complete meal.\nI tried to order extra eggs on the side, but the menu only offers them as full dishes with other sides and not as individual add-ons. It would be ideal if they included eggs as an extra option. That way, you don't have to order a whole second dish (which would be way too much food), since the waffle by itself falls a bit short.\nDespite this detail on the menu, the place and the food are absolutely worth it. Highly recommended!\nI am leaving the link to the menu here in case you want to check it out before you go: https://app.mintqr.com/outlet/d84f6ac0-7b52-4844-807f-866fc2c8d0a3/160/#cat-1635",
+   "text_en": "The food at The Markers is delicious; everything was great. I ordered their most popular dish, the Avo Waffle, and the flavor was excellent.\nHowever, I have one important suggestion: the dish should come with an egg, or at least offer the option to add one, even if it costs a little extra. I saw in older review photos that it used to be served this way, and it definitely needs it to be a more complete meal.\nI tried to order extra eggs on the side, but the menu only offers them as full dishes with other sides and not as individual add-ons. It would be ideal if they included eggs as an extra option. That way, you don't have to order a whole second dish (which would be way too much food), since the waffle by itself falls a bit short.\nDespite this detail on the menu, the place and the food are absolutely worth it. Highly recommended!\nI am leaving the link to the menu here in case you want to check it out before you go: https://app.mintqr.com/outlet/d84f6ac0-7b52-4844-807f-866fc2c8d0a3/160/#cat-1635",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25NdGVVaGpha05MT0hOT1QzZzVUbTFzUkc1eFIyYxAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CAIQACodChtycF9oOnMteUhjakNLOHNOT3g5Tm1sRG5xR2c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSaGNtaHdkbGxzVjNGemREQmphSG95WkROM1pVRRAB",
+   "stars": 5,
+   "text": "Hands down one of the best breakfast spots in Athens. I got the bio scramble on toasted bread with the smoked beef carpaccio, plus a freddo cappuccino.\n\nThe coffee was amazing, and the food was incredible. Never seen smoked beef carpaccio on a breakfast menu before, but it completely hit the spot. Definitely going to be missing this dish when I'm back home.\n\n​They have seating inside and outside, but it gets packed fast. Definitely book a table ahead so you aren't waiting around.",
+   "text_en": "Hands down one of the best breakfast spots in Athens. I got the bio scramble on toasted bread with the smoked beef carpaccio, plus a freddo cappuccino.\n\nThe coffee was amazing, and the food was incredible. Never seen smoked beef carpaccio on a breakfast menu before, but it completely hit the spot. Definitely going to be missing this dish when I'm back home.\n\n​They have seating inside and outside, but it gets packed fast. Definitely book a table ahead so you aren't waiting around.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pSaGNtaHdkbGxzVjNGemREQmphSG95WkROM1pVRRAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CAIQACodChtycF9oOjRhcmhwdllsV3FzdDBjaHoyZDN3ZUE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poTVVEUnhkMlJXV1hKZlNGTlBOV2x6ZW00MFZYYxAB",
+   "stars": 4,
+   "text": "The tables are placed quite close together, which makes the seating feel a little cramped. The coffee was a bit too sour for my taste, and the egg crepe had a very strong dill flavour that was slightly overpowering. The staff were very friendly.",
+   "text_en": "The tables are placed quite close together, which makes the seating feel a little cramped. The coffee was a bit too sour for my taste, and the egg crepe had a very strong dill flavour that was slightly overpowering. The staff were very friendly.",
+   "language": "en",
+   "date_relative": "6 days ago",
+   "date": "2026-11-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poTVVEUnhkMlJXV1hKZlNGTlBOV2x6ZW00MFZYYxAB!2m1!1s0x0:0x4afd8b017502c65c!3m1!1s2@1:CAIQACodChtycF9oOjhMUDRxd2RWWXJfSFNPNWlzem40VXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSUQ3NThxQi1nRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSSlFYSXpORFJyVkVobFZrcEhjaTFHWTNOS1dYYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnTURvOUx5czh3RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT214c2RXNWFjVVF3VUVoWlMyZElTM0JMT0V4bllYYxAB",
+   "ChZDSUhNMG9nS0VMWGo0cXZfbnNTLWZREAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xWcGNHaDBXbk5sVG0xc04wdGlXVUZCWHpnMlZGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21WUk1IVk9iM2hZYjFSTU9GWm1TV28zYW05d1RXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25NdGVVaGpha05MT0hOT1QzZzVUbTFzUkc1eFIyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pSaGNtaHdkbGxzVjNGemREQmphSG95WkROM1pVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2poTVVEUnhkMlJXV1hKZlNGTlBOV2x6ZW00MFZYYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.390532+00:00"
+}

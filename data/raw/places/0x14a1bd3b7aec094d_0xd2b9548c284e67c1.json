@@ -1,0 +1,134 @@
+{
+ "feature_id": "0x14a1bd3b7aec094d:0xd2b9548c284e67c1",
+ "place_id": "ChIJTQnseju9oRQRwWdOKIxUudI",
+ "cid": "15184260579604719553",
+ "kgmid": "/g/11nbms10xh",
+ "name": "Athens Glance Boutique Apartments - Two-Bedroom Deluxe Apartment with Balcony",
+ "category": "Lodging",
+ "categories": [
+  "Lodging",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 61",
+ "address_local": "Αθήνα 105 61",
+ "lat": 37.978809399999996,
+ "lng": 23.729930799999998,
+ "distance_m": 76.4,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b7aec094d:0xd2b9548c284e67c1?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=15184260579604719553",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "aPx_q1qEM4y0_YOOIXpHIg",
+  "pano_type_code": 0,
+  "pano_lat": 37.978781469029094,
+  "pano_lng": 23.72985331065835,
+  "heading": 65.42751,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aPx_q1qEM4y0_YOOIXpHIg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=65.42751&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.5,
+  "bearing_pano_to_place": 65.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=aPx_q1qEM4y0_YOOIXpHIg&heading=65.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 7.5 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: vacation,lodging"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VQN0N5ZHVIcHJxeFdREAE",
+   "stars": null,
+   "text": "Lovely stay!<br>#128578; The apartment surpassed our expectations!Great location, spotless and comfortable. Τhe hosts were so easy to communicate with responding to all our queries in minutes, clear instructions on arrival, super friendly and helpful. Would recommend this apartment to anyone visiting Athens. Thanx for having us!",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-27",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3oAXFIBVVhYTQ8KVxhhEFwU?lat=37.97881&lng=23.72993&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VMS1YwOWV6c2ZPNEV3EAE",
+   "stars": null,
+   "text": "Exceptional<br>#128578; Well equipped and comfortable, spotlessly clean. Short walk to metro station, local supermarket and bus stop. Check in process very easy. Local amenities included. Restaurants and take away shops all within walking distance. One of the best apartments in the city which I totally recommend!",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-07-24",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3oAXFIBVVhYTQ8KVxhhEFwU?lat=37.97881&lng=23.72993&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VMeWRvODZxN2JPb3pBRRAB",
+   "stars": null,
+   "text": "Lovely stay!!!<br>#128578; A lovely  well presented good sized flat. The Location is absolutely brilliant. Everything you need for a short break or holiday is provided for you.\nWe loved our stay here  would recommend it very highly to anyone wanting to have a good base while exploring  the beautiful city of Athens.<br>#128577; -",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-07-30",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3oAXFIBVVhYTQ8KVxhhEFwU?lat=37.97881&lng=23.72993&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VPdVVyNml1aXBfVWN3EAE",
+   "stars": null,
+   "text": "High value for money! Location,...<br>#128578; The location was excellent. The space was neat and decorated in a way that felt premium. The host was helpful and responsive. We had a wonderful stay.<br>#128577; -",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-08-17",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3oAXFIBVVhYTQ8KVxhhEFwU?lat=37.97881&lng=23.72993&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VNU2V6YWpoMmZDWGVBEAE",
+   "stars": null,
+   "text": "Excellent service by hosts. Will...<br>#128578; Absolutely superb. Clean, comfortable and a perfect location. A must book place on our next visit.<br>#128577; Sparkling clean and very comfortable.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-29",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3oAXFIBVVhYTQ8KVxhhEFwU?lat=37.97881&lng=23.72993&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VQN0N5ZHVIcHJxeFdREAE",
+   "ChZDSUhNMG9nS0VMS1YwOWV6c2ZPNEV3EAE",
+   "ChdDSUhNMG9nS0VMeWRvODZxN2JPb3pBRRAB",
+   "ChZDSUhNMG9nS0VPdVVyNml1aXBfVWN3EAE",
+   "ChZDSUhNMG9nS0VNU2V6YWpoMmZDWGVBEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:33:18.469940+00:00"
+}
