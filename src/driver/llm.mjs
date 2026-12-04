@@ -10,7 +10,7 @@ export function openAIChat({ apiKey, model = "gpt-4o-mini", timeoutMs = 8500, fe
       body: JSON.stringify({
         model,
         messages,
-        temperature: 0.9,
+        temperature: 0.7,
         max_tokens: maxTokens,
         response_format: { type: "json_object" }
       }),

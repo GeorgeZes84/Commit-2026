@@ -235,8 +235,8 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
     const pick = wanted && wanted > 0 && wanted < prepared.length ? Math.floor(wanted) : prepared.length;
     const fallbackPlan = (source, reason) => ({
       title: "Η γραφική διαδρομή",
-      premise: "Η ιστορία του πώς ο κουνιάδος μου έψαξε σε όλη την Αθήνα το τέλειο μαγαζί και δεν το βρήκε ποτέ.",
-      finale: "Ο κουνιάδος μου ακόμα ψάχνει. Εσύ τουλάχιστον έφτασες.",
+      premise: "Αυτή η πόλη έχει γίνει χάλια, και κάθε μαγαζί που περνάμε το αποδεικνύει.",
+      finale: "Τριάντα χρόνια στην πιάτσα και η πόλη χειροτερεύει. Εσύ τουλάχιστον έφτασες.",
       stops: spread(prepared, pick).map((p) => ({ placeId: p.id, name: p.place.name, commentId: p.comments[0]?.id ?? null, angle: null })),
       source,
       ...(reason ? { reason } : {})

@@ -72,7 +72,7 @@ export async function makeRoute(destinationId){
  }catch{return fixture;}
 }
 // Driver dialogue is produced by the driver agent (src/driver/agent.mjs, workstream C).
-export const driverAgent=createDriverAgent({complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.OPENAI_MODEL||"gpt-4o-mini"}),logger:console});
+export const driverAgent=createDriverAgent({complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-4.1"}),logger:console}); // the driver needs a strong model for natural Greek; DRIVER_MODEL overrides
 export function fallbackLine(kind,room){return fallbackText(kind,{placeName:kind==="poi"?room?.route?.pois?.[room.index]?.name:null,seed:room?.index??0});}
 export async function driverLine(kind,room){
  // During "answer" the room index has already moved past the POI the question was asked at.

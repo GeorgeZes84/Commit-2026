@@ -249,7 +249,7 @@ test("resume instruction is only sent right after an interruption", async () => 
   const { buildUserMessage } = await import("../src/driver/persona.mjs");
   assert.doesNotMatch(buildUserMessage({ kind: "poi", story: { premise: "x" } }), /interrupted you/);
   assert.match(buildUserMessage({ kind: "poi", story: { premise: "x", resumeAfterInterruption: true } }), /interrupted you/);
-  assert.match(buildUserMessage({ kind: "poi" }), /μπαγάσα μου/); // every stop opens with the hook
+  assert.match(buildUserMessage({ kind: "poi" }), /μπαγάσα μου/); // the hook is offered as one of the openers
   assert.match(buildUserMessage({ kind: "answer", question: "γιατί;" }), /SHORT/);
 });
 
