@@ -33,6 +33,8 @@ console.log(`Διαδρομή: SuiHub → ${places.map((p) => p.name).join(" →
 console.log("Enter = συνέχισε · γράψε κάτι = μίλα στον οδηγό · /quit = έξοδος");
 
 const rl = createInterface({ input: stdin, output: stdout });
+// Start listening for lines right away, so nothing typed while the driver is thinking is lost.
+const lines = rl[Symbol.asyncIterator]();
 const intro = await ride.start();
 if (ride.plan) console.log(`
 === ${ride.plan.title} ===
@@ -42,7 +44,7 @@ say(intro);
 const prompt = () => stdout.write(ride.done ? "\nΕσύ (Enter ή /quit για έξοδο): " : "\nΕσύ: ");
 prompt();
 // Reading lines as a stream works both for a person typing and for piped input.
-for await (const raw of rl) {
+for await (const raw of lines) {
   const input = raw.trim();
   if (input === "/quit" || input === "/q") break;
   if (input) {

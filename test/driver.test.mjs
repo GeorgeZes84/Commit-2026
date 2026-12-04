@@ -201,6 +201,20 @@ test("loadRide reads the route file in driving order with every stop", async () 
   for (let i = 1; i < stops.length; i++) assert.ok(stops[i].routeProgress > stops[i - 1].routeProgress);
 });
 
+test("validateOutput trims an over-long line at the last whole sentence", () => {
+  const long = "Άκου να δεις τι έγινε με τον κουνιάδο μου στην Πατησίων. ".repeat(8);
+  const r = validateOutput({ text: long, contextType: "fictional", usedCommentIds: [] }, new Set());
+  assert.equal(r.ok, true);
+  assert.ok(r.line.text.length <= 320);
+  assert.ok(r.line.text.endsWith("."));
+});
+
+test("resume instruction is only sent right after an interruption", async () => {
+  const { buildUserMessage } = await import("../src/driver/persona.mjs");
+  assert.doesNotMatch(buildUserMessage({ kind: "poi", story: { premise: "x" } }), /πού είχαμε μείνει/);
+  assert.match(buildUserMessage({ kind: "poi", story: { premise: "x", resumeAfterInterruption: true } }), /πού είχαμε μείνει/);
+});
+
 test("validateOutput forces non-fictional type when a comment is used", () => {
   const r = validateOutput({ text: "Μια κυρία γράφει στο ίντερνετ ότι τα παπούτσια τα φόρεσε ελέφαντας.", contextType: "fictional", usedCommentIds: ["x"] }, new Set(["x"]));
   assert.equal(r.ok, true);

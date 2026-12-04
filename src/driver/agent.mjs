@@ -41,7 +41,13 @@ export function validateOutput(raw, allowedIds) {
   }
   let text = typeof obj?.text === "string" ? obj.text.trim().replace(/^["«“]+|["»”]+$/g, "").trim() : "";
   if (text.length < 8) return { ok: false, reason: "too-short" };
-  if (text.length > MAX_LINE_CHARS) return { ok: false, reason: "too-long" };
+  if (text.length > MAX_LINE_CHARS) {
+    // Keep the longest run of whole sentences that fits instead of throwing the line away.
+    const cut = text.slice(0, MAX_LINE_CHARS);
+    const end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! "), cut.lastIndexOf("; "), cut.lastIndexOf(";"), cut.lastIndexOf("!"), cut.lastIndexOf("."));
+    if (end < 60) return { ok: false, reason: "too-long" };
+    text = cut.slice(0, end + 1).trim();
+  }
   const greek = (text.match(GREEK) || []).length;
   const latin = (text.match(LATIN) || []).length;
   if (greek < 10 || greek < latin * 2) return { ok: false, reason: "not-greek" };
