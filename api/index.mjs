@@ -1,31 +1,32 @@
 import { randomBytes, timingSafeEqual } from "node:crypto";
-import {get,put,BlobPreconditionFailedError} from "@vercel/blob";
+import {roomStore} from "../src/roomstore.mjs";
 import {Room} from "../src/room.mjs";
 import {config,makeRoute,driverLine,speech} from "../src/providers.mjs";
 import {claimSession,isKnownSession,joinAssets,listSessions} from "../src/sessions.mjs";
 
 const fail=(msg,status=400)=>Object.assign(Error(msg),{status});
 const token=()=>randomBytes(24).toString("hex");
-const shared=()=>Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+// Rooms live in Upstash Redis (free tier) when connected, else Vercel Blob; with neither, the browser runs a solo ride.
+const store=roomStore();
+const shared=()=>Boolean(store);
 const soloVoice=()=>!shared()&&Boolean(process.env.ELEVENLABS_API_KEY&&process.env.ELEVENLABS_DRIVER_VOICE_ID&&process.env.HOST_ACCESS_CODE);
 const soloReply=()=>!shared()&&Boolean(process.env.OPENAI_API_KEY&&process.env.HOST_ACCESS_CODE);
 const hostCodeOk=v=>{const a=Buffer.from(String(v??"")),b=Buffer.from(process.env.HOST_ACCESS_CODE||"");return b.length>0&&a.length===b.length&&timingSafeEqual(a,b);};
-const pathname=code=>"aua/rooms/"+code+".json";
 const serialize=r=>JSON.stringify({...r,players:[...r.players]});
-const load=async code=>{const x=await get(pathname(code),{access:"private",useCache:false});if(!x||!x.stream)throw fail("Το δωμάτιο δεν βρέθηκε",404);const data=JSON.parse(await new Response(x.stream).text());if(Date.now()-data.created>7200000)throw fail("Το δωμάτιο έληξε",404);const r=Object.assign(new Room(data.code,data.hostToken,data.route,data.created),data,{players:new Map(data.players)});return {r,etag:x.blob.etag};};
-const save=(r,etag)=>put(pathname(r.code),serialize(r),{access:"private",addRandomSuffix:false,contentType:"application/json",...(etag?{allowOverwrite:true,ifMatch:etag}:{allowOverwrite:false})});
+const load=async code=>{const x=await store.get(code);if(!x)throw fail("Το δωμάτιο δεν βρέθηκε",404);const data=JSON.parse(x.text);if(Date.now()-data.created>7200000)throw fail("Το δωμάτιο έληξε",404);const r=Object.assign(new Room(data.code,data.hostToken,data.route,data.created),data,{players:new Map(data.players)});return {r,etag:x.etag};};
+const save=(r,etag)=>store.put(r.code,serialize(r),etag||null);
 const value=(v,n)=>typeof v==="string"?v.trim().replace(/[\x00-\x1f\x7f]/g," ").slice(0,n):"";
 const send=(res,status,data)=>{res.status(status);res.setHeader("Cache-Control","private, no-store");return res.json(data);};
-async function mutate(code,fn){for(let i=0;i<5;i++){const {r,etag}=await load(code),before=serialize(r);const result=await fn(r);if(before===serialize(r))return result;try{await save(r,etag);return result;}catch(e){if(!(e instanceof BlobPreconditionFailedError))throw e;}}throw fail("Το δωμάτιο είναι απασχολημένο· δοκίμασε ξανά",409);}
+async function mutate(code,fn){for(let i=0;i<5;i++){const {r,etag}=await load(code),before=serialize(r);const result=await fn(r);if(before===serialize(r))return result;if(await save(r,etag))return result;}throw fail("Το δωμάτιο είναι απασχολημένο· δοκίμασε ξανά",409);}
 function requireMember(req,r){const id=req.headers.authorization?.replace(/^Bearer /,"");if(!id||!r.players.has(id))throw fail("Μπες πρώτα στο ταξί",403);return id;}
 function advance(r){r.tick(Date.now());if(r.pending&&r.pending.kind!=="passenger"){const p=r.pending;return {id:p.id,kind:p.kind};}return null;}
 async function occupiedCodes(){
   const busy=[];
   for(const s of listSessions()){
     try{
-      const x=await get(pathname(s.code),{access:"private",useCache:false});
-      if(!x?.stream)continue;
-      const data=JSON.parse(await new Response(x.stream).text());
+      const x=await store.get(s.code);
+      if(!x)continue;
+      const data=JSON.parse(x.text);
       if(Date.now()-data.created>7200000)continue;
       if(data.phase==="done")continue;
       busy.push(s.code);
@@ -66,7 +67,7 @@ if(p==="line"&&m==="POST"){
  return send(res,200,await driverLine(kind,{route,index,previous:recent,selected:null}));
 }
 if(p==="speak"&&m==="POST"){if(!soloVoice())throw fail("Η φωνή ElevenLabs δεν είναι διαθέσιμη",404);const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);if(input.check===true)return send(res,200,{ok:true});const text=value(input.text,320);if(!text)throw fail("Δεν υπάρχει κείμενο για ομιλία");const timed=input.timing===true;const clip=await speech({role:input.role==="passenger"?"passenger":"driver",text},timed);res.setHeader("Cache-Control","no-store");if(!clip)return res.status(204).end();if(timed)return send(res,200,clip);res.setHeader("Content-Type","audio/mpeg");return res.status(200).send(clip);}
-if(!shared())throw fail("Ρύθμισε BLOB_READ_WRITE_TOKEN για κοινόχρηστα δωμάτια. Η λειτουργία για έναν χρήστη καταργήθηκε.",503);
+if(!shared())throw fail("Δεν έχει συνδεθεί κοινόχρηστη αποθήκευση (Upstash Redis ή Vercel Blob) για δωμάτια με QR.",503);
 const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
 if(p==="rooms"&&m==="POST"){
 const c=config();if((c.llmConfigured||c.ttsConfigured)&&!process.env.HOST_ACCESS_CODE)throw fail("Όρισε κωδικός οικοδεσπότη πριν ενεργοποιήσεις τις πληρωμένες υπηρεσίες",503);
@@ -77,7 +78,9 @@ const route=await makeRoute(input.destinationId);
 const member=token();
 const r=new Room(session.code,member,route);
 r.addPlayer(member,name);
-await save(r);
+// The session code may still hold a finished or expired room; replace it, but not if someone claimed it meanwhile.
+const previous=await store.get(session.code);
+if(!await save(r,previous?.etag||null))throw fail("Το δωμάτιο είναι απασχολημένο· δοκίμασε ξανά",409);
 const base=process.env.PUBLIC_BASE_URL||"https://"+req.headers.host;
 const assets=await joinAssets(session.code,base);
 return send(res,201,{code:r.code,hostToken:member,playerToken:member,joinUrl:assets.joinUrl,qr:assets.qr,label:session.label,state:r.view(true,member)});}
