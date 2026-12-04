@@ -1,13 +1,16 @@
 import { randomBytes, timingSafeEqual } from "node:crypto";
 import {get,put,BlobPreconditionFailedError} from "@vercel/blob";
 import {Room} from "../src/room.mjs";
-import {config,makeRoute,driverLine,speech} from "../src/providers.mjs";
+import {config,makeRoute,driverLine,driverAgent,speech} from "../src/providers.mjs";
+import {createDriverApi} from "../src/driver/http.mjs";
 import {claimSession,isKnownSession,joinAssets,listSessions} from "../src/sessions.mjs";
 import {createTranslator} from "../src/translate.mjs";
 
 const fail=(msg,status=400)=>Object.assign(Error(msg),{status});
 const token=()=>randomBytes(24).toString("hex");
 const translate=createTranslator();
+// Story-ride driver API (docs/DRIVER_API.md). Serverless: rides travel as a signed `state`, not in memory.
+const driverApi=createDriverApi({agent:driverAgent,speech,memory:false});
 const shared=()=>Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 const soloVoice=()=>!shared()&&Boolean(process.env.ELEVENLABS_API_KEY&&process.env.ELEVENLABS_DRIVER_VOICE_ID&&process.env.HOST_ACCESS_CODE);
 const soloReply=()=>!shared()&&Boolean(process.env.OPENAI_API_KEY&&process.env.HOST_ACCESS_CODE);
@@ -37,6 +40,11 @@ async function occupiedCodes(){
 }
 export default async function handler(req,res){try{
 const u=new URL(req.url,"https://localhost");let p=u.searchParams.get("path")||req.query?.path||u.pathname.replace(/^\/api\//,"");if(Array.isArray(p))p=p.join("/");p=String(p).replace(/^\//,"");const m=req.method;
+if(p==="driver"||p.startsWith("driver/")){
+ if(process.env.HOST_ACCESS_CODE&&!hostCodeOk(req.headers["x-host-code"]))throw fail("Λάθος κωδικός οικοδεσπότη (header x-host-code)",403);
+ const readBody=()=>{try{return typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};}catch{throw fail("Invalid JSON");}};
+ if(await driverApi.handle(req,res,{url:new URL("/api/"+p,"https://localhost"),send,readBody}))return;
+}
 if(p==="config"&&m==="GET"){const c=config();return send(res,200,{...c,sharedStorage:shared(),soloVoice:soloVoice(),soloReply:soloReply(),sessionCount:listSessions().length,hostCodeRequired:shared()&&(c.hostCodeRequired||c.llmConfigured||c.ttsConfigured)});}
 if(p==="reply"&&m==="POST"){
  if(!soloReply())throw fail("Οι δυναμικές απαντήσεις δεν είναι διαθέσιμες",503);

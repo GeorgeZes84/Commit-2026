@@ -1,14 +1,20 @@
 // HTTP API for the interactive driver (text only). The voice/TTS workstream calls these
 // endpoints and speaks `line.text`; see docs/DRIVER_API.md for the contract and examples.
 //
-//   POST /api/driver/rides                    {route?}  → 201 {rideId, plan, line}   (plans the story + intro)
-//   POST /api/driver/rides/:id/next                     → 200 {line, done}         (next part of the story)
-//   POST /api/driver/rides/:id/ask            {text}    → 200 {line, done}         (passenger interrupts)
-//   GET  /api/driver/rides/:id                          → 200 {rideId, plan, position, done, history}
-//   GET  /api/driver/rides/:id/lines/:lineId/audio      → audio/mpeg (ElevenLabs) or 204 if TTS unavailable
+//   POST /api/driver/rides                    {route?}         → 201 {rideId, plan, line, done, state}
+//   POST /api/driver/rides/:id/next           {state?}         → 200 {line, done, state}
+//   POST /api/driver/rides/:id/ask            {text, state?}   → 200 {line, done, state}
+//   GET  /api/driver/rides/:id                                 → 200 {rideId, plan, position, done, history}  (local server only)
+//   GET  /api/driver/rides/:id/lines/:lineId/audio             → audio/mpeg (ElevenLabs) or 204 if TTS unavailable
+//   POST /api/driver/rides/:id/lines/:lineId/audio {state}     → same, for serverless
 //
-// Rides live in this server process's memory (max 50, expire after 2 hours). Not for serverless.
-import { randomBytes } from "node:crypto";
+// Two ways to keep a ride between calls:
+// - memory (local `npm start`): the server remembers rides (max 50, 2 hours).
+// - state (Vercel/serverless, works everywhere): every response carries `state`, a signed, compressed
+//   snapshot of the ride. Send it back unchanged in the body of the next call. A `state` in the body
+//   always wins over memory, so the same client works on both.
+import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
+import { deflateRawSync, inflateRawSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 import { createRideSession } from "./session.mjs";
 import { loadRide } from "./places.mjs";
@@ -18,24 +24,66 @@ const ROUTES = {
 };
 const MAX_RIDES = 50;
 const TTL_MS = 2 * 60 * 60 * 1000;
+const MAX_STATE_CHARS = 30000;
 
-export function createDriverApi({ agent, speech = null }) {
-  const rides = new Map(); // id → { session, lines: Map(lineId → line), touched }
-  const error = (message, status = 400) => Object.assign(Error(message), { status });
+const error = (message, status = 400) => Object.assign(Error(message), { status });
+
+// Secret for signing ride states. Must be the same on every serverless instance, so it is derived
+// from server-only settings; a random one is used (per process) only when none of them is set.
+function stateKey(env = process.env) {
+  const base = env.RIDE_SECRET || env.HOST_ACCESS_CODE || env.OPENAI_API_KEY || randomBytes(32).toString("hex");
+  return createHash("sha256").update("aua-driver-ride|" + base).digest();
+}
+
+export function createDriverApi({ agent, speech = null, memory = true, secret = stateKey() }) {
+  const rides = new Map(); // id → { session, route, created, touched }
+  const routeCache = new Map();
+
+  const ride = (route) => {
+    if (!routeCache.has(route)) routeCache.set(route, loadRide(ROUTES[route]));
+    return routeCache.get(route);
+  };
+  const sign = (data) => createHmac("sha256", secret).update(data).digest("base64url");
+
+  const encodeState = (id, r) => {
+    const json = JSON.stringify({ v: 1, id, route: r.route, created: r.created, ...r.session.snapshot() });
+    const data = deflateRawSync(Buffer.from(json, "utf8")).toString("base64url");
+    return data + "." + sign(data);
+  };
+  const decodeState = (id, token) => {
+    const bad = () => error("Μη έγκυρη κατάσταση διαδρομής· ξεκίνα νέα διαδρομή", 400);
+    if (typeof token !== "string" || token.length > MAX_STATE_CHARS) throw bad();
+    const [data, mac] = token.split(".");
+    if (!data || !mac) throw bad();
+    const expected = Buffer.from(sign(data)), given = Buffer.from(mac);
+    if (expected.length !== given.length || !timingSafeEqual(expected, given)) throw bad();
+    let s;
+    try { s = JSON.parse(inflateRawSync(Buffer.from(data, "base64url"), { maxOutputLength: 200000 }).toString("utf8")); } catch { throw bad(); }
+    if (s?.v !== 1 || s.id !== id || !ROUTES[s.route]) throw bad();
+    if (Date.now() - s.created > TTL_MS) throw error("Η διαδρομή έληξε", 404);
+    const { places, destination } = ride(s.route);
+    const session = createRideSession({ agent, places, destination, state: s });
+    return { session, route: s.route, created: s.created, touched: Date.now() };
+  };
 
   const sweep = () => {
     const now = Date.now();
     for (const [id, r] of rides) if (now - r.touched > TTL_MS) rides.delete(id);
   };
-  const rideFor = (id) => {
-    const r = rides.get(id);
-    if (!r) throw error("Η διαδρομή δεν βρέθηκε ή έληξε", 404);
+  // The ride for a request: the state sent by the client, else this server's memory.
+  const rideFor = (id, state) => {
+    if (state != null) {
+      const r = decodeState(id, state);
+      if (memory) rides.set(id, r);
+      return r;
+    }
+    const r = memory ? rides.get(id) : null;
+    if (!r) throw error(memory ? "Η διαδρομή δεν βρέθηκε ή έληξε" : "Στείλε το state της διαδρομής ({\"state\": \"...\"})", 404);
     r.touched = Date.now();
     return r;
   };
-  const publicLine = (r, line) => {
+  const publicLine = (line) => {
     if (!line) return null;
-    r.lines.set(line.id, line);
     const { id, kind, text, contextType, usedCommentIds, source, stop = null, poiId = null } = line;
     return { id, kind, text, contextType, usedCommentIds, source, stop, poiId };
   };
@@ -48,45 +96,47 @@ export function createDriverApi({ agent, speech = null }) {
     if (parts[0] !== "api" || parts[1] !== "driver" || parts[2] !== "rides") return false;
     const [, , , id, action, lineId, audio] = parts;
     const m = req.method;
+    const input = m === "POST" ? (await readBody(req)) ?? {} : {};
 
     if (!id && m === "POST") {
       sweep();
-      if (rides.size >= MAX_RIDES) throw error("Πάρα πολλές ενεργές διαδρομές· δοκίμασε ξανά σε λίγο", 503);
-      const input = await readBody(req);
-      const routeName = input.route ?? "suihub_to_parliament";
-      if (!ROUTES[routeName]) throw error("Άγνωστη διαδρομή: " + String(routeName).slice(0, 40));
-      const { places, destination } = loadRide(ROUTES[routeName]);
+      if (memory && rides.size >= MAX_RIDES) throw error("Πάρα πολλές ενεργές διαδρομές· δοκίμασε ξανά σε λίγο", 503);
+      const route = input.route ?? "suihub_to_parliament";
+      if (!ROUTES[route]) throw error("Άγνωστη διαδρομή: " + String(route).slice(0, 40));
+      const { places, destination } = ride(route);
       const session = createRideSession({ agent, places, destination });
       const rideId = randomBytes(9).toString("base64url");
-      const r = { session, lines: new Map(), touched: Date.now() };
-      rides.set(rideId, r);
+      const r = { session, route, created: Date.now(), touched: Date.now() };
       const line = await session.start();
-      send(res, 201, { rideId, plan: publicPlan(session.plan), line: publicLine(r, line), done: session.done });
+      if (memory) rides.set(rideId, r);
+      send(res, 201, { rideId, plan: publicPlan(session.plan), line: publicLine(line), done: session.done, state: encodeState(rideId, r) });
       return true;
     }
     if (!id) throw error("Δεν βρέθηκε", 404);
-    const r = rideFor(id);
 
     if (!action && m === "GET") {
-      const s = r.session;
+      const s = rideFor(id).session;
       send(res, 200, { rideId: id, plan: publicPlan(s.plan), position: s.position, done: s.done, history: s.history });
       return true;
     }
     if (action === "next" && m === "POST") {
+      const r = rideFor(id, input.state);
       const line = await r.session.next();
-      send(res, 200, { line: publicLine(r, line), done: r.session.done });
+      send(res, 200, { line: publicLine(line), done: r.session.done, state: encodeState(id, r) });
       return true;
     }
     if (action === "ask" && m === "POST") {
-      const input = await readBody(req);
       const text = typeof input.text === "string" ? input.text.replace(/[\x00-\x1f\x7f]/g, " ").trim().slice(0, 180) : "";
       if (!text) throw error("Γράψε ένα μήνυμα για τον οδηγό ({\"text\": \"...\"})");
+      const r = rideFor(id, input.state);
       const line = await r.session.ask(text);
-      send(res, 200, { line: publicLine(r, line), done: r.session.done });
+      send(res, 200, { line: publicLine(line), done: r.session.done, state: encodeState(id, r) });
       return true;
     }
-    if (action === "lines" && lineId && audio === "audio" && m === "GET") {
-      const line = r.lines.get(lineId);
+    if (action === "lines" && lineId && audio === "audio" && (m === "GET" || m === "POST")) {
+      // Only lines the driver actually said in this ride can be spoken (no open TTS proxy).
+      const r = rideFor(id, input.state);
+      const line = r.session.history.find((h) => h.speaker === "driver" && h.id === lineId);
       if (!line) throw error("Η ατάκα δεν βρέθηκε", 404);
       const clip = speech ? await speech({ role: "driver", text: line.text }) : null;
       if (!clip) {

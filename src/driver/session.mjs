@@ -7,17 +7,25 @@
 // UI-agnostic: used by the terminal chat (scripts/driver-chat.mjs) and the HTTP API (src/driver/http.mjs).
 
 const MAX_RECENT = 8;
+const MAX_SAVED = 12; // history entries kept in a snapshot
 
-export function createRideSession({ agent, places = [], destination = null }) {
+export function createRideSession({ agent, places = [], destination = null, state = null }) {
   // Ride steps: intro, one per place, arrival. step = index of the last step spoken (-1 = not started).
   const steps = [{ kind: "intro" }, ...places.map((place) => ({ kind: "poi", place })), { kind: "arrival" }];
   let step = -1;
   let plan = null;
   let interrupted = false; // passenger spoke since the last story beat
-  const history = []; // { speaker: "driver" | "passenger", text, kind }
+  let history = []; // { speaker: "driver" | "passenger", text, kind, id? }
+  // Resume a ride from snapshot() (serverless: the client sends the state back with each call).
+  if (state) {
+    step = Math.max(-1, Math.min(steps.length - 1, Number.isInteger(state.step) ? state.step : -1));
+    plan = state.plan ?? null;
+    interrupted = Boolean(state.interrupted);
+    history = Array.isArray(state.history) ? state.history.slice(-MAX_SAVED) : [];
+  }
 
-  const remember = (speaker, text, kind) => {
-    history.push({ speaker, text, kind });
+  const remember = (speaker, text, kind, id) => {
+    history.push(id ? { speaker, text, kind, id } : { speaker, text, kind });
     if (history.length > 60) history.shift();
   };
   const recent = () =>
@@ -58,7 +66,7 @@ export function createRideSession({ agent, places = [], destination = null }) {
     });
     step = i;
     interrupted = false;
-    remember("driver", line.text, s.kind);
+    remember("driver", line.text, s.kind, line.id);
     return {
       ...line,
       stop: s.kind === "poi" ? { number: stopNumber(i), of: places.length, name: s.place.name, placeId: line.poiId ?? null } : null
@@ -96,8 +104,13 @@ export function createRideSession({ agent, places = [], destination = null }) {
         seed: history.length
       });
       interrupted = true;
-      remember("driver", line.text, "answer");
+      remember("driver", line.text, "answer", line.id);
       return line;
+    },
+
+    // Everything needed to continue this ride later with createRideSession({ ..., state }).
+    snapshot() {
+      return { step, plan, interrupted, history: history.slice(-MAX_SAVED) };
     },
 
     get plan() { return plan; },

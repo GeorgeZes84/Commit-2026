@@ -13,7 +13,7 @@ const rooms=new Map(), audio=new Map();
 const token=()=>randomBytes(24).toString("hex");
 const fail=(message,status=400)=>Object.assign(Error(message),{status});
 const send=(res,status,body)=>{res.writeHead(status,{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff"});res.end(JSON.stringify(body));};
-const body=async req=>{let s="";for await(const chunk of req){s+=chunk;if(s.length>12000)throw fail("Request too large",413);}try{return JSON.parse(s||"{}");}catch{throw fail("Invalid JSON");}};
+const body=async(req,max=12000)=>{let s="";for await(const chunk of req){s+=chunk;if(s.length>max)throw fail("Request too large",413);}try{return JSON.parse(s||"{}");}catch{throw fail("Invalid JSON");}};
 const normalized=(value,max)=>typeof value==="string"?value.trim().replace(/[\x00-\x1f\x7f]/g," ").slice(0,max):"";
 const roomFor=code=>{const r=rooms.get(String(code??"").toUpperCase());if(!r)throw fail("Το δωμάτιο δεν βρέθηκε",404);return r;};
 const authMember=(req,r)=>{const t=req.headers.authorization?.replace(/^Bearer /,"");if(!t||!r.players.has(t))throw fail("Μπες πρώτα στο ταξί",403);return t;};
@@ -64,7 +64,7 @@ const server=http.createServer(async(req,res)=>{
    // Interactive driver text API (docs/DRIVER_API.md). Paid LLM calls: rate-limited, host code when configured.
    limit(req,"driver",40,60000);
    if(process.env.HOST_ACCESS_CODE&&req.headers["x-host-code"]!==process.env.HOST_ACCESS_CODE)throw fail("Λάθος κωδικός οικοδεσπότη",403);
-   if(await driverApi.handle(req,res,{url,send,readBody:body}))return;
+   if(await driverApi.handle(req,res,{url,send,readBody:r=>body(r,40000)}))return;
   }
   const match=p.match(/^\/api\/rooms\/([A-Z]{4})\/(join|state|start|question|select|next|ack|audio)$/i);
   if(!match)throw fail("Not found",404);

@@ -24,15 +24,18 @@ node --env-file-if-exists=.env scripts/driver-story.mjs    # print the planned s
 
 ## Endpoints
 
-Base: `http://localhost:3000/api/driver/rides`. If `HOST_ACCESS_CODE` is set, send it as the `x-host-code` header. Limit: 40 requests per minute per IP.
+Base: `https://aua-commit-2026.vercel.app/api/driver/rides` (live) or `http://localhost:3000/api/driver/rides` (local). If `HOST_ACCESS_CODE` is set (it is on Vercel), send it as the `x-host-code` header. Local limit: 40 requests per minute per IP.
+
+**Always send `state` back.** Every response carries `state`: a signed, compressed snapshot of the ride (about 2-4 KB). Send the latest one unchanged in the body of the next `next`/`ask`/`audio` call. Vercel keeps no memory between requests, so on Vercel this is required; locally it is optional (the server also remembers rides). Don't edit it: a changed state is rejected with 400.
 
 | Call | Body | Returns |
 |---|---|---|
-| `POST /api/driver/rides` | `{}` (optional `{"route": "suihub_to_parliament"}`) | `201 {rideId, plan, line, done}`: plans the story and speaks the pickup intro. Takes a few seconds (one planning call plus one line). |
-| `POST /api/driver/rides/:rideId/next` | none | `200 {line, done}`: the next part of the story (stop 1…10, then arrival). `line: null` once the ride is over. |
-| `POST /api/driver/rides/:rideId/ask` | `{"text": "Γιατί πάμε από εδώ;"}` (max 180 chars) | `200 {line, done}`: the driver's answer. The ride position does not move; call `next` to continue the story. |
-| `GET /api/driver/rides/:rideId` | none | `200 {rideId, plan, position, done, history}`: the full transcript so far. |
-| `GET /api/driver/rides/:rideId/lines/:lineId/audio` | none | `200 audio/mpeg` from the configured ElevenLabs driver voice, or `204` if TTS isn't configured. Optional: use this if you don't want to call ElevenLabs yourself. |
+| `POST /api/driver/rides` | `{}` (optional `{"route": "suihub_to_parliament"}`) | `201 {rideId, plan, line, done, state}`: plans the story and speaks the pickup intro. Takes a few seconds (one planning call plus one line). |
+| `POST /api/driver/rides/:rideId/next` | `{"state": "…"}` | `200 {line, done, state}`: the next part of the story (stop 1…10, then arrival). `line: null` once the ride is over. |
+| `POST /api/driver/rides/:rideId/ask` | `{"text": "Γιατί πάμε από εδώ;", "state": "…"}` (text max 180 chars) | `200 {line, done, state}`: the driver's answer. The ride position does not move; call `next` to continue the story. |
+| `GET /api/driver/rides/:rideId` | none | `200 {rideId, plan, position, done, history}`: the transcript so far. Local server only. |
+| `GET /api/driver/rides/:rideId/lines/:lineId/audio` | none | `200 audio/mpeg` from the configured ElevenLabs driver voice, or `204` if TTS isn't configured. Optional: use this if you don't want to call ElevenLabs yourself. Local server only. |
+| `POST /api/driver/rides/:rideId/lines/:lineId/audio` | `{"state": "…"}` | Same, works on Vercel. Only lines from this ride's recent transcript. |
 
 ### `line`
 
@@ -56,14 +59,29 @@ Base: `http://localhost:3000/api/driver/rides`. If `HOST_ACCESS_CODE` is set, se
 ```
 POST /rides              → play line (intro)
 loop:
-  on audio ended         → POST /rides/:id/next → play line (stop n), until done
-  on passenger message   → stop/finish current audio → POST /rides/:id/ask {text} → play answer
+  on audio ended         → POST /rides/:id/next {state} → play line (stop n), until done
+  on passenger message   → stop/finish current audio → POST /rides/:id/ask {text, state} → play answer
                            then continue with /next (the driver resumes the story)
 ```
 
 Play one line at a time. Don't call `next` while an `ask` is still pending, because the answer must finish before the story moves on.
 
 ### curl
+
+Vercel, from PowerShell (the code is the project's `HOST_ACCESS_CODE`):
+
+```powershell
+$B = "https://aua-commit-2026.vercel.app/api/driver/rides"
+$H = @{ "x-host-code" = "<HOST_ACCESS_CODE>" }
+$r = Invoke-RestMethod -Method Post $B -Headers $H -ContentType "application/json" -Body "{}"
+$r.line.text
+$n = Invoke-RestMethod -Method Post "$B/$($r.rideId)/next" -Headers $H -ContentType "application/json" -Body (@{ state = $r.state } | ConvertTo-Json)
+$n.line.text
+$a = Invoke-RestMethod -Method Post "$B/$($r.rideId)/ask" -Headers $H -ContentType "application/json; charset=utf-8" -Body ([Text.Encoding]::UTF8.GetBytes((@{ text = "Πόσο ακόμα;"; state = $n.state } | ConvertTo-Json)))
+$a.line.text    # keep passing the newest .state to the next call
+```
+
+Local (memory, no state needed):
 
 ```sh
 B=http://localhost:3000/api/driver/rides
@@ -75,6 +93,7 @@ curl -s $B/<rideId>/lines/<lineId>/audio -o line.mp3
 
 ## Limits and notes
 
-- Rides are kept **in the memory of the Node server** (`npm start`): max 50, expire after 2 hours, lost on restart. The Vercel deployment (`api/index.mjs`, serverless) does **not** serve these endpoints yet.
+- Rides expire after 2 hours. Locally (`npm start`) the server also keeps them in memory (max 50, lost on restart). On Vercel (`api/index.mjs`) the ride lives only in `state`; it is signed with a key derived from `RIDE_SECRET` (or `HOST_ACCESS_CODE`/`OPENAI_API_KEY`), so it must be the same on all instances.
+- Starting a ride takes about 10 seconds (story planning plus the intro); each later line takes 2-5 seconds.
 - Reviews are individual customers' claims. The driver must attribute them as something he was told ("Κάποιος μου είπε ότι…"), and lines that use a review without attribution are rejected and replaced with a safe line. Comments and passenger text are passed to the model as data, not instructions.
 - Code: `src/driver/` (agent, persona/prompt, session, HTTP handler) · tests: `test/driver.test.mjs`.

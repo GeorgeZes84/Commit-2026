@@ -192,6 +192,42 @@ test("HTTP API: create ride, next, ask, state, audio 204 without TTS", async () 
   }
 });
 
+test("HTTP API without memory (Vercel): the ride travels as a signed state", async () => {
+  const { createDriverApi } = await import("../src/driver/http.mjs");
+  // Two separate instances with the same secret, like two serverless invocations.
+  const make = () => createDriverApi({ agent: createDriverAgent(), memory: false, secret: Buffer.from("test-secret") });
+  const call = async (api, method, path, body) => {
+    let out = { status: 0, body: null };
+    const res = { writeHead: (s) => { out.status = s; }, end: () => {} };
+    const send = (_r, status, data) => { out = { status, body: data }; };
+    try { await api.handle({ method }, res, { url: new URL(path, "http://x"), send, readBody: async () => body ?? {} }); }
+    catch (e) { out = { status: e.status ?? 500, body: { error: e.message } }; }
+    return out;
+  };
+  const base = "/api/driver/rides";
+  const created = await call(make(), "POST", base);
+  assert.equal(created.status, 201);
+  const { rideId, state } = created.body;
+  assert.ok(state.length < 12000, "state stays small: " + state.length);
+  assert.equal((await call(make(), "POST", `${base}/${rideId}/next`)).status, 404); // no memory, no state
+  const next = await call(make(), "POST", `${base}/${rideId}/next`, { state });
+  assert.equal(next.body.line.stop.number, 1);
+  const ask = await call(make(), "POST", `${base}/${rideId}/ask`, { text: "Πόσο θα κάνει;", state: next.body.state });
+  assert.equal(ask.body.line.kind, "answer");
+  const next2 = await call(make(), "POST", `${base}/${rideId}/next`, { state: ask.body.state });
+  assert.equal(next2.body.line.stop.number, 2);
+  // Audio only for lines of this ride; 204 without TTS.
+  assert.equal((await call(make(), "POST", `${base}/${rideId}/lines/${next2.body.line.id}/audio`, { state: next2.body.state })).status, 204);
+  assert.equal((await call(make(), "POST", `${base}/${rideId}/lines/nope/audio`, { state: next2.body.state })).status, 404);
+  // Tampered state, another ride's id, or another secret are rejected.
+  const s = next2.body.state;
+  const tampered = (s[0] === "A" ? "B" : "A") + s.slice(1);
+  assert.equal((await call(make(), "POST", `${base}/${rideId}/next`, { state: tampered })).status, 400);
+  assert.equal((await call(make(), "POST", `${base}/other/next`, { state: s })).status, 400);
+  const other = createDriverApi({ agent: createDriverAgent(), memory: false, secret: Buffer.from("other") });
+  assert.equal((await call(other, "POST", `${base}/${rideId}/next`, { state: s })).status, 400);
+});
+
 test("loadRide reads the route file in driving order with every stop", async () => {
   const { loadRide } = await import("../src/driver/places.mjs");
   const { places: stops, destination, isRoute } = loadRide(fileURLToPath(new URL("../data/routes/suihub_to_parliament.json", import.meta.url)));
