@@ -1,12 +1,39 @@
 # 🚕 AUA — The Greek Taxi Experience
 
 **Commit 2026 Hackathon · Team and AI-agent handoff**  
-**Date:** 4 December 2026 · **Status:** Initial concept / pre-production  
+**Date:** 4 December 2026 · **Status:** Online scaffold / active development  
 **Tagline:** The worst route. The best stories.
 
 > A virtual taxi ride through Athens with a loud, opinionated, hilariously unreliable Greek taxi driver who takes unnecessary detours, tells stories about the places you pass, and argues with the passengers in real time.
 
 ## 1. Start here — project links
+
+**[🚕 Open the live AUA demo](https://aua-commit-2026.vercel.app)** · **[Vercel project dashboard](https://vercel.com/george-pothos-projects/aua-commit-2026)** · **[Development tasks](https://github.com/GeorgeZes84/Commit-2026/issues)**
+
+### Team quick start
+
+| Resource | Link |
+|---|---|
+| Live website | [aua-commit-2026.vercel.app](https://aua-commit-2026.vercel.app) |
+| Vercel dashboard (requires permission) | [AUA project](https://vercel.com/george-pothos-projects/aua-commit-2026) |
+| Vercel deployments | [Deployment history](https://vercel.com/george-pothos-projects/aua-commit-2026/deployments) |
+| Development branch | [feature/aua-scaffold](https://github.com/GeorgeZes84/Commit-2026/tree/feature/aua-scaffold) |
+| Foundation pull request | [PR #18](https://github.com/GeorgeZes84/Commit-2026/pull/18) |
+| Developer setup and architecture | [docs/BUILD.md](https://github.com/GeorgeZes84/Commit-2026/blob/feature/aua-scaffold/docs/BUILD.md) |
+| Environment variable template | [.env.example](https://github.com/GeorgeZes84/Commit-2026/blob/feature/aua-scaffold/.env.example) |
+| Task backlog | [GitHub Issues — claim a task](https://github.com/GeorgeZes84/Commit-2026/issues) |
+| Repository access | [GitHub collaborators (owner settings)](https://github.com/GeorgeZes84/Commit-2026/settings/access) |
+| Hosting access | [Vercel team members (owner settings)](https://vercel.com/george-pothos-projects/~/settings/members) |
+
+### Current deployment and workflow
+
+- **Online-first:** use the live Vercel URL for testing. The production deployment is ready; the scaffold PR remains open. Check deployment history for the latest preview and exact commit. The live version may differ from the latest feature branch.
+- **Claim a GitHub issue** before starting. Coordinate with the other four workstreams, branch from the agreed scaffold/integration branch, open a PR, and link the issue. Run the existing tests before requesting review. Do not overwrite another teammate's branch.
+- **Deployment:** coordinate previews/releases with the Vercel project owner. Automatic Git-to-Vercel linking has not been verified. GitHub access and Vercel access are separate; dashboard access is not needed to view the live site.
+- **Current limitations:** the online scaffold supports a solo mock experience. Cross-device QR rooms depend on dedicated shared storage, which is not yet configured; do not mark multiplayer complete. Mapbox, OpenAI and ElevenLabs credentials are not yet confirmed active on the deployment. SuiHub pickup coordinates must be verified. The current creative direction is Greek UI and Greek driver speech, as recorded below.
+- **Configuration:** set required provider credentials via Vercel project settings only. See the environment template and build guide. Do not commit keys, host passwords or storage tokens, share them in issues, or reuse another project's database without authorization. Never expose secret keys in frontend code.
+
+### Original project resources
 
 | Resource | Link | Purpose |
 |---|---|---|
