@@ -3,7 +3,9 @@ import {randomBytes,randomInt} from "node:crypto";
 import {readFile} from "node:fs/promises";
 import QRCode from "qrcode";
 import {Room} from "./src/room.mjs";
-import {config,makeRoute,driverLine,speech} from "./src/providers.mjs";
+import {config,makeRoute,driverLine,speech,driverAgent} from "./src/providers.mjs";
+import {createDriverApi} from "./src/driver/http.mjs";
+const driverApi=createDriverApi({agent:driverAgent,speech});
 const rooms=new Map(), audio=new Map(), alphabet="ABCDEFGHJKLMNPQRSTUVWXYZ";
 const token=()=>randomBytes(24).toString("hex");
 const fail=(message,status=400)=>Object.assign(Error(message),{status});
@@ -39,6 +41,12 @@ const server=http.createServer(async(req,res)=>{
    if(rooms.size+creating>=30)throw fail("Δεν υπάρχουν άλλα διαθέσιμα δωμάτια",503);
    creating++;
    try{const route=await makeRoute(input.destinationId);const code=getCode(),r=new Room(code,token(),route);const joinUrl=originFor(req)+"/?join="+code;const qr=await QRCode.toDataURL(joinUrl,{margin:2,width:256});rooms.set(code,r);return send(res,201,{code,hostToken:r.hostToken,joinUrl,qr,state:r.view(true)});}finally{creating--;}
+  }
+  if(p.startsWith("/api/driver/")){
+   // Interactive driver text API (docs/DRIVER_API.md). Paid LLM calls: rate-limited, host code when configured.
+   limit(req,"driver",40,60000);
+   if(process.env.HOST_ACCESS_CODE&&req.headers["x-host-code"]!==process.env.HOST_ACCESS_CODE)throw fail("Λάθος κωδικός οικοδεσπότη",403);
+   if(await driverApi.handle(req,res,{url,send,readBody:body}))return;
   }
   const match=p.match(/^\/api\/rooms\/([A-Z]{4})\/(join|state|start|question|select|ack|audio)$/i);
   if(!match)throw fail("Not found",404);

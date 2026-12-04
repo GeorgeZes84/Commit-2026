@@ -1,7 +1,7 @@
-// Build one connected driver story from the first N places (closest to SuiHub, with comments).
+// Build one connected driver story along the prototype route (default: SuiHub → Parliament, 10 stops).
 //   node --env-file-if-exists=.env scripts/driver-story.mjs [source] [count] [--json]
-// source: a folder of per-place files (default data/raw/places, first 3), a route file
-// (data/routes/*.json, all stops in driving order) or a { places: [...] } file.
+// source: a route file (default data/routes/suihub_to_parliament.json), a folder of per-place files (first 3)
+// or a { places: [...] } file such as data/places_ready.json.
 // Uses OPENAI_API_KEY if set; otherwise prints the fallback story.
 import { fileURLToPath } from "node:url";
 import { createDriverAgent } from "../src/driver/agent.mjs";
@@ -10,7 +10,7 @@ import { loadRide } from "../src/driver/places.mjs";
 
 const args = process.argv.slice(2).filter((a) => a !== "--json");
 const asJson = process.argv.includes("--json");
-const source = args[0] ?? fileURLToPath(new URL("../data/raw/places", import.meta.url));
+const source = args[0] ?? fileURLToPath(new URL("../data/routes/suihub_to_parliament.json", import.meta.url));
 const count = args[1] ? Number(args[1]) : undefined;
 
 const { places, destination } = loadRide(source, { first: count });

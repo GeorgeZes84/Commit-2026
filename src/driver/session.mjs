@@ -1,13 +1,10 @@
-// Interactive ride session: the driver narrates the route stop by stop from each place's
-// reviews, and the passenger can interrupt with questions at any point.
-// Each line is generated when the taxi reaches it, with the recent conversation as context,
-// so the story builds up (callbacks, running gags) and reacts to what the passenger said.
-// UI-agnostic: the terminal chat (scripts/driver-chat.mjs) and later the web app can both drive it.
-//
-//   const ride = createRideSession({ agent, places, destination });
-//   const intro = await ride.start();             // pickup intro
-//   await ride.ask("Γιατί πάμε από εδώ;");          // in-character answer, ride position unchanged
-//   await ride.next();                              // next stop / arrival, null when finished
+// Interactive ride session.
+// 1. start(): the driver reads every stop and its reviews, picks the cheesiest comment per stop
+//    and plans ONE story along the whole route (agent.planStory), then speaks the pickup intro.
+// 2. next(): tells the next part of the story at the next stop, using that stop's chosen comment.
+// 3. ask(text): the passenger interrupts; the driver answers knowing the story and where he is,
+//    steers back to it, and the next stop picks the thread back up.
+// UI-agnostic: used by the terminal chat (scripts/driver-chat.mjs) and the HTTP API (src/driver/http.mjs).
 
 const MAX_RECENT = 8;
 
@@ -15,6 +12,8 @@ export function createRideSession({ agent, places = [], destination = null }) {
   // Ride steps: intro, one per place, arrival. step = index of the last step spoken (-1 = not started).
   const steps = [{ kind: "intro" }, ...places.map((place) => ({ kind: "poi", place })), { kind: "arrival" }];
   let step = -1;
+  let plan = null;
+  let interrupted = false; // passenger spoke since the last story beat
   const history = []; // { speaker: "driver" | "passenger", text, kind }
 
   const remember = (speaker, text, kind) => {
@@ -24,12 +23,26 @@ export function createRideSession({ agent, places = [], destination = null }) {
   const recent = () =>
     history.slice(-MAX_RECENT).map((h) => (h.speaker === "passenger" ? "Επιβάτης: " : "Οδηγός: ") + h.text);
   const commentsOf = (place) => (place?.picks?.length ? place.picks : place?.comments ?? place?.reviews ?? []);
+  const stopNumber = (i) => i; // steps[0] is the intro, so step i is stop i
+  const planFor = (i) => plan?.stops?.[stopNumber(i) - 1] ?? null;
 
-  // The place the taxi is at (or last passed), so questions are about what the passenger can see.
-  const currentPlace = () => {
-    for (let i = step; i >= 0; i--) if (steps[i].kind === "poi") return steps[i].place;
-    return null;
+  const currentIndex = () => {
+    for (let i = step; i >= 0; i--) if (steps[i].kind === "poi") return i;
+    return -1;
   };
+
+  // What the driver knows about his own story at this point of the ride.
+  function storyContext(i, extra = {}) {
+    const next = steps.slice(i + 1).find((s) => s.kind === "poi");
+    return {
+      title: plan?.title ?? null,
+      premise: plan?.premise ?? null,
+      ...(steps[i]?.kind === "poi" ? { stop: `${stopNumber(i)}/${places.length}: ${steps[i].place.name}`, stopAngle: planFor(i)?.angle ?? null } : {}),
+      ...(steps[i]?.kind === "arrival" ? { finale: plan?.finale ?? null } : {}),
+      nextPlace: next?.place?.name ?? null,
+      ...extra
+    };
+  }
 
   async function speak(i) {
     const s = steps[i];
@@ -37,18 +50,25 @@ export function createRideSession({ agent, places = [], destination = null }) {
       kind: s.kind,
       place: s.place ?? null,
       comments: s.kind === "poi" ? commentsOf(s.place) : [],
+      focusCommentId: s.kind === "poi" ? planFor(i)?.commentId ?? null : null,
       destination,
+      story: storyContext(i, interrupted && s.kind !== "intro" ? { resumeAfterInterruption: true } : {}),
       recent: recent(),
       seed: i
     });
     step = i;
+    interrupted = false;
     remember("driver", line.text, s.kind);
-    return { ...line, stop: s.kind === "poi" ? { number: i, of: places.length, name: s.place.name } : null };
+    return {
+      ...line,
+      stop: s.kind === "poi" ? { number: stopNumber(i), of: places.length, name: s.place.name, placeId: line.poiId ?? null } : null
+    };
   }
 
   return {
-    start() {
-      if (step >= 0) throw Error("Ride already started");
+    async start() {
+      if (step >= 0 || plan) throw Error("Ride already started");
+      plan = await agent.planStory({ places, destination });
       return speak(0);
     },
 
@@ -63,21 +83,26 @@ export function createRideSession({ agent, places = [], destination = null }) {
       const text = String(question ?? "").replace(/\s+/g, " ").trim().slice(0, 180);
       if (!text) return null;
       remember("passenger", text, "question");
-      const place = currentPlace();
+      const i = currentIndex();
+      const place = i >= 0 ? steps[i].place : null;
       const line = await agent.generate({
         kind: "answer",
         question: text,
         place,
         comments: commentsOf(place),
         destination,
+        story: storyContext(Math.max(step, 0)),
         recent: recent(),
         seed: history.length
       });
+      interrupted = true;
       remember("driver", line.text, "answer");
       return line;
     },
 
-    get place() { return currentPlace(); },
+    get plan() { return plan; },
+    get place() { const i = currentIndex(); return i >= 0 ? steps[i].place : null; },
+    get position() { return { step, of: steps.length - 1, kind: steps[step]?.kind ?? null }; },
     get done() { return step >= steps.length - 1; },
     get history() { return history.slice(); }
   };

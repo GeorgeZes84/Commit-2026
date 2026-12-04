@@ -100,30 +100,96 @@ test("story mode without LLM returns a full fallback story", async () => {
   assert.equal(story.beats.length, places.length + 2);
 });
 
-test("ride session: narrate stop by stop, answer about the current place, resume, finish", async () => {
-  const { createRideSession } = await import("../src/driver/session.mjs");
+// Fake LLM for session tests: answers the plan call with a plan, every other call with a line.
+function fakeLLM(calls, stops) {
+  return async (messages) => {
+    const system = messages[0].content, user = messages[1].content;
+    calls.push({ plan: system.includes("PLAN MODE"), user });
+    if (system.includes("PLAN MODE"))
+      return JSON.stringify({
+        title: "Ο κουνιάδος και το σουβλάκι",
+        premise: "Ο κουνιάδος μου ψάχνει τριάντα χρόνια το τέλειο σουβλάκι στην Αθήνα.",
+        stops: stops.map((p) => ({ placeId: p.place_id, commentId: p.picks[1].review_id, angle: "Εδώ ο κουνιάδος έπαθε το πρώτο σοκ." })),
+        finale: "Ο κουνιάδος ακόμα ψάχνει, εσύ έφτασες."
+      });
+    return JSON.stringify({ text: "Ωραία ερώτηση φίλε μου, αλλά εγώ ξέρω καλύτερα από τον χάρτη.", contextType: "fictional", usedCommentIds: [] });
+  };
+}
+
+test("planStory picks a comment per stop, keeps route order, rejects unknown ids", async () => {
+  const stops = places.slice(0, 2);
   const calls = [];
-  const agent = createDriverAgent({
-    complete: async (messages) => {
-      calls.push(messages[1].content);
-      return JSON.stringify({ text: "Ωραία ερώτηση φίλε μου, αλλά εγώ ξέρω καλύτερα από τον χάρτη.", contextType: "fictional", usedCommentIds: [] });
-    }
-  });
-  const ride = createRideSession({ agent, places: places.slice(0, 2), destination: "Βουλή" });
+  const plan = await createDriverAgent({ complete: fakeLLM(calls, stops) }).planStory({ places: stops });
+  assert.equal(plan.source, "llm");
+  assert.match(plan.premise, /κουνιάδος/);
+  assert.deepEqual(plan.stops.map((s) => s.placeId), stops.map((p) => p.place_id));
+  assert.equal(plan.stops[0].commentId, stops[0].picks[1].review_id);
+  const bad = await createDriverAgent({ complete: async () => JSON.stringify({ premise: "Greek? no.", stops: [] }) }).planStory({ places: stops });
+  assert.equal(bad.source, "fallback");
+  assert.equal(bad.stops[0].commentId, selectComments(stops[0].picks)[0].id); // funniest comment by default
+});
+
+test("ride session: plan story, tell it stop by stop, answer an interruption, resume the story", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const stops = places.slice(0, 2);
+  const calls = [];
+  const ride = createRideSession({ agent: createDriverAgent({ complete: fakeLLM(calls, stops) }), places: stops, destination: "Βουλή" });
+
   assert.equal((await ride.start()).kind, "intro");
+  assert.ok(calls[0].plan); // plans first
+  assert.match(calls[1].user, /κουνιάδος/); // intro knows the story premise
   const stop1 = await ride.next();
-  assert.equal(stop1.kind, "poi");
-  assert.deepEqual(stop1.stop, { number: 1, of: 2, name: places[0].name });
-  assert.match(calls[1], new RegExp(places[0].picks[0].review_id)); // the stop gets its own reviews
-  const answer = await ride.ask("Είναι καλός ο καφές εδώ;");
-  assert.equal(answer.kind, "answer");
-  assert.match(calls[2], new RegExp(places[0].picks[0].review_id)); // the answer knows the current place
-  assert.match(calls[2], /Επιβάτης: Είναι καλός ο καφές/); // and the conversation so far
+  assert.deepEqual({ ...stop1.stop, placeId: undefined }, { number: 1, of: 2, name: stops[0].name, placeId: undefined });
+  assert.match(calls[2].user, new RegExp(stops[0].picks[1].review_id)); // the chosen comment
+  assert.doesNotMatch(calls[2].user, new RegExp(stops[0].picks[0].review_id)); // ...and only that one
+  assert.match(calls[2].user, /πρώτο σοκ/); // the planned angle
+
+  assert.equal((await ride.ask("Είναι καλός ο καφές εδώ;")).kind, "answer");
+  assert.match(calls[3].user, /Είναι καλός ο καφές/);
+  assert.match(calls[3].user, /κουνιάδος/); // answers knowing the story
+  assert.ok(calls[3].user.includes(stops[1].name)); // and what is next
+
   assert.equal((await ride.next()).stop.number, 2); // resumes where it was
-  assert.match(calls[3], /Επιβάτης: Είναι καλός ο καφές/); // later stops can call back to it
+  assert.match(calls[4].user, /"resumeAfterInterruption": true/);
+  assert.match(calls[4].user, /Επιβάτης: Είναι καλός ο καφές/);
   assert.equal((await ride.next()).kind, "arrival");
+  assert.match(calls[5].user, /Ο κουνιάδος ακόμα ψάχνει/); // finale
+  assert.doesNotMatch(calls[5].user, /resumeAfterInterruption/);
   assert.equal(await ride.next(), null);
   assert.ok(ride.done);
+});
+
+test("HTTP API: create ride, next, ask, state, audio 204 without TTS", async () => {
+  const http = await import("node:http");
+  const { createDriverApi } = await import("../src/driver/http.mjs");
+  const api = createDriverApi({ agent: createDriverAgent() });
+  const server = http.createServer(async (req, res) => {
+    const send = (r, status, body) => { r.writeHead(status, { "Content-Type": "application/json" }); r.end(JSON.stringify(body)); };
+    const readBody = async (r) => { let s = ""; for await (const c of r) s += c; return JSON.parse(s || "{}"); };
+    try { if (!(await api.handle(req, res, { url: new URL(req.url, "http://x"), send, readBody }))) send(res, 404, {}); }
+    catch (e) { send(res, e.status ?? 500, { error: e.message }); }
+  });
+  await new Promise((r) => server.listen(0, r));
+  const base = `http://127.0.0.1:${server.address().port}/api/driver/rides`;
+  const post = (u, body) => fetch(u, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body ?? {}) });
+  try {
+    const created = await post(base);
+    assert.equal(created.status, 201);
+    const { rideId, plan, line } = await created.json();
+    assert.equal(line.kind, "intro");
+    assert.equal(plan.stops.length, 10);
+    const next = await (await post(`${base}/${rideId}/next`)).json();
+    assert.equal(next.line.stop.number, 1);
+    const ask = await (await post(`${base}/${rideId}/ask`, { text: "Γιατί από εδώ;" })).json();
+    assert.equal(ask.line.kind, "answer");
+    assert.equal((await post(`${base}/${rideId}/ask`, {})).status, 400);
+    const state = await (await fetch(`${base}/${rideId}`)).json();
+    assert.deepEqual(state.history.map((h) => h.kind), ["intro", "poi", "question", "answer"]);
+    assert.equal((await fetch(`${base}/${rideId}/lines/${next.line.id}/audio`)).status, 204);
+    assert.equal((await post(`${base}/nope/next`)).status, 404);
+  } finally {
+    server.close();
+  }
 });
 
 test("loadRide reads the route file in driving order with every stop", async () => {
