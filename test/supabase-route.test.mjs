@@ -11,7 +11,7 @@ test("Supabase route row converts to the app's route shape",()=>{
  assert.deepEqual(r.destination,{id:"r1",name:"Parliament",coord:[23.737,37.975]});
  assert.deepEqual(r.pois.map(p=>p.name),["A","B"]);assert.deepEqual(r.pois[0].coord,[23.7295,37.9781]);
  assert.ok(r.pois[0].progress>0&&r.pois[0].progress<r.pois[1].progress&&r.pois[1].progress<1);
- assert.equal(r.pois[0].context,"A reviewer wrote: tiny kebab");assert.equal(r.pois[1].context,"A reviewer wrote: loud");
+ assert.equal(r.pois[0].context,"Someone told me: tiny kebab");assert.equal(r.pois[1].context,"Someone told me: loud");
  assert.equal(r.pois[0].image_url,"https://example.com/a.jpg");assert.equal(r.pois[0].picks[0].stars,2);
  assert.throws(()=>routeFromSupabase({...row,geometry:[{lat:0,lng:0}]}));
 });

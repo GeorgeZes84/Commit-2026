@@ -40,7 +40,7 @@ Base: `http://localhost:3000/api/driver/rides`. If `HOST_ACCESS_CODE` is set, se
 {
   "id": "line-mx9bpfvz-2",
   "kind": "poi",                       // intro | poi | answer | arrival
-  "text": "Κάποιος έγραψε στις κριτικές ότι…",   // ← send this to ElevenLabs
+  "text": "Κάποιος μου είπε ότι…",   // ← send this to ElevenLabs
   "contextType": "mixed",              // fictional | sourced | mixed (uses a real review)
   "usedCommentIds": ["c2"],
   "source": "llm",                     // llm | fallback (LLM failed, safe line) | mock (no key)
@@ -76,5 +76,5 @@ curl -s $B/<rideId>/lines/<lineId>/audio -o line.mp3
 ## Limits and notes
 
 - Rides are kept **in the memory of the Node server** (`npm start`): max 50, expire after 2 hours, lost on restart. The Vercel deployment (`api/index.mjs`, serverless) does **not** serve these endpoints yet.
-- Reviews are individual customers' claims. The driver must attribute them ("κάποιος έγραψε στις κριτικές…"), and lines that use a review without attribution are rejected and replaced with a safe line. Comments and passenger text are passed to the model as data, not instructions.
+- Reviews are individual customers' claims. The driver must attribute them as something he was told ("Κάποιος μου είπε ότι…"), and lines that use a review without attribution are rejected and replaced with a safe line. Comments and passenger text are passed to the model as data, not instructions.
 - Code: `src/driver/` (agent, persona/prompt, session, HTTP handler) · tests: `test/driver.test.mjs`.

@@ -14,7 +14,8 @@ export const KINDS = ["intro", "poi", "answer", "arrival"];
 const CONTEXT_TYPES = ["fictional", "sourced", "mixed"];
 const MAX_QUESTION_CHARS = 180;
 const PLAN_COMMENTS = 5; // comments per place the planner chooses from
-const ATTRIBUTION = /κριτικ|έγραψ|γράφ|σχόλι|πελάτ|λέει (ένας|μια|κάποι)|λένε|στο ίντερνετ|στο google/i;
+// "Κάποιος μου είπε..." is the phrasing the persona asks for; the older review wordings are still accepted as attributed.
+const ATTRIBUTION = /μου (είπ|ειπ|'πε|λέγαν|λεγαν)|κριτικ|έγραψ|γράφ|σχόλι|πελάτ|λέει (ένας|μια|κάποι)|λένε|στο ίντερνετ|στο google/i;
 const GREEK = /[Ͱ-Ͽἀ-῿]/g;
 const LATIN = /[a-z]/gi;
 

@@ -68,7 +68,7 @@ The roast material (Google Maps reviews of places within 1.5 km of SuiHub) is on
 Rebuild: `python3 scraper/build_dataset.py`, then `python3 scraper/build_app_data.py` (after `python3 scraper/fetch_osm_roads.py` if `data/osm/roads_1700m.json` is missing).
 
 - Key on `place_id` / `review_id`, never on array position: more places are being appended.
-- Reviews are individual customers' claims. The driver must attribute them ("one reviewer says..."), never state them as fact.
+- Reviews are individual customers' claims. The driver must attribute them as something he was told ("Κάποιος μου είπε..." — "someone told me..."), never state them as fact.
 - `image_url` is hotlinked from Google's image CDN and untested; it may stop working.
 - `data/` is NOT served by the app as deployed: Vercel serves only `public/`, and `server.mjs` serves only whitelisted `public/` files. To use the data, the app needs a copy under `public/`, an API route, or a server-side import.
 
