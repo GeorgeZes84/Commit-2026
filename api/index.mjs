@@ -9,6 +9,7 @@ const shared=()=>Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 // Solo demo voice: without shared storage the ride runs in the browser, so the host's browser sends each line here.
 // Only enabled with a host access code, so strangers cannot spend ElevenLabs credits through the public site.
 const soloVoice=()=>!shared()&&Boolean(process.env.ELEVENLABS_API_KEY&&process.env.ELEVENLABS_DRIVER_VOICE_ID&&process.env.HOST_ACCESS_CODE);
+const soloReply=()=>!shared()&&Boolean(process.env.OPENAI_API_KEY&&process.env.HOST_ACCESS_CODE);
 const hostCodeOk=v=>{const a=Buffer.from(String(v??"")),b=Buffer.from(process.env.HOST_ACCESS_CODE||"");return b.length>0&&a.length===b.length&&timingSafeEqual(a,b);};
 const pathname=code=>"aua/rooms/"+code+".json";
 const serialize=r=>JSON.stringify({...r,players:[...r.players]});
@@ -22,7 +23,20 @@ function player(req,r){const id=req.headers.authorization?.replace(/^Bearer /,""
 function advance(r){r.tick(Date.now());if(r.pending&&r.pending.kind!=="passenger"){const p=r.pending;return {id:p.id,kind:p.kind};}return null;}
 export default async function handler(req,res){try{
 const u=new URL(req.url,"https://localhost");let p=u.searchParams.get("path")||req.query?.path||u.pathname.replace(/^\/api\//,"");if(Array.isArray(p))p=p.join("/");p=String(p).replace(/^\//,"");const m=req.method;
-if(p==="config"&&m==="GET"){const c=config();return send(res,200,{...c,sharedStorage:shared(),soloVoice:soloVoice(),hostCodeRequired:(shared()&&(c.hostCodeRequired||c.llmConfigured||c.ttsConfigured))||soloVoice()});}
+if(p==="config"&&m==="GET"){const c=config();return send(res,200,{...c,sharedStorage:shared(),soloVoice:soloVoice(),soloReply:soloReply(),hostCodeRequired:(shared()&&(c.hostCodeRequired||c.llmConfigured||c.ttsConfigured))||soloVoice()||soloReply()});}
+if(p==="reply"&&m==="POST"){
+ if(!soloReply())throw fail("Οι δυναμικές απαντήσεις δεν είναι διαθέσιμες",503);
+ const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
+ if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);
+ if(input.check===true)return send(res,200,{ok:true});
+ const question=value(input.question,180);
+ const destination=config().destinations.find(d=>d.id===input.destinationId);
+ if(!question||!destination)throw fail("Χρειάζεται ερώτηση και προορισμός");
+ const recent=Array.isArray(input.recent)?input.recent.slice(-4).map(entry=>({kind:value(entry?.kind,12),text:value(entry?.text,320)})):[];
+ const answer=await driverLine("answer",{selected:{text:question},route:{destination},previous:recent});
+ if(answer.source!=="openai")throw fail("Δεν ήρθε απάντηση από το μοντέλο",503);
+ return send(res,200,answer);
+}
 if(p==="speak"&&m==="POST"){if(!soloVoice())throw fail("Η φωνή ElevenLabs δεν είναι διαθέσιμη",404);const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);if(input.check===true)return send(res,200,{ok:true});const text=value(input.text,320);if(!text)throw fail("Δεν υπάρχει κείμενο για ομιλία");const timed=input.timing===true;const clip=await speech({role:input.role==="passenger"?"passenger":"driver",text},timed);res.setHeader("Cache-Control","no-store");if(!clip)return res.status(204).end();if(timed)return send(res,200,clip);res.setHeader("Content-Type","audio/mpeg");return res.status(200).send(clip);}
 if(!shared())throw fail("Δεν έχει ρυθμιστεί κοινόχρηστη αποθήκευση· χρησιμοποίησε τη δοκιμαστική λειτουργία για έναν χρήστη",503);
 const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
