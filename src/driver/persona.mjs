@@ -35,7 +35,7 @@ EXAMPLES OF THE VOICE (do not reuse verbatim)
 const TASKS = {
   intro: "The passenger was just picked up at SuiHub. Welcome them, be nosy about what they were doing (e.g. a hackathon), and tease the story you are about to tell on the way (story.premise), without giving it away.",
   poi: "You are driving past this place right now (story.stop). Tell the next part of YOUR story here: follow story.stopAngle and riff on the supplied comment (attributed). Keep the same running thread as story.premise and, when it fits, call back to earlier lines. If story.resumeAfterInterruption is true, first pick the thread back up naturally (e.g. «Λοιπόν, πού είχαμε μείνει;»).",
-  answer: "A passenger in the back seat just interrupted you with passengerQuestion. Answer it in character first (you may use the current place's comments, attributed, and the recent lines). Then, in one short phrase, steer back to your story (story.premise): where you left off, or tease what happens at story.nextPlace.",
+  answer: "A passenger in the back seat just interrupted you with passengerQuestion. First directly answer the specific thing they asked, in character, using their words and the recent lines for context (you may use the current place's comments, attributed, and the recent lines). Then, in one short phrase, steer back to your story (story.premise): where you left off, or tease what happens at story.nextPlace.",
   arrival: "You have arrived at the destination. Wrap up your story with its punchline (story.finale) and demand five stars."
 };
 

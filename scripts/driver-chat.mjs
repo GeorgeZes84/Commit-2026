@@ -28,12 +28,16 @@ const say = (line) => {
   console.log(`\n${where}🚕 Οδηγός: ${line.text}${tag}`);
 };
 
-if (!process.env.OPENAI_API_KEY) console.log("(No OPENAI_API_KEY: using fixed backup lines.)");
+if (!process.env.OPENAI_API_KEY) console.log("(Δεν υπάρχει OPENAI_API_KEY: ο οδηγός λέει έτοιμες εφεδρικές ατάκες.)");
 console.log(`Διαδρομή: SuiHub → ${places.map((p) => p.name).join(" → ")} → ${destination}`);
 console.log("Enter = συνέχισε · γράψε κάτι = μίλα στον οδηγό · /quit = έξοδος");
 
 const rl = createInterface({ input: stdin, output: stdout });
-say(await ride.start());
+const intro = await ride.start();
+if (ride.plan) console.log(`
+=== ${ride.plan.title} ===
+${ride.plan.premise}`);
+say(intro);
 
 const prompt = () => stdout.write(ride.done ? "\nΕσύ (Enter ή /quit για έξοδο): " : "\nΕσύ: ");
 prompt();

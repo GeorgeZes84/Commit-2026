@@ -29,7 +29,7 @@ export function createDriverApi({ agent, speech = null }) {
   };
   const rideFor = (id) => {
     const r = rides.get(id);
-    if (!r) throw error("Ride not found or expired", 404);
+    if (!r) throw error("Η διαδρομή δεν βρέθηκε ή έληξε", 404);
     r.touched = Date.now();
     return r;
   };
@@ -51,10 +51,10 @@ export function createDriverApi({ agent, speech = null }) {
 
     if (!id && m === "POST") {
       sweep();
-      if (rides.size >= MAX_RIDES) throw error("Too many active rides, try again later", 503);
+      if (rides.size >= MAX_RIDES) throw error("Πάρα πολλές ενεργές διαδρομές· δοκίμασε ξανά σε λίγο", 503);
       const input = await readBody(req);
       const routeName = input.route ?? "suihub_to_parliament";
-      if (!ROUTES[routeName]) throw error("Unknown route: " + String(routeName).slice(0, 40));
+      if (!ROUTES[routeName]) throw error("Άγνωστη διαδρομή: " + String(routeName).slice(0, 40));
       const { places, destination } = loadRide(ROUTES[routeName]);
       const session = createRideSession({ agent, places, destination });
       const rideId = randomBytes(9).toString("base64url");
@@ -64,7 +64,7 @@ export function createDriverApi({ agent, speech = null }) {
       send(res, 201, { rideId, plan: publicPlan(session.plan), line: publicLine(r, line), done: session.done });
       return true;
     }
-    if (!id) throw error("Not found", 404);
+    if (!id) throw error("Δεν βρέθηκε", 404);
     const r = rideFor(id);
 
     if (!action && m === "GET") {
@@ -80,14 +80,14 @@ export function createDriverApi({ agent, speech = null }) {
     if (action === "ask" && m === "POST") {
       const input = await readBody(req);
       const text = typeof input.text === "string" ? input.text.replace(/[\x00-\x1f\x7f]/g, " ").trim().slice(0, 180) : "";
-      if (!text) throw error("Send {\"text\": \"...\"} with the passenger's message");
+      if (!text) throw error("Γράψε ένα μήνυμα για τον οδηγό ({\"text\": \"...\"})");
       const line = await r.session.ask(text);
       send(res, 200, { line: publicLine(r, line), done: r.session.done });
       return true;
     }
     if (action === "lines" && lineId && audio === "audio" && m === "GET") {
       const line = r.lines.get(lineId);
-      if (!line) throw error("Line not found", 404);
+      if (!line) throw error("Η ατάκα δεν βρέθηκε", 404);
       const clip = speech ? await speech({ role: "driver", text: line.text }) : null;
       if (!clip) {
         res.writeHead(204, { "Cache-Control": "no-store" });
@@ -98,7 +98,7 @@ export function createDriverApi({ agent, speech = null }) {
       res.end(clip);
       return true;
     }
-    throw error("Not found", 404);
+    throw error("Δεν βρέθηκε", 404);
   }
 
   return { handle, rides };
