@@ -49,6 +49,22 @@ if(p==="reply"&&m==="POST"){
  if(answer.source!=="openai")throw fail("Δεν ήρθε απάντηση από το μοντέλο",503);
  return send(res,200,answer);
 }
+if(p==="route"&&m==="GET"){
+ // Real route (Supabase, else built-in) for the single-user ride, so its stops and reviews reach the browser.
+ return send(res,200,await makeRoute(u.searchParams.get("destinationId")||req.query?.destinationId));
+}
+if(p==="line"&&m==="POST"){
+ // Driver line for the intro, one stop (from that stop's reviews) or the arrival, without shared storage.
+ if(!soloReply())throw fail("Οι δυναμικές απαντήσεις δεν είναι διαθέσιμες",503);
+ const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
+ if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);
+ const kind=["intro","poi","arrival"].includes(input.kind)?input.kind:null;
+ if(!kind)throw fail("Άγνωστο είδος ατάκας");
+ const route=await makeRoute(input.destinationId);
+ const index=Math.max(0,Math.min(route.pois.length-1,Number.parseInt(input.index,10)||0));
+ const recent=Array.isArray(input.recent)?input.recent.slice(-4).map(entry=>({kind:value(entry?.kind,12),text:value(entry?.text,320)})):[];
+ return send(res,200,await driverLine(kind,{route,index,previous:recent,selected:null}));
+}
 if(p==="speak"&&m==="POST"){if(!soloVoice())throw fail("Η φωνή ElevenLabs δεν είναι διαθέσιμη",404);const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);if(input.check===true)return send(res,200,{ok:true});const text=value(input.text,320);if(!text)throw fail("Δεν υπάρχει κείμενο για ομιλία");const timed=input.timing===true;const clip=await speech({role:input.role==="passenger"?"passenger":"driver",text},timed);res.setHeader("Cache-Control","no-store");if(!clip)return res.status(204).end();if(timed)return send(res,200,clip);res.setHeader("Content-Type","audio/mpeg");return res.status(200).send(clip);}
 if(!shared())throw fail("Ρύθμισε BLOB_READ_WRITE_TOKEN για κοινόχρηστα δωμάτια. Η λειτουργία για έναν χρήστη καταργήθηκε.",503);
 const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};

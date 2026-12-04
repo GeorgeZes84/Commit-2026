@@ -3,7 +3,7 @@ let room;
 const code="DEMO";
 const coords=[{name:"Κέντρο Αθήνας",coord:[23.7358,37.9792]},{name:"Περιοχή Πανεπιστημίου",coord:[23.7335,37.9820]},{name:"Ιστορικό κέντρο",coord:[23.7287,37.9802]}];
 const destinations=[{id:"monastiraki",name:"Μοναστηράκι",coord:[23.7257,37.9763]},{id:"syntagma",name:"Πλατεία Συντάγματος",coord:[23.7348,37.9755]},{id:"omonia",name:"Πλατεία Ομονοίας",coord:[23.7281,37.9842]}];
-function line(kind,r){if(kind==="intro")return "Από το SuiHub; Hackathon; Στην εποχή μου, όταν κάτι χαλούσε, το φτιάχναμε. Τώρα το λέτε startup. Κάτσε άνετα, ξέρω εγώ τον δρόμο.";if(kind==="poi")return ["Βλέπεις αυτή τη γειτονιά; Όλοι βιάζονται και κανείς δεν ξέρει πού πάει.","Ο χάρτης λέει στρίψε αριστερά. Εγώ μένω εδώ τριάντα χρόνια. Ο χάρτης μένει εδώ τρία updates.","Δεν είναι παράκαμψη αυτό, φίλε μου. Είναι πολιτιστική εκπαίδευση."][r.index%3];if(kind==="answer")return "Καλή ερώτηση, φίλε μου. Θα σου εξηγούσα, αλλά θα καθόμασταν εδώ μέχρι αύριο. Τέλος πάντων, συνεχίζουμε!";return "Φτάσαμε! Η γραφική διαδρομή είναι δώρο, ο χρόνος όχι. Πέντε αστέρια, παρακαλώ. Τα τέσσερα είναι προσωπική προσβολή.";}
+function line(kind,r){if(kind==="intro")return "Από το SuiHub; Hackathon; Στην εποχή μου, όταν κάτι χαλούσε, το φτιάχναμε. Τώρα το λέτε startup. Κάτσε άνετα, ξέρω εγώ τον δρόμο.";if(kind==="poi"&&r.route.pois[r.index]?.name&&r.route.source!=="demo")return "Εδώ είναι το «"+r.route.pois[r.index].name+"». "+["Όλοι βιάζονται και κανείς δεν ξέρει πού πάει.","Ο χάρτης λέει στρίψε αριστερά. Εγώ μένω εδώ τριάντα χρόνια.","Δεν είναι παράκαμψη αυτό, φίλε μου. Είναι πολιτιστική εκπαίδευση."][r.index%3];if(kind==="poi")return ["Βλέπεις αυτή τη γειτονιά; Όλοι βιάζονται και κανείς δεν ξέρει πού πάει.","Ο χάρτης λέει στρίψε αριστερά. Εγώ μένω εδώ τριάντα χρόνια. Ο χάρτης μένει εδώ τρία updates.","Δεν είναι παράκαμψη αυτό, φίλε μου. Είναι πολιτιστική εκπαίδευση."][r.index%3];if(kind==="answer")return "Καλή ερώτηση, φίλε μου. Θα σου εξηγούσα, αλλά θα καθόμασταν εδώ μέχρι αύριο. Τέλος πάντων, συνεχίζουμε!";return "Φτάσαμε! Η γραφική διαδρομή είναι δώρο, ο χρόνος όχι. Πέντε αστέρια, παρακαλώ. Τα τέσσερα είναι προσωπική προσβολή.";}
 const generating=new WeakSet();
 function pump(accessCode){
  const current=room;
@@ -11,12 +11,32 @@ function pump(accessCode){
  current.tick(now);
  const pending=current.pending;
  if(!pending||generating.has(pending))return;
- if(pending.kind!=="answer"||accessCode==null){
+ if(accessCode==null){
    current.resolve(pending.id,line(pending.kind,current),"mock",now);
    return;
  }
  generating.add(pending);
- generateAnswer(current,pending,accessCode);
+ if(pending.kind==="answer")generateAnswer(current,pending,accessCode);
+ else generateLine(current,pending,accessCode);
+}
+// Intro, stop and arrival lines from the real stop's reviews; canned line if the model is unavailable.
+async function generateLine(current,pending,accessCode){
+ let text=line(pending.kind,current),source="mock-fallback";
+ try{
+   const response=await fetch("/api/line",{method:"POST",headers:{"Content-Type":"application/json"},
+     body:JSON.stringify({accessCode,kind:pending.kind,index:current.index,destinationId:current.route.destination.id,recent:current.previous.slice(-4)}),
+     signal:AbortSignal.timeout(15000)});
+   if(response.ok){const result=await response.json();if(result.text){text=result.text;source=result.source||"openai";}}
+ }catch{/* keep the canned line */}
+ current.resolve(pending.id,text,source,Date.now());
+}
+async function realRoute(destinationId){
+ try{
+   const response=await fetch("/api/route?destinationId="+encodeURIComponent(destinationId),{signal:AbortSignal.timeout(8000)});
+   if(!response.ok)return null;
+   const route=await response.json();
+   return Array.isArray(route?.pois)&&route.pois.length&&Array.isArray(route.geometry)?route:null;
+ }catch{return null;}
 }
 async function generateAnswer(current,pending,accessCode){
  let text="Για ξαναπές το, κόπηκε η σύνδεσή μου.",source="mock-fallback";
@@ -31,4 +51,4 @@ async function generateAnswer(current,pending,accessCode){
  }catch{/* The ride continues if the provider is unavailable. */}
  current.resolve(pending.id,text,source,Date.now());
 }
-export async function demoApi(path,data,accessCode=null){if(path==="/api/rooms"){const d=destinations.find(d=>d.id===data.destinationId);if(!d)throw Error("Διάλεξε προορισμό");const origin=[23.737,37.977],geometry=[origin,...coords.map(p=>p.coord),d.coord];room=new Room(code,"demo",{origin,destination:d,geometry,pois:coords.map((p,i)=>({...p,id:"p"+i,category:"neighborhood",progress:(i+1)/4})),source:"fixture"});room.addPlayer("demo",data.name||"Επισκέπτης");return {code,hostToken:"demo",joinUrl:"",qr:"",state:room.view(true)};}if(!room)throw Error("Ξεκίνα πρώτα μια δοκιμαστική διαδρομή");pump(accessCode);const action=path.split("/").pop();if(action==="start")room.start(Date.now());else if(action==="ack")room.ack(data.lineId,Date.now());else if(action==="select")room.select(data.id);else if(action==="question"){const q=room.submit("demo",data.windowId,String(data.text).trim().slice(0,180),Date.now());room.select(q);}else if(action!=="state")throw Error("Δεν έχει ρυθμιστεί κοινόχρηστη αποθήκευση");pump(accessCode);return room.view(true,"demo");}
+export async function demoApi(path,data,accessCode=null){if(path==="/api/rooms"){const d=destinations.find(d=>d.id===data.destinationId);if(!d)throw Error("Διάλεξε προορισμό");const origin=[23.737,37.977],geometry=[origin,...coords.map(p=>p.coord),d.coord];const route=await realRoute(d.id)||{origin,destination:d,geometry,pois:coords.map((p,i)=>({...p,id:"p"+i,category:"neighborhood",progress:(i+1)/4})),source:"demo"};room=new Room(code,"demo",route);room.addPlayer("demo",data.name||"Επισκέπτης");return {code,hostToken:"demo",joinUrl:"",qr:"",state:room.view(true)};}if(!room)throw Error("Ξεκίνα πρώτα μια δοκιμαστική διαδρομή");pump(accessCode);const action=path.split("/").pop();if(action==="start")room.start(Date.now());else if(action==="ack")room.ack(data.lineId,Date.now());else if(action==="select")room.select(data.id);else if(action==="question"){const q=room.submit("demo",data.windowId,String(data.text).trim().slice(0,180),Date.now());room.select(q);}else if(action!=="state")throw Error("Δεν έχει ρυθμιστεί κοινόχρηστη αποθήκευση");pump(accessCode);return room.view(true,"demo");}
