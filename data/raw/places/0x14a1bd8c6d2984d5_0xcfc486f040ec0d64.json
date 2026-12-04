@@ -1,0 +1,190 @@
+{
+ "feature_id": "0x14a1bd8c6d2984d5:0xcfc486f040ec0d64",
+ "place_id": "ChIJ1YQpbYy9oRQRZA3sQPCGxM8",
+ "cid": "14971239427725856100",
+ "kgmid": "/g/11q2yxyqvz",
+ "name": "The Vault Athens Hotel",
+ "category": "Hotel",
+ "categories": [
+  "Hotel"
+ ],
+ "address": "Praxitelous 27, Athina 105 60",
+ "address_local": "Πραξιτέλους 27, Αθήνα 105 60",
+ "lat": 37.9788624,
+ "lng": 23.729688499999998,
+ "distance_m": 58.8,
+ "rating": 4.1,
+ "review_count": 195,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd8c6d2984d5:0xcfc486f040ec0d64?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=14971239427725856100",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "jX2RuYR6LILV-AzD1uZW2A",
+  "pano_type_code": 0,
+  "pano_lat": 37.978846774934745,
+  "pano_lng": 23.72977186738818,
+  "heading": 231.10423,
+  "pitch": -7.584130000000002,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jX2RuYR6LILV-AzD1uZW2A&cb_client=search.gws-prod.grass&w=211&h=120&yaw=231.10423&pitch=7.58413&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.5,
+  "bearing_pano_to_place": 283.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jX2RuYR6LILV-AzD1uZW2A&heading=231.1&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: hotel"
+  ]
+ },
+ "found_by": [
+  "hotel"
+ ],
+ "star_distribution": {
+  "1": 16,
+  "2": 12,
+  "3": 14,
+  "4": 40,
+  "5": 113
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VOX0k0Zi1xMkxyakRnEAE",
+   "stars": null,
+   "text": "⭐☆☆☆☆ 1/5||I would never, ever stay here again.||This property is marketed as a hotel, but that is misleading. It is more of a limited-service lodging with little to no support when something goes wrong. At no point was it clearly communicated that the front desk would not be staffed for much of our stay. When issues arose, there was no proactive assistance, and I found myself having to prompt the front desk for help rather than receiving any meaningful customer service.||The room itself was extremely disappointing. It was substandard for the price charged and felt significantly overpriced compared to other accommodations in the area.||The biggest concern was safety. The door to our room would not properly latch or lock and could be opened from the outside without using a key. That is completely unacceptable. We ended up barricading the door with furniture before going to bed because we did not feel safe. No guest should ever have to worry about the security of their room.||Sleep was nearly impossible. The noise from the surrounding bars and music continued until approximately 3:00 a.m., and everyone in of our group who stayed at this property were kept awake. If a property is located in such a loud area, guests should be clearly informed before booking.||Finally, the transportation arrangements were an absolute disaster. I have stayed at countless hotels around the world that have arranged airport transportation and pickup times, and this was by far the most disorganized experience I’ve encountered. We were told the driver would text us 10–15 minutes before pickup, but that never happened. Instead, a different driver arrived, and only after we had already left did the original driver call upset that we weren’t there. I didn’t even receive his information until five minutes after we had departed. Communication was virtually nonexistent from start to finish, creating unnecessary stress at the worst possible time.||Between the lack of security, sleepless night, misleading service expectations, poor communication, and overpriced accommodations, this was one of the most disappointing hotel experiences I’ve had. I cannot recommend this property and strongly suggest looking elsewhere if you value safety, service, and a good night’s sleep.",
+   "text_en": "⭐☆☆☆☆ 1/5||I would never, ever stay here again.||This property is marketed as a hotel, but that is misleading. It is more of a limited-service lodging with little to no support when something goes wrong. At no point was it clearly communicated that the front desk would not be staffed for much of our stay. When issues arose, there was no proactive assistance, and I found myself having to prompt the front desk for help rather than receiving any meaningful customer service.||The room itself was extremely disappointing. It was substandard for the price charged and felt significantly overpriced compared to other accommodations in the area.||The biggest concern was safety. The door to our room would not properly latch or lock and could be opened from the outside without using a key. That is completely unacceptable. We ended up barricading the door with furniture before going to bed because we did not feel safe. No guest should ever have to worry about the security of their room.||Sleep was nearly impossible. The noise from the surrounding bars and music continued until approximately 3:00 a.m., and everyone in of our group who stayed at this property were kept awake. If a property is located in such a loud area, guests should be clearly informed before booking.||Finally, the transportation arrangements were an absolute disaster. I have stayed at countless hotels around the world that have arranged airport transportation and pickup times, and this was by far the most disorganized experience I’ve encountered. We were told the driver would text us 10–15 minutes before pickup, but that never happened. Instead, a different driver arrived, and only after we had already left did the original driver call upset that we weren’t there. I didn’t even receive his information until five minutes after we had departed. Communication was virtually nonexistent from start to finish, creating unnecessary stress at the worst possible time.||Between the lack of security, sleepless night, misleading service expectations, poor communication, and overpriced accommodations, this was one of the most disappointing hotel experiences I’ve had. I cannot recommend this property and strongly suggest looking elsewhere if you value safety, service, and a good night’s sleep.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-21",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g189400-d24865061-r1065258789?m=68573&staydates=2026_12_13_2026_12_14&uguests=1_2_0&supdv=desktop&supuc=GR&supul=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOVmNUWkpZVlExWDJ4YU1FTjBjVEJQVkVOMWIyYxAB",
+   "stars": 1,
+   "text": "Absolutely the worst hotel I have ever stayed in. The room we were given was filthy beyond belief. There was urine in the bathroom, used towels left behind, a refrigerator full of dirt and grime, and dust covering every surface. What shocked me the most was the amount of mold in the room, which made the environment feel unhealthy and unsafe.\n\nThis was an extremely unpleasant and stressful experience, and it is unacceptable for any hotel to rent out a room in such condition. Cleanliness and basic hygiene standards were completely ignored.\n\nI strongly recommend avoiding this hotel and booking elsewhere.",
+   "text_en": "Absolutely the worst hotel I have ever stayed in. The room we were given was filthy beyond belief. There was urine in the bathroom, used towels left behind, a refrigerator full of dirt and grime, and dust covering every surface. What shocked me the most was the amount of mold in the room, which made the environment feel unhealthy and unsafe.\n\nThis was an extremely unpleasant and stressful experience, and it is unacceptable for any hotel to rent out a room in such condition. Cleanliness and basic hygiene standards were completely ignored.\n\nI strongly recommend avoiding this hotel and booking elsewhere.",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-06-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOVmNUWkpZVlExWDJ4YU1FTjBjVEJQVkVOMWIyYxAB!2m1!1s0x0:0xcfc486f040ec0d64!3m1!1s2@1:CAIQACodChtycF9oOkNVcTZJYVQ1X2xaMEN0cTBPVEN1b2c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kbGRXRTNUMHd4U21OdlYzZFBVRFJNV1VFMlgyYxAB",
+   "stars": 1,
+   "text": "Missunderstanding!!! Unbelievable that it is allowed to have a hotel under this address! It is above the night club and it was VERY noisy all night long!!!!!",
+   "text_en": "Missunderstanding!!! Unbelievable that it is allowed to have a hotel under this address! It is above the night club and it was VERY noisy all night long!!!!!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kbGRXRTNUMHd4U21OdlYzZFBVRFJNV1VFMlgyYxAB!2m1!1s0x0:0xcfc486f040ec0d64!3m1!1s2@1:CAIQACodChtycF9oOndldWE3T0wxSmNvV3dPUDRMWUE2X2c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTURvXzRQMFVREAE",
+   "stars": null,
+   "text": "I was very excited for my first trip to Greece and after having coming back from Paros and spending our last few days in Athens I was recommended this hotel from a friend.  The location of the hotel is great and the price was fantastic.  However where we save a few bucks i am not sure it was worth some of the frustrations.   We checked in Friday May 10th, the man at counter was nice. But....  the girl over the weekend, Aurela needs a good customer service lesson or get a job behind the scenes.  totally rude and not helpful.  Noise in the rooms is beyond loud.  ask to change rooms she said no.  they said the windows are triple paned but the windows in the stairway on the second and fifth floor (didnt notice 3rd and 4th) do not close shut so no matter how thick the rooms windows are its a small hotel and with windows that are open the sound is getting in.  Our shower in room 202 flooded at 9:30pm, no guest service attendant works after 9am, we left early in the morning for a tour and when i got back the water drained overnight but immediately flooded again.  i had to go tell Aurela and she came up with screwdriver, they have no plunger.  she twisted the screwdriver in the drain a bit and said it was clogged and moved us to another room which we had to pack up and move 3 floors up.  which is what i asked for the day before and she said no.  We ended up missing our last night  dinner at a rooftop restaurant.  she offered really nothing, i mentioned we were going to miss out dinner and i had to ask if she could make us another one.  The best thing about the hotel is Overoll the croissant place down below.  The Vault advertises as luxury, the building is cool but the rooms are basic and the guest experience is budget level.  I emailed the manager hoping he would make things right, the noise and clogged drains happen, i can deal with that but Aurela's professionalism and making us feel like an inconvenience is unacceptable.",
+   "text_en": "I was very excited for my first trip to Greece and after having coming back from Paros and spending our last few days in Athens I was recommended this hotel from a friend.  The location of the hotel is great and the price was fantastic.  However where we save a few bucks i am not sure it was worth some of the frustrations.   We checked in Friday May 10th, the man at counter was nice. But....  the girl over the weekend, Aurela needs a good customer service lesson or get a job behind the scenes.  totally rude and not helpful.  Noise in the rooms is beyond loud.  ask to change rooms she said no.  they said the windows are triple paned but the windows in the stairway on the second and fifth floor (didnt notice 3rd and 4th) do not close shut so no matter how thick the rooms windows are its a small hotel and with windows that are open the sound is getting in.  Our shower in room 202 flooded at 9:30pm, no guest service attendant works after 9am, we left early in the morning for a tour and when i got back the water drained overnight but immediately flooded again.  i had to go tell Aurela and she came up with screwdriver, they have no plunger.  she twisted the screwdriver in the drain a bit and said it was clogged and moved us to another room which we had to pack up and move 3 floors up.  which is what i asked for the day before and she said no.  We ended up missing our last night  dinner at a rooftop restaurant.  she offered really nothing, i mentioned we were going to miss out dinner and i had to ask if she could make us another one.  The best thing about the hotel is Overoll the croissant place down below.  The Vault advertises as luxury, the building is cool but the rooms are basic and the guest experience is budget level.  I emailed the manager hoping he would make things right, the noise and clogged drains happen, i can deal with that but Aurela's professionalism and making us feel like an inconvenience is unacceptable.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-05-17",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g189400-d24865061-r951272191?m=68573&staydates=2026_12_13_2026_12_14&uguests=1_2_0&supdv=desktop&supuc=GR&supul=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SRFExZFNiMkZqWkROZlExZERRa3h4UWpndFZrRRAB",
+   "stars": 1,
+   "text": "Great location, and friendly staff, but 1) there’s a popular nightclub right across. (I tried to post a video of the noise level at 2am but unable to for some reason). 2) The bed had a sweaty smell.  3) I had to throw away my toothbrush after seeing a bug on it. 4) The aircon vent looked really dusty, I chose not to switch it on. 5) Thin wire hangers which you would not want to hang anything on. 6) slow WiFi you couldn’t download an episode of Netflix.\nIt’s a 2-star place - don’t expect clean crisp white towels or nice amenities. In fact, very low grade soap is provided.",
+   "text_en": "Great location, and friendly staff, but 1) there’s a popular nightclub right across. (I tried to post a video of the noise level at 2am but unable to for some reason). 2) The bed had a sweaty smell.  3) I had to throw away my toothbrush after seeing a bug on it. 4) The aircon vent looked really dusty, I chose not to switch it on. 5) Thin wire hangers which you would not want to hang anything on. 6) slow WiFi you couldn’t download an episode of Netflix.\nIt’s a 2-star place - don’t expect clean crisp white towels or nice amenities. In fact, very low grade soap is provided.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25SRFExZFNiMkZqWkROZlExZERRa3h4UWpndFZrRRAB!2m1!1s0x0:0xcfc486f040ec0d64!3m1!1s2@1:CAIQACodChtycF9oOnRDQ1dSb2FjZDNfQ1dDQkxxQjgtVkE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CM1FrRTNiREF3Um5sM2JVRTNVV1F6WDFkVlZIYxAB",
+   "stars": 2,
+   "text": "This was the worst hotel experience I have ever had, including stays at 3-star hotels. The maintenance issues, excessive noise, and poor handling of requests for assistance made the stay extremely disappointing.\n\nOn the way to the hotel, during protests and road closures in Athens, I asked for help with driving directions. The hotel directed me to a blocked road. After informing them of the closures and asking for assistance, I received a reply only about 40 minutes later, asking when I would arrive, without offering any assistance.\n\nWe stayed in two rooms. Upon arrival, there was no toilet paper, and the second room had a flickering light and a leak under the sink. In addition, noise from the pub continued past 1:00 AM, followed by noise from a neighboring room from around 1:30 AM, despite the hotel's claims of soundproofing, including between rooms.\n\nThere is no one available to assist at the hotel after 9:00 PM, so guests have to wait until morning. After a terrible night's sleep, I asked to cancel the remaining nights, but reception directed me to Booking.com. After contacting them, it turned out that the hotel's approval was also required. Reception could neither explain how to move the request forward nor refer me to a manager. Eventually, the hotel refused the cancellation, claiming that the issues had been resolved, even though nobody had contacted me to verify this, and I was standing at the reception desk at the time.\n\nIt was only in the afternoon that I was offered a move to a higher floor, with no option to cancel the remaining nights. I reluctantly accepted. The noise from the neighboring room was no longer an issue, but outside noise continued. On the third night, the window would not close, and the outside noise was unbearable. Once again, nobody was available to help. Only the following morning was I told that the hotel was aware of the problem and that the window had to be slammed unusually hard to close it.\n\nI am giving the hotel two stars instead of 1 because there was some attempt to address the problems, and I received a refund of approximately 20% of the total cost. However, I would have preferred to cancel the remaining nights given the experience I had.",
+   "text_en": "This was the worst hotel experience I have ever had, including stays at 3-star hotels. The maintenance issues, excessive noise, and poor handling of requests for assistance made the stay extremely disappointing.\n\nOn the way to the hotel, during protests and road closures in Athens, I asked for help with driving directions. The hotel directed me to a blocked road. After informing them of the closures and asking for assistance, I received a reply only about 40 minutes later, asking when I would arrive, without offering any assistance.\n\nWe stayed in two rooms. Upon arrival, there was no toilet paper, and the second room had a flickering light and a leak under the sink. In addition, noise from the pub continued past 1:00 AM, followed by noise from a neighboring room from around 1:30 AM, despite the hotel's claims of soundproofing, including between rooms.\n\nThere is no one available to assist at the hotel after 9:00 PM, so guests have to wait until morning. After a terrible night's sleep, I asked to cancel the remaining nights, but reception directed me to Booking.com. After contacting them, it turned out that the hotel's approval was also required. Reception could neither explain how to move the request forward nor refer me to a manager. Eventually, the hotel refused the cancellation, claiming that the issues had been resolved, even though nobody had contacted me to verify this, and I was standing at the reception desk at the time.\n\nIt was only in the afternoon that I was offered a move to a higher floor, with no option to cancel the remaining nights. I reluctantly accepted. The noise from the neighboring room was no longer an issue, but outside noise continued. On the third night, the window would not close, and the outside noise was unbearable. Once again, nobody was available to help. Only the following morning was I told that the hotel was aware of the problem and that the window had to be slammed unusually hard to close it.\n\nI am giving the hotel two stars instead of 1 because there was some attempt to address the problems, and I received a refund of approximately 20% of the total cost. However, I would have preferred to cancel the remaining nights given the experience I had.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CM1FrRTNiREF3Um5sM2JVRTNVV1F6WDFkVlZIYxAB!2m1!1s0x0:0xcfc486f040ec0d64!3m1!1s2@1:CAIQACodChtycF9oOnB3QkE3bDAwRnl3bUE3UWQzX1dVVHc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKa1VuRllVSGQ2VVZkSWEwMDRlbmhGZWtsTFZGRRAB",
+   "stars": 5,
+   "text": "Great stay at this beautiful hotel. Great position to visit Atina. A great thank to Elena, the girl that received us and helped in our necessity ! Many thanks!",
+   "text_en": "Great stay at this beautiful hotel. Great position to visit Atina. A great thank to Elena, the girl that received us and helped in our necessity ! Many thanks!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKa1VuRllVSGQ2VVZkSWEwMDRlbmhGZWtsTFZGRRAB!2m1!1s0x0:0xcfc486f040ec0d64!3m1!1s2@1:CAIQACodChtycF9oOlJkUnFYUHd6UVdIa004enhFeklLVFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VON1pwc0NIMUo3aHVnRRAB",
+   "stars": null,
+   "text": "I just had a one night stay here in the heart of Athens and loved it.  My room was modern, clean and spacious, with a super comfortable bed with good quality sheets, pillows and towels.    The shower cubicle was roomy with good fittings and water pressure.  The receptionist on the front desk was lovely - helpful, always with a smile.  I wouldnt hestitate to come back here.",
+   "text_en": "I just had a one night stay here in the heart of Athens and loved it.  My room was modern, clean and spacious, with a super comfortable bed with good quality sheets, pillows and towels.    The shower cubicle was roomy with good fittings and water pressure.  The receptionist on the front desk was lovely - helpful, always with a smile.  I wouldnt hestitate to come back here.",
+   "language": "en",
+   "date_relative": "10 months ago",
+   "date": "2026-01-30",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g189400-d24865061-r1047969723?m=68573&staydates=2026_12_13_2026_12_14&uguests=1_2_0&supdv=unknown&supuc=GR&supul=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VOX0k0Zi1xMkxyakRnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tOVmNUWkpZVlExWDJ4YU1FTjBjVEJQVkVOMWIyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25kbGRXRTNUMHd4U21OdlYzZFBVRFJNV1VFMlgyYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnTURvXzRQMFVREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT25SRFExZFNiMkZqWkROZlExZERRa3h4UWpndFZrRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25CM1FrRTNiREF3Um5sM2JVRTNVV1F6WDFkVlZIYxAB",
+   "ChZDSUhNMG9nS0VOX0k0Zi1xMkxyakRnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tOVmNUWkpZVlExWDJ4YU1FTjBjVEJQVkVOMWIyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKa1VuRllVSGQ2VVZkSWEwMDRlbmhGZWtsTFZGRRAB",
+   "ChdDSUhNMG9nS0VON1pwc0NIMUo3aHVnRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.383485+00:00"
+}

@@ -1,0 +1,173 @@
+{
+ "feature_id": "0x14a1bd3b63fa6f29:0x2ed50d71c9f98dff",
+ "place_id": "ChIJKW_6Yzu9oRQR_435yXEN1S4",
+ "cid": "3374618278155095551",
+ "kgmid": "/g/11gzytk66",
+ "name": "Polytaridis, J., Sons & Co. E.E.",
+ "category": "Shopping mall",
+ "categories": [
+  "Shopping mall",
+  "Novelty store",
+  "Wholesale jeweler"
+ ],
+ "address": "Miltiadou 7, Athina 105 60",
+ "address_local": "Μιλτιάδου 7, Αθήνα 105 60",
+ "lat": 37.978662899999996,
+ "lng": 23.7294575,
+ "distance_m": 32.2,
+ "rating": 5,
+ "review_count": 29,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b63fa6f29:0x2ed50d71c9f98dff?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=3374618278155095551",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "vpH12xeKCBiu8I79aakqTw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97868575430706,
+  "pano_lng": 23.72948413738555,
+  "heading": 222.5078,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vpH12xeKCBiu8I79aakqTw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=222.5078&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 3.5,
+  "bearing_pano_to_place": 222.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vpH12xeKCBiu8I79aakqTw&heading=222.5&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 3.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: shop,store"
+  ]
+ },
+ "found_by": [
+  "jewelry store",
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 28
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBNzRUb2tRRRAB",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "9 years ago",
+   "date": "2017-05-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURBNzRUb2tRRRAB!2m1!1s0x0:0x2ed50d71c9f98dff!3m1!1s2@1:CIHM0ogKEICAgIDA74TokQE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kSk1WUllSMDUyVlZGQ1JqWkVkVU5JWWsxV2QxRRAB",
+   "stars": 5,
+   "text": "Απίθανο κατάστημα και εκπληκτική εξυπηρέτηση!!!!!Είναι σαν να ταξιδεύεις σε διάφορά μέρη του πλανήτη συναντώντας μοναδικά πράγματα άλλων πολιτισμών!!!!!!! Είναι ένα ταξίδι σε χρώματα, μυρωδιές και καταπληκτικές υφές!!!!!!",
+   "text_en": "Amazing store and amazing service!!!!! It's like traveling to different parts of the planet encountering unique things from other cultures!!!!!!! It's a journey of colors, smells and amazing textures!!!!!!",
+   "language": "el",
+   "date_relative": "6 months ago",
+   "date": "2026-05-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kSk1WUllSMDUyVlZGQ1JqWkVkVU5JWWsxV2QxRRAB!2m1!1s0x0:0x2ed50d71c9f98dff!3m1!1s2@1:CAIQACodChtycF9oOndJMVRYR052VVFCRjZEdUNIYk1Wd1E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2bnAtQ213RRAB",
+   "stars": 5,
+   "text": "Μέσα σε μια μικρή στοά ενός στενού δρόμου (Μιλτιάδου 7), δύσκολο να το δεις, πολύ εύκολο να το προσπεράσεις, να ναι καλά η ιστοσελίδα τους που με οδήγησε εκει.\nΚι εκεί που βλέπεις μια σχετικά φορτωμένη βιτρίνα και λες αντε... ας μπω... παθαινεις πολιτισμικό σοκ.\nΑπίστευτα οργανωμένο κατάστημα, ανά ράφι, ανά προϊόν, ανά πάγκο κλπ.\nΚαταπληκτικοί άνθρωποι, απ το ενδιαφέρον τους δε ξεχώριζα ποιος είναι πχ ο ιδιοκτήτης και ποιοί οι εργαζόμενοι.\nΠήγα να αγοράσω μια δερμάτινη καπνοσακούλα κι εκτός του ότι είχαν πάνω απο 100 ετοιμοπαράδοτες σε απίστευτη ποικιλία σχεδίων και τύπων μου άνοιξαν και τουλάχιστον 15.\nΑποτέλεσμα;\nΑγόρασα ΧΕΙΡΟΠΟΙΗΤΗ ΔΕΡΜΑΤΙΝΗ καπνοσακούλα με μόλις 20 ευρώ.\nΤι να πω;\nΘα ξαναπάω;\nΣίγουρα!\nΤο συστήνω;\nΑΝΕΠΙΦΥΛΑΚΤΑ!!!",
+   "text_en": "Inside a small arcade on a narrow street (Miltiadou 7), hard to see, very easy to pass by, it must have been their website that led me there.\nAnd there when you see a relatively busy window and say, hey... let me go in... you get a culture shock.\nIncredibly organized store, by shelf, by product, by counter, etc.\nAmazing people, from their interest I couldn't tell who the owner was, for example, and who the employees were.\nI went to buy a leather tobacco pouch and apart from the fact that they had over 100 ready-to-deliver in an incredible variety of designs and types, they also opened at least 15 for me.\nResult?\nI bought a HANDMADE LEATHER tobacco pouch for just 20 euros.\nWhat can I say?\nWill I go again?\nDefinitely!\nDo I recommend it?\nUNRESERVED!!!",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-09-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQ2bnAtQ213RRAB!2m1!1s0x0:0x2ed50d71c9f98dff!3m1!1s2@1:CIHM0ogKEICAgID6np-CmwE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Μας συγκινούν πάντα όλες οι αυθόρμητες κριτικές! Αλλά η συγκεκριμένη θα μείνει ανεξίτηλη στο χρόνο και δε θα την ξεχάσουμε ποτέ! Νιώθουμε απέραντη ευγνωμοσύνη διαβάζοντας τόσο καλά λόγια, αλλά και ικανοποίηση για όλες αυτές τις λεπτομέρειές, που νομίζαμε ότι δεν τις προσέχει κανείς,  ΕΥΧΑΡΙΣΤΟΥΜΕ!",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VKdWV2YW5tNG9pQzlRRRAB",
+   "stars": 5,
+   "text": "Πολύ μεγάλη ποικιλία σε αξεσουάρ, σίγουρα θα βρεις αυτό που ψάχνεις, εξαιρετική εξυπηρέτηση!!",
+   "text_en": "Very wide variety of accessories, you will definitely find what you are looking for, excellent service!!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-05-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VKdWV2YW5tNG9pQzlRRRAB!2m1!1s0x0:0x2ed50d71c9f98dff!3m1!1s2@1:CIHM0ogKEJuevanm4oiC9QE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBZ3N6SW9RRRAB",
+   "stars": 5,
+   "text": "Βρήκα μία μεγάλη ποικιλία σπάνιων και αυθεντικών προϊόντων και υλικών από όλα τα μέρη του κόσμου για τις ιδέες και τις δημιουργίες μου. Πολύ φιλικό περιβάλλον, καλές τιμές και άψογη εξυπηρέτηση!",
+   "text_en": "I found a wide variety of rare and authentic products and materials from all over the world for my ideas and creations. Very friendly environment, good prices and excellent service!",
+   "language": "el",
+   "date_relative": "9 years ago",
+   "date": "2017-03-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURBZ3N6SW9RRRAB!2m1!1s0x0:0x2ed50d71c9f98dff!3m1!1s2@1:CIHM0ogKEICAgIDAgszIoQE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNxdDh1X2lRRRAB",
+   "stars": 5,
+   "text": "Ο ιδιοκτήτης και οι συνεργάτες του είναι πάρα πολύ εξυπηρετικοί και η επιχείρηση έχει μεγάλο αποθέματα από υλικά για κοσμήματα και πάρα πολλούς κρυμμένους θησαυρούς για όποιον ξέρει και είναι απαιτητικός πελάτης. Εγώ φεύγω πάντα απόλυτα ευχαριστημένη.",
+   "text_en": "The owner and his associates are very helpful and the business has a large stock of jewelry materials and many hidden treasures for anyone in the know and is a demanding customer. I always leave completely satisfied.",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-06-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNxdDh1X2lRRRAB!2m1!1s0x0:0x2ed50d71c9f98dff!3m1!1s2@1:CIHM0ogKEICAgICqt8u_iQE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Ευχαριστούμε!",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSURBNzRUb2tRRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25kSk1WUllSMDUyVlZGQ1JqWkVkVU5JWWsxV2QxRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUQ2bnAtQ213RRAB",
+   "ChdDSUhNMG9nS0VKdWV2YW5tNG9pQzlRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURBZ3N6SW9RRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25kSk1WUllSMDUyVlZGQ1JqWkVkVU5JWWsxV2QxRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUQ2bnAtQ213RRAB",
+   "ChdDSUhNMG9nS0VKdWV2YW5tNG9pQzlRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURBZ3N6SW9RRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNxdDh1X2lRRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.363085+00:00"
+}

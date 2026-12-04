@@ -1,0 +1,219 @@
+{
+ "feature_id": "0x14a1bd3b6559ab61:0xe4da18e67110b926",
+ "place_id": "ChIJYatZZTu9oRQRJrkQceYY2uQ",
+ "cid": "16490520363588958502",
+ "kgmid": "/g/11b6rvb7dh",
+ "name": "The Clumsies",
+ "category": "Bar",
+ "categories": [
+  "Bar",
+  "Cocktail bar"
+ ],
+ "address": "Praxitelous 30, Athina 105 61",
+ "address_local": "Πραξιτέλους 30, Αθήνα 105 61",
+ "lat": 37.9789356,
+ "lng": 23.7297603,
+ "distance_m": 68.3,
+ "rating": 4.5,
+ "review_count": 8991,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b6559ab61:0xe4da18e67110b926?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=16490520363588958502",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "CIHM0ogKEICAgID44LyUOg",
+  "pano_type_code": 10,
+  "pano_lat": 37.97900186319705,
+  "pano_lng": 23.729976428889334,
+  "heading": 248.73444,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLely64HytXhy_zqs7GYdtE5p2-XQPVg7g7njD_t83xtvwG8lZnn5_epUVJLoVIbPDD5FNiVu5QEYvJEENvjv1uIhtW5e8N1regQLEpJLd-g0pY3wuog2xpXTIDWfJGPoYL8lmjp=w114-h120-k-no-pi0-ya263.21362-ro-0-fo100",
+  "label": "Street View",
+  "pano_distance_m": 20.3,
+  "bearing_pano_to_place": 248.7,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgID44LyUOg&heading=248.7&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 20.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: bar"
+  ]
+ },
+ "found_by": [
+  "bar",
+  "cocktail bar",
+  "ice cream"
+ ],
+ "star_distribution": {
+  "1": 222,
+  "2": 209,
+  "3": 618,
+  "4": 1878,
+  "5": 6064
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201bE1XMDRSSHBaUmpKSlQzcDRXR1JmV1V4VFVtYxAB",
+   "stars": 1,
+   "text": "I’ve never been to such a pretentious place. It feels completely overhyped on social media. I got the impression that the attention and service guests receive depend on how they look and dress. Athens has plenty of far better venues that are more deserving of a spot in the top 50. Save your time and go somewhere that actually makes you feel welcome.",
+   "text_en": "I’ve never been to such a pretentious place. It feels completely overhyped on social media. I got the impression that the attention and service guests receive depend on how they look and dress. Athens has plenty of far better venues that are more deserving of a spot in the top 50. Save your time and go somewhere that actually makes you feel welcome.",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201bE1XMDRSSHBaUmpKSlQzcDRXR1JmV1V4VFVtYxAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOm5lMW04RHpZRjJJT3p4WGRfWUxTUmc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sUlUzbFNZMFZ3VWswNVNXOWtTMDFUZWxOcFpFRRAB",
+   "stars": 1,
+   "text": "We visited this place for the second time. During our first visit, although it was quite noisy, the cocktails and service were good, which is why we decided to return. Unfortunately, our second visit was an absolute disaster.\nWe went during a heatwave. Half of the venue was noticeably hotter and stuffier than the other half. Despite there being open tables throughout the venue, we were directed to sit in the hottest section. When we politely asked if we could be seated in the cooler area, the first waiter called over a second waiter.\nThe second waiter arrived visibly angry and, without saying a single word to us, aggressively kicked a stool in our direction, which hit my wife's feet. What made matters worse was that no one from the staff apologized; they acted as if this behavior was completely normal.\nWe felt threatened and completely disrespected, so we left immediately. Extremely unprofessional, rude, and hostile behavior. We will definitely not be returning.",
+   "text_en": "We visited this place for the second time. During our first visit, although it was quite noisy, the cocktails and service were good, which is why we decided to return. Unfortunately, our second visit was an absolute disaster.\nWe went during a heatwave. Half of the venue was noticeably hotter and stuffier than the other half. Despite there being open tables throughout the venue, we were directed to sit in the hottest section. When we politely asked if we could be seated in the cooler area, the first waiter called over a second waiter.\nThe second waiter arrived visibly angry and, without saying a single word to us, aggressively kicked a stool in our direction, which hit my wife's feet. What made matters worse was that no one from the staff apologized; they acted as if this behavior was completely normal.\nWe felt threatened and completely disrespected, so we left immediately. Extremely unprofessional, rude, and hostile behavior. We will definitely not be returning.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sUlUzbFNZMFZ3VWswNVNXOWtTMDFUZWxOcFpFRRAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOnlRU3lSY0VwUk05SW9kS01TelNpZEE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s0eWNHZzNhbXh1T0U5MWExaFdiMDVxV1dkM2RYYxAB",
+   "stars": 1,
+   "text": "The worst bar ever!! The welcome was terrible, the staff even worse, the cocktails had no taste or distinctive character, almost like a rushed job with no presentation whatsoever. They were bland and extremely expensive—a disgrace! I advise you to find another place.\n\nWhat's more, here's what you see at the entrance of their bar\n\nIt's a disgrace for you to let this happen again; I'll never set foot in your house again.",
+   "text_en": "The worst bar ever!! The welcome was terrible, the staff even worse, the cocktails had no taste or distinctive character, almost like a rushed job with no presentation whatsoever. They were bland and extremely expensive—a disgrace! I advise you to find another place.\n\nWhat's more, here's what you see at the entrance of their bar\n\nIt's a disgrace for you to let this happen again; I'll never set foot in your house again.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s0eWNHZzNhbXh1T0U5MWExaFdiMDVxV1dkM2RYYxAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOk4ycGg3amxuOE91a1hWb05qWWd3dXc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxaGQzSmpXa0ZMT0RsUGVITkxVSFIyUjNKalpWRRAB",
+   "stars": 1,
+   "text": "The ONLY bad experience in all of my 12 days in Greece picture this  an empty bar\n2 couples seated at the bar (I am one of the couples) one couple at a bar table.   we were at a table at first order there and got service we left the table to sit at the bar it was evident after waiting 10mins THEY were not interested in serving.  The bartender cleaned, refill syrup bottles washed jiggers stocked glasses then quickly asked if we had water and gave two glasses and ran away he proceeded to organize TOOTHPICKS, walked in front of me NUMEROUS times no eye contact as if we were not there. 2 Bartenders\n2 servers 2 couples one person seems like a GM not sure and NO DRINKS all could careless and showed no interest in serving.  If a zero was possible I would leave it and to let you know I am so upset I will post this review MULTIPLE TIMES until I’m over it",
+   "text_en": "The ONLY bad experience in all of my 12 days in Greece picture this  an empty bar\n2 couples seated at the bar (I am one of the couples) one couple at a bar table.   we were at a table at first order there and got service we left the table to sit at the bar it was evident after waiting 10mins THEY were not interested in serving.  The bartender cleaned, refill syrup bottles washed jiggers stocked glasses then quickly asked if we had water and gave two glasses and ran away he proceeded to organize TOOTHPICKS, walked in front of me NUMEROUS times no eye contact as if we were not there. 2 Bartenders\n2 servers 2 couples one person seems like a GM not sure and NO DRINKS all could careless and showed no interest in serving.  If a zero was possible I would leave it and to let you know I am so upset I will post this review MULTIPLE TIMES until I’m over it",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxaGQzSmpXa0ZMT0RsUGVITkxVSFIyUjNKalpWRRAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOk1hd3JjWkFLODlPeHNLUHR2R3JjZVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xBdGFGbHpWMVV5ZFVseVFVUklNbmhDY21aT1YwRRAB",
+   "stars": 1,
+   "text": "The kind of bar I'd like to avoid. Pretentious, very overpriced and terrible atmosphere.\n(€12 for one drink)\nIf you want to feel like you're being watched by staff, getting controlled and getting served last: come here.\nThis is the first time I've rated anywhere low but it had to be done. Terrible.",
+   "text_en": "The kind of bar I'd like to avoid. Pretentious, very overpriced and terrible atmosphere.\n(€12 for one drink)\nIf you want to feel like you're being watched by staff, getting controlled and getting served last: come here.\nThis is the first time I've rated anywhere low but it had to be done. Terrible.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xBdGFGbHpWMVV5ZFVseVFVUklNbmhDY21aT1YwRRAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOlAtaFlzV1UydUlyQURIMnhCcmZOV0E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkbGRscFFiUzF0T0c5dFZ6ZFRNbmcwYTB0aU4wRRAB",
+   "stars": 4,
+   "text": "Great bar indeed but it feels you’ve gotta be speaking Greek / be local to get total engagement from bar staff. No surprises here (it’s same everywhere). But I expected a better old fashioned whisky at a top 50 bar. Small cubes of ice are a NO go for old fashioned.",
+   "text_en": "Great bar indeed but it feels you’ve gotta be speaking Greek / be local to get total engagement from bar staff. No surprises here (it’s same everywhere). But I expected a better old fashioned whisky at a top 50 bar. Small cubes of ice are a NO go for old fashioned.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkbGRscFFiUzF0T0c5dFZ6ZFRNbmcwYTB0aU4wRRAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOkdldlpQbS1tOG9tVzdTMng0a0tiN0E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205b1VuSlVVamN3YjB4MkxURldRamN3VW5RM1dYYxAB",
+   "stars": 5,
+   "text": "As one of the top rated bars in the world, food and drink were top notch.  Drinks were expertly prepared with perfect presentation and balance.  Beef tartar rivaled any high end restaurant I have experienced, and better than some at that.  Vibe was perfect, and a must see in my opinion.",
+   "text_en": "As one of the top rated bars in the world, food and drink were top notch.  Drinks were expertly prepared with perfect presentation and balance.  Beef tartar rivaled any high end restaurant I have experienced, and better than some at that.  Vibe was perfect, and a must see in my opinion.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205b1VuSlVVamN3YjB4MkxURldRamN3VW5RM1dYYxAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOm9oUnJUUjcwb0x2LTFWQjcwUnQ3WXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1RlkzRjVaMGwyYWpkRmRHSTFNa1JIVUVwMGRXYxAB",
+   "stars": 5,
+   "text": "Stopped in on a Sunday evening, and it was very busy! Waited a while and eventually able to find a seat at the bar.\n\nWe ordered several cocktails and loved all our drinks! Service was incredibly friendly and attentive. Bathrooms on site.\n\n-Catching a Falling Star (SO good!)\n-Mediterranean Gimlet\n-Changing Seasons",
+   "text_en": "Stopped in on a Sunday evening, and it was very busy! Waited a while and eventually able to find a seat at the bar.\n\nWe ordered several cocktails and loved all our drinks! Service was incredibly friendly and attentive. Bathrooms on site.\n\n-Catching a Falling Star (SO good!)\n-Mediterranean Gimlet\n-Changing Seasons",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1RlkzRjVaMGwyYWpkRmRHSTFNa1JIVUVwMGRXYxAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOk5FY3F5Z0l2ajdFdGI1MkRHUEp0dWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psTFVFNXZYM1pHYW00M2JuRlBTMnRTY0VOWVRrRRAB",
+   "stars": 5,
+   "text": "We visited The Clumsies on Sunday afternoon with a party of five and had an incredible experience. We sat at the bar, where Alexander and Theo took wonderful care of us.\n\nThe cocktails they recommended were truly next level. They took the time to ask what each of us enjoyed and created recommendations that perfectly matched our tastes. Their knowledge, creativity, and friendly service made the experience even more memorable.\n\nIf you’re visiting Athens, The Clumsies is an absolute must. Whether you’re a cocktail enthusiast or just looking for a great atmosphere and exceptional hospitality, this is a place you won’t want to miss.",
+   "text_en": "We visited The Clumsies on Sunday afternoon with a party of five and had an incredible experience. We sat at the bar, where Alexander and Theo took wonderful care of us.\n\nThe cocktails they recommended were truly next level. They took the time to ask what each of us enjoyed and created recommendations that perfectly matched our tastes. Their knowledge, creativity, and friendly service made the experience even more memorable.\n\nIf you’re visiting Athens, The Clumsies is an absolute must. Whether you’re a cocktail enthusiast or just looking for a great atmosphere and exceptional hospitality, this is a place you won’t want to miss.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psTFVFNXZYM1pHYW00M2JuRlBTMnRTY0VOWVRrRRAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOjlLUE5vX3ZGam43bnFPS2tScENYTkE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twSlNraFZXVjlsTm05RE0xaFBjREpzV1haZlkxRRAB",
+   "stars": 4,
+   "text": "I visited during the week; the street itself is undergoing renovations. I sat at the bar, and the bartender was very professional. The food was mediocre or worse—it looked good, but unfortunately, it wasn't quite up to par, though it was worth the price. You can't go wrong with the beer...",
+   "text_en": "I visited during the week; the street itself is undergoing renovations. I sat at the bar, and the bartender was very professional. The food was mediocre or worse—it looked good, but unfortunately, it wasn't quite up to par, though it was worth the price. You can't go wrong with the beer...",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twSlNraFZXVjlsTm05RE0xaFBjREpzV1haZlkxRRAB!2m1!1s0x0:0xe4da18e67110b926!3m1!1s2@1:CAIQACodChtycF9oOkpJSkhVWV9lNm9DM1hPcDJsWXZfY1E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT201bE1XMDRSSHBaUmpKSlQzcDRXR1JmV1V4VFVtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sUlUzbFNZMFZ3VWswNVNXOWtTMDFUZWxOcFpFRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s0eWNHZzNhbXh1T0U5MWExaFdiMDVxV1dkM2RYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2sxaGQzSmpXa0ZMT0RsUGVITkxVSFIyUjNKalpWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xBdGFGbHpWMVV5ZFVseVFVUklNbmhDY21aT1YwRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkbGRscFFiUzF0T0c5dFZ6ZFRNbmcwYTB0aU4wRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT205b1VuSlVVamN3YjB4MkxURldRamN3VW5RM1dYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s1RlkzRjVaMGwyYWpkRmRHSTFNa1JIVUVwMGRXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2psTFVFNXZYM1pHYW00M2JuRlBTMnRTY0VOWVRrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2twSlNraFZXVjlsTm05RE0xaFBjREpzV1haZlkxRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.387750+00:00"
+}

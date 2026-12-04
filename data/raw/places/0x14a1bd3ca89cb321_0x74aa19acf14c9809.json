@@ -1,0 +1,210 @@
+{
+ "feature_id": "0x14a1bd3ca89cb321:0x74aa19acf14c9809",
+ "place_id": "ChIJIbOcqDy9oRQRCZhM8awZqnQ",
+ "cid": "8406559885013850121",
+ "kgmid": "/g/11c0rbb5j3",
+ "name": "Makkah Silver House",
+ "category": "Jewelry store",
+ "categories": [
+  "Jewelry store",
+  "Fashion accessories store"
+ ],
+ "address": "Agiou Markou 15, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 15, Αθήνα 105 60",
+ "lat": 37.9784679,
+ "lng": 23.7290879,
+ "distance_m": 16.4,
+ "rating": 4.9,
+ "review_count": 66,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3ca89cb321:0x74aa19acf14c9809?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8406559885013850121",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "1TQIawShu-755pTbXEaLAw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97851650877904,
+  "pano_lng": 23.729101072177823,
+  "heading": 192.04243,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=1TQIawShu-755pTbXEaLAw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=192.04243&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.5,
+  "bearing_pano_to_place": 192.1,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1TQIawShu-755pTbXEaLAw&heading=192.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops",
+  "jewelry store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 1,
+  "3": 1,
+  "4": 1,
+  "5": 63
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURheUttQVR3EAE",
+   "stars": 2,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "5 years ago",
+   "date": "2021-08-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURheUttQVR3EAE!2m1!1s0x0:0x74aa19acf14c9809!3m1!1s2@1:CIHM0ogKEICAgIDayKmATw%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We appreciate the rating! Do you mind telling us more about your experience in our store and how could we improve our services? Thank you and we wish to see you again soon.\n\nMakkah Silver House",
+    "date_relative": "5 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNHc08zWjJnRRAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "5 years ago",
+   "date": "2021-10-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNHc08zWjJnRRAB!2m1!1s0x0:0x74aa19acf14c9809!3m1!1s2@1:CIHM0ogKEICAgICGsO3Z2gE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thanks for visiting our store! We look forward to seeing you again!",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURNaWItVzlnRRAB",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "6 years ago",
+   "date": "2020-01-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURNaWItVzlnRRAB!2m1!1s0x0:0x74aa19acf14c9809!3m1!1s2@1:CIHM0ogKEICAgIDMib-W9gE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSQ09FUTJjbUpKUkRoVlN6RjBiRE0zWlZGNlUyYxAB",
+   "stars": 5,
+   "text": "This shop has an incredible selection of silverware and other jewellery items. I ended up buying three silver rings and I'm super happy with them. The owners are really lovely as well and really enjoyed chatting with them. Until next time :)",
+   "text_en": "This shop has an incredible selection of silverware and other jewellery items. I ended up buying three silver rings and I'm super happy with them. The owners are really lovely as well and really enjoyed chatting with them. Until next time :)",
+   "language": "en",
+   "date_relative": "4 weeks ago",
+   "date": "2026-11-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pSQ09FUTJjbUpKUkRoVlN6RjBiRE0zWlZGNlUyYxAB!2m1!1s0x0:0x74aa19acf14c9809!3m1!1s2@1:CAIQACodChtycF9oOjRCOEQ2cmJJRDhVSzF0bDM3ZVF6U2c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your wonderful comments! We hope to see you again soon! 😊🙏🏻",
+    "date_relative": "4 weeks ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkc1RXdGFXR1JRUlZkMmJ6ZG5MVFUyWms1MFJVRRAB",
+   "stars": 5,
+   "text": "Great shop! I was welcomed very warmly and got really good advice. They took their time and listened to what I wanted, without ever making me feel pressured. I'll gladly come back and can only recommend it.",
+   "text_en": "Great shop! I was welcomed very warmly and got really good advice. They took their time and listened to what I wanted, without ever making me feel pressured. I'll gladly come back and can only recommend it.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkc1RXdGFXR1JRUlZkMmJ6ZG5MVFUyWms1MFJVRRAB!2m1!1s0x0:0x74aa19acf14c9809!3m1!1s2@1:CAIQACodChtycF9oOjdsTWtaWGRQRVd2bzdnLTU2Zk50RUE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURYNUltZFZREAE",
+   "stars": 5,
+   "text": "One of the best places in Athens to buy silver jewellery, and my personal favorite! The selection is vast and you can find some truly unique pieces. The prices are very fair, and they occasionally offer discounts. The owners are both helpful and friendly, making it a must-visit silver paradise!",
+   "text_en": "One of the best places in Athens to buy silver jewellery, and my personal favorite! The selection is vast and you can find some truly unique pieces. The prices are very fair, and they occasionally offer discounts. The owners are both helpful and friendly, making it a must-visit silver paradise!",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-10-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURYNUltZFZREAE!2m1!1s0x0:0x74aa19acf14c9809!3m1!1s2@1:CIHM0ogKEICAgIDX5ImdVQ%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your kind words Olga. We hope to see you again soon! ❣️",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGMVdGOVJhRk5NVlRCeVMzcE1VbEp3VW5aWGRrRRAB",
+   "stars": 5,
+   "text": "I was searching for a silver ring for men for so long and finally found here over 50+ models. This silver shop has everything u can imagine. Loved it.",
+   "text_en": "I was searching for a silver ring for men for so long and finally found here over 50+ models. This silver shop has everything u can imagine. Loved it.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGMVdGOVJhRk5NVlRCeVMzcE1VbEp3VW5aWGRrRRAB!2m1!1s0x0:0x74aa19acf14c9809!3m1!1s2@1:CAIQACodChtycF9oOlF1WF9RaFNMVTByS3pMUlJwUnZXdkE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for visiting us and for your kind words! We hope to see you again 😁",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aUFEwSkxWRUZVYVRSc2QxcHdaMDFrY25OT05HYxAB",
+   "stars": 5,
+   "text": "Very nice and accommodating shop owners, best prices in Athens, honest non touristy prices, huge selection, highly recommended 👌",
+   "text_en": "Very nice and accommodating shop owners, best prices in Athens, honest non touristy prices, huge selection, highly recommended 👌",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aUFEwSkxWRUZVYVRSc2QxcHdaMDFrY25OT05HYxAB!2m1!1s0x0:0x74aa19acf14c9809!3m1!1s2@1:CAIQACodChtycF9oOnZPQ0JLVEFUaTRsd1pwZ01kcnNONGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for visiting us and for your lovely comments! It means a lot to us. 🙏🏻☺️",
+    "date_relative": "4 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnSURheUttQVR3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNHc08zWjJnRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURNaWItVzlnRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pSQ09FUTJjbUpKUkRoVlN6RjBiRE0zWlZGNlUyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pkc1RXdGFXR1JRUlZkMmJ6ZG5MVFUyWms1MFJVRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pSQ09FUTJjbUpKUkRoVlN6RjBiRE0zWlZGNlUyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pkc1RXdGFXR1JRUlZkMmJ6ZG5MVFUyWms1MFJVRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURYNUltZFZREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGMVdGOVJhRk5NVlRCeVMzcE1VbEp3VW5aWGRrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25aUFEwSkxWRUZVYVRSc2QxcHdaMDFrY25OT05HYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.357295+00:00"
+}

@@ -1,0 +1,152 @@
+{
+ "feature_id": "0x14a1bd3d4a639777:0x6b017fe9f13577b5",
+ "place_id": "ChIJd5djSj29oRQRtXc18el_AWs",
+ "cid": "7710584679785920437",
+ "kgmid": "/g/1tht3n5p",
+ "name": "Lymperis Giannakopoulos O.E.",
+ "category": "Wholesale market",
+ "categories": [
+  "Wholesale market",
+  "Fabric wholesaler"
+ ],
+ "address": "Agiou Markou 11, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 11, Αθήνα 105 60",
+ "lat": 37.978355199999996,
+ "lng": 23.7291053,
+ "distance_m": 28.9,
+ "rating": 5,
+ "review_count": 21,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3d4a639777:0x6b017fe9f13577b5?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=7710584679785920437",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "R6ysIDr9bL5KYZk8EoXZ9Q",
+  "pano_type_code": 0,
+  "pano_lat": 37.97834960254349,
+  "pano_lng": 23.72919322939321,
+  "heading": 274.62924,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=R6ysIDr9bL5KYZk8EoXZ9Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=274.62924&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.7,
+  "bearing_pano_to_place": 274.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R6ysIDr9bL5KYZk8EoXZ9Q&heading=274.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.7 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: market"
+  ]
+ },
+ "found_by": [
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 21
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOVFpqVkRNMHN0VHpCQk1GTmxUMk5QWWtobVIzYxAB",
+   "stars": 5,
+   "text": "Great quality, great people",
+   "text_en": "Great quality, great people",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOVFpqVkRNMHN0VHpCQk1GTmxUMk5QWWtobVIzYxAB!2m1!1s0x0:0x6b017fe9f13577b5!3m1!1s2@1:CAIQACodChtycF9oOjNTZjVDM0stTzBBMFNlT2NPYkhmR3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25vMWJtVTBiemxtTWtGeWNGUkpXVEV0TmxsU2QxRRAB",
+   "stars": 5,
+   "text": "Εξαιρετική ποικιλία σε παραδοσιακά μαντήλια και υφάσματα, με πολύ καλή ποιότητα και αυθεντικά σχέδια. Άψογη εξυπηρέτηση!",
+   "text_en": "Excellent variety of traditional scarves and fabrics, with very good quality and authentic designs. Impeccable service!",
+   "language": "el",
+   "date_relative": "3 months ago",
+   "date": "2026-09-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25vMWJtVTBiemxtTWtGeWNGUkpXVEV0TmxsU2QxRRAB!2m1!1s0x0:0x6b017fe9f13577b5!3m1!1s2@1:CAIQACodChtycF9oOno1bmU0bzlmMkFycFRJWTEtNllSd1E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SNldGRlBhMXB4YjJRemNsazRaV2RUZFZkdllWRRAB",
+   "stars": 5,
+   "text": "Μεγάλη ποικιλία και καλές τιμές",
+   "text_en": "Great variety and good prices",
+   "language": "el",
+   "date_relative": "9 months ago",
+   "date": "2026-02-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SNldGRlBhMXB4YjJRemNsazRaV2RUZFZkdllWRRAB!2m1!1s0x0:0x6b017fe9f13577b5!3m1!1s2@1:CAIQACodChtycF9oOmR6WFFPa1pxb2Qzclk4ZWdTdVdvYVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNN3MyM0N3EAE",
+   "stars": 5,
+   "text": "Ποικιλία, ποιότητα, ευγένεια και εξυπηρέτηση! Μπράβο σας",
+   "text_en": "Variety, quality, kindness and service! Well done!",
+   "language": "el",
+   "date_relative": "7 years ago",
+   "date": "2019-11-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNNN3MyM0N3EAE!2m1!1s0x0:0x6b017fe9f13577b5!3m1!1s2@1:CIHM0ogKEICAgICM7s23Cw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNdnRqVkRREAE",
+   "stars": 5,
+   "text": "Αμεση και ευγενικη εξυπηρετηση! Ευχαριστω πολυ",
+   "text_en": "Prompt and courteous service! Thank you very much",
+   "language": "el",
+   "date_relative": "7 years ago",
+   "date": "2019-11-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNNdnRqVkRREAE!2m1!1s0x0:0x6b017fe9f13577b5!3m1!1s2@1:CIHM0ogKEICAgICMvtjVDQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pOVFpqVkRNMHN0VHpCQk1GTmxUMk5QWWtobVIzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25vMWJtVTBiemxtTWtGeWNGUkpXVEV0TmxsU2QxRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21SNldGRlBhMXB4YjJRemNsazRaV2RUZFZkdllWRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNNN3MyM0N3EAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNNdnRqVkRREAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pOVFpqVkRNMHN0VHpCQk1GTmxUMk5QWWtobVIzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25vMWJtVTBiemxtTWtGeWNGUkpXVEV0TmxsU2QxRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21SNldGRlBhMXB4YjJRemNsazRaV2RUZFZkdllWRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNNN3MyM0N3EAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNNdnRqVkRREAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.362372+00:00"
+}

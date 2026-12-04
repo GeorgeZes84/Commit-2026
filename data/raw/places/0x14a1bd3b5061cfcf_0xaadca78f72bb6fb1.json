@@ -1,0 +1,190 @@
+{
+ "feature_id": "0x14a1bd3b5061cfcf:0xaadca78f72bb6fb1",
+ "place_id": "ChIJz89hUDu9oRQRsW-7co-n3Ko",
+ "cid": "12311899715871141809",
+ "kgmid": "/g/11c52_mmj4",
+ "name": "Icons Religious articles",
+ "category": "Church supply store",
+ "categories": [
+  "Church supply store"
+ ],
+ "address": "Aiolou 60, Athina 105 60",
+ "address_local": "Αιόλου 60, Αθήνα 105 60",
+ "lat": 37.9792328,
+ "lng": 23.7283316,
+ "distance_m": 95.9,
+ "rating": 4.7,
+ "review_count": 25,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5061cfcf:0xaadca78f72bb6fb1?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=12311899715871141809",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "jKPmT9go1ARqUoqsEhxT4g",
+  "pano_type_code": 0,
+  "pano_lat": 37.97922099076117,
+  "pano_lng": 23.728192936876273,
+  "heading": 83.82991,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jKPmT9go1ARqUoqsEhxT4g&cb_client=search.gws-prod.grass&w=211&h=120&yaw=83.82991&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 12.2,
+  "bearing_pano_to_place": 83.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=jKPmT9go1ARqUoqsEhxT4g&heading=83.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 12.2 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store,church"
+  ]
+ },
+ "found_by": [
+  "church"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 0,
+  "3": 1,
+  "4": 2,
+  "5": 21
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKblRTMXpaMnRqWW10emVVdHZWbVJ3TkY5NmJWRRAB",
+   "stars": 1,
+   "text": "Καλησπέρα, οι φωτογραφίες που έχετε ανεβάσει δεν ανταποκρίνονται στη διεύθυνση σας,παρακαλώ όπως τις διαγράψετε",
+   "text_en": "Good evening, the photos you have uploaded do not correspond to your address, please delete them.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-10-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKblRTMXpaMnRqWW10emVVdHZWbVJ3TkY5NmJWRRAB!2m1!1s0x0:0xaadca78f72bb6fb1!3m1!1s2@1:CAIQACodChtycF9oOkJnTS1zZ2tjYmtzeUtvVmRwNF96bVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3aHFuTG5RRRAB",
+   "stars": 3,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "8 years ago",
+   "date": "2018-09-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN3aHFuTG5RRRAB!2m1!1s0x0:0xaadca78f72bb6fb1!3m1!1s2@1:CIHM0ogKEICAgICwhqnLnQE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMzcDk2cTZBRRAB",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "2 years ago",
+   "date": "2024-11-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUMzcDk2cTZBRRAB!2m1!1s0x0:0xaadca78f72bb6fb1!3m1!1s2@1:CIHM0ogKEICAgIC3p96q6AE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN4bWRfY3lRRRAB",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "3 years ago",
+   "date": "2023-05-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN4bWRfY3lRRRAB!2m1!1s0x0:0xaadca78f72bb6fb1!3m1!1s2@1:CIHM0ogKEICAgICxmd_cyQE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25VM1JWSnFOVVJHWmpCUldUSjFiR1pPYjFNeFlWRRAB",
+   "stars": 5,
+   "text": "I loved it. May God bless the shopkeepers",
+   "text_en": "I loved it. May God bless the shopkeepers",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-08-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25VM1JWSnFOVVJHWmpCUldUSjFiR1pPYjFNeFlWRRAB!2m1!1s0x0:0xaadca78f72bb6fb1!3m1!1s2@1:CAIQACodChtycF9oOnU3RVJqNURGZjBRWTJ1bGZOb1MxYVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURINUxPT0JREAE",
+   "stars": 5,
+   "text": "Nice staff, a big choice of different icons and other things, and very good prices, thank you for the service 😊",
+   "text_en": "Nice staff, a big choice of different icons and other things, and very good prices, thank you for the service 😊",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-09-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURINUxPT0JREAE!2m1!1s0x0:0xaadca78f72bb6fb1!3m1!1s2@1:CIHM0ogKEICAgIDH5LOOBQ%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21jMU9WQk5UbmhrVkZOWVpXTjFSRVZYU1c1Q2NXYxAB",
+   "stars": 5,
+   "text": "Μεγάλη  Ποικιλία!!!  Και  Ο  Γιώργος Σωστός  Και  Ομιλητήκος!!..  Δημήτρης!!! Πρώην   Νεοκορος!! Χρυσσοσπυλιωτισας!!..",
+   "text_en": "Great Variety!!! And George is Correct and Talkative!!.. Dimitris!!! Former Young Maid!! Chryssospyliotissas!!..",
+   "language": "el",
+   "date_relative": "7 months ago",
+   "date": "2026-05-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21jMU9WQk5UbmhrVkZOWVpXTjFSRVZYU1c1Q2NXYxAB!2m1!1s0x0:0xaadca78f72bb6fb1!3m1!1s2@1:CAIQACodChtycF9oOmc1OVBNTnhkVFNYZWN1REVXSW5CcWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNlejRtTkp3EAE",
+   "stars": 5,
+   "text": "Μικρο γραφικό κατάστημα με υπέροχες εικόνες σε απίστευτα καλές τιμές.Πραγματικα γυρίζοντας όλη την Αθήνα θα έλεγα ότι αυτό το κατάστημα είχε μακράν τα καλύτερα είδη.Ο πωλητής ένας ήρεμος και ευγενικός άνθρωπος πολύ πρόθυμος να βοηθήσει...πολλά μπραβο!!",
+   "text_en": "Small, quaint shop with wonderful pictures at incredibly good prices. Really, having been all over Athens, I would say that this shop had by far the best items. The seller was a calm and kind man, very willing to help...well done!!",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2022-09-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNlejRtTkp3EAE!2m1!1s0x0:0xaadca78f72bb6fb1!3m1!1s2@1:CIHM0ogKEICAgICez4mNJw%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tKblRTMXpaMnRqWW10emVVdHZWbVJ3TkY5NmJWRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN3aHFuTG5RRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUMzcDk2cTZBRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN4bWRfY3lRRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25VM1JWSnFOVVJHWmpCUldUSjFiR1pPYjFNeFlWRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25VM1JWSnFOVVJHWmpCUldUSjFiR1pPYjFNeFlWRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURINUxPT0JREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT21jMU9WQk5UbmhrVkZOWVpXTjFSRVZYU1c1Q2NXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tKblRTMXpaMnRqWW10emVVdHZWbVJ3TkY5NmJWRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNlejRtTkp3EAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.416647+00:00"
+}

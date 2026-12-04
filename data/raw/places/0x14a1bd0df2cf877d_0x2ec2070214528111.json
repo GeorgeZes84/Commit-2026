@@ -1,0 +1,157 @@
+{
+ "feature_id": "0x14a1bd0df2cf877d:0x2ec2070214528111",
+ "place_id": "ChIJfYfP8g29oRQREYFSFAIHwi4",
+ "cid": "3369263176738832657",
+ "kgmid": "/g/11vlrlkg70",
+ "name": "AC APOSTOLAKOS COMFORT",
+ "category": "Shoe store",
+ "categories": [
+  "Shoe store"
+ ],
+ "address": "Agiou Markou 23, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 23, Αθήνα 105 60",
+ "lat": 37.9789163,
+ "lng": 23.7288167,
+ "distance_m": 41.4,
+ "rating": 5,
+ "review_count": 25,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd0df2cf877d:0x2ec2070214528111?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=3369263176738832657",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "qTfo_VFi-p1S_JZZDL3dNw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97890809419863,
+  "pano_lng": 23.72886455038479,
+  "heading": 282.29123,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qTfo_VFi-p1S_JZZDL3dNw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=282.29123&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 4.3,
+  "bearing_pano_to_place": 282.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qTfo_VFi-p1S_JZZDL3dNw&heading=282.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 4.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shoe store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 25
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205VU9UaEdSM1ZXTFZka2JrMXlZMlZ1VldKYVNHYxAB",
+   "stars": 5,
+   "text": "Very nice customer service. Good value shoes for men and woman",
+   "text_en": "Very nice customer service. Good value shoes for men and woman",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205VU9UaEdSM1ZXTFZka2JrMXlZMlZ1VldKYVNHYxAB!2m1!1s0x0:0x2ec2070214528111!3m1!1s2@1:CAIQACodChtycF9oOm9UOThGR3VWLVdkbk1yY2VuVWJaSGc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your comment",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKcmJFNWhVbWRPZVVsU2JHZ3RNVUpSTVZCWWFHYxAB",
+   "stars": 5,
+   "text": "The staff were very helpful. Off the beaten tourists path so they have good prices!  We bought two pairs!",
+   "text_en": "The staff were very helpful. Off the beaten tourists path so they have good prices!  We bought two pairs!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-08-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKcmJFNWhVbWRPZVVsU2JHZ3RNVUpSTVZCWWFHYxAB!2m1!1s0x0:0x2ec2070214528111!3m1!1s2@1:CAIQACodChtycF9oOkJrbE5hUmdOeUlSbGgtMUJRMVBYaGc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wSlNqTm1hbGM0Y1RSbFdGaGFRVk14TlROWVJtYxAB",
+   "stars": 5,
+   "text": "They have great shoes, with very good materials! Very friendly service!",
+   "text_en": "They have great shoes, with very good materials! Very friendly service!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25wSlNqTm1hbGM0Y1RSbFdGaGFRVk14TlROWVJtYxAB!2m1!1s0x0:0x2ec2070214528111!3m1!1s2@1:CAIQACodChtycF9oOnpJSjNmalc4cTRlWFhaQVMxNTNYRmc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Ευχαριστούμε ",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21kcWQxVlBNWEF6UjFCTlluRXRTRWc0UlhsclRWRRAB",
+   "stars": 5,
+   "text": "Great shop with perfect shoes and sandals for the hot weather at a great price - the staff is super helpful and friendly !",
+   "text_en": "Great shop with perfect shoes and sandals for the hot weather at a great price - the staff is super helpful and friendly !",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21kcWQxVlBNWEF6UjFCTlluRXRTRWc0UlhsclRWRRAB!2m1!1s0x0:0x2ec2070214528111!3m1!1s2@1:CAIQACodChtycF9oOmdqd1VPMXAzR1BNYnEtSEg4RXlrTVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGR1FVcFZYMmRJVms5dE9FcFZUakpZUlZOUWVWRRAB",
+   "stars": 5,
+   "text": "Extremly polite and helpfull. Great shoes and great service.",
+   "text_en": "Extremly polite and helpfull. Great shoes and great service.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGR1FVcFZYMmRJVms5dE9FcFZUakpZUlZOUWVWRRAB!2m1!1s0x0:0x2ec2070214528111!3m1!1s2@1:CAIQACodChtycF9oOjFGQUpVX2dIVk9tOEpVTjJYRVNQeVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT205VU9UaEdSM1ZXTFZka2JrMXlZMlZ1VldKYVNHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tKcmJFNWhVbWRPZVVsU2JHZ3RNVUpSTVZCWWFHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25wSlNqTm1hbGM0Y1RSbFdGaGFRVk14TlROWVJtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21kcWQxVlBNWEF6UjFCTlluRXRTRWc0UlhsclRWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pGR1FVcFZYMmRJVms5dE9FcFZUakpZUlZOUWVWRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT205VU9UaEdSM1ZXTFZka2JrMXlZMlZ1VldKYVNHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tKcmJFNWhVbWRPZVVsU2JHZ3RNVUpSTVZCWWFHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25wSlNqTm1hbGM0Y1RSbFdGaGFRVk14TlROWVJtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21kcWQxVlBNWEF6UjFCTlluRXRTRWc0UlhsclRWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pGR1FVcFZYMmRJVms5dE9FcFZUakpZUlZOUWVWRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.371317+00:00"
+}

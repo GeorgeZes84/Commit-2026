@@ -1,0 +1,124 @@
+{
+ "feature_id": "0x14a1bd3c0eea5cab:0xd1f7cc7f5a1a9744",
+ "place_id": "ChIJq1zqDjy9oRQRRJcaWn_M99E",
+ "cid": "15129786320519075652",
+ "kgmid": "/g/11cjkq78nt",
+ "name": "Katerina Krini",
+ "category": "Jewelry store",
+ "categories": [
+  "Jewelry store"
+ ],
+ "address": "Miltiadou 4, Athina 105 60",
+ "address_local": "Μιλτιάδου 4, Αθήνα 105 60",
+ "lat": 37.978749,
+ "lng": 23.7294645,
+ "distance_m": 35.6,
+ "rating": 4,
+ "review_count": 4,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c0eea5cab:0xd1f7cc7f5a1a9744?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=15129786320519075652",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "vpH12xeKCBiu8I79aakqTw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97868575430706,
+  "pano_lng": 23.72948413738555,
+  "heading": 346.26932,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vpH12xeKCBiu8I79aakqTw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=346.26932&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.2,
+  "bearing_pano_to_place": 346.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vpH12xeKCBiu8I79aakqTw&heading=346.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.2 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "jewelry store"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 3
+ },
+ "reviews_skipped_reason": "only 4 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMzMHVMSGxRRRAB",
+   "stars": 5,
+   "text": "Πρωτότυπα σχέδια,  μοναδικά κομμάτια , πολύ καλή εξυπηρέτηση",
+   "text_en": "Original designs, unique pieces, very good service",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-11-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUMzMHVMSGxRRRAB!2m1!1s0x0:0xd1f7cc7f5a1a9744!3m1!1s2@1:CIHM0ogKEICAgIC30uLHlQE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ3blpPQUNREAE",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "2 years ago",
+   "date": "2024-08-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ3blpPQUNREAE!2m1!1s0x0:0xd1f7cc7f5a1a9744!3m1!1s2@1:CIHM0ogKEICAgID7nZOACQ%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURVb3ZQZnlBRRAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 years ago",
+   "date": "2019-08-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURVb3ZQZnlBRRAB!2m1!1s0x0:0xd1f7cc7f5a1a9744!3m1!1s2@1:CIHM0ogKEICAgIDUovPfyAE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURnX3NycHBBRRAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "8 years ago",
+   "date": "2018-08-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURnX3NycHBBRRAB!2m1!1s0x0:0xd1f7cc7f5a1a9744!3m1!1s2@1:CIHM0ogKEICAgIDg_srppAE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUMzMHVMSGxRRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ3blpPQUNREAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURVb3ZQZnlBRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURnX3NycHBBRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:56.986528+00:00"
+}

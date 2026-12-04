@@ -1,0 +1,142 @@
+{
+ "feature_id": "0x14a1bdae935b1b81:0xa2fac7d8f8da7065",
+ "place_id": "ChIJgRtbk669oRQRZXDa-NjH-qI",
+ "cid": "11743918713023918181",
+ "kgmid": "/g/11p2lv9dr4",
+ "name": "Q HiFi Bar",
+ "category": "Bar",
+ "categories": [
+  "Bar"
+ ],
+ "address": "Agiou Markou 16, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 16, Αθήνα 105 60",
+ "lat": 37.9782487,
+ "lng": 23.729419999999998,
+ "distance_m": 49.7,
+ "rating": 5,
+ "review_count": 12,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdae935b1b81:0xa2fac7d8f8da7065?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=11743918713023918181",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "loge2y0C4Lljy509UcpVHg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97826402137595,
+  "pano_lng": 23.72923299772361,
+  "heading": 95.92456,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=loge2y0C4Lljy509UcpVHg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=95.92456&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 16.5,
+  "bearing_pano_to_place": 95.9,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=loge2y0C4Lljy509UcpVHg&heading=95.9&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 16.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: bar"
+  ]
+ },
+ "found_by": [
+  "bar"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 12
+ },
+ "reviews_skipped_reason": "only 12 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xnemVuZDRWbE5oYkV3eGRYcENURWxtVEZsc2VGRRAB",
+   "stars": 5,
+   "text": "Very friendly and with really good service 😊 The aesthetic is quite modern ✨ with nice, funky music 🎶 and plenty of options to choose from for beverages and food ☕🍹🥗 A really nice place to have a chat 💬",
+   "text_en": "Very friendly and with really good service 😊 The aesthetic is quite modern ✨ with nice, funky music 🎶 and plenty of options to choose from for beverages and food ☕🍹🥗 A really nice place to have a chat 💬",
+   "language": "en",
+   "date_relative": "6 days ago",
+   "date": "2026-11-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xnemVuZDRWbE5oYkV3eGRYcENURWxtVEZsc2VGRRAB!2m1!1s0x0:0xa2fac7d8f8da7065!3m1!1s2@1:CAIQACodChtycF9oOlgzend4VlNhbEwxdXpCTElmTFlseFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poSFNGZExNM2t0WmtSRVRtcE5VbmN0TFVOcmJsRRAB",
+   "stars": 5,
+   "text": "Nice cocktails and good atmosphere",
+   "text_en": "Nice cocktails and good atmosphere",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poSFNGZExNM2t0WmtSRVRtcE5VbmN0TFVOcmJsRRAB!2m1!1s0x0:0xa2fac7d8f8da7065!3m1!1s2@1:CAIQACodChtycF9oOjhHSFdLM3ktZkRETmpNUnctLUNrblE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkaGJtMTNXa0ZhUkRGb1UxaFhRamxSVnpsRlZIYxAB",
+   "stars": 5,
+   "text": "Επισκεφτήκαμε το νέο Q hifi bar την πρώτη μέρα λειτουργίας του.Πολυ όμορφος χώρος με τρομερή διακόσμηση και πολύ καλή μουσική.Το προσωπικό ευγενικό  καθαρά ποτά και ωραίο φαγητό.Δοκιμασαμε τάκος με κοπανιστή Μυκόνου burger με black Angus και κατσικίσιο τυρί καθώς και hot dog με κρεμμύδι μαγιονέζα,κέτσαπ και μουστάρδα.Ηταν όλα πολύ νόστιμα.Οι τιμές λογικές -πολύ καλές-και πιστεύω το Q hifi bar θα γίνει το νέο hot spot της Αθήνας.",
+   "text_en": "We visited the new Q hifi bar on its first day of operation. Very beautiful place with great decoration and very good music. Polite staff, clean drinks and nice food. We tried tacos with Mykonos beef, a burger with black Angus and goat cheese, as well as a hot dog with onion, mayonnaise, ketchup and mustard. Everything was very tasty. The prices were reasonable - very good - and I believe Q hifi bar will become the new hot spot in Athens.",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkaGJtMTNXa0ZhUkRGb1UxaFhRamxSVnpsRlZIYxAB!2m1!1s0x0:0xa2fac7d8f8da7065!3m1!1s2@1:CAIQACodChtycF9oOldhbm13WkFaRDFoU1hXQjlRVzlFVHc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for the lovely review! We're glad you enjoyed the experience. Hope to see you again soon! 🧡",
+    "date_relative": "2 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGNE5ESlFVek56UVU5eVdHTlBTVWR2YW5oRlNtYxAB",
+   "stars": 5,
+   "text": "Ένα πραγματικά ξεχωριστό spot! Το Q Hifi συνδυάζει υπέροχα την industrial αισθητική με τη μαγεία του βινυλίου, δημιουργώντας μια ατμόσφαιρα που δύσκολα συναντάς. Εξαιρετική κουζίνα, πολύ προσεγμένα και ιδιαίτερα cocktails και φυσικά μουσική που κάνει όλη τη διαφορά. Ένας χώρος με χαρακτήρα, άποψη και ταυτότητα. Από αυτά τα μαγαζιά που δεν πας απλώς για ένα ποτό, αλλά για ολόκληρη την εμπειρία. Σίγουρα θα ξαναπάω!",
+   "text_en": "A truly special spot! Q Hifi wonderfully combines industrial aesthetics with the magic of vinyl, creating an atmosphere that is hard to find. Excellent cuisine, very carefully crafted and special cocktails and of course music that makes all the difference. A place with character, perspective and identity. One of those places where you don't just go for a drink, but for the whole experience. I will definitely go again!",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGNE5ESlFVek56UVU5eVdHTlBTVWR2YW5oRlNtYxAB!2m1!1s0x0:0xa2fac7d8f8da7065!3m1!1s2@1:CAIQACodChtycF9oOlF4NDJQUzNzQU9yWGNPSUdvanhFSmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xFNVMzSkRTWGt5T0RCWVVFSlhOVFJaYW1aVlYwRRAB",
+   "stars": 5,
+   "text": "Τρομερό μαγαζί στο κέντρο της Αθηνάς με μουσικάρες και ωραίο φαγητό!! 👌🏾👌🏾",
+   "text_en": "Awesome place in the center of Athens with musicians and great food!! 👌🏾👌🏾",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xFNVMzSkRTWGt5T0RCWVVFSlhOVFJaYW1aVlYwRRAB!2m1!1s0x0:0xa2fac7d8f8da7065!3m1!1s2@1:CAIQACodChtycF9oOlE5S3JDSXkyODBYUEJXNTRZamZVV0E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xnemVuZDRWbE5oYkV3eGRYcENURWxtVEZsc2VGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2poSFNGZExNM2t0WmtSRVRtcE5VbmN0TFVOcmJsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xkaGJtMTNXa0ZhUkRGb1UxaFhRamxSVnpsRlZIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGNE5ESlFVek56UVU5eVdHTlBTVWR2YW5oRlNtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xFNVMzSkRTWGt5T0RCWVVFSlhOVFJaYW1aVlYwRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:32:37.461546+00:00"
+}

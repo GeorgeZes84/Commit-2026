@@ -1,0 +1,248 @@
+{
+ "feature_id": "0x14a1bd3b50a7da9b:0x120f83bfe5394896",
+ "place_id": "ChIJm9qnUDu9oRQRlkg55b-DDxI",
+ "cid": "1301403677541091478",
+ "kgmid": "/g/1261fz_tv",
+ "name": "Holy Temple of the Dormition of the Virgin Mary Chrysospileotissa",
+ "category": "Greek Orthodox church",
+ "categories": [
+  "Greek Orthodox church"
+ ],
+ "address": "Aiolou 60, Athina 105 60",
+ "address_local": "Αιόλου 60, Αθήνα 105 60",
+ "lat": 37.9791348,
+ "lng": 23.7283285,
+ "distance_m": 88.6,
+ "rating": 4.7,
+ "review_count": 393,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b50a7da9b:0x120f83bfe5394896?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=1301403677541091478",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "CIHM0ogKEICAgICEv7H3JA",
+  "pano_type_code": 10,
+  "pano_lat": 37.97894009169621,
+  "pano_lng": 23.72815952415028,
+  "heading": 34.36894,
+  "pitch": 10,
+  "fov": 75,
+  "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqCyclOppD00xihUhSERPYn1NRYPQezRe5XwOzGXH9GidgJbHL0V0IlA03unRBvY8YXs4eDCH0q2cZuqe5WC96u7fvZrFtwTxx71XVd3w75tt2GJgu9Xk47YSYjsPtYZrJJJ02=w211-h120-k-no-pi-10-ya15.368938-ro-0-fo100",
+  "label": "Street View",
+  "pano_distance_m": 26.2,
+  "bearing_pano_to_place": 34.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICEv7H3JA&heading=34.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 26.2 m from place pin (>25 m)",
+   "category looks like a storefront/venue: church"
+  ]
+ },
+ "found_by": [
+  "church"
+ ],
+ "star_distribution": {
+  "1": 17,
+  "2": 2,
+  "3": 8,
+  "4": 43,
+  "5": 323
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkUWJqWmljWGRZV1ZCeVprRkljMGQ1VHkxR1FrRRAB",
+   "stars": 1,
+   "text": "They ring their bells at 6:00 a.m. It is extremely inconsiderate to anyone staying nearby. Tradition shouldn’t come at the expense of other people’s sleep.",
+   "text_en": "They ring their bells at 6:00 a.m. It is extremely inconsiderate to anyone staying nearby. Tradition shouldn’t come at the expense of other people’s sleep.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkUWJqWmljWGRZV1ZCeVprRkljMGQ1VHkxR1FrRRAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CAIQACodChtycF9oOldQbjZicXdYWVByZkFIc0d5Ty1GQkE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMyal82Y2tRRRAB",
+   "stars": 1,
+   "text": "Even if you are orthodox, but if you see that you are a tourist due wearing backpack they won't let you in during Sunday holy ceremony. This is against any orthodox law, to deny orthodox people entry in church during ceremony.",
+   "text_en": "Even if you are orthodox, but if you see that you are a tourist due wearing backpack they won't let you in during Sunday holy ceremony. This is against any orthodox law, to deny orthodox people entry in church during ceremony.",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-05-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUMyal82Y2tRRRAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CIHM0ogKEICAgIC2j_6ckQE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNwM2YycHJ3RRAB",
+   "stars": 1,
+   "text": "External appearance of an Orthodox church, but void of the Holy Spirit. Treat it like a museum and move on.",
+   "text_en": "External appearance of an Orthodox church, but void of the Holy Spirit. Treat it like a museum and move on.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-08-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNwM2YycHJ3RRAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CIHM0ogKEICAgICp3f2prwE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wRFVDMHRSMk5yV0dsMVQzZDBhVTQ0UWxKRE0zYxAB",
+   "stars": 1,
+   "text": "Εισήλθα με βερμούδα φαρδιά μέχρι το γόνατο. Με κοιτούσαν έντονα δύο περίεργοι κύριοι, εκ των οποίων ο ένας -αφού πρώτα περίμενε να ρίξω τα χρήματα στο παγκάρι- με έδιωξε εκ του ναού υποστηρίζοντας ότι απογορεύεται η είσοδος με σορτς (όπως προείπα, δεν φορούσα σορτς, το ένδυμά μου έφθανε στο γόνατο). Πρώτη φορά μου συνέβη στις δεκαετίες που εισέρχομαι σε εκκλησίες και ομολογώ σοκαρίστηκα και φοβήθηκα πολύ.",
+   "text_en": "I entered wearing knee-length Bermuda shorts. Two strange gentlemen stared at me intently, one of whom - after first waiting for me to throw the money in the basket - kicked me out of the church, claiming that entry in shorts was prohibited (as I said before, I wasn't wearing shorts, my garment reached my knees). It was the first time this had happened to me in the decades I've been entering churches, and I confess I was shocked and very scared.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-07-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25wRFVDMHRSMk5yV0dsMVQzZDBhVTQ0UWxKRE0zYxAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CAIQACodChtycF9oOnpDUC0tR2NrWGl1T3d0aU44QlJDM3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNucklMbFhnEAE",
+   "stars": 1,
+   "text": "Μπήκαμε να προσευχηθουμε και μας πέταξαν στην κυριολεξία έξω,αφού βέβαια ρίξαμε τον οβολό μας στο παγκάρι, γιατί φορούσαμε βερμούδες μέχρι το γόνατο. Αναρωτιέμαι ποιος αποφάσισε ότι το να φαίνεται  η γάμπα σου είναι μη ηθικό.Και ο Χριστός φορεμα φορούσε.Αν επισκεπτόταν την συγκεκριμένη εκκλησία σίγουρα θα έτρωγε πόρτα. Αν το ρούχο κάνει τον πιστό τους την χαρίζω.",
+   "text_en": "We went in to pray and they literally threw us out, after we threw our obol in the trash, because we were wearing shorts up to our knees. I wonder who decided that showing your leg is immoral. Even Christ wore a dress. If he visited this particular church, he would definitely get kicked out. If clothes make a believer, I give them a pass.",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-09-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNucklMbFhnEAE!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CIHM0ogKEICAgICnrILlXg%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSeFJuaElRMTgwWTE5d1VDMWtaRUZ0YlRoTVNHYxAB",
+   "stars": 5,
+   "text": "One of the most well-known churches of the city. It is dedicated to the Dormition of the Virgin Mary and its name come either from the contribution of the Monastery of Mega Spileo in its construction or by the icon of the Virgin Mary, which was a replica of the monastery’s icon.\nThe first church, a basilica built in 1705, was destroyed during the siege of the Acropolis by Kütahı in 1826. In 1832 the erection of a new church began, which proved to be small for the needs of that area. In 1846 the residents, wishing to construct a larger church, bought the nearby building plots and made efforts to find the necessary funds.\nThe plans of church were made by the famous architect Dimitrios Zezos, who is considered the person who introduced the “Greek-Byzantine” architectural style. The foundations of the church took place in 1863 while its construction was completed several years later, in 1892, due to the enormous cost, for that time, which was mainly covered by fund raises among the faithful. Since Zezos had died before the beginning of its construction, two great architects supervises the works, initially Panagis Kalkos and then Ernst Ziller, who probably designed the screen as well, while the dome was the work of the architect Dimitrios Soutsos, who was mayor of Athens.\nThe church is a three-aisled basilica with elaborate octagonal steeples at the narthex. It is a characteristic example of the eclecticism style that was dominant in the 19th century and combined neoclassical with Byzantine elements. The meticulous cloisonne masonry and the double-light windows are combined with antefixes and marble decorations. The church’s interior decoration was completed in 1892 and was made by famous artists of that period. The church celebrates on August 15th.",
+   "text_en": "One of the most well-known churches of the city. It is dedicated to the Dormition of the Virgin Mary and its name come either from the contribution of the Monastery of Mega Spileo in its construction or by the icon of the Virgin Mary, which was a replica of the monastery’s icon.\nThe first church, a basilica built in 1705, was destroyed during the siege of the Acropolis by Kütahı in 1826. In 1832 the erection of a new church began, which proved to be small for the needs of that area. In 1846 the residents, wishing to construct a larger church, bought the nearby building plots and made efforts to find the necessary funds.\nThe plans of church were made by the famous architect Dimitrios Zezos, who is considered the person who introduced the “Greek-Byzantine” architectural style. The foundations of the church took place in 1863 while its construction was completed several years later, in 1892, due to the enormous cost, for that time, which was mainly covered by fund raises among the faithful. Since Zezos had died before the beginning of its construction, two great architects supervises the works, initially Panagis Kalkos and then Ernst Ziller, who probably designed the screen as well, while the dome was the work of the architect Dimitrios Soutsos, who was mayor of Athens.\nThe church is a three-aisled basilica with elaborate octagonal steeples at the narthex. It is a characteristic example of the eclecticism style that was dominant in the 19th century and combined neoclassical with Byzantine elements. The meticulous cloisonne masonry and the double-light windows are combined with antefixes and marble decorations. The church’s interior decoration was completed in 1892 and was made by famous artists of that period. The church celebrates on August 15th.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pSeFJuaElRMTgwWTE5d1VDMWtaRUZ0YlRoTVNHYxAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CAIQACodChtycF9oOjRxRnhIQ180Y19wUC1kZEFtbThMSGc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aNlUxcFJVR3hmYkdKVGJIWjJSMVZuUVcxMFQyYxAB",
+   "stars": 5,
+   "text": "We stumbled upon this church by chance on our way to the Acropolis. We were absolutely captivated by its interior beauty and atmosphere. We didn't want to leave. I highly recommend a visit!",
+   "text_en": "We stumbled upon this church by chance on our way to the Acropolis. We were absolutely captivated by its interior beauty and atmosphere. We didn't want to leave. I highly recommend a visit!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-11-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21aNlUxcFJVR3hmYkdKVGJIWjJSMVZuUVcxMFQyYxAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CAIQACodChtycF9oOmZ6U1pRUGxfbGJTbHZ2R1VnQW10T2c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twc2NYbGlXVXA1Y21JemFFeDVWekpsVTJkd1RWRRAB",
+   "stars": 5,
+   "text": "An impressive and peaceful Orthodox church with beautiful architecture and a calm atmosphere. The interior is stunning, full of detailed artwork and history. A wonderful place to visit in Athens, whether for prayer or simply to admire the beauty of the church",
+   "text_en": "An impressive and peaceful Orthodox church with beautiful architecture and a calm atmosphere. The interior is stunning, full of detailed artwork and history. A wonderful place to visit in Athens, whether for prayer or simply to admire the beauty of the church",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twc2NYbGlXVXA1Y21JemFFeDVWekpsVTJkd1RWRRAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CAIQACodChtycF9oOkpscXliWUp5cmIzaEx5VzJlU2dwTVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0dldUYzRZVGwwUkdZemF6TTNNamhQUTJGblJWRRAB",
+   "stars": 4,
+   "text": "Big, spacious church with beautiful artwork.",
+   "text_en": "Big, spacious church with beautiful artwork.",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t0dldUYzRZVGwwUkdZemF6TTNNamhQUTJGblJWRRAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CAIQACodChtycF9oOktvWTc4YTl0RGYzazM3MjhPQ2FnRVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCUVNGRXpXbGMyYXpCbVNqSmFkekZ6Y214aWVFRRAB",
+   "stars": 5,
+   "text": "Very beautiful church and icons inside",
+   "text_en": "Very beautiful church and icons inside",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCUVNGRXpXbGMyYXpCbVNqSmFkekZ6Y214aWVFRRAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CAIQACodChtycF9oOjBQSFEzWlc2azBmSjJadzFzcmxieEE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURfMjQzTXZnRRAB",
+   "stars": 4,
+   "text": "Very nice",
+   "text_en": "Very nice",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-01-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURfMjQzTXZnRRAB!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CIHM0ogKEICAgID_243MvgE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNSMDlhLUFnEAE",
+   "stars": 5,
+   "text": "Majestic church amidst a neighborhood of restaurants and interesting shops.",
+   "text_en": "Majestic church amidst a neighborhood of restaurants and interesting shops.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-04-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNSMDlhLUFnEAE!2m1!1s0x0:0x120f83bfe5394896!3m1!1s2@1:CIHM0ogKEICAgICR09a-Ag%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xkUWJqWmljWGRZV1ZCeVprRkljMGQ1VHkxR1FrRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUMyal82Y2tRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNwM2YycHJ3RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25wRFVDMHRSMk5yV0dsMVQzZDBhVTQ0UWxKRE0zYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNucklMbFhnEAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pSeFJuaElRMTgwWTE5d1VDMWtaRUZ0YlRoTVNHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21aNlUxcFJVR3hmYkdKVGJIWjJSMVZuUVcxMFQyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2twc2NYbGlXVXA1Y21JemFFeDVWekpsVTJkd1RWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xkUWJqWmljWGRZV1ZCeVprRkljMGQ1VHkxR1FrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t0dldUYzRZVGwwUkdZemF6TTNNamhQUTJGblJWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCUVNGRXpXbGMyYXpCbVNqSmFkekZ6Y214aWVFRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURfMjQzTXZnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNSMDlhLUFnEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.408607+00:00"
+}

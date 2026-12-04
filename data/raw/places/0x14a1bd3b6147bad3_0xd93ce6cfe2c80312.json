@@ -1,0 +1,210 @@
+{
+ "feature_id": "0x14a1bd3b6147bad3:0xd93ce6cfe2c80312",
+ "place_id": "ChIJ07pHYTu9oRQREgPI4s_mPNk",
+ "cid": "15653640185370379026",
+ "kgmid": "/g/1v7hxbq4",
+ "name": "Argyropoulos, S.A.",
+ "category": "Fabric store",
+ "categories": [
+  "Fabric store",
+  "Notions store",
+  "Sewing shop",
+  "Wholesaler"
+ ],
+ "address": "Kolokotroni 58-60, Athina 105 60",
+ "address_local": "Κολοκοτρώνη 58-60, Αθήνα 105 60",
+ "lat": 37.9778452,
+ "lng": 23.7285516,
+ "distance_m": 98.0,
+ "rating": 4.5,
+ "review_count": 300,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b6147bad3:0xd93ce6cfe2c80312?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=15653640185370379026",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "CDNb876HOHGzHwMXdT3Wnw",
+  "pano_type_code": 0,
+  "pano_lat": 37.977771314767296,
+  "pano_lng": 23.728631932688153,
+  "heading": 333.0214,
+  "pitch": 18.010666,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CDNb876HOHGzHwMXdT3Wnw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=333.0214&pitch=-18.010662&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 10.8,
+  "bearing_pano_to_place": 319.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CDNb876HOHGzHwMXdT3Wnw&heading=333.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 10.8 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: shop,store"
+  ]
+ },
+ "found_by": [
+  "fabric store",
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 16,
+  "2": 7,
+  "3": 12,
+  "4": 41,
+  "5": 224
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKc05IVmxNek4yYlZaUWNURk9kREpuUTBkMFJXYxAB",
+   "stars": 1,
+   "text": "I was in a hurry and  the day was really rainy. I went there from far away and at the end of my shift. The hour was 18.00 and the only customers left was about to pay the orders. An unpleasant lady with attitude not only left us outside even if I said I only want one small thing, I came from a long distance away, she also didn’t have the absolutely no manners and decide to talk to us with signs without open the door. She held it tight! As we could break in or sth. Disgusting!",
+   "text_en": "I was in a hurry and  the day was really rainy. I went there from far away and at the end of my shift. The hour was 18.00 and the only customers left was about to pay the orders. An unpleasant lady with attitude not only left us outside even if I said I only want one small thing, I came from a long distance away, she also didn’t have the absolutely no manners and decide to talk to us with signs without open the door. She held it tight! As we could break in or sth. Disgusting!",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-10-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKc05IVmxNek4yYlZaUWNURk9kREpuUTBkMFJXYxAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CAIQACodChtycF9oOlJsNHVlMzN2bVZQcTFOdDJnQ0d0RWc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5eWVFbEliREF0VmpCRVoxZHROMUpzTFdRMFRuYxAB",
+   "stars": 1,
+   "text": "Αντιγραφω την κριτικη της Ελευθεριας Καμ (δεν την γνωρίζω  ) διότι ειναι ακριβως αυτα που ηθελα να γράψω . ...Δεν είναι η πρώτη φορά που επισκέπτομαι το κατάστημα Αργυροπουλου με είδη ραπτικής στη Κολοκοτρώνη 58-60 στο κέντρο της Αθήνας. Έδωσα πολλές ευκαιρίες στο προσωπικό γιατί πραγματικά είναι μια επιχείρηση με πολύ μεγαλη ποικιλία ειδών και πολύ καλές τιμές. Ειλικρινά απορώ ο κύριος Αργυρόπουλος με τι κριτήρια προσλαμβάνει προσωπικό.Η μονη φωτεινη εξαίρεση η κυρία με τα μαύρα μαλλιά στο ταμείο, εξυπηρετική, ευγενέστατη και χαμογελαστή. Οι υπόλοιπες κυρίες του προσωπικού συναγωνιζονται σε αγένεια, αδιαφορία και χειριστή συμπεριφορά. Με επιμονή η καθεμία τους προσπαθει να κερδίσει τη πρωτιά. Λυπάμαι πολύ δεν θα έχει από μένα άλλη ευκαιρία η συγκεκριμένη επιχείρηση. Και σίγουρα η διεύθυνση θα πρεπει να προβληματιστει. Αν συνεχίσουν έτσι με το υπάρχον γυναικείο προσωπικό θα τη κλείσουν εν τέλει την επιχείρηση.Κάντε κάτι!Δώστε δουλειά σε ορεξάτα, ευγενικά και χαμογελαστά παιδιά.Με ειλικρινές ενδιαφέρον προς την διεύθυνση κάνω ανάρτηση της κριτικής μου.",
+   "text_en": "I am copying the review of Eleftheria Kam (I don't know her) because it is exactly what I wanted to write. ...It is not the first time that I have visited the Argyropoulos sewing shop at Kolokotroni 58-60 in the center of Athens. I gave the staff many opportunities because it really is a business with a very wide variety of items and very good prices. I honestly wonder what criteria Mr. Argyropoulos uses to hire staff. The only bright exception is the lady with black hair at the cashier, helpful, very polite and smiling. The rest of the ladies on the staff compete in rudeness, indifference and manipulative behavior. Each of them persistently tries to win first place. I am very sorry that this particular business will not have another chance from me. And the management should definitely be concerned. If they continue like this with the existing female staff, they will eventually close the business. Do something! Give work to hungry, polite and smiling children. With sincere interest in the management, I am posting my review.",
+   "language": "el",
+   "date_relative": "4 months ago",
+   "date": "2026-07-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5eWVFbEliREF0VmpCRVoxZHROMUpzTFdRMFRuYxAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CAIQACodChtycF9oOk9yeElIbDAtVjBEZ1dtN1JsLWQ0Tnc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xobllXUklNV1l5YkRoeFdqVlVWV2gwY0VkbVJrRRAB",
+   "stars": 1,
+   "text": "Η ποικιλία σε είδη ραπτικής είναι καλή, όμως δυστυχώς το προσωπικό είναι σταθερά αγενές και δείχνει να μην έχει καμία διάθεση να εξυπηρετήσει. Η εμπειρία αγοράς γίνεται δυσάρεστη, κάτι που αποθαρρύνει τον πελάτη, όσο καλό κι αν είναι το προϊόν.",
+   "text_en": "The variety of sewing items is good, but unfortunately the staff is consistently rude and seems to have no desire to serve. The shopping experience becomes unpleasant, which discourages the customer, no matter how good the product is.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-08-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xobllXUklNV1l5YkRoeFdqVlVWV2gwY0VkbVJrRRAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CAIQACodChtycF9oOlhnYWRIMWYybDhxWjVUVWh0cEdmRkE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα σας. Ευχαριστούμε για την κριτική σας. Θα μας βοηθούσατε αν μας αναφέρατε σε ποιο τμήμα αντιμετωπίσατε πρόβλημα.",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SdU5GWTBjbE54TkhKWVgxWkhSbk52Y2xocFNFRRAB",
+   "stars": 1,
+   "text": "Αγενέστατο πρωσόπικο με 2-3 εξαιρέσεις!",
+   "text_en": "Extremely rude person with 2-3 exceptions!",
+   "language": "el",
+   "date_relative": "7 months ago",
+   "date": "2026-04-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25SdU5GWTBjbE54TkhKWVgxWkhSbk52Y2xocFNFRRAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CAIQACodChtycF9oOnRuNFY0clNxNHJYX1ZHRnNvclhpSEE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsUlptRmZPV3MxTldGMFprbGliRkZNUW1KSFNGRRAB",
+   "stars": 1,
+   "text": "Δεν είναι η πρώτη φορά που επισκέπτομαι το κατάστημα Αργυροπουλου με είδη ραπτικής στη Κολοκοτρώνη 58-60 στο κέντρο της Αθήνας. Έδωσα πολλές ευκαιρίες στο προσωπικό γιατί πραγματικά είναι μια επιχείρηση με πολύ μεγαλη ποικιλία ειδών και πολύ καλές τιμές. Ειλικρινά απορώ ο κύριος Αργυρόπουλος με τι κριτήρια προσλαμβάνει προσωπικό.Η μονη φωτεινη εξαίρεση η κυρία με τα μαύρα μαλλιά στο ταμείο, εξυπηρετική, ευγενέστατη και χαμογελαστή. Οι υπόλοιπες κυρίες του προσωπικού συναγωνιζονται σε αγένεια, αδιαφορία και χειριστή συμπεριφορά. Με επιμονή η καθεμία τους προσπαθει να κερδίσει τη πρωτιά. Λυπάμαι πολύ δεν θα έχει από μένα άλλη ευκαιρία η συγκεκριμένη επιχείρηση. Και σίγουρα η διεύθυνση θα πρεπει να προβληματιστει. Αν συνεχίσουν έτσι με το υπάρχον γυναικείο προσωπικό θα τη κλείσουν εν τέλει την επιχείρηση.Κάντε κάτι!Δώστε δουλειά σε ορεξάτα, ευγενικά και χαμογελαστά παιδιά.Με ειλικρινές ενδιαφέρον προς την διεύθυνση κάνω ανάρτηση της κριτικής μου.",
+   "text_en": "This is not the first time I have visited the Argyropoulos sewing shop at Kolokotroni 58-60 in the center of Athens. I gave the staff many opportunities because it really is a business with a very wide variety of items and very good prices. I honestly wonder what criteria Mr. Argyropoulos uses to hire staff. The only bright exception is the lady with black hair at the cashier, helpful, very polite and smiling. The rest of the ladies on the staff compete in rudeness, indifference and manipulative behavior. Each of them persistently tries to win first place. I am very sorry that this particular business will not have another chance from me. And the management will definitely have to worry. If they continue like this with the existing female staff, they will eventually close the business. Do something! Give work to hungry, polite and smiling children. With sincere interest in the management, I am posting my review.",
+   "language": "el",
+   "date_relative": "9 months ago",
+   "date": "2026-02-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xsUlptRmZPV3MxTldGMFprbGliRkZNUW1KSFNGRRAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CAIQACodChtycF9oOllRZmFfOWs1NWF0ZklibFFMQmJHSFE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSaWNHcGFWMU5NU0UxTk9WOVNjelpMZGtab1ptYxAB",
+   "stars": 5,
+   "text": "Great shop! Huge variety, fair prices and friendly nice ladies!",
+   "text_en": "Great shop! Huge variety, fair prices and friendly nice ladies!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-08-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pSaWNHcGFWMU5NU0UxTk9WOVNjelpMZGtab1ptYxAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CAIQACodChtycF9oOjRicGpaV1NMSE1NOV9SczZLdkZoZmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSMVgxbDNiV0p2ZEhWUVlXOVdVRFJSVWxka2RtYxAB",
+   "stars": 5,
+   "text": "Great place for getting your sewing supplies",
+   "text_en": "Great place for getting your sewing supplies",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSMVgxbDNiV0p2ZEhWUVlXOVdVRFJSVWxka2RtYxAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CAIQACodChtycF9oOlR1X1l3bWJvdHVQYW9WUDRRUldkdmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNVNHNPVG9nRRAB",
+   "stars": 4,
+   "text": "One stop shop for everything in garment construction. Very helpful staff as well and a wide wide range of buttons and accessories. I will be visiting often!",
+   "text_en": "One stop shop for everything in garment construction. Very helpful staff as well and a wide wide range of buttons and accessories. I will be visiting often!",
+   "language": "en",
+   "date_relative": "7 years ago",
+   "date": "2019-07-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNVNHNPVG9nRRAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CIHM0ogKEICAgICU4sOTogE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNJZ182RzhRRRAB",
+   "stars": 5,
+   "text": "Great store. Good prices and friendly staff. Will visit again definitely.",
+   "text_en": "Great store. Good prices and friendly staff. Will visit again definitely.",
+   "language": "en",
+   "date_relative": "8 years ago",
+   "date": "2018-12-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNJZ182RzhRRRAB!2m1!1s0x0:0xd93ce6cfe2c80312!3m1!1s2@1:CIHM0ogKEICAgICIg_6G8QE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKc05IVmxNek4yYlZaUWNURk9kREpuUTBkMFJXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5eWVFbEliREF0VmpCRVoxZHROMUpzTFdRMFRuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xobllXUklNV1l5YkRoeFdqVlVWV2gwY0VkbVJrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25SdU5GWTBjbE54TkhKWVgxWkhSbk52Y2xocFNFRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xsUlptRmZPV3MxTldGMFprbGliRkZNUW1KSFNGRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKc05IVmxNek4yYlZaUWNURk9kREpuUTBkMFJXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pSaWNHcGFWMU5NU0UxTk9WOVNjelpMZGtab1ptYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSMVgxbDNiV0p2ZEhWUVlXOVdVRFJSVWxka2RtYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNVNHNPVG9nRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNJZ182RzhRRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.425164+00:00"
+}

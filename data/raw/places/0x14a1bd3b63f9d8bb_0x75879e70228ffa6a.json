@@ -1,0 +1,222 @@
+{
+ "feature_id": "0x14a1bd3b63f9d8bb:0x75879e70228ffa6a",
+ "place_id": "ChIJu9j5Yzu9oRQRavqPInCeh3U",
+ "cid": "8468911828746893930",
+ "kgmid": "/g/1tfv7mc3",
+ "name": "Silvetron.com - Εμμ. Χατζηγεωργιάδης & ΣΙΑ EE",
+ "category": "Jewelry store",
+ "categories": [
+  "Jewelry store"
+ ],
+ "address": "Miltiadou 7, 3nd Floor, Athina 105 60",
+ "address_local": "Μιλτιάδου 7, 3nd Floor, Αθήνα 105 60",
+ "lat": 37.9784935,
+ "lng": 23.7295081,
+ "distance_m": 38.6,
+ "rating": 4.9,
+ "review_count": 52,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b63f9d8bb:0x75879e70228ffa6a?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8468911828746893930",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "vpH12xeKCBiu8I79aakqTw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97868575430706,
+  "pano_lng": 23.72948413738555,
+  "heading": 174.38828,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vpH12xeKCBiu8I79aakqTw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=174.38828&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 21.5,
+  "bearing_pano_to_place": 174.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=vpH12xeKCBiu8I79aakqTw&heading=174.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 1,
+  "evidence": [
+   "pano 21.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store",
+   "address mentions a floor"
+  ]
+ },
+ "found_by": [
+  "jewelry store"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 0,
+  "3": 0,
+  "4": 3,
+  "5": 48
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNENTh1VFZnEAE",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "2 years ago",
+   "date": "2024-04-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNENTh1VFZnEAE!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CIHM0ogKEICAgICD58uTVg%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Το σύνηθες είναι και αναγνωρίζεται από τους περισσότερους πελάτες μας, ότι δείχνουμε πολύ μεγάλη βάση στην λεπτομέρεια και πραγματικά λυπούμαστε αν αυτή την μοναδική φορά μας ξέφυγε κάτι.\n",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t3elRtSjBPR3htYm5BNGJrTlJiVkprTkdGNVJVRRAB",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a month ago",
+   "date": "2026-10-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t3elRtSjBPR3htYm5BNGJrTlJiVkprTkdGNVJVRRAB!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CAIQACodChtycF9oOkwzTmJ0OGxmbnA4bkNRbVJkNGF5RUE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε!!",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURINTdtZUxREAE",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "2 years ago",
+   "date": "2024-09-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURINTdtZUxREAE!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CIHM0ogKEICAgIDH57meLQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε!!",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNVb2N6RnFBRRAB",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 years ago",
+   "date": "2019-07-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNVb2N6RnFBRRAB!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CIHM0ogKEICAgICUoczFqAE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURZNzV5eUlREAE",
+   "stars": 5,
+   "text": "Huge collection of products, fair prices. Build your jewelry in 925 silver!!",
+   "text_en": "Huge collection of products, fair prices. Build your jewelry in 925 silver!!",
+   "language": "en",
+   "date_relative": "Edited 2 years ago",
+   "date": "2019-05-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURZNzV5eUlREAE!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CIHM0ogKEICAgIDY75yyIQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxMFkxVmZUVGhQYVhKWVdHTk5UbFl4UW04ek1YYxAB",
+   "stars": 5,
+   "text": "Υπέροχοι άνθρωποι και εξαιρετικοί επαγγελματίες! Φοβερά σχέδια, ποιότητα και πάνω απ’ όλα ειλικρίνεια. Πάντα πρόθυμοι να βοηθήσουν, με πραγματικό ενδιαφέρον για τον πελάτη. Τους συστήνω με κλειστά μάτια!",
+   "text_en": "Wonderful people and excellent professionals! Awesome designs, quality and above all honesty. Always willing to help, with a real interest in the customer. I recommend them with my eyes closed!",
+   "language": "el",
+   "date_relative": "Edited a month ago",
+   "date": "2026-10-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxMFkxVmZUVGhQYVhKWVdHTk5UbFl4UW04ek1YYxAB!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CAIQACodChtycF9oOk10Y1VfTThPaXJYWGNNTlYxQm8zMXc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε!!",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURick9UbUJREAE",
+   "stars": 5,
+   "text": "Τα καλύτερα χειροποίητα κοσμήματα! Η ποιότητα εξαιρετική! Μεγάλο + το γεγονός ότι φτιάχνουν και κοσμήματα θεματικά, που συνήθως τα βρίσκεις μόνο στο εξωτερικό και αυτά αμφίβολης ποιότητας! Παρήγγειλα ένα κολιέ από το online κατάστημα και σε μια μέρα ήρθε! Πανέμορφο! Σίγουρα θα προτιμήσω ξανά το κατάστημά σας!",
+   "text_en": "The best handmade jewelry! The quality is excellent! A big plus is the fact that they also make themed jewelry, which you usually only find abroad and of dubious quality! I ordered a necklace from the online store and it arrived in one day! Beautiful! I will definitely choose your store again!",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-08-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURick9UbUJREAE!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CIHM0ogKEICAgIDbrOTmBQ%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε για τα καλά σας λόγια!!...... και λυπούμαστε που αργήσαμε να απαντήσουμε τόσο!",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNKM3JDY1BnEAE",
+   "stars": 5,
+   "text": "Ειλικρινά χάρηκα που μπόρεσα να βρω ένα εργαστήριο κατασκευής ποιοτικών χειροποίητων κοσμημάτων. Εδώ η τέχνη του κοσμήματος αναβιώνει όπως παλιά. Η εξυπηρέτηση και το αποτέλεσμα είναι άψογα. Μεγάλη ποικιλία θεματικών σχεδίων που σίγουρα θα ικανοποιήσει κάθε προσδοκία σας. Και σε πολύ εύκολα προσβάσιμο σημείο στο κέντρο της Αθήνας, το συστήνω πραγματικά!",
+   "text_en": "I was truly happy to find a workshop that makes quality handmade jewelry. Here the art of jewelry is being revived like it used to be. The service and the results are impeccable. A wide variety of themed designs that will surely satisfy your every expectation. And in a very easily accessible location in the center of Athens, I really recommend it!",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-06-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNKM3JDY1BnEAE!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CIHM0ogKEICAgICJ3rCcPg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ2c19MUlB3EAE",
+   "stars": 5,
+   "text": "Έχω ήδη παραγγείλει δυο φορές και σίγουρα θα γίνει το μαγαζί μου. Τα σχέδια και η ποιότητα είναι πραγματικά υπέροχα αλλά για να γίνει κάτι τέτοιο πρέπει ο ιδιοκτήτης-κατασκευαστής να έχει μεράκι για τη δουλειά του..και ναι έχει!Η εξυπηρέτησή τους είναι ανεπανάληπτη. Κάνουν αυτό το βήμα παραπάνω και σε κερδίζουν,και το αξίζουν!!Μπράβο και συγχαρητήρια και ευχαριστώ και την κ.Ροζη,που με βοηθησε.",
+   "text_en": "I have already ordered twice and it will definitely become my shop. The designs and quality are truly wonderful but for something like this to happen the owner-manufacturer must have passion for his work..and yes he does! Their service is unparalleled. They go that extra mile and win you over, and they deserve it!! Well done and congratulations and thank you also to Ms. Rozi, who helped me.",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-10-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ2c19MUlB3EAE!2m1!1s0x0:0x75879e70228ffa6a!3m1!1s2@1:CIHM0ogKEICAgID6s_LRPw%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε για τα καλά σας λόγια!!!",
+    "date_relative": "5 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNENTh1VFZnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t3elRtSjBPR3htYm5BNGJrTlJiVkprTkdGNVJVRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURINTdtZUxREAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNVb2N6RnFBRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURZNzV5eUlREAE"
+  ],
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnSURZNzV5eUlREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2sxMFkxVmZUVGhQYVhKWVdHTk5UbFl4UW04ek1YYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURick9UbUJREAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNKM3JDY1BnEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ2c19MUlB3EAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.369673+00:00"
+}

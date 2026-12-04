@@ -1,0 +1,221 @@
+{
+ "feature_id": "0x14a1bd95ae4b690f:0xa92fba68f8a479ee",
+ "place_id": "ChIJD2lLrpW9oRQR7nmk-Gi6L6k",
+ "cid": "12191167676326115822",
+ "kgmid": "/g/11ytnnpl_d",
+ "name": "ELEVE Wine · Bar · Deli",
+ "category": "Wine bar",
+ "categories": [
+  "Wine bar",
+  "Cocktail bar",
+  "Restaurant"
+ ],
+ "address": "Agiou Markou 1 &, Kolokotroni 50, Athina 105 60",
+ "address_local": "Agiou Markou 1 &, Κολοκοτρώνη 50, Αθήνα 105 60",
+ "lat": 37.9777826,
+ "lng": 23.729234299999998,
+ "distance_m": 93.4,
+ "rating": 4.7,
+ "review_count": 130,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd95ae4b690f:0xa92fba68f8a479ee?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=12191167676326115822",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "uyCzXcTnXMX2QqI1K_VByw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97771536147573,
+  "pano_lng": 23.729224826149107,
+  "heading": 6.3180037,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uyCzXcTnXMX2QqI1K_VByw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=6.3180037&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.5,
+  "bearing_pano_to_place": 6.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=uyCzXcTnXMX2QqI1K_VByw&heading=6.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,bar"
+  ]
+ },
+ "found_by": [
+  "bar",
+  "cocktail bar"
+ ],
+ "star_distribution": {
+  "1": 6,
+  "2": 0,
+  "3": 6,
+  "4": 4,
+  "5": 114
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204NGNuY3haa1V0WkdGd1dUaGZjMFpMUTFVNVVGRRAB",
+   "stars": 1,
+   "text": "The food here is appalling. Tartrate was tougher then a shoe sole, drenched in green, smelly oil which tasted like fried crisps which were layered on top. It was a basin of oil. The meat tasted like cheap stewing meat. Full of sinew, though, teeth grinding cubes.\n\nMy wife ordered a salad which per description contained vegetables which turned out to be only peas. Same green oil pool in the salad.\n\nThe service was attentive. The wind was good.",
+   "text_en": "The food here is appalling. Tartrate was tougher then a shoe sole, drenched in green, smelly oil which tasted like fried crisps which were layered on top. It was a basin of oil. The meat tasted like cheap stewing meat. Full of sinew, though, teeth grinding cubes.\n\nMy wife ordered a salad which per description contained vegetables which turned out to be only peas. Same green oil pool in the salad.\n\nThe service was attentive. The wind was good.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT204NGNuY3haa1V0WkdGd1dUaGZjMFpMUTFVNVVGRRAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOm84cncxZkUtZGFwWThfc0ZLQ1U5UFE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGb2FsUllVbWcyYTJ0aU0yYzJNWGc0YlhBeFYwRRAB",
+   "stars": 1,
+   "text": "Didn’t have half the drink menu available and asked us to hide our boxes of cinnamon rolls that were sitting on the table—weren’t eating them just had picked them up because the bakery was closing soon. The place also doesn’t serve cinnamon rolls so it’s not like we brought in a competing product. Crazy service when the place was completely empty. Paid for our drinks and left.",
+   "text_en": "Didn’t have half the drink menu available and asked us to hide our boxes of cinnamon rolls that were sitting on the table—weren’t eating them just had picked them up because the bakery was closing soon. The place also doesn’t serve cinnamon rolls so it’s not like we brought in a competing product. Crazy service when the place was completely empty. Paid for our drinks and left.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGb2FsUllVbWcyYTJ0aU0yYzJNWGc0YlhBeFYwRRAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOlFoalRYUmg2a2tiM2c2MXg4bXAxV0E%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your feedback. We'd like to clarify one point: our policy asks that food brought in from outside be kept closed and off the table, regardless of what we serve ourselves, this wasn't about the cinnamon rolls specifically, just a standard house policy.\n\nWe're sorry the evening didn't go as it should have, and we've also noted your comment about drink availability that night.",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psd1ZtbDNkblZmWkdWbmFuZGlkVWRrVldwRlEzYxAB",
+   "stars": 1,
+   "text": "The hostess was really nice and friendly. The bartender was annoying and rude. You can only get two different red wines by the glass, which is rather limited for a place that claims to be a \"wine bar\". If you decide to have a drink there, don't sit at the bar because your clothes will be stained with rust/metal corrosion from the bar.",
+   "text_en": "The hostess was really nice and friendly. The bartender was annoying and rude. You can only get two different red wines by the glass, which is rather limited for a place that claims to be a \"wine bar\". If you decide to have a drink there, don't sit at the bar because your clothes will be stained with rust/metal corrosion from the bar.",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-05-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psd1ZtbDNkblZmWkdWbmFuZGlkVWRrVldwRlEzYxAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOjlwVml3dnVfZGVnandidUdkVWpFQ3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxUVgxWjRVRUkzUW1kaFNWUlpTM1U1Y1Zwd2JsRRAB",
+   "stars": 1,
+   "text": "Our wine was Not good quality at all\nnext day i felt dizzy and my head was awful effects from  just 2 glass of wine .\n\nI am not recommended this place .",
+   "text_en": "Our wine was Not good quality at all\nnext day i felt dizzy and my head was awful effects from  just 2 glass of wine .\n\nI am not recommended this place .",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxUVgxWjRVRUkzUW1kaFNWUlpTM1U1Y1Zwd2JsRRAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOk1QX1Z4UEI3QmdhSVRZS3U5cVpwblE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205c05IcGlVQzF0U25sbVVHVkdUbWwxVVdJelNFRRAB",
+   "stars": 1,
+   "text": "Πρέπει να προσέχουν τα ποτα τους",
+   "text_en": "They need to watch their drinks.",
+   "language": "el",
+   "date_relative": "7 months ago",
+   "date": "2026-04-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205c05IcGlVQzF0U25sbVVHVkdUbWwxVVdJelNFRRAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOm9sNHpiUC1tSnlmUGVGTml1UWIzSEE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε που αφιερώσατε χρόνο να μοιραστείτε την εμπειρία σας.\nΌταν εκφράσατε την αμφιβολία σας για το ποτό, ένας εκ των ιδιοκτητών ήρθε στο τραπέζι σας αυτοπροσώπως με το μπουκάλι στο χέρι, με σκοπό να σας δείξει ακριβώς από πού σερβιρίστηκε και ότι όντως ήταν αυτό που παραγγείλατε. Είναι μια διαδικασία που την κάνουμε με χαρά, γιατί η διαφάνεια για αυτό που σερβίρουμε είναι αυτονόητη για εμάς.\nΌσον αφορά την κάβα μας, κάθε φιάλη επιλέγεται με προσοχή. Φυσικά κάθε σχόλιο το παίρνουμε σοβαρά και γίνεται ο σχετικός έλεγχος, γιατί αυτό είναι που οφείλουμε άλλωστε σε κάθε επισκέπτη μας.\nΕλπίζουμε να σας δούμε ξανά.\nEleve Wine Bar – Deli",
+    "date_relative": "7 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CbWIwVmtabEJyT1ZGUlpWaEhNa2xtWTJJMU5tYxAB",
+   "stars": 5,
+   "text": "Great spot for a weekend night out! Really nice vibes, good music and a DJ who knew how to keep the atmosphere going. The service was friendly and attentive, which made the experience even better. Definitely a place worth visiting for a fun night out in Athens!",
+   "text_en": "Great spot for a weekend night out! Really nice vibes, good music and a DJ who knew how to keep the atmosphere going. The service was friendly and attentive, which made the experience even better. Definitely a place worth visiting for a fun night out in Athens!",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CbWIwVmtabEJyT1ZGUlpWaEhNa2xtWTJJMU5tYxAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOnBmb0VkZlBrOVFRZVhHMklmY2I1Nmc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for visiting us and for your generous words. We’re delighted you enjoyed the music, atmosphere and service,it means a lot to our team!",
+    "date_relative": "2 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aYVNVRkhNVGRPWlhWMVoxRm5kRE53VTJOZlZHYxAB",
+   "stars": 5,
+   "text": "I stumbled upon this place on a Saturday night and decided to pop in. Even though I didn’t have a reservation, they immediately found a spot for me. I had the best dry martini I’ve ever tasted! Such a lovely place with a fantastic atmosphere. Definitely worth a visit!",
+   "text_en": "I stumbled upon this place on a Saturday night and decided to pop in. Even though I didn’t have a reservation, they immediately found a spot for me. I had the best dry martini I’ve ever tasted! Such a lovely place with a fantastic atmosphere. Definitely worth a visit!",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aYVNVRkhNVGRPWlhWMVoxRm5kRE53VTJOZlZHYxAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOnZaSUFHMTdOZXV1Z1FndDNwU2NfVGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for visiting us and for your generous words. We’re delighted you enjoyed the dry martini and the atmosphere. It means a lot to our team!",
+    "date_relative": "2 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sNWVFMWpTMGMzUm10c2N6SjRVbWhUYTBGWU1sRRAB",
+   "stars": 5,
+   "text": "This was the BEST bar we visited in Athens! Absolutely a must! The bartender was SO FRIENDLY and his cocktails were delicious, way better than all the other famous bars we tried in the town! Food was fresh, very good and service was literally the best one we had. The night we came, the hostess was also amazingly sweet. I’d return here 10000000 times. Please come, you won’t regret! And ask for their recommendations when asking for the drinks (but the wine was also 10/10)",
+   "text_en": "This was the BEST bar we visited in Athens! Absolutely a must! The bartender was SO FRIENDLY and his cocktails were delicious, way better than all the other famous bars we tried in the town! Food was fresh, very good and service was literally the best one we had. The night we came, the hostess was also amazingly sweet. I’d return here 10000000 times. Please come, you won’t regret! And ask for their recommendations when asking for the drinks (but the wine was also 10/10)",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sNWVFMWpTMGMzUm10c2N6SjRVbWhUYTBGWU1sRRAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOnl5eE1jS0c3RmtsczJ4UmhTa0FYMlE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taSVMxWkNaRVpRU1VkNWJWbDBiVVpIV1ROQmFIYxAB",
+   "stars": 3,
+   "text": "Was expecting better, but had read a poor review and it was not too far off. Highlight was the Greek salad.  Felt most items had too much oil.. baby potatoes and tartare (which I think had more sauce than beef). Service, music and spot very nice. Probably better for cocktails more than food.",
+   "text_en": "Was expecting better, but had read a poor review and it was not too far off. Highlight was the Greek salad.  Felt most items had too much oil.. baby potatoes and tartare (which I think had more sauce than beef). Service, music and spot very nice. Probably better for cocktails more than food.",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taSVMxWkNaRVpRU1VkNWJWbDBiVVpIV1ROQmFIYxAB!2m1!1s0x0:0xa92fba68f8a479ee!3m1!1s2@1:CAIQACodChtycF9oOkZIS1ZCZEZQSUd5bVl0bUZHWTNBaHc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for sharing your feedback. We’re pleased you enjoyed the Greek salad, service and atmosphere. The quality and careful preparation of our food are important to us, and we’ll review your comments about the oil and the balance of the tartare.",
+    "date_relative": "2 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT204NGNuY3haa1V0WkdGd1dUaGZjMFpMUTFVNVVGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGb2FsUllVbWcyYTJ0aU0yYzJNWGc0YlhBeFYwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2psd1ZtbDNkblZmWkdWbmFuZGlkVWRrVldwRlEzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2sxUVgxWjRVRUkzUW1kaFNWUlpTM1U1Y1Zwd2JsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT205c05IcGlVQzF0U25sbVVHVkdUbWwxVVdJelNFRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25CbWIwVmtabEJyT1ZGUlpWaEhNa2xtWTJJMU5tYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25aYVNVRkhNVGRPWlhWMVoxRm5kRE53VTJOZlZHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sNWVFMWpTMGMzUm10c2N6SjRVbWhUYTBGWU1sRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2taSVMxWkNaRVpRU1VkNWJWbDBiVVpIV1ROQmFIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT204NGNuY3haa1V0WkdGd1dUaGZjMFpMUTFVNVVGRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.415737+00:00"
+}

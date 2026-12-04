@@ -1,0 +1,216 @@
+{
+ "feature_id": "0x14a1bd3b6f328af1:0xf4ff842200df891e",
+ "place_id": "ChIJ8Yoybzu9oRQRHonfACKE__Q",
+ "cid": "17653974345894037790",
+ "kgmid": "/g/1tf8hcyc",
+ "name": "Nikolis Group S.A.",
+ "category": "Fashion accessories store",
+ "categories": [
+  "Fashion accessories store",
+  "Wholesale jeweler"
+ ],
+ "address": "Σκουλενίου 3 &, Praxitelous, Athina 105 61",
+ "address_local": "Σκουλενίου 3 &, Πραξιτέλους, Αθήνα 105 61",
+ "lat": 37.9789811,
+ "lng": 23.729702399999997,
+ "distance_m": 67.0,
+ "rating": 4.6,
+ "review_count": 394,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b6f328af1:0xf4ff842200df891e?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=17653974345894037790",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "OtRHLvzSULljJ_5crrcdvw",
+  "pano_type_code": 0,
+  "pano_lat": 37.979120983865705,
+  "pano_lng": 23.729399153044618,
+  "heading": 36.487957,
+  "pitch": -7.525289999999998,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=OtRHLvzSULljJ_5crrcdvw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=36.487957&pitch=7.5252914&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 30.8,
+  "bearing_pano_to_place": 120.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=OtRHLvzSULljJ_5crrcdvw&heading=36.5&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 30.8 m from place pin (>25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 23,
+  "2": 9,
+  "3": 16,
+  "4": 25,
+  "5": 321
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNsbDZDNnJ3RRAB",
+   "stars": 1,
+   "text": "Misleading advertising. The store doesn’t open until 9am. Should have been more clear that sales end at time of Store closing on the 27th.",
+   "text_en": "Misleading advertising. The store doesn’t open until 9am. Should have been more clear that sales end at time of Store closing on the 27th.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-11-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNsbDZDNnJ3RRAB!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CIHM0ogKEICAgICll6C6rwE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα σας κύριε Demitri, λυπούμαστε που η ενέργειά μας δεν ήταν απολύτως κατανοητή, η διάρκεια της προσφοράς, καθώς και το ωράριο λειτουργίας μας ήταν πλήρως αναρτημένα στο e-shop μας.\n\nΤο newsletter για την συγκεκριμένη προσφορά είναι ξεκάθαρο και δεν κατανοούμε το λόγο που προβήκατε στην συγκεκριμένη αξιολόγηση.\n\nΔεδομένου ότι το ηλεκτρονικό μας κατάστημα λειτουργεί 24 ώρες το 24ωρο και τα καταστήματα μας σε Αθήνα και Θεσσαλονίκη διατηρούν διαφορετικά ωράρια, είναι λογικό πως  όταν αναγράφεται ότι η προσφορά ισχύει έως και 28/11 στις 09:00πμ, σημαίνει ότι ισχύει μέχρι το πέρας  λειτουργίας των καταστημάτων (στις 27/11)  και κατά τη διάρκεια της νύχτας ,(μέχρι 28/11 στις  9 το πρωί)  για όποιον θέλει να βάλει διαδικτυακά την παραγγελία του.\n\nΘεωρούμε κρίμα την ανάρτηση ενός τέτοιου σχολίου, για μια ελληνική εταιρία που απασχολεί πάνω από 150 άτομα στις μονάδες παραγωγής και τα καταστήματα της. Η προσπάθεια  που καταβάλλει η ομάδα μας σε όλα τα επίπεδα: σχεδιασμού, ποικιλίας σχεδίων, ποιότητας και ανταγωνιστικών τιμών στους δύσκολους καιρούς που διανύουμε, γινόταν και θα γίνεται πάντα με επαγγελματική αξιοπρέπεια και ήθος, οπότε σε καμία περίπτωση δεν προωθούμε σαν εταιρία αναληθείς  πληροφορίες.\n\nΓια αυτό το λόγο, επιτρέψτε μας να σας ζητήσουμε να ανακαλέσετε το σχόλιο σας  με την αναφορά για παραπλανητική διαφήμιση. Αν φυσικά το επιθυμείτε και θέλετε περισσότερες διευκρινίσεις, είμαστε πάντα στη διάθεση σας στο mail: customercare@nikolisgroup.com .\n\nΜε εκτίμηση\n\nNikolis Group Customer Care\n",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNxd29iWDJnRRAB",
+   "stars": 1,
+   "text": "Απαράδεκτη τακτική ή πολιτική πωλήσεων του καταστήματος, με τις πωλητριες όλες ανεξαιρέτως να πιέζουν σε σημείο αηδιας, δίπλα σου ακριβώς , παρεμβαίνοντας τον προσωπικό σου χώρο. Πιεστικές να σε πάνε σε πιο ακριβές τιμές για να μη δεις πιο οικονομικές τιμές + ότι με κούρασαν τόσο πολύ καθώς μου μιλούσαν συνέχεια + ότι ήταν αδιάκριτη και ξεπέρασε τα όρια (συγκεκριμένα μια ξανθιά στο πρώτο όροφο) με τις ερωτήσεις της που στην τελική δεν την αφορούν . Δεν αφήνουν τον πελάτη να κάνει την βόλτα του ανενόχλητος και να δει τι θέλει να αγοράσει. Απαράδεκτη επιθετική\"πώληση\" που σκοπό έχει να σε διώξει παρά να αγοράσεις! Το ένα αστέρι είναι πολύ για την εξυπηρέτηση! Όσων αφορά τα υλικά τουλάχιστον οι χάντρες είναι πολύ όμορφες και μεγάλη γκάμα προϊόντων αλλά πολύ ακριβά, τουλάχιστον για λιανική! Αναφέρομαι στο δεύτερο κατάστημα απέναντι από το gini .",
+   "text_en": "Unacceptable sales tactics or policy of the store, with all the saleswomen without exception pushing to the point of disgust, right next to you, interfering with your personal space. Pressuring you to take more expensive prices so that you don't see cheaper prices + that they tired me so much as they talked to me constantly + that she was indiscreet and crossed the limits (specifically a blonde on the first floor) with her questions that ultimately do not concern her. They do not let the customer walk around undisturbed and see what he wants to buy. Unacceptable aggressive \"sales\" that aims to drive you away rather than make you buy! One star is too much for the service! As far as the materials are concerned, at least the beads are very beautiful and a wide range of products but very expensive, at least for retail! I am referring to the second store across from Gini.",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-05-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNxd29iWDJnRRAB!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CIHM0ogKEICAgICqwobX2gE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHM2NTQVdnEAE",
+   "stars": 1,
+   "text": "Έχω πάρει 3 φορες υλικά για κοσμήματα που φτιάχνω και τις 3 το έχω μετανιώσει. Εκτός του ότι οι πωλητριες είναι πάρα πολύ πιεστικες και δεν σε αφήνουν να δεις τα πράγματα με την ησυχία σου, τα υλικά είναι κάκιστης ποιότητας, μαυρίζουν πολύ εύκολα και τα νήματα επίσης πολύ κακής ποιότητας, ξεβαφουν και αφήνουν και χρώμα πάνω στο δέρμα. Επειδή μαλλιστα διαθέτω κατάστημα σε νησί έχω εκτεθεί στους δικούς μου πελάτες από την κακή ποιότητα των προϊόντων του nikolis που σημειωτέων είναι και από τα ακριβότερα που έχω βρει. Παρακάτω στον ίδιο δρόμο βρήκα τελικά  κατάστημα με καταπληκτική ποιότητα υλικών που δεν μαυρίζουν με τίποτα ακόμα και σε νερό να τα βουτάς και είναι σαφώς πολύ οικονομικοτερα.",
+   "text_en": "I have bought materials for jewelry that I make 3 times and I have regretted it 3 times. In addition to the fact that the saleswomen are very pushy and do not let you look at things in peace, the materials are of poor quality, they darken very easily and the threads are also of very poor quality, they fade and leave color on the skin. Because I have a shop on an island, I have exposed my own customers to the poor quality of Nikolis' products, which are also among the most expensive I have found. Further down the same street I finally found a shop with amazing quality materials that do not darken at all, even if you dip them in water and are clearly much more economical.",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2021-12-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURHM2NTQVdnEAE!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CIHM0ogKEICAgIDG3cSAWg%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURTNnFMNUd3EAE",
+   "stars": 1,
+   "text": "Τα προιοντα είναι πολύ καλά και η εξυπηρέτηση πολλη καλη μέχρι πριν την καραντίνα.\nΈνα δεμα μου έχει μείνει στην εταιρεία courier εδώ και 10 εργάσιμες ημέρες . Ζήτησα τα χρήματα μου πισω και κανεις δεν απαντάει.\nΜόνο σε νέες παραγγελιες ερχεται άμεση απάντηση",
+   "text_en": "The products are very good and the service is very good until before the quarantine.\nA package of mine has been left at the courier company for 10 working days. I asked for my money back and no one answers.\nOnly new orders receive an immediate response",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2020-12-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURTNnFMNUd3EAE!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CIHM0ogKEICAgIDS6qL5Gw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURLMTliVnVnRRAB",
+   "stars": 1,
+   "text": "Ενώ τα υλικά είναι πολύ καλά και υπάρχει ποικιλία οι πωλητριες ειναι τοσο πιεστικες και παρεμβατικες που δε θελω να ξαναεπισκεφτω το συγκεκριμενο καταστημα. Με εκαναν να νιωσω πολυ αβολα σε σημειο να θελω να φυγω. Δεν καταλαβαινω για ποιο λογο θεωρειται σωστος αυτος ο τροπος προσεγγισης του πελατη.",
+   "text_en": "While the ingredients are very good and there is a variety, the saleswomen are so pushy and intrusive that I don't want to visit that particular store again. They made me feel very uncomfortable to the point that I wanted to leave. I don't understand why this way of approaching the customer is considered correct.",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-05-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURLMTliVnVnRRAB!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CIHM0ogKEICAgIDK19bVugE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNGbmZEbjNBRRAB",
+   "stars": 5,
+   "text": "Nikolis group have undoubtedly the best quality components, my customers are still wearing jewellery that I made from Nikolis items and even after 5 years they still haven't tarnished! The staff in both the stores in Athens are knowledgeable and nothing is too much trouble, they are always friendly and welcoming. Highly recommended.",
+   "text_en": "Nikolis group have undoubtedly the best quality components, my customers are still wearing jewellery that I made from Nikolis items and even after 5 years they still haven't tarnished! The staff in both the stores in Athens are knowledgeable and nothing is too much trouble, they are always friendly and welcoming. Highly recommended.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-10-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNGbmZEbjNBRRAB!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CIHM0ogKEICAgICFnfDn3AE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Good morning,\nThank you very much for your positive evaluation and comments! At Nikolis Group our goal is to provide you with the best quality, variety and service. We are very glad that you shared your experience with us.\nWe will be happy to see you again in our stores!\nHave a beautiful and creative day.\nNikolis Group Team",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCcGNITXlWa1V6YUdkMk0yaEpSazFmYjNnelRYYxAB",
+   "stars": 5,
+   "text": "It is my favourite place to get all the things I need to make jewellery.  It is the best. It is like a sweet shop to a child 😂",
+   "text_en": "It is my favourite place to get all the things I need to make jewellery.  It is the best. It is like a sweet shop to a child 😂",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCcGNITXlWa1V6YUdkMk0yaEpSazFmYjNnelRYYxAB!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CAIQACodChtycF9oOjBpcHMyVkUzaGd2M2hJRk1fb3gzTXc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your wonderful review! 😊\nWe are truly happy to be your favourite place for jewellery-making supplies. Your description made us smile , a “sweet shop to a child” is exactly the kind of creative feeling we love to offer!\nWe are always happy to welcome you and help you find everything you need for your creations.\nThank you again for your kind words and support. 💛",
+    "date_relative": "6 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNNOE1tUlRnEAE",
+   "stars": 2,
+   "text": "Good quality in some of their products, but it seems they have no clue of what they're actually selling, probably buying and reselling without further search. Their metals are not as solid as they claim, I also asked them if the fur in some products is real or synthetic and after 5 days of delaying they told me they don't have this information and I would have to proceed to order if I wanna know more about the product. Really unprofessional and I'm very disappointed, their prices are too high to deserve it",
+   "text_en": "Good quality in some of their products, but it seems they have no clue of what they're actually selling, probably buying and reselling without further search. Their metals are not as solid as they claim, I also asked them if the fur in some products is real or synthetic and after 5 days of delaying they told me they don't have this information and I would have to proceed to order if I wanna know more about the product. Really unprofessional and I'm very disappointed, their prices are too high to deserve it",
+   "language": "en",
+   "date_relative": "7 years ago",
+   "date": "2019-11-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNNOE1tUlRnEAE!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CIHM0ogKEICAgICM8MmRTg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURkM2ZXOE1nEAE",
+   "stars": 5,
+   "text": "The staff were so kind and helpful, they even helped us with our bags in the rain. The shop itself had such a huge selection at a good price",
+   "text_en": "The staff were so kind and helpful, they even helped us with our bags in the rain. The shop itself had such a huge selection at a good price",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-02-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURkM2ZXOE1nEAE!2m1!1s0x0:0xf4ff842200df891e!3m1!1s2@1:CIHM0ogKEICAgIDd3fW8Mg%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "\nGood morning, ☀️\n\n\nReviews like yours make us very happy and we hope the next time you visit our stores we will offer you again the same pleasant experience through the variety and originality of our materials and our best possible service! 🌼\n\n\nWe will pass on your positive feedback to all members of our team and will continue the effort.\n\n\nThank you very much!\nNikolis Group SA\n",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNsbDZDNnJ3RRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNxd29iWDJnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURHM2NTQVdnEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSURTNnFMNUd3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURLMTliVnVnRRAB"
+  ],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNGbmZEbjNBRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCcGNITXlWa1V6YUdkMk0yaEpSazFmYjNnelRYYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNNOE1tUlRnEAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNsbDZDNnJ3RRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURkM2ZXOE1nEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.385614+00:00"
+}

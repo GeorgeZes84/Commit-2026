@@ -1,0 +1,220 @@
+{
+ "feature_id": "0x14a1bd0001502113:0xe78a634f17af8e7c",
+ "place_id": "ChIJEyFQAQC9oRQRfI6vF09jiuc",
+ "cid": "16684256960898371196",
+ "kgmid": "/g/11zkk2twpv",
+ "name": "F* Smashing District",
+ "category": "Restaurant",
+ "categories": [
+  "Restaurant",
+  "Bistro"
+ ],
+ "address": "Miltiadou 11, Athina 105 60",
+ "address_local": "Μιλτιάδου 11, Αθήνα 105 60",
+ "lat": 37.9785932,
+ "lng": 23.7292785,
+ "distance_m": 16.3,
+ "rating": 4.6,
+ "review_count": 462,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd0001502113:0xe78a634f17af8e7c?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=16684256960898371196",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "D3S_SrdtV-U1euEZwb1CuQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.97867909242478,
+  "pano_lng": 23.72925151995867,
+  "heading": 166.10214,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=D3S_SrdtV-U1euEZwb1CuQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=166.10214&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 9.8,
+  "bearing_pano_to_place": 166.1,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=D3S_SrdtV-U1euEZwb1CuQ&heading=166.1&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 9.8 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,bistro"
+  ]
+ },
+ "found_by": [
+  "restaurants",
+  "cafe",
+  "fast food",
+  "ice cream"
+ ],
+ "star_distribution": {
+  "1": 13,
+  "2": 16,
+  "3": 28,
+  "4": 48,
+  "5": 357
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwVE16Wm1aREZVVUd4SVNIbFdhakJ1UzFwNFVsRRAB",
+   "stars": 1,
+   "text": "Medicare food at very high prices . Services was good though",
+   "text_en": "Medicare food at very high prices . Services was good though",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-08-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwVE16Wm1aREZVVUd4SVNIbFdhakJ1UzFwNFVsRRAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOlpTMzZmZDFUUGxISHlWajBuS1p4UlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201WmFsZzBNVGxyTlRNM09FODVaWFJMYTBSdVRsRRAB",
+   "stars": 1,
+   "text": "Μπράβο στο προσωπικό που ήταν ευγενικότατοι/ες και το μόνο πράγμα που έμοιαζε σε \"fine dining\".\n\nΕξυπηρετηθήκαμε γρήγορα και εύκολα.\n\nΤα μπέργκερ ήταν... καλά. Βέβαια συγκριτικά με το αρχικό κατάστημα στο Μαρούσι, τα μεγέθη ήταν συρρικνωμένα. 4 μπουκιές το πολύ. Η σως που διαλέξαμε συνοδευτικά (1 ευρώ τα 10ml) ήταν πραγματικά σούπερ και εντελώς στις γεύσεις μου πρέπει να το πω.\n\nΤώρα όσον αφορά το fine dining που αναφέρουν κάποιες κριτικές (δεν ξέρω αν και η ίδια η επιχείρηση προωθεί αυτό το κατάστημα με παρόμοιους όρους)... Με άβολες καρέκλες ταβέρνας, τραπεζάκια που γέρνουν, στριμωγμένα σε ένα χώρο 2 επί 10 δεν το λες fine dining. Α σωστά ήταν βαμμένα σε απόχρωση μπορντό...\nΟπότε το να πληρώσω 15 ευρώ για ένα μικρό cheeseburger με πατάτες και σως είναι λεφτά που πέταξα μια και μοναδική φορά απλά για να δοκιμάσω.\nΑν η επιχείρηση είναι περήφανη για αυτό που προσφέρει, δεν έχω κάτι να προσθέσω.",
+   "text_en": "Well done to the staff who were very polite and the only thing that resembled \"fine dining\".\n\nWe were served quickly and easily.\n\nThe burgers were... good. Of course, compared to the original store in Maroussi, the sizes were shrunk. 4 bites at most. The sauce we chose as an accompaniment (1 euro for 10ml) was really great and completely to my taste, I must say.\n\nNow regarding the fine dining that some reviews mention (I don't know if the business itself promotes this store in similar terms)... With uncomfortable tavern chairs, tables that tilt, squeezed into a 2 by 10 space, you don't call it fine dining. Oh, right, they were painted in a burgundy shade...\n\nSo paying 15 euros for a small cheeseburger with fries and sauce is money I threw away just once, just to try it.\nIf the business is proud of what it offers, I have nothing to add.",
+   "language": "el",
+   "date_relative": "8 months ago",
+   "date": "2026-03-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201WmFsZzBNVGxyTlRNM09FODVaWFJMYTBSdVRsRRAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOm5Zalg0MTlrNTM3OE85ZXRLa0RuTlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKTmNtTmZWRWhSZFMxUk9YUllXbFZZU0VwWE1HYxAB",
+   "stars": 1,
+   "text": "Έχω χρόνια να φάω τόσο κακό μπέργκερ στην Αθήνα. Ήταν όλα λάθος, δεν ξέρω τι να πρωτοσχολιάσω πραγματικά. Πεταμένα λεφτά",
+   "text_en": "It's been years since I've had such a bad burger in Athens. It was all wrong, I don't know what to really say first. Waste of money",
+   "language": "el",
+   "date_relative": "2 months ago",
+   "date": "2026-09-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKTmNtTmZWRWhSZFMxUk9YUllXbFZZU0VwWE1HYxAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOkJNcmNfVEhRdS1ROXRYWlVYSEpXMGc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKbFoyYzVTM0F4VDNwcVJtZExXbU5MUW1Zd1VXYxAB",
+   "stars": 1,
+   "text": "Αλήθεια κοροϊδία! Τα burger ειναι σαν να παίρνω από τα Goodys αλλα μικρότερη ποσότητα και 3πλασια τιμή. Αλήθεια δεν έχει καμία διαφορά στην γεύση ειναι πανομοιότυπα. Πανάκριβα όλα (καταλαβαίνω οτι και καλά ειναι aesthetic μερος) και το προσωπικό απλά μας κοιτούσε αφ' υψηλού και με ειρωνεία. Δεν το συνιστώ ειναι ένα fake-wannabe-aesthetic κλασσάτο μαγαζί και δεν αξίζει ειναι απλά καλά μαρκεταρισμένο.",
+   "text_en": "What a joke! The burgers are like the ones I get from Goodys but smaller quantity and 3 times the price. There really is no difference in taste, they are identical. Everything is very expensive (I understand that it is an aesthetic place) and the staff just looked at us from above and with irony. I do not recommend it, it is a fake-wannabe-aesthetic classy shop and it is not worth it, it is simply well marketed.",
+   "language": "el",
+   "date_relative": "4 months ago",
+   "date": "2026-07-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKbFoyYzVTM0F4VDNwcVJtZExXbU5MUW1Zd1VXYxAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOkJlZ2c5S3AxT3pqRmdLWmNLQmYwUWc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGMFdqbGFOazlQYkdkUVRFWkJRME5zVFRsNVMwRRAB",
+   "stars": 1,
+   "text": "Η σερβιτόρα που μας εξυπηρέτησε και μας έφερε τον λογαριασμό. Καμία διάθεση να εξυπηρετήσει.",
+   "text_en": "The waitress who served us and brought us the bill. No mood to serve.",
+   "language": "el",
+   "date_relative": "5 months ago",
+   "date": "2026-06-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGMFdqbGFOazlQYkdkUVRFWkJRME5zVFRsNVMwRRAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOlF0WjlaNk9PbGdQTEZBQ0NsTTl5S0E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pod2NsbExRVlZPU1ZvM1EwcGhOVjlwTFUweU9VRRAB",
+   "stars": 5,
+   "text": "One of the best smash burgers I have ever tried!\nWings were amazing as well.\nThe only downside of this amazing experience was the one dish with the baguette and the steak , not bad but could be better.\nDefinitely a worth visit in Athens for smash burger!\nThe also offer refill for the fries🤭",
+   "text_en": "One of the best smash burgers I have ever tried!\nWings were amazing as well.\nThe only downside of this amazing experience was the one dish with the baguette and the steak , not bad but could be better.\nDefinitely a worth visit in Athens for smash burger!\nThe also offer refill for the fries🤭",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pod2NsbExRVlZPU1ZvM1EwcGhOVjlwTFUweU9VRRAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOjhwcllLQVVOSVo3Q0phNV9pLU0yOUE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGTmQybzVVbTR6UzI1UmMxWXdjM2R1Y0VGc09IYxAB",
+   "stars": 5,
+   "text": "I loved it here! Great service, I loved the decor and concept and the design choices (the candles!) were spot on. Delicious food, great value. Glad we got reservations here - it was popular - and I can see why.",
+   "text_en": "I loved it here! Great service, I loved the decor and concept and the design choices (the candles!) were spot on. Delicious food, great value. Glad we got reservations here - it was popular - and I can see why.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGTmQybzVVbTR6UzI1UmMxWXdjM2R1Y0VGc09IYxAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOlFNd2o5Um4zS25Rc1Ywc3ducEFsOHc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOdllsRTNRMVo1VkRSdU5rOUhaMnBXTFhWbVdHYxAB",
+   "stars": 5,
+   "text": "Absolutely amazing experience from start to finish! The burger was one of the best I’ve had—juicy, flavorful, and cooked to perfection. The service was outstanding; everyone was friendly, welcoming, and attentive throughout our visit. The cocktails were fantastic and perfectly balanced, and the dessert was the perfect way to end the meal—absolutely incredible! The atmosphere and the overall spot are beautiful, making it a great place to relax and enjoy great food. Highly recommend, and I can’t wait to come back!",
+   "text_en": "Absolutely amazing experience from start to finish! The burger was one of the best I’ve had—juicy, flavorful, and cooked to perfection. The service was outstanding; everyone was friendly, welcoming, and attentive throughout our visit. The cocktails were fantastic and perfectly balanced, and the dessert was the perfect way to end the meal—absolutely incredible! The atmosphere and the overall spot are beautiful, making it a great place to relax and enjoy great food. Highly recommend, and I can’t wait to come back!",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOdllsRTNRMVo1VkRSdU5rOUhaMnBXTFhWbVdHYxAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOlNvYlE3Q1Z5VDRuNk9HZ2pWLXVmWGc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGeVREVnZkRXBZVTJsRmMxUlphelJJWm5SNFJGRRAB",
+   "stars": 4,
+   "text": "A very nice option for affordable comfort food🍔",
+   "text_en": "A very nice option for affordable comfort food🍔",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGeVREVnZkRXBZVTJsRmMxUlphelJJWm5SNFJGRRAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOkFyTDVvdEpYU2lFc1RZazRIZnR4RFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sbGIxVm9Va2hIUmpoeFJFMU9kVWRUU2taWmEwRRAB",
+   "stars": 5,
+   "text": "The cheeseburger hit all the right spots. Loved it! Best burger I‘ve had! Lovely staff and good music",
+   "text_en": "The cheeseburger hit all the right spots. Loved it! Best burger I‘ve had! Lovely staff and good music",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sbGIxVm9Va2hIUmpoeFJFMU9kVWRUU2taWmEwRRAB!2m1!1s0x0:0xe78a634f17af8e7c!3m1!1s2@1:CAIQACodChtycF9oOmllb1VoUkhHRjhxRE1OdUdTSkZZa0E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xwVE16Wm1aREZVVUd4SVNIbFdhakJ1UzFwNFVsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT201WmFsZzBNVGxyTlRNM09FODVaWFJMYTBSdVRsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tKTmNtTmZWRWhSZFMxUk9YUllXbFZZU0VwWE1HYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tKbFoyYzVTM0F4VDNwcVJtZExXbU5MUW1Zd1VXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGMFdqbGFOazlQYkdkUVRFWkJRME5zVFRsNVMwRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pod2NsbExRVlZPU1ZvM1EwcGhOVjlwTFUweU9VRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGTmQybzVVbTR6UzI1UmMxWXdjM2R1Y0VGc09IYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xOdllsRTNRMVo1VkRSdU5rOUhaMnBXTFhWbVdHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tGeVREVnZkRXBZVTJsRmMxUlphelJJWm5SNFJGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21sbGIxVm9Va2hIUmpoeFJFMU9kVWRUU2taWmEwRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.355316+00:00"
+}

@@ -1,0 +1,204 @@
+{
+ "feature_id": "0x14a1bd3ca7700319:0x77ed5efb78918cfc",
+ "place_id": "ChIJGQNwpzy9oRQR_IyRePte7Xc",
+ "cid": "8641667694146456828",
+ "kgmid": "/g/1xflmm9k",
+ "name": "Bettas, Konstantinos, & Co. E.E.",
+ "category": "Wholesale jeweler",
+ "categories": [
+  "Wholesale jeweler"
+ ],
+ "address": "Leocharous 13, Athina 105 62",
+ "address_local": "Λεωχάρους 13, Αθήνα 105 62",
+ "lat": 37.9784159,
+ "lng": 23.729882399999997,
+ "distance_m": 72.5,
+ "rating": 3.8,
+ "review_count": 36,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3ca7700319:0x77ed5efb78918cfc?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8641667694146456828",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "PTMRs8fAaXlaVUqtT6h6KQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.978421864023645,
+  "pano_lng": 23.729927671894178,
+  "heading": 260.48065,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PTMRs8fAaXlaVUqtT6h6KQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=260.48065&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 4.0,
+  "bearing_pano_to_place": 260.5,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=PTMRs8fAaXlaVUqtT6h6KQ&heading=260.5&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 4.0 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: wholesal"
+  ]
+ },
+ "found_by": [
+  "jewelry store",
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 10,
+  "2": 1,
+  "3": 0,
+  "4": 0,
+  "5": 25
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25scVYxUjRNVk5IYkV0VVlVTnNjVkZQUldWSGRuYxAB",
+   "stars": 1,
+   "text": "Απογοητευμένη, η πρώτη μου επαφή με τον χώρο των κοσμημάτων, και επειδή δεν ήμουν γνώστης, ζήτησα μόνο ατσάλι!\n\nΗ πωλήτρια πραγματικά πονηρή, κατάλαβε ότι δεν έχω ιδέα, πούλησε πολύ ωραία τα κοσμήματα και όταν τα έβαλα στο κατάστημα μου, μου επιστρεφόταν πίσω γιατί πρασινίζαν!\n\nΈστειλα μήνυμα για να υπάρχει γραπτά το παράπονο μου, εφόσον μιλήσαμε τηλεφωνικά και δεν πήρα ποτέ απάντηση",
+   "text_en": "Disappointed, my first contact with the jewelry industry, and since I was not knowledgeable, I only asked for steel!\n\nThe saleswoman was really cunning, she understood that I had no idea, she sold the jewelry very well and when I put it in my store, it was returned to me because it turned green!\n\nI sent a message to have my complaint in writing, since we spoke on the phone and I never got a response",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-11-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25scVYxUjRNVk5IYkV0VVlVTnNjVkZQUldWSGRuYxAB!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CAIQACodChtycF9oOnlqV1R4MVNHbEtUYUNscVFPRWVHdnc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURkd2NlbnlnRRAB",
+   "stars": 1,
+   "text": "ΑΠΑΡΆΔΕΚΤΗ εξυπηρέτηση, συγκεκριμένα μια υπάλληλος μου είπε ''δεν μπορεί να ψωνίσεις'' πρωτού να ολοκληρώσω την πρότασή μου. Το κατάστημα διαθέτει ωραία\nπράγματα για χονδρική και σίγουρα χάνει πελάτες λόγω συμπεριφοράς. Προφανώς και επισκέφτηκα για τις αγορές μου άλλο κατάστημα.",
+   "text_en": "UNACCEPTABLE service, specifically an employee told me ''you can't shop'' before I could complete my proposal. The store has nice things for wholesale and is definitely losing customers due to their behavior. Obviously I visited another store for my purchases.",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-02-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURkd2NlbnlnRRAB!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CIHM0ogKEICAgIDdwcenygE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2M3FqVTFnRRAB",
+   "stars": 1,
+   "text": "Υπεροπτική συμπεριφορά άνευ λόγου!\nΥπερτιμημένα προϊόντα κ κομμάτια που σε αντίστοιχη εταιρεία τα πουλούσαν 2 και 3 χρόνια πριν  μου τα παρουσίαζαν ως new fashion",
+   "text_en": "Arrogant behavior for no reason!\nOverpriced products and pieces that were sold by a similar company 2 and 3 years ago were presented to me as new fashion",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2024-12-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUR2M3FqVTFnRRAB!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CIHM0ogKEICAgIDv3qjU1gE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNSdHRhdjNBRRAB",
+   "stars": 1,
+   "text": "Λίγο περισσότερη ευγένεια κ εξυπηρέτηση δεν βλάπτει...μέτρια ποιότητα προϊόντων ...ουδέν σχόλιο για την  έλαχιστη ποσότητα.......Χρειάζεται βελτίωση! Ειδικά στο προσωπικό",
+   "text_en": "A little more politeness and service wouldn't hurt... mediocre product quality... no comment on the minimum quantity....... Improvement needed! Especially the staff",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-04-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNSdHRhdjNBRRAB!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CIHM0ogKEICAgICRttav3AE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCNmFMZXB3RRAB",
+   "stars": 1,
+   "text": "Αγενεια σε ολο της το μεγαλειο! \"Δεν μπορειτε να ψωνισετε απο το καταστημα μας μανταμ!\" Αυτα ακριβως ηταν τα λογια της υπαλληλου! Ουτε κ θελω !!!!!",
+   "text_en": "Rudeness at its finest! \"You cannot shop at our store, madam!\" Those were exactly the words of the employee! I don't even want to!!!!!",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2022-12-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNCNmFMZXB3RRAB!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CIHM0ogKEICAgICB6aLepwE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNfOVBxc1FREAE",
+   "stars": 5,
+   "text": "They are amazing!\nThey give me personal number to contact,\nThey also helped me later, remotely, to obtain all kinds of documents that customs requested.",
+   "text_en": "They are amazing!\nThey give me personal number to contact,\nThey also helped me later, remotely, to obtain all kinds of documents that customs requested.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-01-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNfOVBxc1FREAE!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CIHM0ogKEICAgIC_9PqsQQ%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201dmVtbHRlVXcxVGpSbWFtcE9lbTVwTmtWeVFrRRAB",
+   "stars": 5,
+   "text": "Πραγματικά υπέροχη εμπειρία! Το κατάστημα διαθέτει μεγάλη ποικιλία σε κοσμήματα και αξεσουάρ, με πολλά όμορφα και ξεχωριστά κομμάτια για κάθε γούστο. Αυτό που εκτίμησα περισσότερο, όμως, ήταν η εξαιρετική εξυπηρέτηση: ευγένεια, προθυμία και ειλικρινής διάθεση να σε βοηθήσουν να βρεις ακριβώς αυτό που αναζητάς. Φεύγεις με τις καλύτερες εντυπώσεις και είναι σίγουρα ένα κατάστημα που θα επιλέξω ξανά. Το συστήνω ανεπιφύλακτα! ❤️",
+   "text_en": "Truly a wonderful experience! The store has a wide variety of jewelry and accessories, with many beautiful and unique pieces for every taste. What I appreciated most, however, was the excellent service: kindness, willingness and sincere willingness to help you find exactly what you are looking for. You leave with the best impressions and it is definitely a store I will choose again. I highly recommend it! ❤️",
+   "language": "el",
+   "date_relative": "2 months ago",
+   "date": "2026-09-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT201dmVtbHRlVXcxVGpSbWFtcE9lbTVwTmtWeVFrRRAB!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CAIQACodChtycF9oOm5vemlteUw1TjRmampOem5pNkVyQkE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tVMWFuRjNkekZKZVV0b05VOUNkMGxqVjIxcWVYYxAB",
+   "stars": 5,
+   "text": "Εξαιρετικό κατάστημα χονδρικής στο κέντρο της Αθήνας! Το COBBIδιαθέτει τεράστια ποικιλία σε κοσμήματα και αξεσουάρ, όλα άριστης ποιότητας. Η συλλογή ανανεώνεται συνεχώς, οπότε πάντα βρίσκεις κάτι νέο και σύγχρονο.\nΗ εξυπηρέτηση είναι πραγματικά φανταστική: τα παιδιά είναι ευγενικά, άμεσα και πρόθυμα να βοηθήσουν, με γρήγορη και επαγγελματική αντιμετώπιση. Επιπλέον, οι τιμές είναι πάρα πολύ καλές για χονδρική. Ένα κατάστημα που αξίζει σίγουρα επίσκεψη!",
+   "text_en": "Excellent wholesale store in the center of Athens! COBBI has a huge variety of jewelry and accessories, all of excellent quality. The collection is constantly updated, so you always find something new and modern.\nThe service is really fantastic: the guys are kind, direct and willing to help, with a quick and professional response. In addition, the prices are very good for wholesale. A store that is definitely worth a visit!",
+   "language": "el",
+   "date_relative": "9 months ago",
+   "date": "2026-02-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tVMWFuRjNkekZKZVV0b05VOUNkMGxqVjIxcWVYYxAB!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CAIQACodChtycF9oOkU1anF3dzFJeUtoNU9Cd0ljV21qeXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0SU9VbDRTM2hqYkZreldWUlFiemxPUTBsRVZrRRAB",
+   "stars": 5,
+   "text": "Επιχείρηση χονδρικής πώλησης αξεσουάρ μόδας, ένας μικρός παράδεισος για επαγγελματίες του χώρου, μεγάλη ποικιλία απο όμορφα και ποιοτικά κομμάτια, χρόνια εμπειρίας, οι άνθρωποι ξερουν τη δουλειά τους όσο λίγοι.\nΌσες φορές πηγαίνω δεν ξέρω τι να πρωτοδιαλέξω.\nΥποτίθεται οι κριτικές στο Google βοηθούν δίνοντάς σου μια εικόνα βάσει της προσωπικής σου εμπειρίας.\nΔιαβάζοντας κάποια απο τα σχόλια απόρρησα.\nΔεν ξέρω πια τι είναι αντικειμενικό και τι όχι καθώς ο ανταγωνισμός στις μέρες μας καμιά φορά μεταφράζεται με το να γράφεις ψευδή άσχημα σχόλια για την επιχείρηση του ανταγωνιστή σου.\nΟι άνθρωποι του χώρου γνωρίζουν τι διαμάντι είναι η συγκεκριμένη επιχείρηση και οι άνθρωποί της, οι οποίοι γυρίζουν όλο τον κόσμο για να φέρουν στην Ελλάδα και τους πελάτες τους ο,τι καλύτερο κυκλοφορεί.",
+   "text_en": "Wholesale fashion accessories business, a small paradise for professionals in the field, a wide variety of beautiful and quality pieces, years of experience, people know their job like few others.\nEvery time I go I don't know what to choose first.\nSupposedly, the reviews on Google help by giving you an idea based on your personal experience.\nReading some of the comments made me give up.\nI no longer know what is objective and what is not, as competition these days sometimes translates into writing false bad comments about your competitor's business.\nPeople in the field know what a diamond this particular business and its people are, who travel the world to bring the best that is available to Greece and their customers.",
+   "language": "el",
+   "date_relative": "9 months ago",
+   "date": "2026-02-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t0SU9VbDRTM2hqYkZreldWUlFiemxPUTBsRVZrRRAB!2m1!1s0x0:0x77ed5efb78918cfc!3m1!1s2@1:CAIQACodChtycF9oOktIOUl4S3hjbFkzWVRQbzlOQ0lEVkE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25scVYxUjRNVk5IYkV0VVlVTnNjVkZQUldWSGRuYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURkd2NlbnlnRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUR2M3FqVTFnRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNSdHRhdjNBRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNCNmFMZXB3RRAB"
+  ],
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNfOVBxc1FREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT201dmVtbHRlVXcxVGpSbWFtcE9lbTVwTmtWeVFrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tVMWFuRjNkekZKZVV0b05VOUNkMGxqVjIxcWVYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t0SU9VbDRTM2hqYkZreldWUlFiemxPUTBsRVZrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25scVYxUjRNVk5IYkV0VVlVTnNjVkZQUldWSGRuYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.399147+00:00"
+}

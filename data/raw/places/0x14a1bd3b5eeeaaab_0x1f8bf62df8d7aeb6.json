@@ -1,0 +1,56 @@
+{
+ "feature_id": "0x14a1bd3b5eeeaaab:0x1f8bf62df8d7aeb6",
+ "place_id": "ChIJq6ruXju9oRQRtq7X-C32ix8",
+ "cid": "2273181114247392950",
+ "kgmid": "/g/11flzdrncg",
+ "name": "medicaltranslations",
+ "category": "Pharmacy",
+ "categories": [
+  "Pharmacy"
+ ],
+ "address": "Miltiadou, Athina 105 60",
+ "address_local": "Μιλτιάδου, Αθήνα 105 60",
+ "lat": 37.9785667,
+ "lng": 23.7288098,
+ "distance_m": 25.6,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5eeeaaab:0x1f8bf62df8d7aeb6?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=2273181114247392950",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "oYdMVjtw7AE_oZDHNUDnDQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.9785818994302,
+  "pano_lng": 23.72876431232653,
+  "heading": 112.96656,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oYdMVjtw7AE_oZDHNUDnDQ&cb_client=search.gws-prod.grass&w=360&h=120&yaw=112.96656&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 4.3,
+  "bearing_pano_to_place": 113.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oYdMVjtw7AE_oZDHNUDnDQ&heading=113.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 4.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: pharmacy"
+  ]
+ },
+ "found_by": [
+  "pharmacy"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:31:10.214994+00:00"
+}

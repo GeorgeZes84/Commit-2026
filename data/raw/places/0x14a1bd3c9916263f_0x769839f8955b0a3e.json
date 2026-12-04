@@ -1,0 +1,227 @@
+{
+ "feature_id": "0x14a1bd3c9916263f:0x769839f8955b0a3e",
+ "place_id": "ChIJPyYWmTy9oRQRPgpblfg5mHY",
+ "cid": "8545644032755960382",
+ "kgmid": "/g/11c6t7xt_q",
+ "name": "Parex",
+ "category": "Shoe store",
+ "categories": [
+  "Shoe store"
+ ],
+ "address": "Agiou Markou 12, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 12, Αθήνα 105 60",
+ "lat": 37.9780175,
+ "lng": 23.7293166,
+ "distance_m": 69.2,
+ "rating": 4.4,
+ "review_count": 149,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c9916263f:0x769839f8955b0a3e?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8545644032755960382",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "KAlmY01IxbqxPYPzFiaHmw",
+  "pano_type_code": 0,
+  "pano_lat": 37.977989803853994,
+  "pano_lng": 23.72926132584757,
+  "heading": 57.584072,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KAlmY01IxbqxPYPzFiaHmw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=57.584072&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.7,
+  "bearing_pano_to_place": 57.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=KAlmY01IxbqxPYPzFiaHmw&heading=57.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.7 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shoe store"
+ ],
+ "star_distribution": {
+  "1": 11,
+  "2": 3,
+  "3": 7,
+  "4": 23,
+  "5": 105
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTURnc19HcU5REAE",
+   "stars": 1,
+   "text": "Πριν απο 1.5 μηνα πραγματοποιησα αλλαγη στο εν λογω καταστημα. Το αρχικο προιον ηταν Γυναικεία Μποτάκια Parex 10328105 με τιμη 29.90 και το τελικο ηταν γυναικεια παπουτσια Parex με κωδικο 10720002 και τιμη 39.90.\n\nΤα παπουτσια παρουσιασαν σοβαροτατο ελαττωμα, αποκολληθηκε το δερμα κατα μηκος της σολας/πλατφορμας.\nΤετοιο ελαττωμα δε μπορει να δικαιολογηθει με τοσο μηδαμινη χρηση (φορεθηκαν 3 φορες μετρημενες) σε τοσο συντομο χρονικο διαστημα.\n\nΕστειλα αναλογο μηνυμα/παραπονο και στην ιστοσελιδα αλλα και αυτη ειναι προχειρα φτιαγμενη σαν τα παπουτσια. Δεν ελαβα εστω ενα αυτοματοποιημενο μηνυμα οτι η καταχωρηση ληφθηκε.\n\nΗ ποιοτητα των παπουτσιων ειναι χειριστου ειδους και τα προιοντα ελαττωματικα που πωλουνται σαν κανονικα με υπερογκες τιμες.\n\nΔεν προκειται να αγορασω εκ νεου απο την εν λογω επωνυμια ουτε και να την προτεινω.",
+   "text_en": "1.5 months ago I made a change in the store in question. The initial product was Parex Women's Boots 10328105 with a price of 29.90 and the final product was Parex women's shoes with code 10720002 and a price of 39.90.\n\nThe shoes had a very serious defect, the leather peeled off along the sole/platform.\nSuch a defect cannot be justified with such minimal use (worn 3 times measured) in such a short period of time.\n\nI sent a similar message/complaint to the website but it is also made in a hurry like the shoes. I did not even receive an automated message that the registration was received.\n\nThe quality of the shoes is substandard and the products are defective and sold as normal at exorbitant prices.\n\nI will not buy from this brand again nor recommend it.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-02-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTURnc19HcU5REAE!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CIHM0ogKEICAgMDgs_GqNQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλημέρα σας. Σας ευχαριστούμε πολύ για το σχόλιο σας. Λυπούμαστε για όποια δυσαρέσκεια προκλήθηκε άθελα μας. Μπορείτε να πάτε με το σχέδιο στο κατάστημα μας και να τους ενημέρωσετε για το πρόβλημα που μας περιγράφετε. Επίσης, δεν έχουμε λάβει κάποιο μήνυμα στην ιστοσελίδα μας από αυτό το όνομα. Μήπως μας έχετε στείλει το αίτημά σας από κάποια άλλα στοιχεία?",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xJNVdESkdSWGxMTUhsMlZXZ3lZbXhhVmtWcFJXYxAB",
+   "stars": 1,
+   "text": "Αυτα που εχει σε μεγαλη προσφορα ειναι ελαττωματικά.Σαμπο και καποια σανδαλια που κοβονται οι σολες σα να τις κοβεις με μαχαιρι.Πεταμενα λεφτα.Συμπληρωνω το σχολιο μου γιατι με εκνευρισε η απαντηση σας.Βεβαιως και πουλατε ελαττωματικά και μαλιστα ακουσα μια υπαλληλο σας να το λεει εμπιστευτικα σε μια κυρια (που προφανως γνωριζε) οτι καποια φτηνα εχουν αστοχιες στις σολες και μπορει να κοπουν συντομα(δηλαδη με ελαττωμα) και γιαυτο ειναι σε χαμηλες τιμες. Τα σαμπο ειχαν και ελλατωματικη στραβα την  ανατομια και κουραζαν το ποδι αφανταστα.Δεν μπορω να σας τα επιστρεψω γιατι απλα τα πεταξα.Αλλα και παλιοτερα που ειχα παρει πεδιλα και χαλασαν αμεσως (δε μου εγινε μαθημα) οταν τα πηγα στο καταστημα μου ειπαν οτι αυτα συμβαινουν και δεν μπορουν να κανουν τιποτα,αλλωστε φτηνα ειναι...",
+   "text_en": "The ones that are on sale are defective. Clogs and some sandals that have the soles cut off as if you were cutting them with a knife. Waste of money. I'm adding to my comment because your answer irritated me. You certainly sell defective ones and I even heard one of your employees say it confidentially to a lady (who obviously knew) that some cheap ones have flaws in the soles and can be cut off quickly (i.e. with a defect) and that's why they are at low prices. The sandals also had a defective anatomical shape and were incredibly tiring on the foot. I can't return them because I just threw them away. But I've bought sandals before and they broke right away (I didn't learn a lesson) when I took them to the store they said that this happens and they can't do anything, after all, they're cheap...",
+   "language": "el",
+   "date_relative": "Edited 7 months ago",
+   "date": "2026-04-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xJNVdESkdSWGxMTUhsMlZXZ3lZbXhhVmtWcFJXYxAB!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CAIQACodChtycF9oOlI5WDJGRXlLMHl2VWgyYmxaVkVpRWc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλημέρα σας.Σας ευχαριστούμε που μοιραστήκατε την εμπειρία σας. \nΛυπούμαστε ειλικρινά που τα προϊόντα που αγοράσατε δεν ανταποκρίθηκαν στις προσδοκίες σας. Σε καμία περίπτωση δεν αποτελεί πρόθεσή μας να διαθέτουμε ελαττωματικά είδη, ακόμη και όταν βρίσκονται σε προσφορά.\nΠαρακαλούμε επικοινωνήστε μαζί μας ή επισκεφθείτε το κατάστημά μας με το προϊόν και την απόδειξη αγοράς ώστε να το ελέγξουμε.\nΗ ποιότητα και η ικανοποίηση των πελατών μας είναι προτεραιότητά μας και τα σχόλιά σας μας βοηθούν να βελτιωνόμαστε.\nΗ ομάδα μας είναι στην διάθεσή σας.",
+    "date_relative": "7 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCNmFYWkhOamw1WmtNM01rOXJSMkpUVTB0TU9IYxAB",
+   "stars": 1,
+   "text": "ΠΡΟΣΟΧΗ!!!\nΠΗΡΑ ΜΠΟΤΑΚΙΑ ΔΕΡΜΑΤΙΝΑ ΧΩΡΙΣ ΦΕΡΜΟΥΑΡ ΜΕ ΛΑΣΤΙΧΕΝΙΑ ΣΟΛΑ ΚΑΙ ΑΝ ΕΙΝΑΙ ΔΥΝΑΤΟΝ ΕΙΧΑΝ ΣΤΗ ΣΟΛΑ ΜΕΤΑΛΛΟ.\nΕΚΑΝΑ ΜΑΓΝΗΤΙΚΗ ΚΑΙ Ο ΜΑΓΝΗΤΗΣ ΜΟΥ ΤΡΑΒΗΞΕ ΤΑ ΠΟΔΙΑ.ΕΥΤΥΧΩΣ Ο ΤΕΧΝΟΛΟΓΟΣ ΣΤΑΜΑΤΗΣΕ ΑΜΕΣΩΣ ΤΟ ΜΑΓΝΗΤΗ.\nΚΙΝΔΥΝΕΨΑ.\nΕΠΙΣΗΣ ΤΟ ΣΥΓΚΕΚΡΙΜΕΝΟ ΜΠΟΤΑΚΙ ΜΟΥ ΕΧΕΙ ΒΑΨΕΙ ΤΙΣ ΚΑΛΤΣΕΣ ΚΑΙ ΕΠΙΣΗΣ ΟΤΑΝ ΠΑΤΑΣ ΑΠΛΑ ΒΡΕΜΕΝΟ ΔΡΟΜΟ (ΟΧΙ ΝΑ ΠΑΤΑΣ ΜΕΣΑ ΣΕ ΝΕΡΑ) ΜΠΑΙΝΟΥΝ ΜΕΣΑ ΝΕΡΑ ΚΑΙ ΒΡΕΧΕΤΑΙ Η ΚΑΛΤΣΑ ΓΙΑΤΙ ΠΡΟΦΑΝΩΣ ΔΕΝ ΕΙΝΑΙ ΚΑΛΑ ΚΟΛΛΗΜΕΝΟ-ΡΑΜΜΕΝΟ.",
+   "text_en": "WARNING!!!\nI BROUGHT LEATHER BOOTS WITHOUT ZIPPERS WITH RUBBER SOLE AND IF POSSIBLE THEY HAD METAL IN THE SOLE.\nI DID A MAGNETIC TEST AND THE MAGNET PULLED MY FEET. LUCKILY THE TECHNICIAN STOPPED THE MAGNET IMMEDIATELY.\nI TOOK A RISK.\nALSO, THIS SPECIFIC BOOT HAS DYED MY SOCKS AND ALSO, WHEN YOU JUST STEP ON A ROAD (NOT STEP INTO WATER), WATER GETS IN AND THE SOCK GETS WET BECAUSE IT IS APPARENTLY NOT WELL GLUED AND SEWN.",
+   "language": "el",
+   "date_relative": "7 months ago",
+   "date": "2026-04-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCNmFYWkhOamw1WmtNM01rOXJSMkpUVTB0TU9IYxAB!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CAIQACodChtycF9oOjB6aXZHNjl5ZkM3Mk9rR2JTU0tMOHc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα σας. Λυπούμαστε για την εμπειρία που περιγράφετε και σας ευχαριστούμε που τη μοιραστήκατε μαζί μας.\nΘα θέλαμε να διευκρινίσουμε ότι τα προϊόντα μας κατασκευάζονται σύμφωνα με τις προβλεπόμενες προδιαγραφές ποιότητας και ασφάλειας. Σε ορισμένα υποδήματα ενδέχεται να υπάρχουν εσωτερικά ενισχυτικά στοιχεία στη σόλα, τα οποία αποτελούν συνήθη κατασκευαστική πρακτική και δεν επηρεάζουν τη φυσιολογική και ασφαλή χρήση τους.\nΣε κάθε περίπτωση, τα ζητήματα που αναφέρετε σχετικά με τη βαφή και τη στεγανότητα είναι σημαντικά για εμάς και δεν μπορούν να αξιολογηθούν χωρίς έλεγχο του προϊόντος.\nΗ ικανοποίηση και η ασφάλεια των πελατών μας αποτελούν βασική μας προτεραιότητα.\nΗ ομάδα μας είναι στην διάθεσή σας.",
+    "date_relative": "7 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGT0xXaHdOR3BJV1RRd2RtSklhV0ZDYldvMlkzYxAB",
+   "stars": 1,
+   "text": "Eπισκέφθηκα πρόσφατα το κατάστημα, πολύ πρωί, άρα και χωρίς κόσμο. Η εξυπηρέτηση ήταν κάκιστη, οι πωλήτριες δεν είχαν καν την απαιτούμενη εξυπνάδα, να διακρίνουν τον πελάτη που έχει έρθει με σκοπό να ψωνίσει και όχι να χαζέψει. Έφυγα, όπως μπήκα και δεν έχω σκοπό να ξαναπατήσω. Υπάρχει το κατάστημα στην Ιπποκράτους, που προσέχουν και εξυπηρετούν τον πελάτη με τον καλύτερο τρόπο.",
+   "text_en": "I recently visited the store, very early in the morning, and therefore without people. The service was bad, the saleswomen did not even have the necessary intelligence to distinguish the customer who has come with the intention of shopping and not to look around. I left, as I entered and I have no intention of going back. There is the store on Ippokratous, where they take care of and serve the customer in the best way.",
+   "language": "el",
+   "date_relative": "Edited a year ago",
+   "date": "2025-07-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGT0xXaHdOR3BJV1RRd2RtSklhV0ZDYldvMlkzYxAB!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CAIQACodChtycF9oOjFOLWhwNGpIWTQwdmJIaWFCbWo2Y3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poWGFVaG1ja2hMVFZkbFRFWlBXUzB6UjAxT2NrRRAB",
+   "stars": 1,
+   "text": "Μέσα σε 2 βδομάδες τα παπούτσια κόπηκαν. Πήρα τηλέφωνο και περιμένω μια βδομάδα να έρθουν να παραλάβουν το ελαττωματικό προϊόν. Δηλαδή θα είμαι πάνω από 3 βδομάδες χωρίς παπούτσια μέχρι να ολοκληρωθεί η διαδικασία και να μου έρθουν καινουργια. Η κοπέλα στο τηλέφωνο εξυπηρέτησης στις 30/7 ήταν αγενέστατη και μη συνεργάσιμη.",
+   "text_en": "Within 2 weeks the shoes broke. I called and I'm waiting a week for them to come pick up the defective product. That means I'll be without shoes for over 3 weeks until the process is complete and I get new ones. The girl on the customer service line on 7/30 was extremely rude and uncooperative.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-07-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poWGFVaG1ja2hMVFZkbFRFWlBXUzB6UjAxT2NrRRAB!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CAIQACodChtycF9oOjhXaUhmckhLTVdlTEZPWS0zR01OckE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε για το σχόλιο σας!\nΛυπούμαστε για το περιστατικό και για την όποια αναστάτωση έχει προκληθεί.\nΑπό την πρώτη στιγμή που επικοινωνήσατε μαζί μας την Παρασκευή 25/7 σας ενημερώσαμε ότι θα προβούμε σε αντικατάσταση του ελλαττωματικού προϊόντος και δώσαμε εντολή στην εταιρεία courier να περάσει να το παραλάβει από τον χώρο σας.\nΚατά την τελευταία σας επικοινωνία στις 30/7 σας ζητήσαμε συγγνώμη για την καθυστέρηση της courier, λόγω ότι μεσολάβησε και Σαββατοκύριακο και σας μεταφέραμε ότι θα κάνουμε κάθε δυνατή προσπάθεια για να περάσουν να παραλάβουν το δέμα το συντομότερο.\nΘα θέλαμε να γνωρίζετε ότι στόχος μας πάντα είναι η όσο το δυνατόν ταχύτερη ανταπόκριση στα αιτήματα αλλά δεδομένου ότι απαιτείται και χρόνος από την courier η διαδικασία μπορεί να διαρκέσει κάποιες εργάσιμες ημέρες. Εναλλακτικά υπάρχει και η δυνατότητα απευθείας παράδοσης στις συνεργαζόμενες εταιρείες courier ή σε κάποιο κατάστημα μας.\nΣας ζητάμε και πάλι συγγνώμη για την αναστάτωση και παραμένουμε στη διάθεσή για οτιδήποτε χρειαστείτε!\n",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNibi16QWt3RRAB",
+   "stars": 5,
+   "text": "Very nice and comfortable shoes! Nice people to help you!!!",
+   "text_en": "Very nice and comfortable shoes! Nice people to help you!!!",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-07-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNibi16QWt3RRAB!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CIHM0ogKEICAgICbn-zAkwE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Good afternoon, thank you! Have a nice day :)",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNCcF9XbXVBRRAB",
+   "stars": 4,
+   "text": "A bit expensive for outlet, however the customer service is excellent.",
+   "text_en": "A bit expensive for outlet, however the customer service is excellent.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-01-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNCcF9XbXVBRRAB!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CIHM0ogKEICAgICBp_WmuAE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "\nGood morning! Thank you, we will be happy to see you again soon in our store.",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMtbFBydkxBEAE",
+   "stars": 5,
+   "text": "Good service and moderate pricing",
+   "text_en": "Good service and moderate pricing",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-10-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUMtbFBydkxBEAE!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CIHM0ogKEICAgIC-lPrvLA%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Good morning! Thank you. Have a nice day.",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xFNVJuZ3lORXRIYTNCVVdYWkpVWE5HU1RWTk5XYxAB",
+   "stars": 5,
+   "text": "Πολύ καλή εξυπηρέτηση. Δοκίμασα  στο κατάστημα (Αιόλου) τα παπούτσια, το νούμερό μου τώρα ξέρω και τα πήρα κατευθείαν. Η ποιότητα ήταν εξαιρετική. Παραγγείλα άλλο ένα ζευγάρι online, γιατί δεν υπήρχε στο κατάστημα. Ήρθε γρήγορα σε 2 μέρες στο box now.",
+   "text_en": "Very good service. I tried on the shoes in the store (Aeolus), I now know my size and I bought them directly. The quality was excellent. I ordered another pair online, because they were not available in the store. It came quickly in 2 days in the box now.",
+   "language": "el",
+   "date_relative": "Edited a month ago",
+   "date": "2026-07-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xFNVJuZ3lORXRIYTNCVVdYWkpVWE5HU1RWTk5XYxAB!2m1!1s0x0:0x769839f8955b0a3e!3m1!1s2@1:CAIQACodChtycF9oOlE5RngyNEtHa3BUWXZJUXNGSTVNNWc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Καλησπέρα σας! Σας ευχαριστούμε για το σχόλιό σας και την βαθμολογία σας,θα χαρούμε να σας εξυπηρετήσουμε σύντομα και πάλι στο κατάστημά μας καθώς και στο ηλεκτρονικό μας κατάστημα . Η ομάδα μας είναι στην διαθεσή σας.",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnTURnc19HcU5REAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xJNVdESkdSWGxMTUhsMlZXZ3lZbXhhVmtWcFJXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCNmFYWkhOamw1WmtNM01rOXJSMkpUVTB0TU9IYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pGT0xXaHdOR3BJV1RRd2RtSklhV0ZDYldvMlkzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2poWGFVaG1ja2hMVFZkbFRFWlBXUzB6UjAxT2NrRRAB"
+  ],
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNibi16QWt3RRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNCcF9XbXVBRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUMtbFBydkxBEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xFNVJuZ3lORXRIYTNCVVdYWkpVWE5HU1RWTk5XYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnTURnc19HcU5REAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.388596+00:00"
+}

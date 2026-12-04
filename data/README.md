@@ -105,3 +105,46 @@ dropped. Every place has at least 23 text reviews.
 `scraper/prescrape.py` and `scraper/enumerate_wide.py` send requests to Google
 directly. They are retired. **Do not run them.** Only `scraper/build_dataset.py`
 should be run.
+
+## App-facing files: `app_places.json`, `app_places_streetview.json`
+
+Built offline (no network) by `python3 scraper/build_app_data.py` from
+`worst_reviews.json`, `apify/reviews_*.json` and every `curated/*.json`.
+Rerun it whenever a curated file lands; invalid files are skipped with a warning, and
+picks whose place or review no longer exists are dropped with a warning.
+
+- `app_places.json`: all places, sorted by distance from SuiHub, then `place_id`. Per place: the basic
+  fields, `image_url`, `has_street_view`, `street_view`, `curated`, `picks`, `reviews`.
+- `app_places_streetview.json`: same structure, only the places with `has_street_view: true`.
+- `image_url`: the place's cover photo on Google's image CDN (`lh3.googleusercontent.com`).
+  Hotlinked, not downloaded; never fetched or checked, so it may expire.
+- `has_street_view`: `true` = a panorama reference is known; `null` = NOT CHECKED (not "no").
+- `picks`: curated funniest harmless reviews, best first, joined with the full review
+  (`review_id, stars, quote, hook, funny, text_en, date, owner_reply`). Empty with
+  `curated: false` until that place has been curated.
+- `reviews`: all text reviews, without the `url` field (it was always null).
+- Reviews are individual customers' claims: attribute them, never state them as fact.
+
+## Adding more places
+
+Everything is append-only and keyed by `place_id` / `review_id`, so new Apify runs can be
+added without breaking or duplicating anything:
+
+1. List the place IDs already present, and exclude them from the new Apify run:
+   `python3 -c "import json; print('\n'.join(p['place_id'] for p in json.load(open('data/worst_reviews.json'))['places']))"`
+2. Save the run's items as `data/apify/reviews_<label>.json` (do not edit or rename the existing dumps).
+3. `python3 scraper/build_app_data.py --scrub-raw` (drops reviewer fields and review photos
+   from the raw dumps so they are safe to commit; a no-op on files already scrubbed).
+4. `python3 scraper/build_dataset.py`, then `python3 scraper/build_app_data.py`.
+
+Notes:
+
+- `place_id` and `review_id` are stable keys. Consumers must key on them, never on array
+  position: new places are sorted in by distance, so indexes shift.
+- If a place is scraped again, its new reviews are added, but its name, rating and
+  review_count stay as in the dump whose filename sorts first.
+- New places that are not in `apify/candidates_1500m.json` have `distance_m: null` and no
+  `street_view` in `worst_reviews.json` (they sort last there). `app_places.json` computes
+  their distance from the coordinates and sorts them in; `has_street_view` stays null (unchecked).
+- Curated picks live in `data/curated/*.json`; add a new file for new places rather than
+  editing an old one. Later files (by filename) extend earlier ones, duplicates are ignored.

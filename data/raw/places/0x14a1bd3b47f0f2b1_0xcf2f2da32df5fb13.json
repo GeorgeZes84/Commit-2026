@@ -1,0 +1,248 @@
+{
+ "feature_id": "0x14a1bd3b47f0f2b1:0xcf2f2da32df5fb13",
+ "place_id": "ChIJsfLwRzu9oRQRE_v1LaMtL88",
+ "cid": "14929201468630498067",
+ "kgmid": "/g/1thv1vz2",
+ "name": "Dopios Athens",
+ "category": "Greek restaurant",
+ "categories": [
+  "Greek restaurant"
+ ],
+ "address": "Skouleniou 1, Athina 105 61",
+ "address_local": "Σκουλενίου 1, Αθήνα 105 61",
+ "lat": 37.979158,
+ "lng": 23.729896,
+ "distance_m": 92.6,
+ "rating": 4.4,
+ "review_count": 5107,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b47f0f2b1:0xcf2f2da32df5fb13?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=14929201468630498067",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "QbDJK4a9C-feQeR00xKtpA",
+  "pano_type_code": 0,
+  "pano_lat": 37.979484180068084,
+  "pano_lng": 23.72980055866426,
+  "heading": 169.6544,
+  "pitch": 1.80077,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QbDJK4a9C-feQeR00xKtpA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=169.6544&pitch=-1.8007773&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 37.2,
+  "bearing_pano_to_place": 167.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=QbDJK4a9C-feQeR00xKtpA&heading=169.7&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 37.2 m from place pin (>25 m)",
+   "category looks like a storefront/venue: restaurant"
+  ]
+ },
+ "found_by": [
+  "restaurants",
+  "souvlaki",
+  "taverna"
+ ],
+ "star_distribution": {
+  "1": 218,
+  "2": 198,
+  "3": 381,
+  "4": 901,
+  "5": 3409
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tZd01YcFFXREUyVTI0eU16WTNTVUpsZW5wamNXYxAB",
+   "stars": 1,
+   "text": "Very disappointing service and a disrespectful attitude towards tourists.\n\nThe service was extremely poor, and both interactions with the staff left us feeling unwelcome and disrespected.\n\nFirst, a female server opened a bottle of water and immediately started pouring it without asking whether we wanted bottled water. When I politely said that I preferred tap water, she responded, “I’ve already opened it,” as if that meant I had no choice. This was completely inappropriate and made me feel pressured into accepting something I had never asked for.\n\nLater, we had another unpleasant interaction with a male server. We had ordered a substantial amount of food, and when I asked about the chicken we were waiting for, his response “You know that chicken supposed to be grilled” - like it was something obvious and we were being stupid to understand that.\n\nTo make matters worse, we were served water and olives that we had never requested, and we ended up paying over €6 extra for them. Customers should not be charged for items they never asked for without their consent.\n\nThe overall attitude of the staff gave us the impression that we were being looked down on because we were tourists, possibly because of our DIFFERENT NATIONALITY. I cannot speak to their intentions, but the way we were treated certainly left that impression.\n\nThe food itself was not particularly impressive either. Everything tasted overwhelmingly of lemon,(chicken skewers, meatballs) while the fries were overcooked and excessively crispy.\n\nGood food is not enough when the service makes customers feel unwelcome — and in this case, the food was not even that good. Rude service, unwanted charges, and mediocre food make this a place I would not recommend or return to.",
+   "text_en": "Very disappointing service and a disrespectful attitude towards tourists.\n\nThe service was extremely poor, and both interactions with the staff left us feeling unwelcome and disrespected.\n\nFirst, a female server opened a bottle of water and immediately started pouring it without asking whether we wanted bottled water. When I politely said that I preferred tap water, she responded, “I’ve already opened it,” as if that meant I had no choice. This was completely inappropriate and made me feel pressured into accepting something I had never asked for.\n\nLater, we had another unpleasant interaction with a male server. We had ordered a substantial amount of food, and when I asked about the chicken we were waiting for, his response “You know that chicken supposed to be grilled” - like it was something obvious and we were being stupid to understand that.\n\nTo make matters worse, we were served water and olives that we had never requested, and we ended up paying over €6 extra for them. Customers should not be charged for items they never asked for without their consent.\n\nThe overall attitude of the staff gave us the impression that we were being looked down on because we were tourists, possibly because of our DIFFERENT NATIONALITY. I cannot speak to their intentions, but the way we were treated certainly left that impression.\n\nThe food itself was not particularly impressive either. Everything tasted overwhelmingly of lemon,(chicken skewers, meatballs) while the fries were overcooked and excessively crispy.\n\nGood food is not enough when the service makes customers feel unwelcome — and in this case, the food was not even that good. Rude service, unwanted charges, and mediocre food make this a place I would not recommend or return to.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tZd01YcFFXREUyVTI0eU16WTNTVUpsZW5wamNXYxAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOkYwMXpQWDE2U24yMzY3SUJlenpjcWc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re truly sorry you left feeling this way. We understand how frustrating it must have been to feel pressured about items you hadn’t requested and to feel uncomfortable during your interactions with our team. This is not how we want any guest to feel, regardless of where they come from. Thank you for sharing your experience with us, we take your feedback seriously.",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoVlkzcGxPRFJGWVcxTFEydEtaWHBqVkRaQk9XYxAB",
+   "stars": 1,
+   "text": "This restaurant was a complete failure. The waiter was inattentive, arrogant, and instantly defensive. He offered zero guidance for a large group, as if doing his job was beneath him. The wine steward was sloppy and unprepared. Spilling the wine when serving. The food was ok, nothing special for the price. As experienced travellers, we consider this one of Athens’ worst dining experiences. We do not recommend.",
+   "text_en": "This restaurant was a complete failure. The waiter was inattentive, arrogant, and instantly defensive. He offered zero guidance for a large group, as if doing his job was beneath him. The wine steward was sloppy and unprepared. Spilling the wine when serving. The food was ok, nothing special for the price. As experienced travellers, we consider this one of Athens’ worst dining experiences. We do not recommend.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoVlkzcGxPRFJGWVcxTFEydEtaWHBqVkRaQk9XYxAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOlhVY3plODRFYW1LQ2tKZXpjVDZBOWc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re genuinely sorry your experience was so disappointing. We understand how frustrating it must have been, especially when dining as a large group. The service you describe, including the incident with the wine, is not the experience we want our guests to have. We’ll take your feedback seriously and discuss it with our team. Thank you for bringing this to our attention.",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214cGNrc3ljMXAyZUdwaFJqZEdaVWxRZDBONFdrRRAB",
+   "stars": 1,
+   "text": "Don’t bother with this place. The server was arrogant and forgot to order the chicken skewers and when they came they were cold anyway. Some nice flavors but you can get the same meal for half the price at the souvlaki joint across the square.",
+   "text_en": "Don’t bother with this place. The server was arrogant and forgot to order the chicken skewers and when they came they were cold anyway. Some nice flavors but you can get the same meal for half the price at the souvlaki joint across the square.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-11-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214cGNrc3ljMXAyZUdwaFJqZEdaVWxRZDBONFdrRRAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOmxpcksyc1p2eGphRjdGZUlQd0N4WkE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re sorry to hear that your experience fell short of expectations. We understand how disappointing it must have been to receive cold food and experience delays with your order. This is certainly not the level of food or service we aim to provide. Thank you for bringing this to our attention.",
+    "date_relative": "3 weeks ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oaE5YWkdSSGhqVUc5blNsWk9WV05KWlc1Q1VHYxAB",
+   "stars": 1,
+   "text": "An entire spritz was spilled on me, and just the two drinks and potentially a desert was offered to comp. I am completely soaking wet. I’m wearing archive Giorgio Armani from the 80s, a vintage Hermes bag, a skirt of only 50 were made. The cost of the dry cleaning is well beyond dessert or two free spritz. My skirt is completely ruined, stained orange by the aperol. We didn’t even finish our meal because I was soaking wet. I’m an archive collector and take pride in my pieces. This is what I invest in. I am not an influencer. I pay for everything I own. There’s so many fab restaurants in Athens, I wouldn’t bother with this one. No pride or decorum in the guests experience.",
+   "text_en": "An entire spritz was spilled on me, and just the two drinks and potentially a desert was offered to comp. I am completely soaking wet. I’m wearing archive Giorgio Armani from the 80s, a vintage Hermes bag, a skirt of only 50 were made. The cost of the dry cleaning is well beyond dessert or two free spritz. My skirt is completely ruined, stained orange by the aperol. We didn’t even finish our meal because I was soaking wet. I’m an archive collector and take pride in my pieces. This is what I invest in. I am not an influencer. I pay for everything I own. There’s so many fab restaurants in Athens, I wouldn’t bother with this one. No pride or decorum in the guests experience.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21oaE5YWkdSSGhqVUc5blNsWk9WV05KWlc1Q1VHYxAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOmhhNXZGRHhjUG9nSlZOVWNJZW5CUGc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We are truly sorry for what happened and for the fact that the incident affected your evening to such an extent. We understand your frustration, especially considering the damage to your clothing and the personal value these pieces have for you.\nWe also regret that the solution offered at the time did not reflect the seriousness of the situation or make you feel properly taken care of. This is not the experience we want any guest to have, and we will be reviewing the incident carefully with our team.",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aSU1UZHBVbE55TW5oRFNtZFhVMFJPVGpKUWJsRRAB",
+   "stars": 1,
+   "text": "The worst steak I’ve ever had in my life. It tasted like it was boiled instead of grilled. I ordered it medium, and it came completely different from what I asked for. I didn’t even touch it.\n\nThe waiter was the only professional person there — polite and trying his best. However, the management was disappointing. The manager came after a long delay and simply asked if I wanted another one. At that point, I had already lost my appetite after waiting so long.\n\nI expected at least some proper handling of the situation — maybe removing it from the bill or offering something as a gesture of goodwill. Unfortunately, nothing was done.\n\nVery poor management and zero professionalism when it mattered most.",
+   "text_en": "The worst steak I’ve ever had in my life. It tasted like it was boiled instead of grilled. I ordered it medium, and it came completely different from what I asked for. I didn’t even touch it.\n\nThe waiter was the only professional person there — polite and trying his best. However, the management was disappointing. The manager came after a long delay and simply asked if I wanted another one. At that point, I had already lost my appetite after waiting so long.\n\nI expected at least some proper handling of the situation — maybe removing it from the bill or offering something as a gesture of goodwill. Unfortunately, nothing was done.\n\nVery poor management and zero professionalism when it mattered most.",
+   "language": "en",
+   "date_relative": "9 months ago",
+   "date": "2026-02-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21aSU1UZHBVbE55TW5oRFNtZFhVMFJPVGpKUWJsRRAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOmZIMTdpUlNyMnhDSmdXU0ROTjJQblE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re very sorry to hear about your experience and truly appreciate you taking the time to share your feedback. It’s disappointing to learn that your steak was not cooked to your expectation and that our handling of the situation did not meet the high standards we aim for.\nYour comments have been shared with our team to ensure this doesn’t happen again. We hope you might give us another opportunity in the future to provide the proper experience you deserved.",
+    "date_relative": "9 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5T1prTnpObDlSTm5sUlRXZFVielZuVlRGWlVrRRAB",
+   "stars": 5,
+   "text": "Sweet tapas-style restaurant that allows you to explore modern renditions of Greek favorites. The atmosphere was very pleasant and filled up during our dinner. Would recommend making reservations beforehand. The tyrokafteri dip was really interesting and had some spice, but not overwhelming. The shrimp popcorn was also unique.",
+   "text_en": "Sweet tapas-style restaurant that allows you to explore modern renditions of Greek favorites. The atmosphere was very pleasant and filled up during our dinner. Would recommend making reservations beforehand. The tyrokafteri dip was really interesting and had some spice, but not overwhelming. The shrimp popcorn was also unique.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5T1prTnpObDlSTm5sUlRXZFVielZuVlRGWlVrRRAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOk9OZkNzNl9RNnlRTWdUbzVnVTFZUkE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your lovely review! We’re so happy you enjoyed our modern take on Greek favorites, as well as the atmosphere. We truly appreciate your recommendation and hope to welcome you back to Dopios soon for more delicious moments!",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGdldqTXpiVjlMV20xWVRtRXhlVlo2YkdsaVNIYxAB",
+   "stars": 5,
+   "text": "This restaurant was basically around the corner from our hotel. I saw they had several vegan options, so we went for lunch our first day in Athens. The food was so delicious, the service so terrific, and the atmosphere so vibrant, that we went for dinner the following day.\nBoth days I had the \"giant beans\" (butter beans, I believe), which were in a light tomato-type sauce accompanied by hummus with chili oil drizzled on top. OMG. PHENOMENAL!!\nFor lunch, my husband ordered the faux pork gyro (it's actual pork, not faux, as we learned) and halloumi, and we shared the dolmas. Everything was wonderful.\nFor dinner the next day, he ordered the lamb patties and chicken skewers, which he thoroughly enjoyed, and I added French fries to my hummus order; we shared the Greek salad, which was the best I'd ever had.\nCannot recommend this lovely place enough!",
+   "text_en": "This restaurant was basically around the corner from our hotel. I saw they had several vegan options, so we went for lunch our first day in Athens. The food was so delicious, the service so terrific, and the atmosphere so vibrant, that we went for dinner the following day.\nBoth days I had the \"giant beans\" (butter beans, I believe), which were in a light tomato-type sauce accompanied by hummus with chili oil drizzled on top. OMG. PHENOMENAL!!\nFor lunch, my husband ordered the faux pork gyro (it's actual pork, not faux, as we learned) and halloumi, and we shared the dolmas. Everything was wonderful.\nFor dinner the next day, he ordered the lamb patties and chicken skewers, which he thoroughly enjoyed, and I added French fries to my hummus order; we shared the Greek salad, which was the best I'd ever had.\nCannot recommend this lovely place enough!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGdldqTXpiVjlMV20xWVRtRXhlVlo2YkdsaVNIYxAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOjFvWjMzbV9LWm1YTmExeVZ6bGliSHc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for such a wonderful review! We’re thrilled that you enjoyed both your lunch and dinner with us. It means a lot that you came back for a second visit during your stay in Athens. We truly appreciate your recommendation and hope to welcome you again!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214RVJXMXFVRTB3YUdScFRVTlZja0prTFdsQmVXYxAB",
+   "stars": 5,
+   "text": "I’ve been in Greece for just over a week and this was my 2nd favorite meal. DEFINITELY EAT HERE. Ignore the average ratings. You’ll be tempted to go to some 4.7 or something place. Don’t do it. Come here.\n\nI just had the BEST dolma of my life here. I can’t believe such a simple dish can be made to explode with so much flavor. Another must order is the cheese croquette. Looks so simple. But texture was perfect and the richness and complexity was out of this world. It’s served on a slightly sweet reduction which adds a whole dimension that you don’t find usually in Greece. Lamb patties were also very very good. Highly recommend.\n\nThe smoked eel was yummy too but to me not on the level of the other 3 dishes I mentioned.\n\nThe staff here are warm. Service is great.\n\nOverall an excellent experience. I can’t wait to eat here again on my next visit to Athens.",
+   "text_en": "I’ve been in Greece for just over a week and this was my 2nd favorite meal. DEFINITELY EAT HERE. Ignore the average ratings. You’ll be tempted to go to some 4.7 or something place. Don’t do it. Come here.\n\nI just had the BEST dolma of my life here. I can’t believe such a simple dish can be made to explode with so much flavor. Another must order is the cheese croquette. Looks so simple. But texture was perfect and the richness and complexity was out of this world. It’s served on a slightly sweet reduction which adds a whole dimension that you don’t find usually in Greece. Lamb patties were also very very good. Highly recommend.\n\nThe smoked eel was yummy too but to me not on the level of the other 3 dishes I mentioned.\n\nThe staff here are warm. Service is great.\n\nOverall an excellent experience. I can’t wait to eat here again on my next visit to Athens.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214RVJXMXFVRTB3YUdScFRVTlZja0prTFdsQmVXYxAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOmxERW1qUE0waGRpTUNVckJkLWlBeWc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for this amazing review! We’re thrilled you loved our food, and that our team made you feel welcome. We can’t wait to have you back on your next visit to Athens!",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tab1owVnpabUZhVDNoa1VsWk1lbWczWm5OSk9HYxAB",
+   "stars": 5,
+   "text": "Without a doubt, this is one of the best Greek restaurants I’ve ever tried, especially considering the price. Every dish was outstanding, and “delicious” honestly doesn’t do the food justice. We ordered the Greek salad, stuffed vine leaves (dolmadakia), sweetbreads, and sparkling water. Every plate was fresh, beautifully presented, and full of authentic Greek flavors. The service was exceptional—friendly, attentive, and professional from start to finish. The atmosphere was warm, cozy, and relaxing, making the whole dining experience even more enjoyable. The quality of the food, generous portions, and reasonable prices make this restaurant an absolute gem. I would definitely come back and highly recommend it to anyone visiting Athens. ⭐⭐⭐⭐⭐",
+   "text_en": "Without a doubt, this is one of the best Greek restaurants I’ve ever tried, especially considering the price. Every dish was outstanding, and “delicious” honestly doesn’t do the food justice. We ordered the Greek salad, stuffed vine leaves (dolmadakia), sweetbreads, and sparkling water. Every plate was fresh, beautifully presented, and full of authentic Greek flavors. The service was exceptional—friendly, attentive, and professional from start to finish. The atmosphere was warm, cozy, and relaxing, making the whole dining experience even more enjoyable. The quality of the food, generous portions, and reasonable prices make this restaurant an absolute gem. I would definitely come back and highly recommend it to anyone visiting Athens. ⭐⭐⭐⭐⭐",
+   "language": "en",
+   "date_relative": "Edited 4 months ago",
+   "date": "2026-07-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tab1owVnpabUZhVDNoa1VsWk1lbWczWm5OSk9HYxAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOkZoZ0VzZmFaT3hkUlZMemg3ZnNJOGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your wonderful review! We’re thrilled you enjoyed the food, service, and atmosphere. We truly appreciate your recommendation and look forward to welcoming you back soon!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoR2JHTXpNaTFtYzBWQlYwNVNSRzlKY1ZSVlpGRRAB",
+   "stars": 4,
+   "text": "The location of the place is very good, right in the middle of a quiet square. The seating is very comfortable, with enough space between the tables so you don’t feel crowded. The service is excellent. The reason I’m giving it 4 stars is the taste of the food. I expected more from such a beautiful place. Not that the food was bad, but it wasn’t what I had hoped for. There are also a few vegan options.",
+   "text_en": "The location of the place is very good, right in the middle of a quiet square. The seating is very comfortable, with enough space between the tables so you don’t feel crowded. The service is excellent. The reason I’m giving it 4 stars is the taste of the food. I expected more from such a beautiful place. Not that the food was bad, but it wasn’t what I had hoped for. There are also a few vegan options.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoR2JHTXpNaTFtYzBWQlYwNVNSRzlKY1ZSVlpGRRAB!2m1!1s0x0:0xcf2f2da32df5fb13!3m1!1s2@1:CAIQACodChtycF9oOlhGbGMzMi1mc0VBV05SRG9JcVRVZFE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your thoughtful feedback! We’re glad you enjoyed our location, atmosphere, seating, and service. We’re sorry that the food did not fully meet your expectations, and we truly appreciate your honest comments. We’ll take your feedback into consideration as we continue to improve. We hope to welcome you back and offer you an even better experience next time!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tZd01YcFFXREUyVTI0eU16WTNTVUpsZW5wamNXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xoVlkzcGxPRFJGWVcxTFEydEtaWHBqVkRaQk9XYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT214cGNrc3ljMXAyZUdwaFJqZEdaVWxRZDBONFdrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21oaE5YWkdSSGhqVUc5blNsWk9WV05KWlc1Q1VHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21aSU1UZHBVbE55TW5oRFNtZFhVMFJPVGpKUWJsRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5T1prTnpObDlSTm5sUlRXZFVielZuVlRGWlVrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pGdldqTXpiVjlMV20xWVRtRXhlVlo2YkdsaVNIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT214RVJXMXFVRTB3YUdScFRVTlZja0prTFdsQmVXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tab1owVnpabUZhVDNoa1VsWk1lbWczWm5OSk9HYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xoR2JHTXpNaTFtYzBWQlYwNVNSRzlKY1ZSVlpGRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.412790+00:00"
+}

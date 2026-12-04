@@ -1,0 +1,164 @@
+{
+ "feature_id": "0x14a1bd6a98f9204b:0xcb212f2e407bce4f",
+ "place_id": "ChIJSyD5mGq9oRQRT857QC4vIcs",
+ "cid": "14637032139627679311",
+ "kgmid": "/g/11h5s3zncb",
+ "name": "church art",
+ "category": "Church supply store",
+ "categories": [
+  "Church supply store"
+ ],
+ "address": "Agiou Markou 29, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 29, Αθήνα 105 60",
+ "lat": 37.979368199999996,
+ "lng": 23.728521999999998,
+ "distance_m": 97.7,
+ "rating": 5,
+ "review_count": 48,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd6a98f9204b:0xcb212f2e407bce4f?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=14637032139627679311",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "UVWmOkjuzDAx1n5jPigQBw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97939971677495,
+  "pano_lng": 23.72857164455665,
+  "heading": 231.13477,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UVWmOkjuzDAx1n5jPigQBw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=231.13477&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.6,
+  "bearing_pano_to_place": 231.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=UVWmOkjuzDAx1n5jPigQBw&heading=231.1&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.6 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store,church"
+  ]
+ },
+ "found_by": [
+  "church"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 47
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xaQ2JUTlhhbFV5TkhKck0wUlNiRVJYYzNkNVJVRRAB",
+   "stars": 4,
+   "text": "Καλες τιμες και βρηκα οτι ακριβως εψαχνα",
+   "text_en": "Good prices and I found exactly what I was looking for.",
+   "language": "el",
+   "date_relative": "2 months ago",
+   "date": "2026-09-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xaQ2JUTlhhbFV5TkhKck0wUlNiRVJYYzNkNVJVRRAB!2m1!1s0x0:0xcb212f2e407bce4f!3m1!1s2@1:CAIQACodChtycF9oOlZCbTNXalUyNHJrM0RSbERXc3d5RUE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OdVRXeHhRV3A1V1ZONmVUTkVjVVUxV25KdVVWRRAB",
+   "stars": 5,
+   "text": "Wonderful little shop! The young woman who helped me out was very kind and really helpful. Really knows everything in the store and was really friendly. Beautiful things at very fair prices",
+   "text_en": "Wonderful little shop! The young woman who helped me out was very kind and really helpful. Really knows everything in the store and was really friendly. Beautiful things at very fair prices",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OdVRXeHhRV3A1V1ZONmVUTkVjVVUxV25KdVVWRRAB!2m1!1s0x0:0xcb212f2e407bce4f!3m1!1s2@1:CAIQACodChtycF9oOmNuTWxxQWp5WVN6eTNEcUU1WnJuUVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KVVgwVXpkMWMxYldkVmNYUXpaRmxtWW05Q2VXYxAB",
+   "stars": 5,
+   "text": "Amazing store 🙏 🙏 🙏 the people were very welcoming, very kind, offered a great service. The store itself has a great variety which I loved. I really felt at home there Ορθοδοξα αδέρφια 🇷🇸♥️🇬🇷",
+   "text_en": "Amazing store 🙏 🙏 🙏 the people were very welcoming, very kind, offered a great service. The store itself has a great variety which I loved. I really felt at home there Ορθοδοξα αδέρφια 🇷🇸♥️🇬🇷",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-08-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KVVgwVXpkMWMxYldkVmNYUXpaRmxtWW05Q2VXYxAB!2m1!1s0x0:0xcb212f2e407bce4f!3m1!1s2@1:CAIQACodChtycF9oOmJUX0Uzd1c1bWdVcXQzZFlmYm9CeWc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCdVNrUnNUVkU1ZEhwU1gyVjFOVmRKYzJVeGFuYxAB",
+   "stars": 5,
+   "text": "Excellent customer service! The staff were extremely polite, helpful, and welcoming, with a genuinely friendly attitude.",
+   "text_en": "Excellent customer service! The staff were extremely polite, helpful, and welcoming, with a genuinely friendly attitude.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCdVNrUnNUVkU1ZEhwU1gyVjFOVmRKYzJVeGFuYxAB!2m1!1s0x0:0xcb212f2e407bce4f!3m1!1s2@1:CAIQACodChtycF9oOjBuSkRsTVE5dHpSX2V1NVdJc2Uxanc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQzNU11dE1nEAE",
+   "stars": 5,
+   "text": "Visited this shop to buy fragrance and incense. Such a beautiful shop, and the lady helping me was so kind and knowledgeable, showing me the different items. Highly recommend and will come back!",
+   "text_en": "Visited this shop to buy fragrance and incense. Such a beautiful shop, and the lady helping me was so kind and knowledgeable, showing me the different items. Highly recommend and will come back!",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-11-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQzNU11dE1nEAE!2m1!1s0x0:0xcb212f2e407bce4f!3m1!1s2@1:CIHM0ogKEICAgID35MutMg%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sdmRtdFpTalJhUVVGaFZYaGtWVWRGVm1wVFJGRRAB",
+   "stars": 5,
+   "text": "Amen.",
+   "text_en": "Amen.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sdmRtdFpTalJhUVVGaFZYaGtWVWRGVm1wVFJGRRAB!2m1!1s0x0:0xcb212f2e407bce4f!3m1!1s2@1:CAIQACodChtycF9oOmlvdmtZSjRaQUFhVXhkVUdFVmpTRFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xaQ2JUTlhhbFV5TkhKck0wUlNiRVJYYzNkNVJVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21OdVRXeHhRV3A1V1ZONmVUTkVjVVUxV25KdVVWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21KVVgwVXpkMWMxYldkVmNYUXpaRmxtWW05Q2VXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCdVNrUnNUVkU1ZEhwU1gyVjFOVmRKYzJVeGFuYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQzNU11dE1nEAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21OdVRXeHhRV3A1V1ZONmVUTkVjVVUxV25KdVVWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21KVVgwVXpkMWMxYldkVmNYUXpaRmxtWW05Q2VXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCdVNrUnNUVkU1ZEhwU1gyVjFOVmRKYzJVeGFuYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQzNU11dE1nEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT21sdmRtdFpTalJhUVVGaFZYaGtWVWRGVm1wVFJGRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.419321+00:00"
+}

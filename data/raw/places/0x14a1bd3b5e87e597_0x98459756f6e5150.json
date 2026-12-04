@@ -1,0 +1,250 @@
+{
+ "feature_id": "0x14a1bd3b5e87e597:0x98459756f6e5150",
+ "place_id": "ChIJl-WHXju9oRQRUFFub3VZhAk",
+ "cid": "685771404182704464",
+ "kgmid": "/g/11g9dlnbm2",
+ "name": "Matoxantra - Υλικά για χειροποίητα Κοσμήματα χονδρική",
+ "category": "Jewelry store",
+ "categories": [
+  "Jewelry store",
+  "Jewelry designer",
+  "Jewelry equipment supplier",
+  "Jewelry repair service"
+ ],
+ "address": "Agiou Markou 21, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 21, Αθήνα 105 60",
+ "lat": 37.9787782,
+ "lng": 23.728879499999998,
+ "distance_m": 26.2,
+ "rating": 4.6,
+ "review_count": 122,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5e87e597:0x98459756f6e5150?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=685771404182704464",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "zzT8OtQzh1xi1u7roIccbA",
+  "pano_type_code": 0,
+  "pano_lat": 37.9788256159955,
+  "pano_lng": 23.728913398272315,
+  "heading": 209.36847,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zzT8OtQzh1xi1u7roIccbA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=209.36847&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.1,
+  "bearing_pano_to_place": 209.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zzT8OtQzh1xi1u7roIccbA&heading=209.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 6.1 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops",
+  "jewelry store"
+ ],
+ "star_distribution": {
+  "1": 6,
+  "2": 3,
+  "3": 5,
+  "4": 7,
+  "5": 101
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTUN3MWZlZWtBRRAB",
+   "stars": 1,
+   "text": "Πανάκριβο μαγαζί πήρα ξύλινες ταυτότητες 1,40€ και μεταλλικές 1,50€  η κάθε μία και σε επόμενο κατάστημα τα βρήκα 0,90 λεπτά. Είστε απαράδεκτοι.....",
+   "text_en": "Very expensive store, I bought wooden ID cards for €1.40 and metal ones for €1.50 each, and in the next store I found them for €0.90. You are unacceptable.....",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-03-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTUN3MWZlZWtBRRAB!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CIHM0ogKEICAgMCw1feekAE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Αγαπητέ πελάτη,\n\nΣας ευχαριστούμε για την κριτική σας και για την ευκαιρία που μας δίνετε να απαντήσουμε. Λυπούμαστε που δεν μείνατε ικανοποιημένοι με την τιμή των προϊόντων μας. Κάθε κατάστημα έχει τη δική του πολιτική τιμολόγησης, η οποία εξαρτάται από διάφορους παράγοντες, όπως η ποιότητα των προϊόντων, τα υλικά κατασκευής, και η εξυπηρέτηση που προσφέρουμε. \n\nΟι ξύλινες και μεταλλικές ταυτότητες που προσφέρουμε είναι υψηλής ποιότητας και συνήθως διαφοροποιούνται από τα προϊόντα άλλων καταστημάτων σε αυτά τα σημεία. Αν και καταλαβαίνουμε ότι η τιμή είναι σημαντικός παράγοντας για τους πελάτες μας, η διαφοροποίηση στην ποιότητα και στις υπηρεσίες μας είναι κάτι που προσπαθούμε πάντα να προσφέρουμε.\n\nΘα χαρούμε να σας εξυπηρετήσουμε ξανά και να σας προσφέρουμε ακόμα καλύτερες επιλογές στο μέλλον. Είμαστε πάντα στη διάθεσή σας για οποιαδήποτε απορία ή παρατήρηση.\n\nΜε εκτίμηση,  \nΗ ομάδα του matoxantra.gr",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTUNnbUlTRU1BEAE",
+   "stars": 1,
+   "text": "Επιεικής Απαράδεκτοι\nΈκανα παραγγελία ηλεκτρονικά και με πληρωμή αντικαταβολή συνολικά 30 ευρώ , και μετά από 2 μέρες και ενώ μου είχαν επιβεβαιώσει γραπτώς ότι η παραγγελία μου είναι έτοιμη , άρχισαν να στέλνουν ιμειλ ότι θέλουν προπληρωμή με κατάθεση , και ενώ τους έστειλα το αποδεικτικό της παραγγελίας μου που έλεγε με αντικαταβολή, και το δέχτηκαν και επιβεβαίωσαν ότι θα στείλουν την παραγγελία , στις 12 το βράδυ αποφάσισαν να μου στείλουν άλλο ιμειλ που έλεγε ότι άλλαξαν γνώμη και θέλουν προπληρωμή για να στείλουν τα πράγματα. Απαράδεκτοι και καθόλου επαγγελματίες",
+   "text_en": "Indulgent Unacceptable\nI placed an order online and paid cash on delivery for a total of 30 euros, and after 2 days and while they had confirmed to me in writing that my order was ready, they started sending me emails that they wanted prepayment with a deposit, and while I sent them the receipt of my order that said cash on delivery, and they accepted it and confirmed that they would send the order, at 12 at night they decided to send me another email saying that they changed their mind and want prepayment to send the things. Unacceptable and not at all professional",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-02-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTUNnbUlTRU1BEAE!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CIHM0ogKEICAgMCgmISEMA%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Κυρία Παππά λυπάμαι πάρα πολύ που δεν μπορείτε να καταλάβετε ότι τα προϊόντα σε 48 h Κεφαλλονιά είναι αδύνατο να έρθουνε επίσης ο χρόνος παράδοσης εμάς είναι μία με οκτώ εργάσιμες πρέπει να διαβαστεί πριν παραγγείλετε σας έχουμε στείλει αρκετά mail και δεν απαντάτε φυσικά δεν μπορούμε να σε εξυπηρετήσουμε με αυτό τον τρόπο Στείλατε παραγγελία 12 Φεβρουαρίου 2025 την ίδια μέρα σας έχουμε στείλει mail για πληρωμή σας αναφέραμε στο πάνω mail εάν δεν υπάρχει δυνατότητα θα στα στείλω αντικαταβολή μας απαιτούσατε να παραλάβετε μέχρι την Τρίτη κάτι τέτοιο όπως καταλαβαίνετε ήταν  Αδύνατον Λυπάμαι πολύ και πάλι",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURxNy03WU5nEAE",
+   "stars": 1,
+   "text": "Το after sales δεν είναι κάτι που έχουν στο λεξιλόγιό τους . Μεταχειρισμένο προϊόν και δεν κάνουν ούτε ανταλλαγές ούτε επιστροφή χρημάτων παρόλο που το αναφέρουν στο site. Η συνέχεια στην προστασία καταναλωτή. Το πιο ωραίο είναι ότι το κατάστημα έχει αξιολογήσει τον εαυτό του με 5 αστέρια.  Αλλά.... εάν δε παινέψεις το σπίτι σου....",
+   "text_en": "After sales is not something they have in their vocabulary. Used product and they do not do exchanges or refunds even though they mention it on the site. The continuation of consumer protection. The best thing is that the store has rated itself with 5 stars. But.... if you don't praise your home....",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-07-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURxNy03WU5nEAE!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CIHM0ogKEICAgIDq7-7YNg%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Παρακαλούμε ενημερώστε μας για τον αριθμό παραγγελίας σας, διότι δεν μπορούμε να βρούμε κάποια παραγγελία στο όνομα σας ώστε να μπορέσουμε να διερευνήσουμε την υπόθεση σας.",
+    "date_relative": "5 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxcjRTZWpnRRAB",
+   "stars": 1,
+   "text": "ΑΠΑΡΑΔΕΚΤΟΙ . Παρήγγειλα δυο κλωστές για μακραμε , ενώ το ένα κουβαδάκι ήταν ολοκαίνουργιο το δεύτερο φαίνεται ότι έχει χρησιμοποιηθεί και έχει ξανά τυλιχτεί , δεν μπήκα στην διαδικασία να μετρήσω αν όντως είναι σωστό στα μέτρα και γιαυτο ζήτησα επιστροφή χρημάτων μέσω μαιλ. Δεν απάντησε κανεις ακόμη. Δεν θα ξανά προτιμήσω τις υπηρεσίες τους. Και από τώρα κλαίω τα λεφτά μου.\n\nΣε συνέχεια μετά από τηλεφώνημα έχω να πω ότι ο υπεύθυνος στο τηλέφωνο είναι ΜΗ-συνεργάσιμος. Μετάνιωσα για την επιλογή του συγκεκριμένου καταστήματος. ΑΠΑΡΑΔΕΚΤΟΙ.",
+   "text_en": "UNACCEPTABLE. I ordered two threads for long hair, while one bucket was brand new, the second one seems to have been used and rewound, I did not go through the process of measuring if it is indeed correct in size and therefore I requested a refund via email. No one has responded yet. I will not prefer their services again. And from now on I am crying for my money.\n\nThen after a phone call I have to say that the person in charge on the phone is UNCOOPERATIVE. I regretted choosing this particular store. UNACCEPTABLE.",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-07-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURxcjRTZWpnRRAB!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CIHM0ogKEICAgIDqr4SejgE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Όπως σας ενημερώσαμε τα προϊόντα που σας αποστείλαμε είναι αχρησιμοποίητα και καινούργια. Στην περίπτωση του ενός προϊόντος είχε μετρηθεί και συσκευασθεί από μεγαλύτερη συσκευασία όπως και σας αποστάλθηκε.\n\nΦυσικά εάν επιθυμείτε να γίνει επιστροφή του αντίτιμου των προϊόντων, τα προϊόντα θα πρέπει να επιστραφούν με δική σας χρέωση αποστολής στην αρχική τους κατάσταση.",
+    "date_relative": "5 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkdGFWRkpiV28yZVd0VlpYaFpjM1JHWTA1M1IzYxAB",
+   "stars": 1,
+   "text": "Παντελής έλλειψη διάθεσης για εξυπηρέτηση, στα όρια της αγένειας!",
+   "text_en": "Complete lack of willingness to serve, bordering on rudeness!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-08-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkdGFWRkpiV28yZVd0VlpYaFpjM1JHWTA1M1IzYxAB!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CAIQACodChtycF9oOkdtaVFJbWo2eWtVZXhZc3RGY053R3c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "\n\n> Αγαπητέ Κ  Παντελής\n\n> Λυπούμαστε πολύ που η εμπειρία σας δεν ήταν η αναμενόμενη. Μας προκαλεί έκπληξη το σχόλιό σας σχετικά με τη διάθεσή μας για εξυπηρέτηση, καθώς δίνουμε πάντα τον καλύτερό μας εαυτό για να προσφέρουμε ευγενική και επαγγελματική εξυπηρέτηση σε όλους τους πελάτες μας.\n\n> Θα θέλαμε να σας καλέσουμε να επικοινωνήσετε απευθείας μαζί μας, ώστε να κατανοήσουμε καλύτερα τι συνέβη και να λύσουμε οποιοδήποτε πιθανό πρόβλημα.\n>\n> \n",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxMGVXUmtiVkZOUmxaelh6UmZRVGs0V1hjNVYzYxAB",
+   "stars": 5,
+   "text": "The best jewelry materials shop in Athens that also has whole sale! I got my bracelet and necklace from this shop last year and until now it still looks as new. This year, I got bracelet and I love it!❤️\nThe owner is very nice, warm and helpful person. He helped me choose something I like. If you are looking to create a necklace, bracelet or any pre-made jewelries or materials, this is the best store in the area! ⭐️⭐️⭐️⭐️⭐️",
+   "text_en": "The best jewelry materials shop in Athens that also has whole sale! I got my bracelet and necklace from this shop last year and until now it still looks as new. This year, I got bracelet and I love it!❤️\nThe owner is very nice, warm and helpful person. He helped me choose something I like. If you are looking to create a necklace, bracelet or any pre-made jewelries or materials, this is the best store in the area! ⭐️⭐️⭐️⭐️⭐️",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxMGVXUmtiVkZOUmxaelh6UmZRVGs0V1hjNVYzYxAB!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CAIQACodChtycF9oOi10eWRkbVFNRlZzXzRfQTk4WXc5V3c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much ",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psS1ZrODFlbEZKUlRWVldUWnZaa1pUVURacWJuYxAB",
+   "stars": 5,
+   "text": "Got a few jewelry materials for my wife and we loved creating the jewelry for her. It was cheap and they seem to hold well",
+   "text_en": "Got a few jewelry materials for my wife and we loved creating the jewelry for her. It was cheap and they seem to hold well",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psS1ZrODFlbEZKUlRWVldUWnZaa1pUVURacWJuYxAB!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CAIQACodChtycF9oOjlKVk81elFJRTVVWTZvZkZTUDZqbnc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pnMFRuQktZbTVXVTI1dFdrMWxjVk5UY2xWa1dGRRAB",
+   "stars": 5,
+   "text": "we created lamps from the matoxatra store materials, large variety of products, competitive wholesale prices",
+   "text_en": "we created lamps from the matoxatra store materials, large variety of products, competitive wholesale prices",
+   "language": "en",
+   "date_relative": "9 months ago",
+   "date": "2026-02-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pnMFRuQktZbTVXVTI1dFdrMWxjVk5UY2xWa1dGRRAB!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CAIQACodChtycF9oOjg0TnBKYm5WU25tWk1lcVNTclVkWFE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε για την αξιολόγηση σας ",
+    "date_relative": "8 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSd1pITnhSR2RLUWxGTllYWkdZbkJzVTBNMGNGRRAB",
+   "stars": 5,
+   "text": "I had an amazing experience with MATOXANDRA! I ordered a pendant and accidentally made a mistake with my order, but they were incredibly kind and helpful over the phone. Their customer service was excellent — very polite, patient, and quick to solve my problem. The pendant is beautiful and exactly as described. I truly appreciate their professionalism and kindness. Highly recommended",
+   "text_en": "I had an amazing experience with MATOXANDRA! I ordered a pendant and accidentally made a mistake with my order, but they were incredibly kind and helpful over the phone. Their customer service was excellent — very polite, patient, and quick to solve my problem. The pendant is beautiful and exactly as described. I truly appreciate their professionalism and kindness. Highly recommended",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-11-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pSd1pITnhSR2RLUWxGTllYWkdZbkJzVTBNMGNGRRAB!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CAIQACodChtycF9oOjRwZHNxRGdKQlFNYXZGYnBsU0M0cFE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ για την δική σας αξιολόγηση και Θα είναι χαρά μας να σας ξανα εξυπηρετήσουμε.",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCZk1uSmhOMjVoVkc1aVJGSXROMlZIWW1KWmQxRRAB",
+   "stars": 5,
+   "text": "Elvis is sooo nice! Thank youuuu ✨️",
+   "text_en": "Elvis is sooo nice! Thank youuuu ✨️",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCZk1uSmhOMjVoVkc1aVJGSXROMlZIWW1KWmQxRRAB!2m1!1s0x0:0x98459756f6e5150!3m1!1s2@1:CAIQACodChtycF9oOlBfMnJhN25hVG5iRFItN2VHYmJZd1E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much ",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnTUN3MWZlZWtBRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnTUNnbUlTRU1BEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSURxNy03WU5nEAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURxcjRTZWpnRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkdGFWRkpiV28yZVd0VlpYaFpjM1JHWTA1M1IzYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2kxMGVXUmtiVkZOUmxaelh6UmZRVGs0V1hjNVYzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2psS1ZrODFlbEZKUlRWVldUWnZaa1pUVURacWJuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pnMFRuQktZbTVXVTI1dFdrMWxjVk5UY2xWa1dGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pSd1pITnhSR2RLUWxGTllYWkdZbkJzVTBNMGNGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xCZk1uSmhOMjVoVkc1aVJGSXROMlZIWW1KWmQxRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.361632+00:00"
+}

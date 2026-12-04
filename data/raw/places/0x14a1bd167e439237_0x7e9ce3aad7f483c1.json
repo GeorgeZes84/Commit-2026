@@ -1,0 +1,244 @@
+{
+ "feature_id": "0x14a1bd167e439237:0x7e9ce3aad7f483c1",
+ "place_id": "ChIJN5JDfha9oRQRwYP016rjnH4",
+ "cid": "9123417268052853697",
+ "kgmid": "/g/11vc7wczf8",
+ "name": "Gamay Wine Bar",
+ "category": "Wine bar",
+ "categories": [
+  "Wine bar"
+ ],
+ "address": "Nikiou 18, Athina 105 60",
+ "address_local": "Νικίου 18, Αθήνα 105 60",
+ "lat": 37.9785228,
+ "lng": 23.7283741,
+ "distance_m": 64.0,
+ "rating": 4.5,
+ "review_count": 454,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd167e439237:0x7e9ce3aad7f483c1?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=9123417268052853697",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "MifyQgfirqawPxNRNkRS0w",
+  "pano_type_code": 0,
+  "pano_lat": 37.97849231777941,
+  "pano_lng": 23.728315147535607,
+  "heading": 56.71684,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MifyQgfirqawPxNRNkRS0w&cb_client=search.gws-prod.grass&w=211&h=120&yaw=56.71684&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.2,
+  "bearing_pano_to_place": 56.7,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=MifyQgfirqawPxNRNkRS0w&heading=56.7&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 6.2 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: bar"
+  ]
+ },
+ "found_by": [
+  "bar",
+  "cocktail bar"
+ ],
+ "star_distribution": {
+  "1": 19,
+  "2": 8,
+  "3": 27,
+  "4": 62,
+  "5": 338
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5elp6bGpaRkpHVFZRMmNreFhTR2RrWkRsZlVHYxAB",
+   "stars": 1,
+   "text": "Definitely don’t recommend. We don’t tend to write reviews, but genuinely feel like this should be heard. We came Monday night, clearly they were too busy as well as understaffed, as we set down it took over 5 minutes to get us a menu and over 20 minutes for water, all of which we had to hunt down employees for. The menu we did receive was partial and without an employee in sight we got up to get our menus ourselves. When we finally did order our bottle of wine, the waiter tried to open and he ended up leaving half of the cork inside, he returned with our wine in a jag and the empty bottle and poured us a taste. Up to this point we were willing to forgive and forget and enjoy our wine, but unfortunately the wine still had pieces of cork, after being already filtered we asked for a new bottle. They returned us the same wine, from the same bottle, still with cork pieces. Unable to find a waiter, we went to the manger and said we would like to leave, at which point she made it clear to us this seems to be professional service in her eyes and is expecting us to pay for the whole cork filled wine (which in her favour she offered “we’ll take it to go”, without the bottle I guess…). We paid and left filling like we had to pay for the businesses mistakes, and the manager’s righteous. Horrible experience, huge disappointment - definitely don’t recommend.",
+   "text_en": "Definitely don’t recommend. We don’t tend to write reviews, but genuinely feel like this should be heard. We came Monday night, clearly they were too busy as well as understaffed, as we set down it took over 5 minutes to get us a menu and over 20 minutes for water, all of which we had to hunt down employees for. The menu we did receive was partial and without an employee in sight we got up to get our menus ourselves. When we finally did order our bottle of wine, the waiter tried to open and he ended up leaving half of the cork inside, he returned with our wine in a jag and the empty bottle and poured us a taste. Up to this point we were willing to forgive and forget and enjoy our wine, but unfortunately the wine still had pieces of cork, after being already filtered we asked for a new bottle. They returned us the same wine, from the same bottle, still with cork pieces. Unable to find a waiter, we went to the manger and said we would like to leave, at which point she made it clear to us this seems to be professional service in her eyes and is expecting us to pay for the whole cork filled wine (which in her favour she offered “we’ll take it to go”, without the bottle I guess…). We paid and left filling like we had to pay for the businesses mistakes, and the manager’s righteous. Horrible experience, huge disappointment - definitely don’t recommend.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w5elp6bGpaRkpHVFZRMmNreFhTR2RrWkRsZlVHYxAB!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CAIQACodChtycF9oOl9zZzljZFJGTVQ2ckxXSGdkZDlfUGc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re genuinely disappointed to read this review, because it gives a very misleading account of what happened that evening.\n\nYes, the cork broke while opening the bottle. We immediately took the bottle back, decanted and filtered the wine, and returned it to the table. When you told us you could still see cork, we filtered it again and returned it to you clean. At that point, there was no cork left in the wine.\n\nYou then asked for a completely new bottle. We explained that, as the wine itself was not faulty and had been properly filtered, we could not open another €55 bottle simply because you no longer wanted to drink the original one. We even suggested that you taste it first before making a decision.\n\nAfter around ten minutes, you told us you wanted to leave without drinking the wine. We offered to put the wine back into a bottle for you to take with you, which you declined. You then explained that you also work in hospitality and would not serve a customer a wine after a cork had fallen into it, even if it had been filtered. We respected your position, but the wine had been properly filtered and was not corked or otherwise defective.\n\nWhat is particularly unfair is the suggestion that we considered this “professional service” or that we simply expected you to pay for a “cork-filled wine”. That is simply not what happened. We dealt with the issue immediately, filtered the wine twice, offered you the opportunity to taste it, and offered you the wine to take with you when you decided you did not want to drink it.\n\nWe understand that the experience was not what you expected, and we would have preferred for you to leave happy. But there is a significant difference between acknowledging a service mistake and accepting an inaccurate version of events. We had a very demanding evening and, despite that, we did address your complaint and offered a reasonable solution.\n\nWe are sorry you left disappointed, but we cannot agree with the account given in this review.\n\nGamay Team",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM5c2ZLdVBnEAE",
+   "stars": 1,
+   "text": "A big NO. I ordered the pinsa with the prosciutto, pesto and sun dried tomatoes. Nothing like this. I just had a pinsa bread with prosciutto. I was advise by the waiter that this red parts on the bread is the tomato sauce that includes the pesto. Ok, NO. Please change the description if you serve it like this. No pesto in the sauce, nothing like sun dried tomato. The wine was really good though. I had the Assyrtico by the glass.",
+   "text_en": "A big NO. I ordered the pinsa with the prosciutto, pesto and sun dried tomatoes. Nothing like this. I just had a pinsa bread with prosciutto. I was advise by the waiter that this red parts on the bread is the tomato sauce that includes the pesto. Ok, NO. Please change the description if you serve it like this. No pesto in the sauce, nothing like sun dried tomato. The wine was really good though. I had the Assyrtico by the glass.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-03-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUM5c2ZLdVBnEAE!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CIHM0ogKEICAgIC9sfKuPg%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Dear Dimitra,\nThank you for visiting Gamay.\nWe are sorry to hear about your negative experience. However, we would like to clarify that our menu clearly states \"Pinsa with sundried tomato pesto,\" referring to the pesto sauce made from sundried tomatoes, not \"Pinsa with sundried tomatoes and pesto,\" which would imply the presence of whole sundried tomatoes on the Pinsa. Despite our waiter's explanation, it appears there was a misunderstanding. If you had express directly to us your  displeasure we would be more than eager to offer you something else.\n\nBest regards,\nThe Gamay Team",
+    "date_relative": "Edited 2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21rMFVqWktUaTFHZG5sV1VXY3hZMk5KWldWb1JtYxAB",
+   "stars": 1,
+   "text": "Service is bad and with attitude (without clue about wines even though this place is advertised as a wine bar) their cold cuts and breads seemed like a day old but they make sure to keep their prices high. 1⭐️ is the best for places like this one",
+   "text_en": "Service is bad and with attitude (without clue about wines even though this place is advertised as a wine bar) their cold cuts and breads seemed like a day old but they make sure to keep their prices high. 1⭐️ is the best for places like this one",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21rMFVqWktUaTFHZG5sV1VXY3hZMk5KWldWb1JtYxAB!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CAIQACodChtycF9oOmk0UjZKTi1GdnlWUWcxY2NJZWVoRmc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for taking the time to share your feedback.\nWe’re truly sorry that your experience did not meet your expectations. We would, however, like to clarify a few points. At all times there is a sommelier on duty, and the rest of our team is continuously trained and fully updated on our wine list. Gamay is not simply advertised as a wine bar — it is one created by people who have been working professionally in the wine world for many years, with deep respect for the product and the experience around it.\nRegarding our food, all cold cuts are fresh and sliced upon order, and we take great care in the quality of both our ingredients and preparation. Our wine list starts at €27 per bottle, while food options begin at €3.5, reflecting our effort to keep pricing fair and transparent.\nWe regret that this was not reflected in your visit and remain open to constructive feedback, as our goal is always to offer a warm, knowledgeable, and welcoming experience.",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNkcjUydldREAE",
+   "stars": 1,
+   "text": "Unprofessional service. We kindly asked the waitress to tell us when a seat is available and was told that they do not provide that service. So once we saw a table open, we sat then was told by the same waitress that it’s taken. Do you expect us to know when a table is free then? It also took them forever to provide us with the menu. Not recommended, as their wine is pretty average. You can definitely find another place with better service that has the same prices.",
+   "text_en": "Unprofessional service. We kindly asked the waitress to tell us when a seat is available and was told that they do not provide that service. So once we saw a table open, we sat then was told by the same waitress that it’s taken. Do you expect us to know when a table is free then? It also took them forever to provide us with the menu. Not recommended, as their wine is pretty average. You can definitely find another place with better service that has the same prices.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-02-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNkcjUydldREAE!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CIHM0ogKEICAgICdr52vWQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Dear A,\nThank you for visiting Gamay.\nRegarding the seating, it appears there was a misunderstanding on our part, for which we sincerely apologize. Given the small size of our establishment and the high demand for seating, it can sometimes be challenging to accommodate all our visitors promptly.\n\nAs for our wine list, it comprises 160 carefully selected wine labels from around the world, curated with extensive research and care.\n\nBest regards,\nThe Gamay Team",
+    "date_relative": "Edited 2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR2eXNxblRnEAE",
+   "stars": 1,
+   "text": "Impolite service. Our friends arrived early to find seats, informed the waitress that there would be four of us, waited for 30’ in the cold for a table and as soon as there was one available the supervisor -not very politely- said that they would not give us the table because not all of us where there at that time (despite already having informed the waitress that there would be four of us). Overall negative experience, would not recommend.",
+   "text_en": "Impolite service. Our friends arrived early to find seats, informed the waitress that there would be four of us, waited for 30’ in the cold for a table and as soon as there was one available the supervisor -not very politely- said that they would not give us the table because not all of us where there at that time (despite already having informed the waitress that there would be four of us). Overall negative experience, would not recommend.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2024-12-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR2eXNxblRnEAE!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CIHM0ogKEICAgIDvysqnTg%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCTVIzaHBlR1phU0ZGRFdXa3hUa2xmYzB3NU0yYxAB",
+   "stars": 5,
+   "text": "We were so happy to have found this place! My partner is a natural wine enthusiast so when I spotted the funky orange chairs from down the street and suggested we check it out and then he spotted the wines on their IG we were in!\nVery knowledgable and friendly staff and so happy to talk to us about their favourite natural wine producer in Greece. We liked this place so much we came back for our last night in Athens!\nWould highly recommend, next time we’re back we’ll make sure to have their food as it also looked amazing.",
+   "text_en": "We were so happy to have found this place! My partner is a natural wine enthusiast so when I spotted the funky orange chairs from down the street and suggested we check it out and then he spotted the wines on their IG we were in!\nVery knowledgable and friendly staff and so happy to talk to us about their favourite natural wine producer in Greece. We liked this place so much we came back for our last night in Athens!\nWould highly recommend, next time we’re back we’ll make sure to have their food as it also looked amazing.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-08-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCTVIzaHBlR1phU0ZGRFdXa3hUa2xmYzB3NU0yYxAB!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CAIQACodChtycF9oOlBMR3hpeGZaSFFDWWkxTklfc0w5M2c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "We love that the orange chairs caught your eye! 🧡 And even more that the wines brought you back for a second visit. It was a pleasure sharing some of our favourite Greek natural wine producers with you. Next time you’re in Athens, we’ll have the food ready for you too! Thanks for making Gamay part of your trip. ❤️\n\nGamay Wine Bar 🍷",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkUFNEQkJSbU0yVm1oVFJuaFhiazV1TFdkU1kwRRAB",
+   "stars": 5,
+   "text": "Absolutely wonderful experience at Gamay Wine Bar! 🍷\n\nThe food and wine were absolutely amazing, and the hospitality made the experience even better. Our server, Aris, was fantastic, and Eva, the manager, was incredibly welcoming. They were both so knowledgeable about the wines and their different origins, and we learned so much while tasting.\n\nThey generously gave us several complimentary wine samples and appetizers, which made us feel incredibly welcomed and taken care of. Everything we tried was delicious, but the tomato dish was absolutely to die for. 🍅\n\nIf you’re in Greece and love good food, great wine, and genuinely warm hospitality, I highly recommend Gamay. Aris and Eva made this one of our favorite experiences of the trip!",
+   "text_en": "Absolutely wonderful experience at Gamay Wine Bar! 🍷\n\nThe food and wine were absolutely amazing, and the hospitality made the experience even better. Our server, Aris, was fantastic, and Eva, the manager, was incredibly welcoming. They were both so knowledgeable about the wines and their different origins, and we learned so much while tasting.\n\nThey generously gave us several complimentary wine samples and appetizers, which made us feel incredibly welcomed and taken care of. Everything we tried was delicious, but the tomato dish was absolutely to die for. 🍅\n\nIf you’re in Greece and love good food, great wine, and genuinely warm hospitality, I highly recommend Gamay. Aris and Eva made this one of our favorite experiences of the trip!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkUFNEQkJSbU0yVm1oVFJuaFhiazV1TFdkU1kwRRAB!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CAIQACodChtycF9oOjdPSDBBRmM2VmhTRnhXbk5uLWdSY0E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for this beautiful review! ❤️ Aris and Eva will be delighted to read your words. We’re so happy you enjoyed the wines, the food, and especially that tomato dish — it deserves its own fan club! 🍅 For us, the best part is sharing what we love and making people feel at home, so it means a lot to know you left with such lovely memories. We hope to see you again in Athens for more wine, food, and good conversations!\n\nGamay Wine Bar 🍷",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25JM2VVbHhNa2x3ZEhCdmRFRkxWa3RwU0dWcU0yYxAB",
+   "stars": 5,
+   "text": "Great atmosphere, lovely people, and excellent staff. A relaxed and welcoming place to enjoy a good glass of wine and spend a beautiful evening.\n\nFriendly service, good vibes, and an experience that makes you want to come back. Definitely worth a visit!",
+   "text_en": "Great atmosphere, lovely people, and excellent staff. A relaxed and welcoming place to enjoy a good glass of wine and spend a beautiful evening.\n\nFriendly service, good vibes, and an experience that makes you want to come back. Definitely worth a visit!",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25JM2VVbHhNa2x3ZEhCdmRFRkxWa3RwU0dWcU0yYxAB!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CAIQACodChtycF9oOnI3eUlxMklwdHBvdEFLVktpSGVqM2c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your kind review! Always happy see you. ❤️\n\nGamay Wine Bar 🍷",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KRlYwaENjVzg1WVcxTlFrNTJZMjR3ZUdwSVMzYxAB",
+   "stars": 5,
+   "text": "Gamay was one of my favorite experiences in Athens! The wine selection was incredible, and every recommendation was spot-on. The dips with fresh bread were absolutely delicious and paired perfectly with the wines.\n\nA huge shoutout to Aris and Eva, who were amazing. They were both incredibly knowledgeable, welcoming, and genuinely passionate about the wines they were serving. They took the time to explain everything and made the entire experience feel fun, relaxed, and special. They also were so personable and felt like they really wanted to get to know me not just a customer and client relationship. So well done.\n\nFantastic wine, amazing food, and even better hospitality. Gamay is an absolute must for wine lovers visiting Athens!",
+   "text_en": "Gamay was one of my favorite experiences in Athens! The wine selection was incredible, and every recommendation was spot-on. The dips with fresh bread were absolutely delicious and paired perfectly with the wines.\n\nA huge shoutout to Aris and Eva, who were amazing. They were both incredibly knowledgeable, welcoming, and genuinely passionate about the wines they were serving. They took the time to explain everything and made the entire experience feel fun, relaxed, and special. They also were so personable and felt like they really wanted to get to know me not just a customer and client relationship. So well done.\n\nFantastic wine, amazing food, and even better hospitality. Gamay is an absolute must for wine lovers visiting Athens!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KRlYwaENjVzg1WVcxTlFrNTJZMjR3ZUdwSVMzYxAB!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CAIQACodChtycF9oOmJFV0hCcW85YW1NQk52Y24weGpIS3c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for such a lovely review! ❤️ Aris and Eva will be so happy to read this. For us, it’s about more than just sharing good wine — it’s about the conversations, the recommendations, and making people feel at home. We’re so glad you felt that, and that the food and wine made the experience even more special. Hope to have you back at Gamay for many more glasses and good conversations!\n\nGamay Wine Bar 🍷",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Oc2REaEVVMmh2WDNCMWNVNWpRa1phVnpCRU0xRRAB",
+   "stars": 5,
+   "text": "we walked in ~9pm on a monday night and sat outside.\n\nfrom the start we got excellent recommendations, both for food and wine, without any hint of upselling. the list here is extensive and priced extremely well - i could go back many more times and still have some bottles bookmarked. as the name suggests there are some excellent bottles of gamay available but also a lot of sparkling and whites as well.\n\nthe food is also excellent and the service was friendly throughout.",
+   "text_en": "we walked in ~9pm on a monday night and sat outside.\n\nfrom the start we got excellent recommendations, both for food and wine, without any hint of upselling. the list here is extensive and priced extremely well - i could go back many more times and still have some bottles bookmarked. as the name suggests there are some excellent bottles of gamay available but also a lot of sparkling and whites as well.\n\nthe food is also excellent and the service was friendly throughout.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21Oc2REaEVVMmh2WDNCMWNVNWpRa1phVnpCRU0xRRAB!2m1!1s0x0:0x7e9ce3aad7f483c1!3m1!1s2@1:CAIQACodChtycF9oOmNsdDhEU2hvX3B1cU5jQkZaVzBEM1E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thanks for such a thoughtful review! ❤️ Always happy to hear when the wine list, food and recommendations hit the mark. Plenty more bottles to discover next time!\n\nGamay Wine Bar 🍷",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2w5elp6bGpaRkpHVFZRMmNreFhTR2RrWkRsZlVHYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUM5c2ZLdVBnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT21rMFVqWktUaTFHZG5sV1VXY3hZMk5KWldWb1JtYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNkcjUydldREAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUR2eXNxblRnEAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xCTVIzaHBlR1phU0ZGRFdXa3hUa2xmYzB3NU0yYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pkUFNEQkJSbU0yVm1oVFJuaFhiazV1TFdkU1kwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25JM2VVbHhNa2x3ZEhCdmRFRkxWa3RwU0dWcU0yYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21KRlYwaENjVzg1WVcxTlFrNTJZMjR3ZUdwSVMzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21Oc2REaEVVMmh2WDNCMWNVNWpRa1phVnpCRU0xRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.384570+00:00"
+}

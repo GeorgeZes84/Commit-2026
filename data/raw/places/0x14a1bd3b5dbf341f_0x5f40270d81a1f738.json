@@ -1,0 +1,183 @@
+{
+ "feature_id": "0x14a1bd3b5dbf341f:0x5f40270d81a1f738",
+ "place_id": "ChIJHzS_XTu9oRQROPehgQ0nQF8",
+ "cid": "6863528771075569464",
+ "kgmid": "/g/11gbxg7vzl",
+ "name": "Bel cafe",
+ "category": "Cafe",
+ "categories": [
+  "Cafe"
+ ],
+ "address": "Agiou Markou 28, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 28, Αθήνα 105 60",
+ "lat": 37.9788831,
+ "lng": 23.7289545,
+ "distance_m": 32.3,
+ "rating": 4.9,
+ "review_count": 41,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5dbf341f:0x5f40270d81a1f738?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=6863528771075569464",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "zzT8OtQzh1xi1u7roIccbA",
+  "pano_type_code": 0,
+  "pano_lat": 37.9788256159955,
+  "pano_lng": 23.728913398272315,
+  "heading": 29.419367,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zzT8OtQzh1xi1u7roIccbA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=29.419367&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.3,
+  "bearing_pano_to_place": 29.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zzT8OtQzh1xi1u7roIccbA&heading=29.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: cafe"
+  ]
+ },
+ "found_by": [
+  "cafe"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 1,
+  "5": 39
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURxNXQyaXZRRRAB",
+   "stars": 3,
+   "text": "Μετριοτατος καφές σε σχέση με παλιά ,δυστυχώς έχει πέσει η ποιότητα και αυξήθηκε η τιμή ,ο διπλός cappuccino 1.70",
+   "text_en": "Mediocre coffee compared to the old days, unfortunately the quality has dropped and the price has increased, the double cappuccino 1.70",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-07-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURxNXQyaXZRRRAB!2m1!1s0x0:0x5f40270d81a1f738!3m1!1s2@1:CIHM0ogKEICAgIDq5t2ivQE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNzd09TOW93RRAB",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "6 years ago",
+   "date": "2020-01-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNzd09TOW93RRAB!2m1!1s0x0:0x5f40270d81a1f738!3m1!1s2@1:CIHM0ogKEICAgICswOS9owE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psWExVRldTWEJDVG1rNVRtbzJXVFJHYkc1clpYYxAB",
+   "stars": 5,
+   "text": "Small local cafe with delicious pastries, coffee, and kind service.",
+   "text_en": "Small local cafe with delicious pastries, coffee, and kind service.",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-06-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psWExVRldTWEJDVG1rNVRtbzJXVFJHYkc1clpYYxAB!2m1!1s0x0:0x5f40270d81a1f738!3m1!1s2@1:CAIQACodChtycF9oOjlXLUFWSXBCTmk5Tmo2WTRGbG5rZXc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tacVgwMTNjVlZzVkdkSmExSktaM1E1ZUhadkxYYxAB",
+   "stars": 5,
+   "text": "Wonderful cafe in Athens with superior coffee.",
+   "text_en": "Wonderful cafe in Athens with superior coffee.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-06-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tacVgwMTNjVlZzVkdkSmExSktaM1E1ZUhadkxYYxAB!2m1!1s0x0:0x5f40270d81a1f738!3m1!1s2@1:CAIQACodChtycF9oOkZqX013cVVsVGdJa1JKZ3Q5eHZvLXc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Ευχαριστούμε πολύ !!!",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNld3RyLWt3RRAB",
+   "stars": 5,
+   "text": "Amazing cold chocolate!",
+   "text_en": "Amazing cold chocolate!",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-09-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNld3RyLWt3RRAB!2m1!1s0x0:0x5f40270d81a1f738!3m1!1s2@1:CIHM0ogKEICAgICewtr-kwE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you very much!!",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURrcTRfblpBEAE",
+   "stars": 5,
+   "text": "Best Fredo Espresso in Athens",
+   "text_en": "Best Fredo Espresso in Athens",
+   "language": "en",
+   "date_relative": "7 years ago",
+   "date": "2019-07-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURrcTRfblpBEAE!2m1!1s0x0:0x5f40270d81a1f738!3m1!1s2@1:CIHM0ogKEICAgIDkq4_nZA%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNDZ09LcFl3EAE",
+   "stars": 5,
+   "text": "Best place for morning café",
+   "text_en": "Best place for morning café",
+   "language": "en",
+   "date_relative": "6 years ago",
+   "date": "2020-08-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNDZ09LcFl3EAE!2m1!1s0x0:0x5f40270d81a1f738!3m1!1s2@1:CIHM0ogKEICAgICCgOKpYw%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSURxNXQyaXZRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNzd09TOW93RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2psWExVRldTWEJDVG1rNVRtbzJXVFJHYkc1clpYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tacVgwMTNjVlZzVkdkSmExSktaM1E1ZUhadkxYYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNld3RyLWt3RRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2psWExVRldTWEJDVG1rNVRtbzJXVFJHYkc1clpYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tacVgwMTNjVlZzVkdkSmExSktaM1E1ZUhadkxYYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNld3RyLWt3RRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURrcTRfblpBEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNDZ09LcFl3EAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.363790+00:00"
+}

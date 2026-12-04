@@ -1,0 +1,111 @@
+{
+ "feature_id": "0x14a1bd003caff1c5:0xad032e9dc68a588e",
+ "place_id": "ChIJxfGvPAC9oRQRjliKxp0uA60",
+ "cid": "12466859448667363470",
+ "kgmid": "/g/11lm_nx27f",
+ "name": "New Accessories",
+ "category": "Bag shop",
+ "categories": [
+  "Bag shop",
+  "Fashion accessories store",
+  "Luggage store"
+ ],
+ "address": "Agiou Markou 21, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 21, Αθήνα 105 60",
+ "lat": 37.9787782,
+ "lng": 23.728879499999998,
+ "distance_m": 26.2,
+ "rating": 5,
+ "review_count": 3,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd003caff1c5:0xad032e9dc68a588e?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=12466859448667363470",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "zzT8OtQzh1xi1u7roIccbA",
+  "pano_type_code": 0,
+  "pano_lat": 37.9788256159955,
+  "pano_lng": 23.728913398272315,
+  "heading": 209.36847,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zzT8OtQzh1xi1u7roIccbA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=209.36847&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.1,
+  "bearing_pano_to_place": 209.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=zzT8OtQzh1xi1u7roIccbA&heading=209.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 6.1 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: shop,store"
+  ]
+ },
+ "found_by": [
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 3
+ },
+ "reviews_skipped_reason": "only 3 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoeWFqaE5XblZUVVhCMWVFTmxiVU40VjBWS01uYxAB",
+   "stars": 5,
+   "text": "Ποικιλία προϊόντων και πολύ καλή εξυπηρέτηση",
+   "text_en": "Variety of products and very good service",
+   "language": "el",
+   "date_relative": "4 months ago",
+   "date": "2026-07-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoeWFqaE5XblZUVVhCMWVFTmxiVU40VjBWS01uYxAB!2m1!1s0x0:0xad032e9dc68a588e!3m1!1s2@1:CAIQACodChtycF9oOlhyajhNWnVTUXB1eENlbUN4V0VKMnc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25VeFptdFBWRE5vVW1sYVFVVlVlbXRzUVhSV1YzYxAB",
+   "stars": 5,
+   "text": "Πολυ καλη εξυπηρέτηση εχει τισ καλυτερες τσαντες",
+   "text_en": "Very good service, has the best bags",
+   "language": "el",
+   "date_relative": "3 months ago",
+   "date": "2026-09-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25VeFptdFBWRE5vVW1sYVFVVlVlbXRzUVhSV1YzYxAB!2m1!1s0x0:0xad032e9dc68a588e!3m1!1s2@1:CAIQACodChtycF9oOnUxZmtPVDNoUmlaQUVUemtsQXRWV3c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ3M05HOER3EAE",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "2 years ago",
+   "date": "2024-08-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ3M05HOER3EAE!2m1!1s0x0:0xad032e9dc68a588e!3m1!1s2@1:CIHM0ogKEICAgID73NG8Dw%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xoeWFqaE5XblZUVVhCMWVFTmxiVU40VjBWS01uYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25VeFptdFBWRE5vVW1sYVFVVlVlbXRzUVhSV1YzYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ3M05HOER3EAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:18.661214+00:00"
+}

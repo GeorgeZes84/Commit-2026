@@ -1,0 +1,139 @@
+{
+ "feature_id": "0x14a1bd6045506395:0xb67c8edd8038318c",
+ "place_id": "ChIJlWNQRWC9oRQRjDE4gN2OfLY",
+ "cid": "13149542094005088652",
+ "kgmid": "/g/11w51219xk",
+ "name": "Triple A - Stylish Seven On The Pedestrian - FREE Parking!",
+ "category": "Holiday apartment",
+ "categories": [
+  "Holiday apartment"
+ ],
+ "address": "Chrisospiliotissis 7, Athina 105 60",
+ "address_local": "Χρυσοσπηλιωτίσσης 7, Αθήνα 105 60",
+ "lat": 37.9789247,
+ "lng": 23.7286963,
+ "distance_m": 49.1,
+ "rating": 4.5,
+ "review_count": 15,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd6045506395:0xb67c8edd8038318c?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=13149542094005088652",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "a6-GZUMs3xWAPTT972UyPg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97896549192635,
+  "pano_lng": 23.728709562726976,
+  "heading": 194.37749,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=a6-GZUMs3xWAPTT972UyPg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=194.37749&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 4.7,
+  "bearing_pano_to_place": 194.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=a6-GZUMs3xWAPTT972UyPg&heading=194.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 4.7 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: apartment,holiday"
+  ]
+ },
+ "found_by": [
+  "parking"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 0,
+  "3": 1,
+  "4": 2,
+  "5": 11
+ },
+ "reviews_skipped_reason": "only 15 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GWlUzbDJWa0U0VlVod1NHRkZWbVpPZVU5dVgwRRAB",
+   "stars": 5,
+   "text": "A bunch of simple,  yet perfectly organized automations (online checkin/ checkout, online breakfast booking, online parking reservation), along with a great location and a functional room,  make this hotel room chain a notable option.  I recommend it for short stays definitely!",
+   "text_en": "A bunch of simple,  yet perfectly organized automations (online checkin/ checkout, online breakfast booking, online parking reservation), along with a great location and a functional room,  make this hotel room chain a notable option.  I recommend it for short stays definitely!",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21GWlUzbDJWa0U0VlVod1NHRkZWbVpPZVU5dVgwRRAB!2m1!1s0x0:0xb67c8edd8038318c!3m1!1s2@1:CAIQACodChtycF9oOmFZU3l2VkE4VUhwSGFFVmZOeU9uX0E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sdlFuSlNaVkkyYmtkUUxYQTNWVGgwYUdKSlRWRRAB",
+   "stars": 5,
+   "text": "So happy with my choice! I usually avoid self-check in guest rooms, but this was professionally organized and not only we did not have a problem but also benefitted from all options offered. We had free parking and breakfast, explored different breakfast venues, and enjoyed them all. Much better than having a breakfast at a hotel, as got to walk around, choose places and food options.\n\nThe style, amenities, cleanliness - all exceeded expectations. Small details carefully thought of. Happy! Will book again.",
+   "text_en": "So happy with my choice! I usually avoid self-check in guest rooms, but this was professionally organized and not only we did not have a problem but also benefitted from all options offered. We had free parking and breakfast, explored different breakfast venues, and enjoyed them all. Much better than having a breakfast at a hotel, as got to walk around, choose places and food options.\n\nThe style, amenities, cleanliness - all exceeded expectations. Small details carefully thought of. Happy! Will book again.",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-05-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sdlFuSlNaVkkyYmtkUUxYQTNWVGgwYUdKSlRWRRAB!2m1!1s0x0:0xb67c8edd8038318c!3m1!1s2@1:CAIQACodChtycF9oOmlvQnJSZVI2bkdQLXA3VTh0aGJJTVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psb1dGOTBVRXQ1YjJSNGFVbEZRa0ZsWm01eFluYxAB",
+   "stars": 5,
+   "text": "This is great place to stay. The room is we'll equipped in a good shape. The staff is very friendly and responsive. The location is perfect. We get the room well before the official check in time, which was very convenient for us.",
+   "text_en": "This is great place to stay. The room is we'll equipped in a good shape. The staff is very friendly and responsive. The location is perfect. We get the room well before the official check in time, which was very convenient for us.",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-04-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2psb1dGOTBVRXQ1YjJSNGFVbEZRa0ZsWm01eFluYxAB!2m1!1s0x0:0xb67c8edd8038318c!3m1!1s2@1:CAIQACodChtycF9oOjloWF90UEt5b2R4aUlFQkFlZm5xYnc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWR1JIVlROMjQyTUVsYVpucFFPVFpPZDBGQ1pFRRAB",
+   "stars": 1,
+   "text": "⚠️ DANGEROUS & SHAMEFUL – AVOID THIS PLACE AT ALL COSTS ⚠️\n\nWe are two young women. We arrived at 2 AM and found another couple already in our room! We contacted the host urgently, and he told us to leave, claiming the place was full, without checking anything, without offering help, without even trying to understand the situation.\nEventually, the couple realized they had canceled the wrong night and kindly left the room. We finally settled in around 3 AM. No apology from the host. Nothing.\nBut then the WORST happened: at 8:30 AM, the owner walked straight into our room without knocking while we were in our sleepwear. He started yelling at us to get out immediately, accusing us of being squatters. He refused to listen, refused to leave the room, and just kept shouting.\nWe called Booking.com and they confirmed that the hotel had canceled our reservation on their end, without telling us.\n❗ This behavior is outrageous, unsafe, and absolutely unacceptable, especially toward two women. I work in hospitality, and what we experienced was a complete disgrace. Zero professionalism, zero safety, zero respect.\nDo NOT give these people your money. They are not hosts – they are opportunists. There are much better and SAFER places to stay.",
+   "text_en": "⚠️ DANGEROUS & SHAMEFUL – AVOID THIS PLACE AT ALL COSTS ⚠️\n\nWe are two young women. We arrived at 2 AM and found another couple already in our room! We contacted the host urgently, and he told us to leave, claiming the place was full, without checking anything, without offering help, without even trying to understand the situation.\nEventually, the couple realized they had canceled the wrong night and kindly left the room. We finally settled in around 3 AM. No apology from the host. Nothing.\nBut then the WORST happened: at 8:30 AM, the owner walked straight into our room without knocking while we were in our sleepwear. He started yelling at us to get out immediately, accusing us of being squatters. He refused to listen, refused to leave the room, and just kept shouting.\nWe called Booking.com and they confirmed that the hotel had canceled our reservation on their end, without telling us.\n❗ This behavior is outrageous, unsafe, and absolutely unacceptable, especially toward two women. I work in hospitality, and what we experienced was a complete disgrace. Zero professionalism, zero safety, zero respect.\nDo NOT give these people your money. They are not hosts – they are opportunists. There are much better and SAFER places to stay.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-06-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWR1JIVlROMjQyTUVsYVpucFFPVFpPZDBGQ1pFRRAB!2m1!1s0x0:0xb67c8edd8038318c!3m1!1s2@1:CAIQACodChtycF9oOkVGRHVTN242MElaZnpQOTZOd0FCZEE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sRk9WOVNiRGN3UzNoTmVGcHFOV2xZYVdGb0xWRRAB",
+   "stars": 3,
+   "text": "Overall great stay, location was good, very close to most landmarks and activities. Check in check out was simple. The only thing we didn’t like is the keypad lock didn’t get changed as we got there early and the password of the last tenant was the same as ours, that posts a safety issue.",
+   "text_en": "Overall great stay, location was good, very close to most landmarks and activities. Check in check out was simple. The only thing we didn’t like is the keypad lock didn’t get changed as we got there early and the password of the last tenant was the same as ours, that posts a safety issue.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sRk9WOVNiRGN3UzNoTmVGcHFOV2xZYVdGb0xWRRAB!2m1!1s0x0:0xb67c8edd8038318c!3m1!1s2@1:CAIQACodChtycF9oOnlFOV9SbDcwS3hNeFpqNWlYaWFoLVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21GWlUzbDJWa0U0VlVod1NHRkZWbVpPZVU5dVgwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21sdlFuSlNaVkkyYmtkUUxYQTNWVGgwYUdKSlRWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2psb1dGOTBVRXQ1YjJSNGFVbEZRa0ZsWm01eFluYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tWR1JIVlROMjQyTUVsYVpucFFPVFpPZDBGQ1pFRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sRk9WOVNiRGN3UzNoTmVGcHFOV2xZYVdGb0xWRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:32:29.885491+00:00"
+}

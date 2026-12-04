@@ -1,0 +1,168 @@
+{
+ "feature_id": "0x14a1bda3a953a921:0x57f61cad32568226",
+ "place_id": "ChIJIalTqaO9oRQRJoJWMq0c9lc",
+ "cid": "6338285055770001958",
+ "kgmid": "/g/11lvnzr59m",
+ "name": "Athens Divine Spa & Massage",
+ "category": "Spa and health club",
+ "categories": [
+  "Spa and health club"
+ ],
+ "address": "Praxitelous 29, 2nd floor, Athina 105 60",
+ "address_local": "Πραξιτέλους 29, 2nd floor, Αθήνα 105 60",
+ "lat": 37.9788272,
+ "lng": 23.7294645,
+ "distance_m": 40.1,
+ "rating": 5,
+ "review_count": 316,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bda3a953a921:0x57f61cad32568226?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=6338285055770001958",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "r6-TG2e1iCKrTyT-FQHn4g",
+  "pano_type_code": 0,
+  "pano_lat": 37.97893994680739,
+  "pano_lng": 23.729651745351656,
+  "heading": 232.61792,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=r6-TG2e1iCKrTyT-FQHn4g&cb_client=search.gws-prod.grass&w=211&h=120&yaw=232.61792&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 20.7,
+  "bearing_pano_to_place": 232.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=r6-TG2e1iCKrTyT-FQHn4g&heading=232.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 1,
+  "evidence": [
+   "pano 20.7 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: club",
+   "address mentions a floor"
+  ]
+ },
+ "found_by": [
+  "beauty salon"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 315
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkWUxXcFdSMkpXYnpGcWRIcFJPRXRFVFhjM1RsRRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a month ago",
+   "date": "2026-10-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkWUxXcFdSMkpXYnpGcWRIcFJPRXRFVFhjM1RsRRAB!2m1!1s0x0:0x57f61cad32568226!3m1!1s2@1:CAIQACodChtycF9oOkdYLWpWR2JWbzFqdHpROEtETXc3TlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21RMk1qZ3dOWGxrZW1OVlNHaGtUbUV3TTJ0UlUzYxAB",
+   "stars": 5,
+   "text": "This spa is a must. If you’re in Athens for a week or just 24 hours come get a massage! I did a couples massage for my birthday and it was so amazing. All of the massage was so intentional and focused on where all my tension was that I didn’t even know I had. Whenever I come back to Athens I will be back here!",
+   "text_en": "This spa is a must. If you’re in Athens for a week or just 24 hours come get a massage! I did a couples massage for my birthday and it was so amazing. All of the massage was so intentional and focused on where all my tension was that I didn’t even know I had. Whenever I come back to Athens I will be back here!",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21RMk1qZ3dOWGxrZW1OVlNHaGtUbUV3TTJ0UlUzYxAB!2m1!1s0x0:0x57f61cad32568226!3m1!1s2@1:CAIQACodChtycF9oOmQ2MjgwNXlkemNVSGhkTmEwM2tRU3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sdE4zWXhRbkEyUkhKR2R6ZElVMkZvTVVVdFgzYxAB",
+   "stars": 5,
+   "text": "We had an amazing experience at Athens Divine Spa! The place is small but very cozy, spotless, beautifully decorated, and has a very relaxing atmosphere. The soothing background music immediately puts you in the right mood to unwind.\n\nWe booked a Deep Tissue and a Thai massage in a large room for two, and it was absolutely perfect. Our therapists, Eleftheria and Rania, were extremely professional, skilled, and attentive. They really knew how to tailor the experience to our needs and made us feel completely relaxed.\n\nI highly recommend this spa to anyone visiting Athens who wants to enjoy a truly divine and rejuvenating massage experience - just make sure to book in advance, as it’s a popular place!\n\nFollow for more tips on Instagram @teslamag_travel 💕",
+   "text_en": "We had an amazing experience at Athens Divine Spa! The place is small but very cozy, spotless, beautifully decorated, and has a very relaxing atmosphere. The soothing background music immediately puts you in the right mood to unwind.\n\nWe booked a Deep Tissue and a Thai massage in a large room for two, and it was absolutely perfect. Our therapists, Eleftheria and Rania, were extremely professional, skilled, and attentive. They really knew how to tailor the experience to our needs and made us feel completely relaxed.\n\nI highly recommend this spa to anyone visiting Athens who wants to enjoy a truly divine and rejuvenating massage experience - just make sure to book in advance, as it’s a popular place!\n\nFollow for more tips on Instagram @teslamag_travel 💕",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-11-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sdE4zWXhRbkEyUkhKR2R6ZElVMkZvTVVVdFgzYxAB!2m1!1s0x0:0x57f61cad32568226!3m1!1s2@1:CAIQACodChtycF9oOnltN3YxQnA2RHJGdzdIU2FoMUUtX3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xobFpqRmpPR3RCTjA1MlRHRTBjM294T0ZSM1ZIYxAB",
+   "stars": 5,
+   "text": "Had an absolutely incredible massage with Maria! I’d been sore from the flight and several days of hiking stairs and I felt like a new woman after. The studio responded very quickly to my request on WhatsApp, got me in next day for deep tissue and Thai foot massage. The salon smelled great and was a very relaxing environment. Will absolutely return on my next visit to Athens!",
+   "text_en": "Had an absolutely incredible massage with Maria! I’d been sore from the flight and several days of hiking stairs and I felt like a new woman after. The studio responded very quickly to my request on WhatsApp, got me in next day for deep tissue and Thai foot massage. The salon smelled great and was a very relaxing environment. Will absolutely return on my next visit to Athens!",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xobFpqRmpPR3RCTjA1MlRHRTBjM294T0ZSM1ZIYxAB!2m1!1s0x0:0x57f61cad32568226!3m1!1s2@1:CAIQACodChtycF9oOlhlZjFjOGtBN052TGE0c3oxOFR3VHc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you, Molly, for your kind words! We’re delighted Maria could help you feel your best again. We hope to see you on your next trip to Athens! ",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sVWRWTkZUa3BQT0dGNldtRlphSEZUWm1VemVYYxAB",
+   "stars": 5,
+   "text": "Got the travel’s rejuvenation package after a 9 day cruise! Highly recommend. The staff was very kind with great attention to detail. At the beginning I was given water and asked what I wanted to focus on. She listened to everything and took her time with the areas I needed more focus. Thank you for an amazing massage !",
+   "text_en": "Got the travel’s rejuvenation package after a 9 day cruise! Highly recommend. The staff was very kind with great attention to detail. At the beginning I was given water and asked what I wanted to focus on. She listened to everything and took her time with the areas I needed more focus. Thank you for an amazing massage !",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21sVWRWTkZUa3BQT0dGNldtRlphSEZUWm1VemVYYxAB!2m1!1s0x0:0x57f61cad32568226!3m1!1s2@1:CAIQACodChtycF9oOmlUdVNFTkpPOGF6WmFZaHFTZmUzeXc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oUU5VZExiMFV6Y21SWGQwd3RNRzQ0YkdkcGFtYxAB",
+   "stars": 5,
+   "text": "Great experience and massage, I took an aromatherapy and my friend a deep tissue massage. We both were satisfied and we relaxed after a long walking day visiting athene ! I warmly recommend, it was really relaxing. Thank you again !!",
+   "text_en": "Great experience and massage, I took an aromatherapy and my friend a deep tissue massage. We both were satisfied and we relaxed after a long walking day visiting athene ! I warmly recommend, it was really relaxing. Thank you again !!",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25oUU5VZExiMFV6Y21SWGQwd3RNRzQ0YkdkcGFtYxAB!2m1!1s0x0:0x57f61cad32568226!3m1!1s2@1:CAIQACodChtycF9oOnhQNUdLb0UzcmRXd0wtMG44bGdpamc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkWUxXcFdSMkpXYnpGcWRIcFJPRXRFVFhjM1RsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21RMk1qZ3dOWGxrZW1OVlNHaGtUbUV3TTJ0UlUzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sdE4zWXhRbkEyUkhKR2R6ZElVMkZvTVVVdFgzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xobFpqRmpPR3RCTjA1MlRHRTBjM294T0ZSM1ZIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21sVWRWTkZUa3BQT0dGNldtRlphSEZUWm1VemVYYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21RMk1qZ3dOWGxrZW1OVlNHaGtUbUV3TTJ0UlUzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sdE4zWXhRbkEyUkhKR2R6ZElVMkZvTVVVdFgzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xobFpqRmpPR3RCTjA1MlRHRTBjM294T0ZSM1ZIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21sVWRWTkZUa3BQT0dGNldtRlphSEZUWm1VemVYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25oUU5VZExiMFV6Y21SWGQwd3RNRzQ0YkdkcGFtYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.370595+00:00"
+}

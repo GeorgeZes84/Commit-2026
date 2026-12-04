@@ -1,0 +1,45 @@
+{
+ "feature_id": "0x14a1bd3c9f9fc45d:0xbc54765a46639302",
+ "place_id": "ChIJXcSfnzy9oRQRApNjRlp2VLw",
+ "cid": "13570601707274212098",
+ "kgmid": "/g/11_0nk393p",
+ "name": "Acropolis View Apartment in the Heart of Monastiraki",
+ "category": "Apartment",
+ "categories": [
+  "Apartment",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9782906,
+ "lng": 23.7291603,
+ "distance_m": 36.5,
+ "rating": 4.9105844,
+ "review_count": 308,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c9f9fc45d:0xbc54765a46639302?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=13570601707274212098",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": null,
+ "reviews": [],
+ "review_ids_by_sort": {
+  "lowest": [],
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:30:30.365515+00:00"
+}
