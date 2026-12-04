@@ -1,23 +1,24 @@
 // Build one connected driver story from the first N places (closest to SuiHub, with comments).
 //   node --env-file-if-exists=.env scripts/driver-story.mjs [source] [count] [--json]
-// source: a folder of per-place files (default data/raw/places) or a { places: [...] } file.
+// source: a folder of per-place files (default data/raw/places, first 3), a route file
+// (data/routes/*.json, all stops in driving order) or a { places: [...] } file.
 // Uses OPENAI_API_KEY if set; otherwise prints the fallback story.
 import { fileURLToPath } from "node:url";
 import { createDriverAgent } from "../src/driver/agent.mjs";
 import { openAIChat } from "../src/driver/llm.mjs";
-import { loadPlaces } from "../src/driver/places.mjs";
+import { loadRide } from "../src/driver/places.mjs";
 
 const args = process.argv.slice(2).filter((a) => a !== "--json");
 const asJson = process.argv.includes("--json");
 const source = args[0] ?? fileURLToPath(new URL("../data/raw/places", import.meta.url));
-const count = Number(args[1] ?? 3);
+const count = args[1] ? Number(args[1]) : undefined;
 
-const places = loadPlaces(source, { first: count });
+const { places, destination } = loadRide(source, { first: count });
 const agent = createDriverAgent({
   complete: openAIChat({ apiKey: process.env.OPENAI_API_KEY, model: process.env.OPENAI_MODEL || "gpt-4o-mini" }),
   logger: console
 });
-const story = await agent.generateStory({ places, destination: process.env.AUA_DESTINATION ?? "Μοναστηράκι" });
+const story = await agent.generateStory({ places, destination: process.env.AUA_DESTINATION ?? destination ?? "Μοναστηράκι" });
 
 if (asJson) {
   console.log(JSON.stringify(story, null, 1));

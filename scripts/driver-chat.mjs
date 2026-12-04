@@ -1,38 +1,39 @@
 // Ride with the driver in the terminal and talk to him.
 //   node --env-file-if-exists=.env scripts/driver-chat.mjs [source] [count]
-// source: folder of per-place files (default data/raw/places) or a { places: [...] } file.
-// Enter = keep driving, type text = ask the driver, /quit = get out of the taxi.
+// source (default: data/routes/suihub_to_parliament.json, all 10 stops in driving order), or
+// data/places_ready.json, or a folder of per-place raw files such as data/raw/places (first 3).
+// Enter = keep driving, type text = talk to the driver, /quit = get out of the taxi.
 import { createInterface } from "node:readline/promises";
 import { stdin, stdout } from "node:process";
 import { fileURLToPath } from "node:url";
 import { createDriverAgent } from "../src/driver/agent.mjs";
 import { openAIChat } from "../src/driver/llm.mjs";
-import { loadPlaces } from "../src/driver/places.mjs";
+import { loadRide } from "../src/driver/places.mjs";
 import { createRideSession } from "../src/driver/session.mjs";
 
-const source = process.argv[2] ?? fileURLToPath(new URL("../data/raw/places", import.meta.url));
-const places = loadPlaces(source, { first: Number(process.argv[3] ?? 3) });
+const source = process.argv[2] ?? fileURLToPath(new URL("../data/routes/suihub_to_parliament.json", import.meta.url));
+const count = process.argv[3] ? Number(process.argv[3]) : undefined;
+const { places, destination: routeDestination } = loadRide(source, { first: count });
+const destination = process.env.AUA_DESTINATION ?? routeDestination ?? "Μοναστηράκι";
+
 const agent = createDriverAgent({
   complete: openAIChat({ apiKey: process.env.OPENAI_API_KEY, model: process.env.OPENAI_MODEL || "gpt-4o-mini" }),
   logger: { warn: (...a) => console.error("  (" + a.join(" ") + ")") }
 });
-const ride = createRideSession({ agent, places, destination: process.env.AUA_DESTINATION ?? "Μοναστηράκι" });
-const names = Object.fromEntries(places.map((p, i) => [String(p.place_id ?? p.id ?? "place" + (i + 1)), p.name]));
+const ride = createRideSession({ agent, places, destination });
 
 const say = (line) => {
-  const where = line.kind === "poi" ? `📍 ${names[line.poiId] ?? ""}\n` : "";
+  const where = line.stop ? `📍 ${line.stop.number}/${line.stop.of} ${line.stop.name}\n` : "";
   const tag = line.source === "llm" ? "" : `  [${line.source}${line.reason ? ": " + line.reason : ""}]`;
   console.log(`\n${where}🚕 Οδηγός: ${line.text}${tag}`);
 };
 
 if (!process.env.OPENAI_API_KEY) console.log("(No OPENAI_API_KEY: using fixed backup lines.)");
-console.log(`Route: SuiHub → ${places.map((p) => p.name).join(" → ")}`);
+console.log(`Διαδρομή: SuiHub → ${places.map((p) => p.name).join(" → ")} → ${destination}`);
 console.log("Enter = συνέχισε · γράψε κάτι = μίλα στον οδηγό · /quit = έξοδος");
 
 const rl = createInterface({ input: stdin, output: stdout });
-const { title, beat } = await ride.start();
-console.log(`\n=== ${title} ===`);
-say(beat);
+say(await ride.start());
 
 const prompt = () => stdout.write(ride.done ? "\nΕσύ (Enter ή /quit για έξοδο): " : "\nΕσύ: ");
 prompt();

@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { createDriverAgent, validateOutput } from "../src/driver/agent.mjs";
 import { selectComments } from "../src/driver/comments.mjs";
 
@@ -99,7 +100,7 @@ test("story mode without LLM returns a full fallback story", async () => {
   assert.equal(story.beats.length, places.length + 2);
 });
 
-test("ride session: narrate, answer a question about the current place, resume, finish", async () => {
+test("ride session: narrate stop by stop, answer about the current place, resume, finish", async () => {
   const { createRideSession } = await import("../src/driver/session.mjs");
   const calls = [];
   const agent = createDriverAgent({
@@ -108,21 +109,30 @@ test("ride session: narrate, answer a question about the current place, resume, 
       return JSON.stringify({ text: "Ωραία ερώτηση φίλε μου, αλλά εγώ ξέρω καλύτερα από τον χάρτη.", contextType: "fictional", usedCommentIds: [] });
     }
   });
-  // Story beats come from the mock story; answers go through the (stubbed) LLM.
-  agent.generateStory = createDriverAgent().generateStory;
-  const ride = createRideSession({ agent, places: places.slice(0, 2) });
-  const { beat } = await ride.start();
-  assert.equal(beat.kind, "intro");
-  assert.equal((await ride.next()).kind, "poi");
+  const ride = createRideSession({ agent, places: places.slice(0, 2), destination: "Βουλή" });
+  assert.equal((await ride.start()).kind, "intro");
+  const stop1 = await ride.next();
+  assert.equal(stop1.kind, "poi");
+  assert.deepEqual(stop1.stop, { number: 1, of: 2, name: places[0].name });
+  assert.match(calls[1], new RegExp(places[0].picks[0].review_id)); // the stop gets its own reviews
   const answer = await ride.ask("Είναι καλός ο καφές εδώ;");
   assert.equal(answer.kind, "answer");
-  assert.match(calls[0], new RegExp(places[0].picks[0].review_id)); // current place's comments are passed
-  assert.match(calls[0], /Είναι καλός ο καφές/);
-  assert.equal((await ride.next()).kind, "poi"); // resumes where it was
+  assert.match(calls[2], new RegExp(places[0].picks[0].review_id)); // the answer knows the current place
+  assert.match(calls[2], /Επιβάτης: Είναι καλός ο καφές/); // and the conversation so far
+  assert.equal((await ride.next()).stop.number, 2); // resumes where it was
+  assert.match(calls[3], /Επιβάτης: Είναι καλός ο καφές/); // later stops can call back to it
   assert.equal((await ride.next()).kind, "arrival");
   assert.equal(await ride.next(), null);
   assert.ok(ride.done);
-  assert.deepEqual(ride.history.filter((h) => h.speaker === "passenger").map((h) => h.text), ["Είναι καλός ο καφές εδώ;"]);
+});
+
+test("loadRide reads the route file in driving order with every stop", async () => {
+  const { loadRide } = await import("../src/driver/places.mjs");
+  const { places: stops, destination, isRoute } = loadRide(fileURLToPath(new URL("../data/routes/suihub_to_parliament.json", import.meta.url)));
+  assert.ok(isRoute);
+  assert.equal(stops.length, 10);
+  assert.ok(destination);
+  for (let i = 1; i < stops.length; i++) assert.ok(stops[i].routeProgress > stops[i - 1].routeProgress);
 });
 
 test("validateOutput forces non-fictional type when a comment is used", () => {

@@ -142,7 +142,7 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
 
     let parsed;
     try {
-      const raw = await complete(messages, { maxTokens: 400 + 300 * prepared.length, timeout: 25000 });
+      const raw = await complete(messages, { maxTokens: 400 + 300 * prepared.length, timeout: 15000 + 5000 * prepared.length });
       parsed = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
       if (!Array.isArray(parsed?.beats)) throw Error("no beats");
     } catch (err) {
