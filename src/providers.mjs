@@ -47,8 +47,8 @@ export async function driverLine(kind,room){
   if(!res.ok)throw Error("LLM unavailable");const json=await res.json();const t=json.choices?.[0]?.message?.content?.trim();if(!t)throw Error("Empty LLM output");return {text:t.slice(0,320),source:"openai"};
  }catch{return {text:backup,source:"mock-fallback"};}
 }
-export async function speech(line){
+export async function speech(line, timed = false){
  const voice=line.role==="passenger"?env.ELEVENLABS_PASSENGER_VOICE_ID:env.ELEVENLABS_DRIVER_VOICE_ID;
  if(!voice||!env.ELEVENLABS_API_KEY)return null;
- try{const res=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(voice)+"?output_format=mp3_44100_128",{method:"POST",headers:{"xi-api-key":env.ELEVENLABS_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({text:line.text,model_id:env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2"}),signal:AbortSignal.timeout(10000)});if(!res.ok)return null;return Buffer.from(await res.arrayBuffer());}catch{return null;}
+ try{const res=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(voice)+(timed ? "/with-timestamps" : "")+"?output_format=mp3_44100_128",{method:"POST",headers:{"xi-api-key":env.ELEVENLABS_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({text:line.text,model_id:env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2"}),signal:AbortSignal.timeout(10000)});if(!res.ok)return null;return timed ? await res.json() : Buffer.from(await res.arrayBuffer());}catch{return null;}
 }
