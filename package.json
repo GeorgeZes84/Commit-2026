@@ -4,14 +4,15 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": "22.x"
   },
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",
     "test": "node --test",
-    "check": "node --check server.mjs && node --check public/app.js && node --check src/room.mjs && node --check src/providers.mjs"
+    "check": "node --check server.mjs && node --check public/app.js && node --check src/room.mjs && node --check src/providers.mjs && node --check api/index.mjs && node --check public/demo.mjs && node --check public/room.mjs"
   },
   "dependencies": {
-    "qrcode": "1.5.4"
+    "qrcode": "1.5.4",
+    "@vercel/blob": "2.6.1"
   }
 }

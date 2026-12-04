@@ -48,3 +48,7 @@ Avoid changing shared room and route contracts without notifying affected workst
 ## Tests and limitations
 
 Run npm run check and npm test. Unit tests cover timer, duplicate and late submissions, selection, passenger → driver ordering, resume, arrival and hiding host-only data. For manual integration: use two phones; scan, join with names, submit at same time; select one, listen for answer, confirm next stop; submit nothing next window; verify arrival; disable API keys and retry. Confirm map/source badges and voice source labels. No claim is made that live API credentials, voice, or device-network tests have been completed. 
+
+## Vercel deployment
+
+The web frontend and serverless API are deployed from this branch. Private Vercel Blob storage is required for cross-device rooms. The API uses uncached private reads and ETag conditional updates; expired rooms become inaccessible after two hours. Blob storage is not a high-throughput session database; for production replace with a dedicated Redis/Postgres adapter, add cleanup and abuse limits. Without BLOB_READ_WRITE_TOKEN the app explicitly runs in browser-only mock demo mode (no QR; host can enter a simulated passenger question). Paid provider calls require HOST_ACCESS_CODE. Connect a dedicated private Blob store to the Vercel project and redeploy to enable cross-device mode. Do not reuse another app's storage without explicit approval. 
