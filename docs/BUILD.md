@@ -15,8 +15,8 @@ Open http://localhost:3000 on your laptop. For a real multi-phone test, open the
 
 ## Demo protocol
 
-1. Host selects a bounded Athens destination, creates a room, displays QR and four-letter code.
-2. Audience scans QR; enters or confirms room code and username. Multiple phones join the same server-side room. Host sees count.
+1. Host selects a bounded Athens destination and a display name. The server randomly claims one of 20 predefined sessions from `data/sessions.json`, returns that room code + QR, and registers the host as the first member.
+2. Audience scans QR (in-app or phone camera) or types the four-letter code and a name. Multiple phones join the same server-side room. Anyone in the room can ask questions during POI windows to steer the driver.
 3. Host starts. Intro plays, taxi progresses to each POI, driver speaks and captions show.
 4. After each POI speech, a **10-second submission window** opens. Each passenger may send one 180-character question. Host can select one; otherwise first valid question is used. Questions remain private to host until read aloud. This is an explicit prototype interpretation of the requested timer.
 5. The selected question is narrated in a passenger voice, then driver replies in character, then driving resumes. No question means automatic continuation. Arrival closes ride.
@@ -51,4 +51,4 @@ Run npm run check and npm test. Unit tests cover timer, duplicate and late submi
 
 ## Vercel deployment
 
-The web frontend and serverless API are deployed from this branch. Private Vercel Blob storage is required for cross-device rooms. The API uses uncached private reads and ETag conditional updates; expired rooms become inaccessible after two hours. Blob storage is not a high-throughput session database; for production replace with a dedicated Redis/Postgres adapter, add cleanup and abuse limits. Without BLOB_READ_WRITE_TOKEN the app explicitly runs in browser-only mock demo mode (no QR; host can enter a simulated passenger question). Paid provider calls require HOST_ACCESS_CODE. Connect a dedicated private Blob store to the Vercel project and redeploy to enable cross-device mode. Do not reuse another app's storage without explicit approval. 
+The web frontend and serverless API are deployed from this branch. Private Vercel Blob storage is required for cross-device rooms. The API uses uncached private reads and ETag conditional updates; expired rooms become inaccessible after two hours. Blob storage is not a high-throughput session database; for production replace with a dedicated Redis/Postgres adapter, add cleanup and abuse limits. Solo/browser-only demo mode has been removed. Local `npm start` keeps rooms in process memory using the predefined session pool. Vercel deployments require `BLOB_READ_WRITE_TOKEN` for shared rooms across devices. Paid provider calls require HOST_ACCESS_CODE. Connect a dedicated private Blob store to the Vercel project and redeploy. Do not reuse another app's storage without explicit approval. 
