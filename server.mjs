@@ -5,8 +5,10 @@ import {Room} from "./src/room.mjs";
 import {config,makeRoute,driverLine,speech,driverAgent} from "./src/providers.mjs";
 import {createDriverApi} from "./src/driver/http.mjs";
 import {claimSession,isKnownSession,joinAssets} from "./src/sessions.mjs";
+import {createTranslator} from "./src/translate.mjs";
 
 const driverApi=createDriverApi({agent:driverAgent,speech});
+const translate=createTranslator();
 const rooms=new Map(), audio=new Map();
 const token=()=>randomBytes(24).toString("hex");
 const fail=(message,status=400)=>Object.assign(Error(message),{status});
@@ -28,12 +30,19 @@ function pump(r){
  driverLine(p.kind,r).then(result=>r.resolve(p.id,result.text,result.source,Date.now())).catch(()=>r.resolve(p.id,"Φίλε μου, συνεχίζουμε.","mock-fallback",Date.now()));
 }
 const timer=setInterval(()=>{const now=Date.now();for(const [id,r] of rooms){if(now-r.created>7200000||(r.phase==="done"&&now-r.touched>120000)){rooms.delete(id);for(const k of audio.keys())if(k.startsWith(id+":"))audio.delete(k);}else pump(r);}for(const [k,v] of rate)if(now>v.until)rate.delete(k);},200);timer.unref();
-const staticFiles={"/img/booking.jpg":["img/booking.jpg","image/jpeg"],"/img/home-taxi.jpg":["img/home-taxi.jpg","image/jpeg"],"/img/ride.jpg":["img/ride.jpg","image/jpeg"],"/img/athens-map.webp":["img/athens-map.webp","image/webp"],"/kostas.mjs":["kostas.mjs","text/javascript"],"/kostas.jpg":["kostas.jpg","image/jpeg"],"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/fare.mjs":["fare.mjs","text/javascript; charset=utf-8"],"/story.mjs":["story.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"],"/img/hero.jpg":["img/hero.jpg","image/jpeg"],"/img/driver.jpg":["img/driver.jpg","image/jpeg"],"/img/taxi.svg":["img/taxi.svg","image/svg+xml"],"/driver-cam.mjs":["driver-cam.mjs","text/javascript; charset=utf-8"],"/video/kostas-ride.mp4":["video/kostas-ride.mp4","video/mp4"],"/img/driver-mask.png":["img/driver-mask.png","image/png"]};
+const staticFiles={"/img/booking.jpg":["img/booking.jpg","image/jpeg"],"/img/home-taxi.jpg":["img/home-taxi.jpg","image/jpeg"],"/img/ride.jpg":["img/ride.jpg","image/jpeg"],"/img/athens-map.webp":["img/athens-map.webp","image/webp"],"/kostas.mjs":["kostas.mjs","text/javascript"],"/kostas.jpg":["kostas.jpg","image/jpeg"],"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/fare.mjs":["fare.mjs","text/javascript; charset=utf-8"],"/story.mjs":["story.mjs","text/javascript; charset=utf-8"],"/subtitles.mjs":["subtitles.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"],"/img/hero.jpg":["img/hero.jpg","image/jpeg"],"/img/driver.jpg":["img/driver.jpg","image/jpeg"],"/img/taxi.svg":["img/taxi.svg","image/svg+xml"],"/driver-cam.mjs":["driver-cam.mjs","text/javascript; charset=utf-8"],"/video/kostas-ride.mp4":["video/kostas-ride.mp4","video/mp4"],"/img/driver-mask.png":["img/driver-mask.png","image/png"]};
 const server=http.createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,"http://localhost"),p=url.pathname,m=req.method;
   if(m==="GET"&&staticFiles[p]){const [file,mime]=staticFiles[p];const data=await readFile(new URL("./public/"+file,import.meta.url));const range=/^bytes=(\d*)-(\d*)$/.exec(req.headers.range||"");if(range&&mime.startsWith("video/")){const start=range[1]?Number(range[1]):Math.max(0,data.length-Number(range[2])),end=range[1]&&range[2]?Math.min(Number(range[2]),data.length-1):data.length-1;if(start>end||start>=data.length){res.writeHead(416,{"Content-Range":"bytes */"+data.length});return res.end();}res.writeHead(206,{"Content-Type":mime,"Content-Range":"bytes "+start+"-"+end+"/"+data.length,"Accept-Ranges":"bytes","Content-Length":end-start+1,"X-Content-Type-Options":"nosniff","Cache-Control":"no-cache"});return res.end(data.subarray(start,end+1));}res.writeHead(200,{"Content-Type":mime,"X-Content-Type-Options":"nosniff","Cache-Control":"no-cache"});return res.end(data);}
   if(m==="GET"&&p==="/api/config")return send(res,200,{...config(),sharedStorage:true,soloVoice:false,sessionCount:20});
+  if(m==="POST"&&p==="/api/translate"){
+   // English subtitles for the Greek captions (public/subtitles.mjs). Passengers call it too, so no host code; rate-limited.
+   limit(req,"translate",60,60000);
+   const input=await body(req),out=await translate(input.text);
+   if(!out.body){res.writeHead(out.status,{"Cache-Control":"no-store"});return res.end();}
+   return send(res,out.status,out.body);
+  }
   if(m==="POST"&&p==="/api/rooms"){
    limit(req,"create",8,60000);
    const input=await body(req);
