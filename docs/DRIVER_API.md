@@ -97,3 +97,15 @@ curl -s $B/<rideId>/lines/<lineId>/audio -o line.mp3
 - Starting a ride takes about 10 seconds (story planning plus the intro); each later line takes 2-5 seconds.
 - Reviews are individual customers' claims. The driver must attribute them as something he was told ("Κάποιος μου είπε ότι…"), and lines that use a review without attribution are rejected and replaced with a safe line. Comments and passenger text are passed to the model as data, not instructions.
 - Code: `src/driver/` (agent, persona/prompt, session, HTTP handler) · tests: `test/driver.test.mjs`.
+
+## Models and voice (Vercel → Settings → Environment Variables)
+
+| Variable | Default | What it does |
+|---|---|---|
+| `DRIVER_MODEL` | `gpt-6.2-astra` | Writes the story plan, intro, stops and arrival (best natural Greek, ~6 s per stop). |
+| `DRIVER_FAST_MODEL` | `gpt-6-luna` | Writes the short replies to the passenger (~1.5 s), so the conversation stays quick. |
+| `ELEVENLABS_DRIVER_VOICE_ID` | none | The driver's voice. Pick a **native Greek** voice (ElevenLabs Voice Library → Language: Greek) for a real Greek accent. |
+| `ELEVENLABS_MODEL_ID` | `eleven_multilingual_v2` | `eleven_v3` is the most expressive; `eleven_flash_v2_5` is the fastest. v2.5 and v3 are also told the text is Greek (`language_code: el`). |
+| `ELEVENLABS_DRIVER_SETTINGS` | `{"stability":0.4,"similarity_boost":0.8,"style":0.35,"use_speaker_boost":true}` | JSON voice settings for the driver. Lower `stability` = more expressive, higher `style` = more character. |
+
+After changing a variable, redeploy the project in Vercel so it takes effect.

@@ -69,6 +69,7 @@ const RETRY_HINTS = {
   "not-greek": "Rejected: the line must be in Greek. Rewrite it in casual Athenian Greek. Same JSON format.",
   "too-long": "Rejected: too long. Rewrite it in 1-2 short sentences. Same JSON format.",
   "too-short": "Rejected: too short. Rewrite it as 1-2 full sentences. Same JSON format.",
+  "risky-content": "Rejected by the safety check: do not mention hygiene, illness, crime, police, theft, fraud, violence or discrimination, not even as a joke. Rewrite the same line about a harmless complaint (waiting, prices, service, attitude). Same JSON format.",
   "not-json": "Return ONLY the JSON object described in the instructions."
 };
 
@@ -94,7 +95,8 @@ function chosen(prepared, planned, n) {
 const GOODBYE = "Καλό βράδυ, φτάσατε!";
 const closing = (kind, text) => (kind === "arrival" && !/φτάσατε/i.test(text) ? `${text.replace(/\s+$/, "")} ${GOODBYE}` : text);
 
-export function createDriverAgent({ complete = null, logger = null } = {}) {
+// completeFast (optional): a faster model for short replies to the passenger, so the conversation stays snappy.
+export function createDriverAgent({ complete = null, completeFast = null, logger = null } = {}) {
   async function generate(input = {}) {
     const kind = KINDS.includes(input.kind) ? input.kind : "poi";
     const place = input.place ?? null;
@@ -136,13 +138,14 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
     try {
       const allowed = new Set(comments.map((c) => c.id));
       const maxChars = kind === "poi" ? MAX_STOP_CHARS : MAX_LINE_CHARS;
-      const raw = await complete(messages, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 15000 : 9000 });
+      const llm = kind === "answer" && completeFast ? completeFast : complete;
+      const raw = await llm(messages, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 20000 : 12000 });
       let result = validateOutput(raw, allowed, maxChars);
       // One retry for fixable rejections, telling the model what was wrong.
       if (!result.ok && RETRY_HINTS[result.reason]) {
         logger?.warn?.("[driver-agent] retrying after:", result.reason);
         const again = [...messages, { role: "assistant", content: typeof raw === "string" ? raw : JSON.stringify(raw) }, { role: "user", content: RETRY_HINTS[result.reason] }];
-        result = validateOutput(await complete(again, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 15000 : 9000 }), allowed, maxChars);
+        result = validateOutput(await llm(again, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 20000 : 12000 }), allowed, maxChars);
       }
       if (!result.ok) {
         logger?.warn?.("[driver-agent] rejected LLM output:", result.reason);
@@ -256,7 +259,7 @@ export function createDriverAgent({ complete = null, logger = null } = {}) {
     ];
     let parsed;
     try {
-      const raw = await complete(messages, { maxTokens: 300 + 120 * prepared.length, timeout: 10000 + 1500 * prepared.length });
+      const raw = await complete(messages, { maxTokens: 300 + 120 * prepared.length, timeout: 15000 + 1500 * prepared.length });
       parsed = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
     } catch (err) {
       logger?.warn?.("[driver-agent] plan failed:", err?.message);

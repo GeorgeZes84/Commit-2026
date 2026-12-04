@@ -72,7 +72,17 @@ export async function makeRoute(destinationId){
  }catch{return fixture;}
 }
 // Driver dialogue is produced by the driver agent (src/driver/agent.mjs, workstream C).
-export const driverAgent=createDriverAgent({complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-4.1"}),logger:console}); // the driver needs a strong model for natural Greek; DRIVER_MODEL overrides
+// The driver needs a strong model for natural Greek (stops, intro, arrival, story plan) and a fast one for
+// short replies to the passenger. DRIVER_MODEL / DRIVER_FAST_MODEL override them.
+// ElevenLabs request: Greek text; models that support language enforcement (v2.5 Turbo/Flash, v3) are told it is Greek.
+// The driver gets livelier settings than the ElevenLabs defaults (less monotone, more character);
+// ELEVENLABS_DRIVER_SETTINGS (JSON, e.g. {"stability":0.3,"style":0.5}) overrides them.
+const driverSettings=()=>{let extra={};try{extra=JSON.parse(env.ELEVENLABS_DRIVER_SETTINGS||"{}");}catch{/* keep defaults */}return {stability:0.4,similarity_boost:0.8,style:0.35,use_speaker_boost:true,...extra};};
+const ttsBody=(text,role)=>{const model=env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2";return {text,model_id:model,...(/_v2_5$|^eleven_v3/.test(model)?{language_code:"el"}:{}),...(role==="driver"?{voice_settings:driverSettings()}:{})};};
+export const driverAgent=createDriverAgent({
+ complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-6.2-astra",timeoutMs:20000}),
+ completeFast:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_FAST_MODEL||"gpt-6-luna",timeoutMs:12000}),
+ logger:console});
 export function fallbackLine(kind,room){return fallbackText(kind,{placeName:kind==="poi"?room?.route?.pois?.[room.index]?.name:null,seed:room?.index??0});}
 export async function driverLine(kind,room){
  // During "answer" the room index has already moved past the POI the question was asked at.
@@ -84,5 +94,5 @@ export async function driverLine(kind,room){
 export async function speech(line, timed = false){
  const voice=line.role==="passenger"?env.ELEVENLABS_PASSENGER_VOICE_ID:env.ELEVENLABS_DRIVER_VOICE_ID;
  if(!voice||!env.ELEVENLABS_API_KEY)return null;
- try{const res=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(voice)+(timed ? "/with-timestamps" : "")+"?output_format=mp3_44100_128",{method:"POST",headers:{"xi-api-key":env.ELEVENLABS_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({text:line.text,model_id:env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2"}),signal:AbortSignal.timeout(10000)});if(!res.ok)return null;return timed ? await res.json() : Buffer.from(await res.arrayBuffer());}catch{return null;}
+ try{const res=await fetch("https://api.elevenlabs.io/v1/text-to-speech/"+encodeURIComponent(voice)+(timed ? "/with-timestamps" : "")+"?output_format=mp3_44100_128",{method:"POST",headers:{"xi-api-key":env.ELEVENLABS_API_KEY,"Content-Type":"application/json"},body:JSON.stringify(ttsBody(line.text,line.role)),signal:AbortSignal.timeout(10000)});if(!res.ok)return null;return timed ? await res.json() : Buffer.from(await res.arrayBuffer());}catch{return null;}
 }
