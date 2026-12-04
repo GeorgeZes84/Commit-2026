@@ -26,7 +26,7 @@ function pump(r){
  driverLine(p.kind,r).then(result=>r.resolve(p.id,result.text,result.source,Date.now())).catch(()=>r.resolve(p.id,"My friend, we continue.","mock-fallback",Date.now()));
 }
 const timer=setInterval(()=>{const now=Date.now();for(const [id,r] of rooms){if(now-r.created>7200000){rooms.delete(id);for(const k of audio.keys())if(k.startsWith(id+":"))audio.delete(k);}else pump(r);}for(const [k,v] of rate)if(now>v.until)rate.delete(k);},200);timer.unref();
-const staticFiles={"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"]};
+const staticFiles={"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/demo.mjs":["demo.mjs","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"]};
 const server=http.createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,"http://localhost"),p=url.pathname,m=req.method;
