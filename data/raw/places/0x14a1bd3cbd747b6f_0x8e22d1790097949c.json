@@ -1,0 +1,139 @@
+{
+ "feature_id": "0x14a1bd3cbd747b6f:0x8e22d1790097949c",
+ "place_id": "ChIJb3t0vTy9oRQRnJSXAHnRIo4",
+ "cid": "10241978820225111196",
+ "kgmid": "/g/11h0b4jtb",
+ "name": "European Ltd",
+ "category": "Fabric store",
+ "categories": [
+  "Fabric store"
+ ],
+ "address": "Kolokotroni 52, Athina 105 60",
+ "address_local": "Κολοκοτρώνη 52, Αθήνα 105 60",
+ "lat": 37.977843799999995,
+ "lng": 23.728952399999997,
+ "distance_m": 86.7,
+ "rating": 5,
+ "review_count": 19,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3cbd747b6f:0x8e22d1790097949c?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=10241978820225111196",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "tcfMhE1GjwC9jJMzkTufUw",
+  "pano_type_code": 0,
+  "pano_lat": 37.977728088577535,
+  "pano_lng": 23.728998291895216,
+  "heading": 342.65707,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=tcfMhE1GjwC9jJMzkTufUw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=342.65707&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 13.5,
+  "bearing_pano_to_place": 342.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=tcfMhE1GjwC9jJMzkTufUw&heading=342.7&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 13.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "fabric store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 19
+ },
+ "reviews_skipped_reason": "only 19 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkR1RtdHlNMjVaYVhBdGFFRTNZMjVxVFVOcU5sRRAB",
+   "stars": 5,
+   "text": "Άριστη ποιότητα προϊόντων! Ευγενικός ιδιοκτήτης! Άψογες τιμές! Τον προτιμούμε πάρα πολλά χρόνια! Συγχαρητήρια!",
+   "text_en": "Excellent quality products! Kind owner! Excellent prices! We have preferred him for many years! Congratulations!",
+   "language": "el",
+   "date_relative": "a month ago",
+   "date": "2026-10-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkR1RtdHlNMjVaYVhBdGFFRTNZMjVxVFVOcU5sRRAB!2m1!1s0x0:0x8e22d1790097949c!3m1!1s2@1:CAIQACodChtycF9oOldGTmtyM25ZaXAtaEE3Y25qTUNqNlE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1RmEyVXpURFZDUVhJemIyTlRjV3BwZEZsd1dYYxAB",
+   "stars": 5,
+   "text": "Άριστη και πολύ ευγενική εξυπηρέτηση, που πλέον σπανίζει. Όλα τα προϊόντα ποιοτικά και πολύ όμορφα. Αγοράσαμε κουρτινες, σετ πετσετών, καθώς και παιδικά κουβερτακι και σεντόνια σε πολύ καλές τιμές. Σίγουρα θα προτιμήσουμε το κατάστημα και για τις μελλοντικές αγορές μας.",
+   "text_en": "Excellent and very kind service, which is rare these days. All products are of high quality and very beautiful. We bought curtains, towel sets, as well as children's blankets and sheets at very good prices. We will definitely prefer the store for our future purchases.",
+   "language": "el",
+   "date_relative": "10 months ago",
+   "date": "2026-01-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1RmEyVXpURFZDUVhJemIyTlRjV3BwZEZsd1dYYxAB!2m1!1s0x0:0x8e22d1790097949c!3m1!1s2@1:CAIQACodChtycF9oOk5Fa2UzTDVCQXIzb2NTcWppdFlwWXc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNjczZidmxBRRAB",
+   "stars": 5,
+   "text": "όλα τα είδη υψηλής ποιότητας και πάνω απ' όλα κάτι που μετράει πιο πολύ στις μέρες μας, αξιόπιστοι συνεργάτες, συνεπείς, εξυπηρετικοί, άνθρωποι παλαιάς κοπής προσαρμοσμένοι στη σύγχρονη πραγματικότητα της αγοράς. Μπράβο παιδιά , συνεχίστε έτσι",
+   "text_en": "all high quality items and above all something that counts the most these days, reliable partners, consistent, helpful, old-fashioned people adapted to the modern reality of the market. Well done guys, keep it up",
+   "language": "el",
+   "date_relative": "6 years ago",
+   "date": "2020-04-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNjczZidmxBRRAB!2m1!1s0x0:0x8e22d1790097949c!3m1!1s2@1:CIHM0ogKEICAgICcs6bvlAE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURSOUx2VnNnRRAB",
+   "stars": 5,
+   "text": "Πολύ καλό κατάστημα. Συνδιάζει καλά προϊόντα, καλές τιμές και πολύ φιλικούς και εξυπηρετικούς ανθρώπους έτοιμους να σε βοηθήσουν σε ότι χρειαστείς. Το συνιστώ ανεπιφύλακτα.",
+   "text_en": "Very good store. It combines good products, good prices and very friendly and helpful people ready to help you with anything you need. I highly recommend it.",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-04-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURSOUx2VnNnRRAB!2m1!1s0x0:0x8e22d1790097949c!3m1!1s2@1:CIHM0ogKEICAgIDR9LvVsgE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR0anJiYzFnRRAB",
+   "stars": 5,
+   "text": "Εξαιρετική εξυπηρέτηση και service .. ποιοτικά υφάσματα , πολλές επιλογές για όλα τα βαλαντια.. γρήγορη και επαγγελματική τοποθέτηση",
+   "text_en": "Excellent service.. quality fabrics, many options for all budgets.. fast and professional installation",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-02-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUR0anJiYzFnRRAB!2m1!1s0x0:0x8e22d1790097949c!3m1!1s2@1:CIHM0ogKEICAgIDtjrbc1gE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xkR1RtdHlNMjVaYVhBdGFFRTNZMjVxVFVOcU5sRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s1RmEyVXpURFZDUVhJemIyTlRjV3BwZEZsd1dYYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNjczZidmxBRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURSOUx2VnNnRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUR0anJiYzFnRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:33:37.691544+00:00"
+}

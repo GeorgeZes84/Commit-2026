@@ -1,0 +1,196 @@
+{
+ "feature_id": "0x14a1bd99eff3aaef:0xf5f32ef7abf7de9b",
+ "place_id": "ChIJ76rz75m9oRQRm973q_cu8_U",
+ "cid": "17722560599909981851",
+ "kgmid": "/g/11xfpszwj6",
+ "name": "BARΘELONA TAPAS BAR ATHENS",
+ "category": "Tapas bar",
+ "categories": [
+  "Tapas bar"
+ ],
+ "address": "Praxitelous 40, Athina 105 60",
+ "address_local": "Πραξιτέλους 40, Αθήνα 105 60",
+ "lat": 37.9792359,
+ "lng": 23.7293286,
+ "distance_m": 72.0,
+ "rating": 4.9,
+ "review_count": 283,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd99eff3aaef:0xf5f32ef7abf7de9b?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=17722560599909981851",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "fcZEU8Nuo7mg04kLrJNuqw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97918008160241,
+  "pano_lng": 23.72931316994233,
+  "heading": 12.30146,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=12.30146&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.4,
+  "bearing_pano_to_place": 12.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=12.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 6.4 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: bar"
+  ]
+ },
+ "found_by": [
+  "bar"
+ ],
+ "star_distribution": {
+  "1": 2,
+  "2": 0,
+  "3": 0,
+  "4": 8,
+  "5": 273
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT205eFEzRlFTVlp0VkZkUVlYZDNNM0ExTFdadU1FRRAB",
+   "stars": 1,
+   "text": "Θυμίζει σάντουιτσάδικο... και όχι bar.......Tapas bar πού παίζει Αλέκα Κανελλίδου και Πουλόπουλο... Επίσης ακριβό",
+   "text_en": "It reminds me of a sandwich shop... and not a bar.......Tapas bar where Aleka Kanellidou and Poulopoulos play... Also expensive",
+   "language": "el",
+   "date_relative": "11 months ago",
+   "date": "2025-12-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT205eFEzRlFTVlp0VkZkUVlYZDNNM0ExTFdadU1FRRAB!2m1!1s0x0:0xf5f32ef7abf7de9b!3m1!1s2@1:CAIQACodChtycF9oOm9xQ3FQSVZtVFdQYXd3M3A1LWZuMEE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ που αφιερώσατε χρόνο να μοιραστείτε την εμπειρία σας.🙏 Λυπούμαστε που το concept, η μουσική και η συνολική ατμόσφαιρα του Barθelona δεν ανταποκρίθηκαν στις προσδοκίες σας!",
+    "date_relative": "11 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pad1NFSkpWa0ZRU2sxSFZVUlZSbkkyVG5NM2IxRRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 months ago",
+   "date": "2026-05-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pad1NFSkpWa0ZRU2sxSFZVUlZSbkkyVG5NM2IxRRAB!2m1!1s0x0:0xf5f32ef7abf7de9b!3m1!1s2@1:CAIQACodChtycF9oOjZwSEJJVkFQSk1HVURVRnI2TnM3b1E%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Ευχαριστούμε πολύ για την αξιολόγησή σας! 😊",
+    "date_relative": "6 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tobWR5MXdaMmgwT1RadVYxazRhMjB6VFRGWE9IYxAB",
+   "stars": 4,
+   "text": "A very charming bar. They serve cold beer and stay open late. The staff is very courteous; when we arrived relatively late, they welcomed us with a smile. We ordered some food, which was quite decent. The atmosphere is local and lovely, with plenty of American classic rock playing in the background. Compared to the bustling bars in the area, this was the right choice for us.",
+   "text_en": "A very charming bar. They serve cold beer and stay open late. The staff is very courteous; when we arrived relatively late, they welcomed us with a smile. We ordered some food, which was quite decent. The atmosphere is local and lovely, with plenty of American classic rock playing in the background. Compared to the bustling bars in the area, this was the right choice for us.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tobWR5MXdaMmgwT1RadVYxazRhMjB6VFRGWE9IYxAB!2m1!1s0x0:0xf5f32ef7abf7de9b!3m1!1s2@1:CAIQACodChtycF9oOkhmdy1wZ2h0OTZuV1k4a20zTTFXOHc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKZmVUSlJTRk5GVlhabGMzUmhaWGR5ZGtsdVEyYxAB",
+   "stars": 4,
+   "text": "9/17/26 Stopped in for a drinks and some small bites.   Good place to chat and sit and have a cocktail.   The stuffed tortilla with creamed feta was good,  and potatoes with what seemed like a paprika sauce.",
+   "text_en": "9/17/26 Stopped in for a drinks and some small bites.   Good place to chat and sit and have a cocktail.   The stuffed tortilla with creamed feta was good,  and potatoes with what seemed like a paprika sauce.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKZmVUSlJTRk5GVlhabGMzUmhaWGR5ZGtsdVEyYxAB!2m1!1s0x0:0xf5f32ef7abf7de9b!3m1!1s2@1:CAIQACodChtycF9oOlJfeTJRSFNFVXZlc3RhZXdydkluQ2c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoZlUwcFRkRGhXTFU5eGMyWmpSMGg0ZURZeGIxRRAB",
+   "stars": 4,
+   "text": "Ωραίο μέρος για χαλαρό ποτό κ παρέα",
+   "text_en": "Nice place for a relaxed drink and company",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoZlUwcFRkRGhXTFU5eGMyWmpSMGg0ZURZeGIxRRAB!2m1!1s0x0:0xf5f32ef7abf7de9b!3m1!1s2@1:CAIQACodChtycF9oOlhfU0pTdDhWLU9xc2ZjR0h4eDYxb1E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wSWJGZEliVGQyZUVwRE5FWXhkRU55YTJveGEyYxAB",
+   "stars": 5,
+   "text": "We popped in for a quick drink whilst waiting for our laundry - and definitely glad we did.\nDespite us just ordering a couple of drinks, we were treated so warmly 🙂\nThe tap beer was brilliantly cold (the pre-frosted mug helps) and the spicy marg my partner got was AMAZING (and she has had a LOT of them).\nDefinitely recommend this cute little bar to anyone wanting a great people-watching spot 🙂\nAddendum: the missus has already mentioned she wants to order ALL of the margs 😂",
+   "text_en": "We popped in for a quick drink whilst waiting for our laundry - and definitely glad we did.\nDespite us just ordering a couple of drinks, we were treated so warmly 🙂\nThe tap beer was brilliantly cold (the pre-frosted mug helps) and the spicy marg my partner got was AMAZING (and she has had a LOT of them).\nDefinitely recommend this cute little bar to anyone wanting a great people-watching spot 🙂\nAddendum: the missus has already mentioned she wants to order ALL of the margs 😂",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wSWJGZEliVGQyZUVwRE5FWXhkRU55YTJveGEyYxAB!2m1!1s0x0:0xf5f32ef7abf7de9b!3m1!1s2@1:CAIQACodChtycF9oOmpIbFdIbTd2eEpDNEYxdENya2oxa2c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxeFNHTTFZbEowZDBwcmJIRXpTR3h1VEc1RUxVRRAB",
+   "stars": 5,
+   "text": "The best food. The best drinks. The best service. The best music. We’re still thinking about the sliders - best burgers ever and best spicy margarita we had while traveling. He even shared trade secrets!",
+   "text_en": "The best food. The best drinks. The best service. The best music. We’re still thinking about the sliders - best burgers ever and best spicy margarita we had while traveling. He even shared trade secrets!",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxeFNHTTFZbEowZDBwcmJIRXpTR3h1VEc1RUxVRRAB!2m1!1s0x0:0xf5f32ef7abf7de9b!3m1!1s2@1:CAIQACodChtycF9oOk1xSGM1YlJ0d0prbHEzSGxuTG5ELUE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OR1NuRlFlVUZMYkdJMVNIVkxSRWR0T1hKZmNtYxAB",
+   "stars": 5,
+   "text": "Absolutely fantastic experience! From the moment we arrived, everything was perfect. The atmosphere was amazing, the drinks were excellent, and the service was outstanding.\n\nA special mention to Alexandros, the owner, who made us feel so welcome. His hospitality, friendliness, and attention to detail really made the experience special.\n\nIt’s not just a bar, it’s a place where you feel comfortable, enjoy yourself, and want to come back again. Highly recommended to anyone visiting Athens! We’ll definitely be back! 🍸❤️",
+   "text_en": "Absolutely fantastic experience! From the moment we arrived, everything was perfect. The atmosphere was amazing, the drinks were excellent, and the service was outstanding.\n\nA special mention to Alexandros, the owner, who made us feel so welcome. His hospitality, friendliness, and attention to detail really made the experience special.\n\nIt’s not just a bar, it’s a place where you feel comfortable, enjoy yourself, and want to come back again. Highly recommended to anyone visiting Athens! We’ll definitely be back! 🍸❤️",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OR1NuRlFlVUZMYkdJMVNIVkxSRWR0T1hKZmNtYxAB!2m1!1s0x0:0xf5f32ef7abf7de9b!3m1!1s2@1:CAIQACodChtycF9oOnNGSnFQeUFLbGI1SHVLREdtOXJfcmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT205eFEzRlFTVlp0VkZkUVlYZDNNM0ExTFdadU1FRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pad1NFSkpWa0ZRU2sxSFZVUlZSbkkyVG5NM2IxRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tobWR5MXdaMmgwT1RadVYxazRhMjB6VFRGWE9IYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKZmVUSlJTRk5GVlhabGMzUmhaWGR5ZGtsdVEyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xoZlUwcFRkRGhXTFU5eGMyWmpSMGg0ZURZeGIxRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tobWR5MXdaMmgwT1RadVYxazRhMjB6VFRGWE9IYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21wSWJGZEliVGQyZUVwRE5FWXhkRU55YTJveGEyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2sxeFNHTTFZbEowZDBwcmJIRXpTR3h1VEc1RUxVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKZmVUSlJTRk5GVlhabGMzUmhaWGR5ZGtsdVEyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25OR1NuRlFlVUZMYkdJMVNIVkxSRWR0T1hKZmNtYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.394516+00:00"
+}

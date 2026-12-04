@@ -1,0 +1,238 @@
+{
+ "feature_id": "0x14a1bd3b5de3fb2b:0xdf9e31db0a6e1e6e",
+ "place_id": "ChIJK_vjXTu9oRQRbh5uCtsxnt8",
+ "cid": "16113371333620801134",
+ "kgmid": "/g/11bvzrvs8m",
+ "name": "Μέλιος – Λευκά Ειδη",
+ "category": "Store",
+ "categories": [
+  "Store",
+  "Bed shop"
+ ],
+ "address": "Agiou Markou 26, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 26, Αθήνα 105 60",
+ "lat": 37.9788062,
+ "lng": 23.729001699999998,
+ "distance_m": 22.8,
+ "rating": 4.6,
+ "review_count": 167,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5de3fb2b:0xdf9e31db0a6e1e6e?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=16113371333620801134",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "DL4JJWXWbWyyz88ShEMFOw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97874654079352,
+  "pano_lng": 23.728960248658385,
+  "heading": 28.74536,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DL4JJWXWbWyyz88ShEMFOw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=28.74536&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.6,
+  "bearing_pano_to_place": 28.7,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DL4JJWXWbWyyz88ShEMFOw&heading=28.7&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.6 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: shop,store"
+  ]
+ },
+ "found_by": [
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 8,
+  "2": 6,
+  "3": 0,
+  "4": 12,
+  "5": 141
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGTE5YVTJjVkJvYTJNeUxUUklTVUpuVmpVMFpFRRAB",
+   "stars": 1,
+   "text": "Είστε απαραδεκτοι. Δεύτερη φορά που έρχομαι απο μακριά να παραλαβω και ήρθα τσαμπα. Αν δεν είστε αξίες να περνάτε παραγγελίες καθηστε σπιτι σας . Μην παιδεύεται τους πελατες.",
+   "text_en": "You are unacceptable. This is the second time I have come from afar to pick up and I came for nothing. If you are not worthy of placing orders, stay home. Don't torture your customers.",
+   "language": "el",
+   "date_relative": "a month ago",
+   "date": "2026-10-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGTE5YVTJjVkJvYTJNeUxUUklTVUpuVmpVMFpFRRAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CAIQACodChtycF9oOkFLNXU2cVBoa2MyLTRISUJnVjU0ZEE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CMGRFcFRZM3A1Vlc5Q2JEWjFOVWs0WVRoeVVtYxAB",
+   "stars": 1,
+   "text": "Καθόλου ευχαριστημένη πήρα θήκες για χαρτί τουαλέτας και πραγματικά είχε  τόσο μικρά κενά που να φανταστείτε ότι δεν έμπαινε ούτε το χαρτί τουαλέτας . Δεν μπορώ να φανταστώ πως να γίνετε αυτό λες και έχουμε γίγας χαρτί . Πράγματα καθόλου ευχαριστημένη . Και φυσικά μη σχολιάσω την εταιρεία του courier . Απλά απαράδεκτα όλα .",
+   "text_en": "Not at all happy I got toilet paper holders and it really had such small gaps that you can imagine that not even the toilet paper could fit in. I can't imagine how you can do this when you have giant paper. Things not at all happy. And of course I won't comment on the courier company. Simply unacceptable everything.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-11-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CMGRFcFRZM3A1Vlc5Q2JEWjFOVWs0WVRoeVVtYxAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CAIQACodChtycF9oOnB0dEpTY3p5VW9CbDZ1NUk4YThyUmc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα σας!\n\nΔιαπιστώσαμε πως για κάποιο λόγο μείνατε δυσαρεστημένος από την εμπειρία σας με το Melios-Home. Θα θέλαμε να σας ενημερώσουμε ότι, σε κάθε περίπτωση όπου κάτι δεν σας ικανοποιεί, ζητάμε πάντα την επιστροφή προϊόντος και χρημάτων, διαδικασία την οποία δεν μας γνωστοποιήσατε ποτέ.\n\nΕίναι σημαντικό, σε τέτοιες περιπτώσεις, να γίνεται αξιολόγηση του προϊόντος και όχι του καταστήματος, καθώς το κατάστημα δεν φέρει ευθύνη όταν δεν υπάρχει προηγούμενη ενημέρωση ή αίτημα από την πλευρά σας.\n\nΠαραμένουμε στη διάθεσή σας για οποιαδήποτε διευκρίνιση.\n\n\nMelios-Home",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oRlVHcFRXRWxVWkcxTVlqRjFkVjgwTkhkRWRGRRAB",
+   "stars": 1,
+   "text": "Πάρα πολύ μεγάλο Price Scalping, πατήστε Κωδικό : 170220067 49€ Και έπειτα πατήστε My Home Luxury Shaggy στο Shopflix (που έχει εισαχθεί από το Joom στα 7€)",
+   "text_en": "Too much Price Scalping, click Code: 170220067 49€ And then click My Home Luxury Shaggy on Shopflix (imported from Joom at 7€)",
+   "language": "el",
+   "date_relative": "Edited 10 months ago",
+   "date": "2026-01-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21oRlVHcFRXRWxVWkcxTVlqRjFkVjgwTkhkRWRGRRAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CAIQACodChtycF9oOmhFUGpTWElUZG1MYjF1dV80NHdEdFE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Θα θέλαμε να επισημάνουμε ότι έχει γίνει σαφές λάθος στη σύγκριση του προϊόντος μας.\n\nΤο χαλί διαστάσεων 120x180 cm, με κωδικό 170220067, διατίθεται αποκλειστικά από το κατάστημά μας και δεν έχει καμία σχέση με το προϊόν My Home Luxury SF-10630858 (SHOPFLIX), το οποίο αφορά χαλί διαδρόμου διαστάσεων 80x140 cm. Οι διαστάσεις και η κατηγορία των προϊόντων είναι εντελώς διαφορετικές.\n\nΩς αποτέλεσμα της εσφαλμένης αυτής σύγκρισης, το κατάστημά μας αδικείται αδικαιολόγητα. Για τον λόγο αυτό, θεωρούμε εύλογο και δίκαιο να αποσυρθεί η αρνητική αξιολόγηση.",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25acmVsb3dlSEZhTVhGVmMyWndZbTVQY0VGU04zYxAB",
+   "stars": 1,
+   "text": "Ο άνδρας πωλητής αχαρακτήριστος.",
+   "text_en": "The male salesman is unremarkable.",
+   "language": "el",
+   "date_relative": "2 months ago",
+   "date": "2026-09-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25acmVsb3dlSEZhTVhGVmMyWndZbTVQY0VGU04zYxAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CAIQACodChtycF9oOnZreloweHFaMXFVc2ZwYm5PcEFSN3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURXbjlqRnJ3RRAB",
+   "stars": 1,
+   "text": "Καλησπέρα σας, και βέβαια μπορώ να σας πω.\nΗ παραγγελία μου έγινε πριν λίγες ημέρες με ημερομηνία απόδειξης 4/4 και ώρα 15:11, για ένα κάλυμμα καναπέ, για να μην παραγγείλω κάτι που είναι λάθος, μέτρησα πρώτα τον καναπέ μου, πήρα τηλέφωνο στο κατάστημα για να ρωτήσω για το ποια διάσταση να παραγγείλω, παρότι είπα στον πωλητή ότι ίσως πρέπει να πάρω το μεγαλύτερο εκείνος επέμενε να πάρω την μικρότερη διάσταση. Οκ λάθη γίνονται. Παίρνει τηλέφωνο την πρώτη φορά ο σύντροφός μου και τον ενημερώνουν ότι δεν γίνεται αλλαγή γιατί έχει ανοιχτεί το προϊόν, κάτι που γενικά δεν υφίσταται, δεν είναι πακέτο με μακαρόνια. Ξανά παίρνω τηλέφωνο μιλώντας πολύ ευγενικά να πω ότι δεν πειράζει που μας προτείνατε λάθος προϊόν, δυστυχώς δεν μας κάνει και πρέπει να μας στείλετε την μεγαλύτερη διάσταση. Η κυρία στο τηλέφωνο προφανώς και δεν ήθελε να μου αλλάξει το προϊόν με αποτέλεσμα να φέρνει συνέχεια πρόβλημα κάθε φορά που της εξηγούσα ότι είναι λάθος το προϊόν, μέχρι και το ότι ο καναπές μου έχει άλλο σχέδιο την ώρα που καθόμουν στον ίδιο μου τον καναπέ την όταν μιλούσα μαζί της, για να μην χάσω τα λογικά μου με αυτά που άκουσα, την ευχαρίστησα για την εξυπηρέτηση της και το κλείσαμε.",
+   "text_en": "Good evening, and of course I can tell you.\nMy order was placed a few days ago with a receipt date of 4/4 and time 15:11, for a sofa cover, so as not to order something that is wrong, I measured my sofa first, called the store to ask about which size to order, even though I told the seller that maybe I should get the larger one, he insisted on getting the smaller size. Ok, mistakes happen. My partner calls the first time and they inform him that there is no exchange because the product has been opened, which generally does not exist, it is not a package of spaghetti. I call again, speaking very politely to say that it does not matter that you recommended the wrong product to us, unfortunately it does not work for us and you have to send us the larger size. The lady on the phone obviously didn't want to change the product for me, so she kept causing problems every time I explained to her that the product was wrong, even to the point that my sofa had a different design while I was sitting on my own sofa when I was talking to her. In order not to lose my mind with what I heard, I thanked her for her service and hung up.",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2022-04-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURXbjlqRnJ3RRAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CIHM0ogKEICAgIDWn9jFrwE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα σας! Βλέπουμε πως με κάποιον τρόπο μείνατε δυσαρεστημένος από την εμπειρία σας με το Μelios-Home αλλά δεν βρίσκουμε κάποιο ιστορικό συνεργασίας μας μαζί σας. Θα μπορούσατε να μας πείτε τι ήταν αυτό που σας δυσαρέστησε και τα στοιχεία της παραγγελίας σας ώστε να προσπαθήσουμε να βρούμε μια λύση στο πρόβλημα;",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GWWNFdzFPR0oyTkRsUGEyNTZlREpVZEhGTFNsRRAB",
+   "stars": 5,
+   "text": "One of the best stores in Greece, I am an owner of an Airbnb in Athens and I visited Melios in order to buy some things for my Airbnb, the woman working there was super honest and super helpful and guided me to choose the best quality for my business! The sheets I bought were so soft and so easy to wash and put on the beds! I also got some pillowcases and they were awesome, I honestly have no words. If you are a business owner and looking for the best quality I totally recommend Melios !",
+   "text_en": "One of the best stores in Greece, I am an owner of an Airbnb in Athens and I visited Melios in order to buy some things for my Airbnb, the woman working there was super honest and super helpful and guided me to choose the best quality for my business! The sheets I bought were so soft and so easy to wash and put on the beds! I also got some pillowcases and they were awesome, I honestly have no words. If you are a business owner and looking for the best quality I totally recommend Melios !",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-06-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21GWWNFdzFPR0oyTkRsUGEyNTZlREpVZEhGTFNsRRAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CAIQACodChtycF9oOmFYcEw1OGJ2NDlPa256eDJUdHFLSlE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "\nΜέλιος – Λευκά Ειδη (owner)\na month ago\nΣας ευχαριστούμε για την αξιολόγηση σας",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN6NDZDV3hRRRAB",
+   "stars": 5,
+   "text": "Awesome store,  I founded what I needed in a short period of time plus the prices where super cheap! Also the blonde lady and the brunette with the glasses where super kind and helpful! ,if I'll ever come back to Greece I'll totally revisit!",
+   "text_en": "Awesome store,  I founded what I needed in a short period of time plus the prices where super cheap! Also the blonde lady and the brunette with the glasses where super kind and helpful! ,if I'll ever come back to Greece I'll totally revisit!",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-06-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN6NDZDV3hRRRAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CIHM0ogKEICAgICz46CWxQE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε για την αξιολόγηση σας",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN5NDZLd3dRRRAB",
+   "stars": 5,
+   "text": "Bought online. Very good service & prices. We will repeat.",
+   "text_en": "Bought online. Very good service & prices. We will repeat.",
+   "language": "en",
+   "date_relative": "5 years ago",
+   "date": "2021-02-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN5NDZLd3dRRRAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CIHM0ogKEICAgICy46KwwQE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1SU0xcHZVR0kwU2xkdlNVRnRWelYxWkU4MllXYxAB",
+   "stars": 5,
+   "text": "Οτι χρειάζομαι από τα προϊόντα που έχει το μαγαζί τα παίρνω μόνο από εκεί εδώ και πολλά χρόνια γιατί έχει την καλύτερη ποιότητα, τις καλύτερες τιμές και οι άνθρωποι είναι πάντα ευγενικοί και πρόθυμοι να με εξυπηρετήσουν. Αν είχε και άλλα τόσα αστέρια θα τα έβαζα ευχαρίστως.",
+   "text_en": "I have been buying everything I need from the products the store has for many years because it has the best quality, the best prices, and the people are always kind and willing to serve me. If it had more stars, I would gladly give it that many.",
+   "language": "el",
+   "date_relative": "a month ago",
+   "date": "2026-10-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1SU0xcHZVR0kwU2xkdlNVRnRWelYxWkU4MllXYxAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CAIQACodChtycF9oOk5IM1pvUGI0SldvSUFtVzV1ZE82YWc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε για την αξιολόγηση σας",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWdFZHWlJhbmRRU0VGSVl6aEthMnBIY1RGVGJuYxAB",
+   "stars": 5,
+   "text": "Ψωνίζω αρκετά χρόνια από το συγκεκριμένο μαγαζί και είμαι απόλυτα ικανοποιημένη από την ποιότητα των προϊόντων που έχει, από τις τιμές και φυσικά από την εξυπηρέτηση των ανθρώπων που είναι μέσα (πάντα ευγενικοί και πρόθυμοι να μου απαντήσουν  παρόλο που τους έχω κουράσει αρκετές φορές).",
+   "text_en": "I have been shopping at this particular store for several years and I am completely satisfied with the quality of the products it has, the prices and of course the service of the people inside (always polite and willing to answer me even though I have tired them out several times).",
+   "language": "el",
+   "date_relative": "a month ago",
+   "date": "2026-10-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWdFZHWlJhbmRRU0VGSVl6aEthMnBIY1RGVGJuYxAB!2m1!1s0x0:0xdf9e31db0a6e1e6e!3m1!1s2@1:CAIQACodChtycF9oOkVtVGZRandQSEFIYzhKa2pHcTFTbnc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε για την αξιολόγηση σας",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2tGTE5YVTJjVkJvYTJNeUxUUklTVUpuVmpVMFpFRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25CMGRFcFRZM3A1Vlc5Q2JEWjFOVWs0WVRoeVVtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21oRlVHcFRXRWxVWkcxTVlqRjFkVjgwTkhkRWRGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25acmVsb3dlSEZhTVhGVmMyWndZbTVQY0VGU04zYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURXbjlqRnJ3RRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21GWWNFdzFPR0oyTkRsUGEyNTZlREpVZEhGTFNsRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN6NDZDV3hRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN5NDZLd3dRRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s1SU0xcHZVR0kwU2xkdlNVRnRWelYxWkU4MllXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tWdFZHWlJhbmRRU0VGSVl6aEthMnBIY1RGVGJuYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.358152+00:00"
+}

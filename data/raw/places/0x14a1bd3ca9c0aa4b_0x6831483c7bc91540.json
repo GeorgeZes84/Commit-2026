@@ -1,0 +1,216 @@
+{
+ "feature_id": "0x14a1bd3ca9c0aa4b:0x6831483c7bc91540",
+ "place_id": "ChIJS6rAqTy9oRQRQBXJezxIMWg",
+ "cid": "7507861478415340864",
+ "kgmid": "/g/1tht9frn",
+ "name": "Pennie | Λευκά Είδη",
+ "category": "Fabric store",
+ "categories": [
+  "Fabric store",
+  "Linens store",
+  "Home goods store"
+ ],
+ "address": "Aiolou 53, Athina 105 51",
+ "address_local": "Αιόλου 53, Αθήνα 105 51",
+ "lat": 37.978501,
+ "lng": 23.727988,
+ "distance_m": 97.9,
+ "rating": 4.4,
+ "review_count": 465,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3ca9c0aa4b:0x6831483c7bc91540?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=7507861478415340864",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "GTU6JFzjCLK0FVjEaTI7Fg",
+  "pano_type_code": 0,
+  "pano_lat": 37.978532213625066,
+  "pano_lng": 23.72802741674852,
+  "heading": 224.85521,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GTU6JFzjCLK0FVjEaTI7Fg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=224.85521&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 4.9,
+  "bearing_pano_to_place": 224.9,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=GTU6JFzjCLK0FVjEaTI7Fg&heading=224.9&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 4.9 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "fabric store"
+ ],
+ "star_distribution": {
+  "1": 17,
+  "2": 10,
+  "3": 37,
+  "4": 102,
+  "5": 299
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT210dFREY3RXRWhCT1hsVldsQXRkSGxSUTNrM1JsRRAB",
+   "stars": 1,
+   "text": "i n c r e d i b l y beautiful f a b r i c s  a n d designs. I asked several times a question but it didn't get answered _ very question. I was very u p s e t  v e r y  s a d , b e c a u s e  i  w a n t e d  t o  o r d e r . I have a very huge s i g h t h a n d i c a p  a n d  a l r e a d y  p u t  w h a t   i   c h o s e  i n t o  t h e  b a s k e t",
+   "text_en": "i n c r e d i b l y beautiful f a b r i c s  a n d designs. I asked several times a question but it didn't get answered _ very question. I was very u p s e t  v e r y  s a d , b e c a u s e  i  w a n t e d  t o  o r d e r . I have a very huge s i g h t h a n d i c a p  a n d  a l r e a d y  p u t  w h a t   i   c h o s e  i n t o  t h e  b a s k e t",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT210dFREY3RXRWhCT1hsVldsQXRkSGxSUTNrM1JsRRAB!2m1!1s0x0:0x6831483c7bc91540!3m1!1s2@1:CAIQACodChtycF9oOmttTDctWEhBOXlVWlAtdHlRQ3k3RlE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We are very sorry to hear about your negative experience. At pennie, every customer is important to us.\n\nFor all these years, our company and our entire staff have been committed to providing the highest level of service to the consumers who choose us, whether they are retail customers or professionals from the various industries in which we operate.\n\nThe trust our customers have placed in us over the years is proof that we continuously strive to provide the best possible service. Please be assured that all feedback is welcomed and fully respected, with the ultimate goal of improving and optimizing our operations.\n\nKindly contact our head office at +30 210 5120595 so that we can address and resolve the matter.\n\nSincerely,\npennie team",
+    "date_relative": "5 months ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aT2RFdHRiR2hFVmxGaWVFeDNibmxNZHpaV1RsRRAB",
+   "stars": 1,
+   "text": "We all have bad days at work, which is normal but the lady working at this shop just toxic and disrespectful towards almost everyone. My enthusiasm of going to this place and by some items which I needed was destroyed by the rudeness of the only employee in such a huge shop, she was not supportive, actually she was not there to help but to make customers leave the place, arguing, giving negative answers without any further inquiry. I left the shop and AB Market and my shopping there. I dont want to describe the employee in order not get her trouble, but I hope she reads my comments and treats customers respectfully.",
+   "text_en": "We all have bad days at work, which is normal but the lady working at this shop just toxic and disrespectful towards almost everyone. My enthusiasm of going to this place and by some items which I needed was destroyed by the rudeness of the only employee in such a huge shop, she was not supportive, actually she was not there to help but to make customers leave the place, arguing, giving negative answers without any further inquiry. I left the shop and AB Market and my shopping there. I dont want to describe the employee in order not get her trouble, but I hope she reads my comments and treats customers respectfully.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-11-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aT2RFdHRiR2hFVmxGaWVFeDNibmxNZHpaV1RsRRAB!2m1!1s0x0:0x6831483c7bc91540!3m1!1s2@1:CAIQACodChtycF9oOnZOdEttbGhEVlFieEx3bnlMdzZWTlE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for taking the time to share your feedback with us. We are truly sorry to hear about your experience during your recent visit. What you described is not the level of service we aim to provide, and we understand how disappointing this must have been—especially when you came in enthusiastic and ready to shop.We would also appreciate the opportunity to learn more about the incident so we can properly follow up. If you feel comfortable, please contact our headquarters (+30)2105120595. We genuinely value your patronage and would love the opportunity to make things right. We hope you’ll consider giving us another chance so we can provide the positive experience you should expect from us. Thank you again for helping us improve, and we hope to welcome you back in the future.",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxaGJFbDZlRzUwZGpnMU1tVkpWa3B3V21WVk1HYxAB",
+   "stars": 1,
+   "text": "Απαραδεκτο μαγαζι. Εχει καποιες ωραιες επιλογες και καποια ωραια προιοντα που δεν υπαρχουν αν και φαινονται να υπαρχουν στις επιλογες για παραγγελια. Απαραδεκτη εξυπηρετηση απο υπαλληλους που βαριουνται και δεν γνωριζουν αυτα που θα επρεπε να γνωριζουν. Λαθη στις παραγγελιες και στα προιοντα. Υπαλληλοι που βαριουνται και δεν εξυπηρετουν.",
+   "text_en": "Unacceptable store. It has some nice options and some nice products that are not there even though they seem to be in the options for ordering. Unacceptable service from employees who are bored and do not know what they should know. Errors in orders and products. Employees who are bored and do not serve.",
+   "language": "el",
+   "date_relative": "10 months ago",
+   "date": "2026-01-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2sxaGJFbDZlRzUwZGpnMU1tVkpWa3B3V21WVk1HYxAB!2m1!1s0x0:0x6831483c7bc91540!3m1!1s2@1:CAIQACodChtycF9oOk1hbEl6eG50djg1MmVJVkpwWmVVMGc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλησπέρα σας, λυπούμαστε πολύ για την αρνητική σας εμπειρία. Στα pennie κάθε πελάτης είναι σημαντικός.\nΗ Εταιρία μας και το σύνολο του προσωπικού μας όλα αυτά τα χρόνια, προσπαθεί να εξυπηρετήσει στο έπακρο τους καταναλωτές που μας προτιμούν, είτε είναι πελάτες Λιανικής είτε επαγγελματίες από διάφορους κλάδους που δραστηριοποιούμαστε.\nΗ εμπιστοσύνη των καταναλωτών όλα αυτά τα χρόνια, είναι η απόδειξη ότι\nπροσπαθούμε για το καλύτερο και να είστε σίγουρος ότι η όποια κριτική γίνεται δεκτή και απολύτως σεβαστή με απώτερο σκοπό να βελτιστοποιήσουμε την λειτουργία μας. Παρακαλώ επικοινωνήστε με τα κεντρικά μας στο 210 5120595 για τη διευθέτηση του ζητήματος.",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNtNklPS0F3EAE",
+   "stars": 1,
+   "text": "Αγόρασα ένα χριστουγεννιατικο τραπεζομαντηλο που το ταμπελακι του έγραφε διαστάσεις 140x220 και το πλήρωσα 30€.  Όταν πήγα στο σπίτι και το έστρωσα διαπίστωσα ότι είναι 135x172. Πηρα τηλέφωνο στο κατάστημα και η αντιμετώπιση ήταν απαράδεκτη. Αρχικά μου είπαν ότι έκανα εγώ λάθος, μετά να το φέρω να το δούνε, ότι λάθη γίνονται,  ότι αυτή δεν φταίει,  ότι πέρασε άλλο barcode και τιάλλο να μου κάνει.   Όταν είπα ότι θα μπορούσε να μου ζητήσει συγνώμη μου είπε ότι δεν είναι δικό της το λάθος. Αφού της είπα ότι συγνώμη έπρεπε να ζητήσει συγνώμη εκ μέρους του καταστήματος που εκπροσωπεί,  είπε ένα θυμωμένο συγνώμη.  Και το κυριότερο δεν με ρώτησε για ποιο προϊόν πρόκειται για να ελέγξει αν και στα υπόλοιπα τεμάχια έγινε το ίδιο λάθος.\nΔεν θα ξαναπατήσω στο συγκεκριμένο κατάστημα.",
+   "text_en": "I bought a Christmas tablecloth whose label said dimensions were 140x220 and I paid €30 for it. When I went home and laid it out, I found that it was 135x172. I called the store and the treatment was unacceptable. At first they told me that I made a mistake, then to bring it in for them to look at, that mistakes happen, that it wasn't her fault, that she had scanned another barcode and what else could she do to me. When I said that she could apologize to me, she told me that it wasn't her fault. After I told her that she was sorry, she should apologize on behalf of the store she represents, she said angrily, \"Sorry.\" And most importantly, she didn't ask me which product it was to check if the same mistake had been made on the other items. I will never go back to this store.",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2021-12-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNtNklPS0F3EAE!2m1!1s0x0:0x6831483c7bc91540!3m1!1s2@1:CIHM0ogKEICAgICm6IOKAw%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ζητούμε συγγνώμη για τη δυσάρεστη εμπειρία σας. Η άποψη σας είναι σημαντική για εμάς. Παρακαλώ επικοινωνήστε με το τμήμα πωλήσεων στο 210 5120595 για την άμεση διόρθωση της αγοράς σας.",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNodDhxdnNRRRAB",
+   "stars": 1,
+   "text": "Δυστυχώς παρόλη την πολύ καλή εμπειρία της πρώτης αγοράς προχώρησα σε δεύτερη διαδικτυακή παραγγελία με έξτρα χρέωση για παράδοση αυθημερόν σε Box Now.\n\nΌχι μόνο δεν παραδόθηκε η παραγγελία αυθημερόν αλλά έως τώρα (απόγευμα της επόμενης ημέρας) δεν έχω λάβει καμία ενημέρωση για την τύχη της παραγγελίας. Επικοινώνησα με τα καταστήματα αφού το τηλεφωνικό κέντρο του eShop κλείνει στις 17:00 χώρος αποτέλεσμα.\n\nΤώρα λόγο τριημέρου θα παραλάβω (ελπίζω) στην καλύτερη 6 μέρες μετά από την στιγμή της παραγγελίας με, επαναλαμβάνω, έξτρα χρέωση για παράδοση αυθημερόν.",
+   "text_en": "Unfortunately, despite the very good experience of the first purchase, I proceeded to a second online order with an extra charge for same-day delivery at Box Now.\n\nNot only was the order not delivered the same day, but until now (afternoon of the next day) I have not received any information about the fate of the order. I contacted the stores since the eShop call center closes at 17:00, no result.\n\nNow, due to the three-day period, I will receive (I hope) at best 6 days after the time of the order with, I repeat, an extra charge for same-day delivery.",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-02-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNodDhxdnNRRRAB!2m1!1s0x0:0x6831483c7bc91540!3m1!1s2@1:CIHM0ogKEICAgICht8qvsQE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Λυπούμαστε για την δυσαρέσκεια σας. Όπως σας ενημέρωσαν το Σάββατο από το τμήμα πωλήσεων υπήρξε ένα τεχνικό πρόβλημα με την υπηρεσία της Box Now. Η παραγγελία σας θα παραδοθεί σήμερα.",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURaelo2dmxnRRAB",
+   "stars": 5,
+   "text": "Super cp value, you can transform your home with very super friendly budget! Bring Greek memory back, if luggage space permitted (or upgrade the luggage package, just as we did!)",
+   "text_en": "Super cp value, you can transform your home with very super friendly budget! Bring Greek memory back, if luggage space permitted (or upgrade the luggage package, just as we did!)",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-10-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURaelo2dmxnRRAB!2m1!1s0x0:0x6831483c7bc91540!3m1!1s2@1:CIHM0ogKEICAgIDZzZ6vlgE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ για την κριτική σας!",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURLMnNleTB3RRAB",
+   "stars": 5,
+   "text": "Amazing staff, wonderful selection with amazing picks to create that perfect set! Awesome bath towel selection as well!",
+   "text_en": "Amazing staff, wonderful selection with amazing picks to create that perfect set! Awesome bath towel selection as well!",
+   "language": "en",
+   "date_relative": "5 years ago",
+   "date": "2021-05-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURLMnNleTB3RRAB!2m1!1s0x0:0x6831483c7bc91540!3m1!1s2@1:CIHM0ogKEICAgIDK2sey0wE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your review!",
+    "date_relative": "5 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ1Z0tqOVVnEAE",
+   "stars": 5,
+   "text": "Excellent quality!  Your bath towels are superb creating a very pleasant feeling at the start of the day!!  Prices are of the lowest in the market.",
+   "text_en": "Excellent quality!  Your bath towels are superb creating a very pleasant feeling at the start of the day!!  Prices are of the lowest in the market.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-10-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUQ1Z0tqOVVnEAE!2m1!1s0x0:0x6831483c7bc91540!3m1!1s2@1:CIHM0ogKEICAgID5gKj9Ug%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ για την κριτική σας!",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT210dFREY3RXRWhCT1hsVldsQXRkSGxSUTNrM1JsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25aT2RFdHRiR2hFVmxGaWVFeDNibmxNZHpaV1RsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2sxaGJFbDZlRzUwZGpnMU1tVkpWa3B3V21WVk1HYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNtNklPS0F3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNodDhxdnNRRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT210dFREY3RXRWhCT1hsVldsQXRkSGxSUTNrM1JsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25aT2RFdHRiR2hFVmxGaWVFeDNibmxNZHpaV1RsRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURaelo2dmxnRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURLMnNleTB3RRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ1Z0tqOVVnEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.423431+00:00"
+}

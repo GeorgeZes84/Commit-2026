@@ -1,0 +1,220 @@
+{
+ "feature_id": "0x14a1bd235339c7f7:0x528c5052d5200cda",
+ "place_id": "ChIJ98c5UyO9oRQR2gwg1VJQjFI",
+ "cid": "5948217524542770394",
+ "kgmid": "/g/1tqks02g",
+ "name": "ERIKA TIES",
+ "category": "Wholesaler",
+ "categories": [
+  "Wholesaler",
+  "Store",
+  "Fashion accessories store"
+ ],
+ "address": "Nikiou 6, Athina 105 60",
+ "address_local": "Νικίου 6, Αθήνα 105 60",
+ "lat": 37.9779856,
+ "lng": 23.7286496,
+ "distance_m": 80.1,
+ "rating": 4.9,
+ "review_count": 299,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd235339c7f7:0x528c5052d5200cda?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=5948217524542770394",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 286
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNZdk16YTNRRRAB",
+   "stars": 1,
+   "text": "Este pentru prima dată când cumpăr o cravată din mătase cusută prost dar mi-a plăcut foarte mult modelul și când am văzut atâtea review-uri bune, nu am bănuit că aș putea să-mi iau țeapă. Și nici n-a fost ieftină. N-am returnat-o deoarece n-am avut timp dar am tot incercat s-o indrept cat de cat cu aburi însă degeaba; croiul cravatei este extrem de prost.\nAșa că, NU RECOMAND absolut deloc acest brand!",
+   "text_en": "This is the first time I've bought a poorly sewn silk tie, but I really liked the pattern and when I saw so many good reviews, I didn't think I could get one. And it wasn't cheap either. I didn't return it because I didn't have time, but I kept trying to straighten it with steam, but to no avail; the cut of the tie is extremely bad.\nSo, I DO NOT RECOMMEND this brand at all!",
+   "language": "ro",
+   "date_relative": "a year ago",
+   "date": "2025-05-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTUNZdk16YTNRRRAB!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CIHM0ogKEICAgMCYvMza3QE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OcmQycE1SR1JLTlROVlVteE5MVFl5WlRadWMyYxAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a month ago",
+   "date": "2026-11-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OcmQycE1SR1JLTlROVlVteE5MVFl5WlRadWMyYxAB!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CAIQACodChtycF9oOnNrd2pMRGRKNTNVUmxNLTYyZTZuc2c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURvNTg2WFhREAE",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 years ago",
+   "date": "2019-03-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURvNTg2WFhREAE!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CIHM0ogKEICAgIDo586XXQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOVlpUZHNWek5HTW5GWmNIWnFjSGhUU1hoaFlsRRAB",
+   "stars": 2,
+   "text": "Ευγενικό κ ευχάριστο προσωπικο, ποιότητα σχετικα κακή, ωραία κασκόλ αλλά οι γραβάτες όχι και τόσο. Ελάχιστα ιδιαίτερα σχέδια αλλά σιγουρα όχι πρωτότυπα..",
+   "text_en": "Polite and pleasant staff, relatively poor quality, nice scarves but not so much the ties. Few special designs but certainly not original..",
+   "language": "el",
+   "date_relative": "7 months ago",
+   "date": "2026-04-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOVlpUZHNWek5HTW5GWmNIWnFjSGhUU1hoaFlsRRAB!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CAIQACodChtycF9oOkNVZTdsVzNGMnFZcHZqcHhTSXhhYlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNoX2JhcmR3EAE",
+   "stars": 2,
+   "text": "Το δαχτυλίδι που έλαβα ήταν μη καλης ποιοτητας και οχι από αυτό της διαφήμισης (φωτο), ένα αντίγραφο  ελαφρώς διαφορετικό στο σχήμα και πολύ ελαφρύ.  Σε καμία περίπτωση δεν άξιζε τα 60 ευρώ.  Η απόχρωση πιο ανοιχτή. Εσωτερικά είναι μη σωστά δουλεμένο και όχι όπως στη φωτο της διαφήμισης.\nΓια κατάστημα που βρίσκεται στην ίδια πόλη, η παράδοση άργησε .",
+   "text_en": "The ring I received was of poor quality and not the one in the advertisement (photo), a copy slightly different in shape and very light. In no way was it worth 60 euros. The shade is lighter. Inside it is not properly worked and not like in the advertisement photo.\nFor a store located in the same city, the delivery was late.",
+   "language": "el",
+   "date_relative": "Edited 3 years ago",
+   "date": "2023-02-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNoX2JhcmR3EAE!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CIHM0ogKEICAgICh_bardw%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε για την κριτική σας. Δυστυχώς δεν βρήκαμε κάποια παραγγελία με το όνομα σας. Σε κάθε περίπτωση στο ηλεκτρονικό μας κατάστημα αναγράφεται το βάρος του κάθε δαχτυλιδιού. Επίσης κανένα δαχτυλιδι δεν είναι έτοιμο, είναι όλα χειροποίητα οπότε είναι λογικό να διαφέρουν ελάχιστα απο την φωτογραφία. Σχετικά με την παράδοση, δεδομένου οτι κανένα δαχτυλιδι δεν είναι έτοιμο χρειαζόμαστε χρόνο κατασκευής 5-6 ημέρες και χρόνο παράδοσης εντός ίδιας πόλης 1-2 ημέρες. \nΘα μας βοηθούσατε αν μας δίνατε περισσότερες πληροφορίες σχετικά με την παραγγελία σας.",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OSVNsTkVWazFuVld0dWRtOUNaSE01Tm1aTFYwRRAB",
+   "stars": 5,
+   "text": "Excellent shop with great quality in everything I’ve purchased. The service is also outstanding,friendly, professional, and genuinely helpful.\n\nWhat makes Erika Ties even more special is that the business has been passed down from generation to generation. That kind of heritage says a lot about its reliability, quality, and the trust it has built over the years.\n\nHighly recommended!",
+   "text_en": "Excellent shop with great quality in everything I’ve purchased. The service is also outstanding,friendly, professional, and genuinely helpful.\n\nWhat makes Erika Ties even more special is that the business has been passed down from generation to generation. That kind of heritage says a lot about its reliability, quality, and the trust it has built over the years.\n\nHighly recommended!",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OSVNsTkVWazFuVld0dWRtOUNaSE01Tm1aTFYwRRAB!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CAIQACodChtycF9oOnNISlNEVk1nVWtudm9CZHM5NmZLV0E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your kind words and for appreciating our family’s heritage. We truly value your trust and support and look forward to seeing you again! 🙏🏽 ",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTURnalpEUnFRRRAB",
+   "stars": 5,
+   "text": "By far the best, most professional and kindest package for a present EVER. The firm use DHL for their delivery service and boy do they exceed any expectations one usually has! As for the present pack it is immaculate. Will definitely become a returning customer. These firms deserve all recognition and positive feedback.",
+   "text_en": "By far the best, most professional and kindest package for a present EVER. The firm use DHL for their delivery service and boy do they exceed any expectations one usually has! As for the present pack it is immaculate. Will definitely become a returning customer. These firms deserve all recognition and positive feedback.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-02-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTURnalpEUnFRRRAB!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CIHM0ogKEICAgMDgjZDRqQE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ! 😊",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNsbFo3cW1nRRAB",
+   "stars": 5,
+   "text": "The best customer service experience since I have been shopping on the Internet for years. I ordered a Greek tie to wear for an Hellenic Dinner. I didn’t realize at the time I ordered that the delivery window could be after the Dinner. I contacted Erika Ties about my predicament. Without anything more, Katerina assured me that the tie would be mailed from Greece immediately and that I would have it well before the dinner and Erika Ties would.absorb any extra shipping costs! My beautiful Greek Tie arrived yesterday, a week early, along with a 20% discount off my next purchase. It was amazing! I can’t wait to wear it next week. I would give Erika Ties 10 stars if I could. ευχαριστώ!!",
+   "text_en": "The best customer service experience since I have been shopping on the Internet for years. I ordered a Greek tie to wear for an Hellenic Dinner. I didn’t realize at the time I ordered that the delivery window could be after the Dinner. I contacted Erika Ties about my predicament. Without anything more, Katerina assured me that the tie would be mailed from Greece immediately and that I would have it well before the dinner and Erika Ties would.absorb any extra shipping costs! My beautiful Greek Tie arrived yesterday, a week early, along with a 20% discount off my next purchase. It was amazing! I can’t wait to wear it next week. I would give Erika Ties 10 stars if I could. ευχαριστώ!!",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-11-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNsbFo3cW1nRRAB!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CIHM0ogKEICAgICllZ7qmgE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your great review! ",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNUZ2M3bXRnRRAB",
+   "stars": 5,
+   "text": "Erika Ties offers an exceptional shopping experience with friendly, attentive staff. The wide selection of high-quality products ensures you'll find exactly what you need, and if by chance something isn't available, they will promptly find a solution. Highly recommend this shop for anyone looking for premium goods and excellent service.",
+   "text_en": "Erika Ties offers an exceptional shopping experience with friendly, attentive staff. The wide selection of high-quality products ensures you'll find exactly what you need, and if by chance something isn't available, they will promptly find a solution. Highly recommend this shop for anyone looking for premium goods and excellent service.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-05-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNUZ2M3bXRnRRAB!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CIHM0ogKEICAgICTgc7mtgE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUM5NE1XU1hBEAE",
+   "stars": 5,
+   "text": "Erika ties is one of the most organised shops i have ever visited. It's state of the art quality combined together with interesting designs make it one of the best shops to visit. The staff is very helpful and kind, they helped me find my ideal fit. Fully recommend",
+   "text_en": "Erika ties is one of the most organised shops i have ever visited. It's state of the art quality combined together with interesting designs make it one of the best shops to visit. The staff is very helpful and kind, they helped me find my ideal fit. Fully recommend",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-02-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUM5NE1XU1hBEAE!2m1!1s0x0:0x528c5052d5200cda!3m1!1s2@1:CIHM0ogKEICAgIC94MWSXA%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you Mr. Harry 🙏🏽 ",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnTUNZdk16YTNRRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25OcmQycE1SR1JLTlROVlVteE5MVFl5WlRadWMyYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURvNTg2WFhREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tOVlpUZHNWek5HTW5GWmNIWnFjSGhUU1hoaFlsRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNoX2JhcmR3EAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25OSVNsTkVWazFuVld0dWRtOUNaSE01Tm1aTFYwRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnTURnalpEUnFRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNsbFo3cW1nRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNUZ2M3bXRnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUM5NE1XU1hBEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.404991+00:00"
+}

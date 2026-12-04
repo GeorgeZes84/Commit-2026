@@ -1,0 +1,199 @@
+{
+ "feature_id": "0x14a1bd3b5fcc823f:0x4b82995223a02650",
+ "place_id": "ChIJP4LMXzu9oRQRUCagI1KZgks",
+ "cid": "5441079877881046608",
+ "kgmid": "/g/11h05v6kr",
+ "name": "De Facto Ltd",
+ "category": "Clothing store",
+ "categories": [
+  "Clothing store"
+ ],
+ "address": "Agiou Markou 19, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 19, Αθήνα 105 60",
+ "lat": 37.978588699999996,
+ "lng": 23.728988899999997,
+ "distance_m": 9.7,
+ "rating": 4.7,
+ "review_count": 29,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5fcc823f:0x4b82995223a02650?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=5441079877881046608",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "sdHsRFVch8GmVk1n6_W6rQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.97859949351186,
+  "pano_lng": 23.729055220552425,
+  "heading": 258.28854,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sdHsRFVch8GmVk1n6_W6rQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=258.28854&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.9,
+  "bearing_pano_to_place": 258.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sdHsRFVch8GmVk1n6_W6rQ&heading=258.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.9 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops",
+  "clothing store"
+ ],
+ "star_distribution": {
+  "1": 2,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 26
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwcE5YWnVRMXBaV0Vnd05tTnFkemhPWW14RlpWRRAB",
+   "stars": 1,
+   "text": "Εχω κάνει παραγγελία από 19/12/2025 πληρωμένη και ακόμη δεν έχω λάβει τίποτα . Εχω μιλήσει στο τηλέφωνο τουλάχιστον 4 φορές και ακόμη περιμένω γιατί η απάντηση είναι ότι ειναι στον δρόμο . Για μια αποστολή από την Αθήνα στο Καρπενήσι .. σχεδόν 20 μέρες … ΑΛΛΑ ΣΤΟ ΤΗΛΕΦΩΝΟ ΜΕ ΚΑΤΑΛΑΒΑΙΝΕΙ. Ολο αυτό απαντάει .. να είναι καλά ! Ευγενέστατος .\nΣΗΜΕΡΑ 12/01/2026 ΣΕ ΤΗΛΕΦΩΝΩ ΠΟΥ ΕΚΑΝΑ ΠΑΛΙ ΠΡΟΣ ΑΥΤΟΥΣ ΜΟΥ ΑΠΑΝΤΗΣΑΝ ΑΦΟΥ ΕΠΕΛΕΞΑ ΝΑ ΤΟΥΣ ΚΑΝΩ ΣΧΟΛΙΟ ΚΑΙ ΝΑ ΒΑΛΩ ΕΝΑ ΑΣΤΕΡΙ ΤΟΤΕ ΝΑ ΤΟΥΣ ΣΤΕΙΛΩ mail ΟΤΙ ΕΠΙΘΥΜΩ ΤΗΝ ΑΚΥΡΩΣΗ ΤΗΣ ΠΑΡΑΓΓΕΛΙΑΣ ΑΦΟΥ ΜΟΥ ΑΡΕΣΕΙ ΝΑ ΓΡΑΦΩ (δλδ μου κάνει και καψώνια). ΔΗΛΑΔΗ ΑΝΤΙ ΝΑ ΜΟΥ ΕΠΙΣΤΡΑΦΟΥΝ ΤΑ ΧΡΗΜΑΤΑ ΜΟΥ ΤΗΝ ΠΑΡΑΣΚΕΥΗ ΠΟΥ ΠΕΡΑΣΕ ΟΠΩΣ ΜΟΥ ΕΙΠΕ ΣΤΟ ΤΗΛΕΦΩΝΟ ΤΗΝ ΠΕΜΠΤΗ ΤΟ ΜΕΣΗΜΕΡΙ .ΣΗΜΕΡΑ ΘΕΛΟΥΝ mail ΑΠΟ ΕΜΕΝΑ ΓΙΑ ΝΑ ΤΟ ΕΧΟΥΝ ΕΓΓΡΑΦΩΣ μετά το αρνητικό μου σχόλιο . ΔΛΔ ΜΕΤΑ ΑΠΟ ΣΧΕΔΟΝ 25 ΜΕΡΕΣ ΜΕ ΚΟΡΟΙΔΕΥΟΥΝ ΑΝΤΙ ΝΑ ΒΡΟΥΝ ΑΜΕΣΑ ΛΥΣΗ . ΚΑΙ Η ΑΠΑΝΤΗΣΗ ΜΑΛΙΣΤΑ ΣΤΟ ΟΤΙ ΕΧΟΥΝ ΤΑ ΧΡΗΜΑΤΑ ΜΟΥ ΑΠΟ 19/12/2025 ΕΙΝΑΙ ΟΤΙ ΕΓΩ ΕΧΩ ΤΟ ΕΜΠΟΡΕΥΜΑ ΤΟΥΣ . ΗΘΕΛΑ ΝΑ ΗΞΕΡΑ ΓΙΑ ΤΙ ΕΜΠΟΡΕΥΜΑ ΜΙΛΑΕΙ ΑΦΟΥ ΔΕΝ ΕΧΩ ΛΑΒΕΙ ΤΙΠΟΤΑ .. ΚΑΙ ΟΙ ΜΕΡΕΣ ΕΤΣΙ ΠΕΡΝΑΝΕ ..",
+   "text_en": "I have placed an order since 19/12/2025 paid and I still have not received anything. I have spoken on the phone at least 4 times and I am still waiting because the answer is that it is on the way. For a shipment from Athens to Karpenisi .. almost 20 days … BUT ON THE PHONE HE UNDERSTANDS ME. All this answers .. be well! Very kind .\nTODAY 12/01/2026 I CALL YOU THAT I HAVE CONTACTED THEM AGAIN THEY ANSWERED ME AFTER I CHOOSE TO MAKE THEM A COMMENT AND PUT A STAR THEN SEND THEM AN EMAIL THAT I WANT THE ORDER TO BE CANCELLED SINCE I LIKE TO WRITE (i.e. I also get headaches). MEANINGFULLY INSTEAD OF THEM RETURNING MY MONEY ON LAST FRIDAY AS THEY TOLD ME ON THE PHONE ON THURSDAY AT NOON. TODAY THEY WANT AN EMAIL FROM ME SO THEY CAN HAVE IT IN WRITING after my negative comment. SO AFTER ALMOST 25 DAYS THEY ARE FUNNYING ME INSTEAD OF FINDING AN IMMEDIATE SOLUTION. AND THE ANSWER TO THE FACTS THAT THEY HAVE MY MONEY SINCE 19/12/2025 IS THAT I HAVE THEIR GOODS. I WANTED TO KNOW WHAT GOODS THEY ARE TALKING ABOUT SINCE I HAVE NOT RECEIVED ANYTHING.. AND THE DAYS PASSED LIKE THIS..",
+   "language": "el",
+   "date_relative": "Edited 10 months ago",
+   "date": "2026-01-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwcE5YWnVRMXBaV0Vnd05tTnFkemhPWW14RlpWRRAB!2m1!1s0x0:0x4b82995223a02650!3m1!1s2@1:CAIQACodChtycF9oOlppNXZuQ1pZWEgwNmNqdzhOYmxFZVE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "\n\nΗ αποστολή της παραγγελίας σας έγινε την ίδια μέρα που έγινε και η παραγγελία σας!\nΣας στείλαμε την ίδια μέρα και το αριθμό του δελτίου αποστολής.\nΜετά το τηλεφώνημα σας (2 μέρες πριν την πρωτοχρονιά)  ακολούθησε από την πλευρά μας μια συνεχή και καθημερινή πίεση με τηλεφωνήματα και mail στην ELTA COURIER για την άμεση παράδοση της παραγγελίας. Μόλις σήμερα είδαμε στο σύστημα ότι η παραγγελία ξεκόλλησε ( αν και τηλεφωνικά πριν από μέρες μας είχαν ενημερώσει ότι ήταν στον δρόμο...). Εύχομαι να το παραλάβετε το γρηγορότερο και ελπίζω κάποια στιγμή να κατανοήσετε ότι η  εξωφρενική  καθυστέρηση είναι υπαιτιότητα της μεταφορικής εταιρίας, και αν έχετε κάτι να μας επισυνάψετε είναι ότι συνεργαζόμαστε μαζί της.\nΤέλος σε περίπτωση που αποφασίσετε να το κρατήσετε θα σας επιστρέψουμε το 10% της αξίας της παραγγελίας σας ως ένδειξη θετικής δάθεσης και μόνο.\nΛυπούμαστε για την όλη δυσάρεστη εμπειρία.\n\nΓια του λόγου το αληθές   σε αυτή την διεύθυνση https://www.elta-courier.gr/search μπορείτε να βάλετε τον κωδικό που σας στείλαμε στο mail την 19/12/2025.\n\nΜε εκτίμηση, \nΜάριο Μαΐς",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURqbTctYUtREAE",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "2 years ago",
+   "date": "2024-05-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURqbTctYUtREAE!2m1!1s0x0:0x4b82995223a02650!3m1!1s2@1:CIHM0ogKEICAgIDjm7-aKQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "θα θέλαμε να μάθουμε τον λόγο.",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURXdklXNzdnRRAB",
+   "stars": 4,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "4 years ago",
+   "date": "2022-03-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURXdklXNzdnRRAB!2m1!1s0x0:0x4b82995223a02650!3m1!1s2@1:CIHM0ogKEICAgIDWvIW77gE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ!!!!",
+    "date_relative": "4 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KMU4wSTJUbGxOWVZsalp6ZEhjSFY0VTFOMmNtYxAB",
+   "stars": 5,
+   "text": "We are from hk and work in garment industry in Asia and we are shocked by the quality of fabric (we don’t usually see that in HK and it is soooo good for summer), design (timeless and classic and exotic) and price of the clothing made in Greece and made in Italy here! We bought a lot and we just can’t stop buying but we have to catch the flight but we will surely revisit in the next time that we come to Athens.",
+   "text_en": "We are from hk and work in garment industry in Asia and we are shocked by the quality of fabric (we don’t usually see that in HK and it is soooo good for summer), design (timeless and classic and exotic) and price of the clothing made in Greece and made in Italy here! We bought a lot and we just can’t stop buying but we have to catch the flight but we will surely revisit in the next time that we come to Athens.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25KMU4wSTJUbGxOWVZsalp6ZEhjSFY0VTFOMmNtYxAB!2m1!1s0x0:0x4b82995223a02650!3m1!1s2@1:CAIQACodChtycF9oOnJ1N0I2TllNYVljZzdHcHV4U1N2cmc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you very much for your kind comments. \nHope you will keep enjoying them and ware these nice clothes with nice memories from your visit in Greece. ",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSSVMzSnpibUkxUkd4WmVqRkhaa2RQTFdvdE1HYxAB",
+   "stars": 5,
+   "text": "Spectacular place. Excellent clothing and amazing prices. Also, the people here are amazing and really helpful",
+   "text_en": "Spectacular place. Excellent clothing and amazing prices. Also, the people here are amazing and really helpful",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tSSVMzSnpibUkxUkd4WmVqRkhaa2RQTFdvdE1HYxAB!2m1!1s0x0:0x4b82995223a02650!3m1!1s2@1:CAIQACodChtycF9oOkRIS3JzbmI1RGxZejFHZkdPLWotMGc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you very much for your kind comments.hope to see tou back one day .",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN4X0tLX0JREAE",
+   "stars": 5,
+   "text": "We had the best experience in this shop while we were in Greece.\n\nFirst the collection of clothes is very good, of good quality and at good price.\n\nSecond the shop owner kindness is so great. During our Athens trip, my wife lost her purse with her id card to return back. The owner took of his time and gave us all the precious addresses/information to help us. It was so precious.\n\nBe blessed.",
+   "text_en": "We had the best experience in this shop while we were in Greece.\n\nFirst the collection of clothes is very good, of good quality and at good price.\n\nSecond the shop owner kindness is so great. During our Athens trip, my wife lost her purse with her id card to return back. The owner took of his time and gave us all the precious addresses/information to help us. It was so precious.\n\nBe blessed.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-05-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN4X0tLX0JREAE!2m1!1s0x0:0x4b82995223a02650!3m1!1s2@1:CIHM0ogKEICAgICx_KK_BQ%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your kind comments. We make us happy and you give us strength to carry on.",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25acmRWWjJaV05NYVZoRVNVdE1kWG93YWs1TGEwRRAB",
+   "stars": 5,
+   "text": "Ποιοτικά ρούχα που αντέχουν στο χρόνο και δεν ξεθωριάζουν!Υπέροχα  ρούχα για το γραφείο αλλά και τη βόλτα!!!",
+   "text_en": "Quality clothes that last over time and don't fade! Great clothes for the office and for walking!!!",
+   "language": "el",
+   "date_relative": "3 months ago",
+   "date": "2026-08-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25acmRWWjJaV05NYVZoRVNVdE1kWG93YWs1TGEwRRAB!2m1!1s0x0:0x4b82995223a02650!3m1!1s2@1:CAIQACodChtycF9oOnZrdVZ2ZWNMaVhESUtMdXowak5La0E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Ευχαριστούμε πολύ για τα σχόλια σας, και χαιρόμαστε που ευχαριστιέστε τα ρούχα που πήρατε από το κατάστημά μας.",
+    "date_relative": "3 weeks ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xwcE5YWnVRMXBaV0Vnd05tTnFkemhPWW14RlpWRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURqbTctYUtREAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURXdklXNzdnRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25KMU4wSTJUbGxOWVZsalp6ZEhjSFY0VTFOMmNtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tSSVMzSnpibUkxUkd4WmVqRkhaa2RQTFdvdE1HYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25KMU4wSTJUbGxOWVZsalp6ZEhjSFY0VTFOMmNtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tSSVMzSnpibUkxUkd4WmVqRkhaa2RQTFdvdE1HYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUN4X0tLX0JREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT25acmRWWjJaV05NYVZoRVNVdE1kWG93YWs1TGEwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xwcE5YWnVRMXBaV0Vnd05tTnFkemhPWW14RlpWRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.353417+00:00"
+}

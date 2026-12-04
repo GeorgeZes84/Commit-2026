@@ -1,0 +1,164 @@
+{
+ "feature_id": "0x14a1bd3b7b058efb:0x65a753006b9cc561",
+ "place_id": "ChIJ-44Fezu9oRQRYcWcawBTp2U",
+ "cid": "7324914580211942753",
+ "kgmid": "/g/11g_d34w_",
+ "name": "Bijouterie",
+ "category": "Wholesale jeweler",
+ "categories": [
+  "Wholesale jeweler"
+ ],
+ "address": "Leocharous 17, Athina 105 60",
+ "address_local": "Λεωχάρους 17, Αθήνα 105 60",
+ "lat": 37.9786127,
+ "lng": 23.7298841,
+ "distance_m": 69.2,
+ "rating": 4.8,
+ "review_count": 43,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b7b058efb:0x65a753006b9cc561?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=7324914580211942753",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "gGc8YscEc6BZWWcUaGc6-A",
+  "pano_type_code": 0,
+  "pano_lat": 37.97871572437738,
+  "pano_lng": 23.729934663120943,
+  "heading": 273.1569,
+  "pitch": -4.352356,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=gGc8YscEc6BZWWcUaGc6-A&cb_client=search.gws-prod.grass&w=211&h=120&yaw=273.1569&pitch=4.352356&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 12.3,
+  "bearing_pano_to_place": 201.1,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=gGc8YscEc6BZWWcUaGc6-A&heading=273.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 12.3 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: wholesal"
+  ]
+ },
+ "found_by": [
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 2,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 41
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURxLXVfbVNnEAE",
+   "stars": 1,
+   "text": "Αλυσίδα η οποία ήταν από ασήμι 925 φορέθηκε μια φορά για δύο ώρες και όχι απλώς μαύρισε το κόσμημα αλλά και ο λαιμος της κοπέλας. Το συγκεκριμένο περιστατικό επαναλήφθηκε στις 3 από τις 5 αλυσίδες απο το συγκεκριμένο κατάστημα. Σε προσπάθεια μου να βγάλω άκρη ο ενας υπαλληλος μου είπε να πω τον πελάτη να την καθαρίσει με μαγειρική σόδα ενώ ο άλλος μου είπε ότι μάλλον έτσι η αλυσίδα θα έχανε το χρωμα της και ότι αλυσίδα η οποία μαύρισε χωρίς να βγει από το σακουλάκι της θα έπρεπε να την πάω εγώ για επιμετάλλωση. Τα συμπεράσματα δικά σας..",
+   "text_en": "A chain that was made of 925 silver was worn once for two hours and not only did the jewelry turn black but also the girl's neck. This particular incident was repeated on 3 out of 5 chains from this particular store. In my attempt to find a solution, one employee told me to tell the customer to clean it with baking soda while the other told me that this would probably make the chain lose its color and that a chain that turned black without taking it out of its bag should be taken for plating. The conclusions are yours..",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-07-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURxLXVfbVNnEAE!2m1!1s0x0:0x65a753006b9cc561!3m1!1s2@1:CIHM0ogKEICAgIDq-u_mSg%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VPdUp1Zl9ubThycjZ3RRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a year ago",
+   "date": "2025-05-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VPdUp1Zl9ubThycjZ3RRAB!2m1!1s0x0:0x65a753006b9cc561!3m1!1s2@1:CIHM0ogKEOuJuf_nm8rr6wE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNTNHFLbEt3EAE",
+   "stars": 5,
+   "text": "Love them 💕",
+   "text_en": "Love them 💕",
+   "language": "en",
+   "date_relative": "5 years ago",
+   "date": "2020-12-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNTNHFLbEt3EAE!2m1!1s0x0:0x65a753006b9cc561!3m1!1s2@1:CIHM0ogKEICAgICS4qKlKw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21FMVIwMWZOREZETW5wMlQxUmlhRkowWmpKNVNuYxAB",
+   "stars": 5,
+   "text": "Εξαιρετικό καταστήμα με διάφορα ασημένια είδη(αλυσίδες, εξαρτήματα και πολλά ακόμη).\n\nΝιώθω απολύτως ικανοποιημένος από την εξυπηρέτηση απ' τους υπαλλήλους και την ατμόσφαιρα του καταστήματος.\n\nΤους συστείνω ανεπιφύλακτα!!!",
+   "text_en": "Excellent store with various silver items (chains, accessories and much more).\n\nI feel completely satisfied with the service from the employees and the atmosphere of the store.\n\nI highly recommend them!!!",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21FMVIwMWZOREZETW5wMlQxUmlhRkowWmpKNVNuYxAB!2m1!1s0x0:0x65a753006b9cc561!3m1!1s2@1:CAIQACodChtycF9oOmE1R01fNDFDMnp2T1RiaFJ0ZjJ5Snc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5SGFtMUpZM1pMV2t0dk1XMWhSMjVEVm01bmVrRRAB",
+   "stars": 5,
+   "text": "Εξαιρετικό κατάστημα, έχει όλα όσα χρειαστήκαμε!!! Αυτό όμως που με κάνει να πηγαίνω ξανά και ξανά είναι η εξυπηρέτηση. Έχει τύχει να πρέπει να παραλάβω και τα παιδιά να τρέχουν να στείλουν την παραγγελία ακόμα κι εκτός ωραρίου!!! Ευχαριστώ!!!",
+   "text_en": "Excellent store, it has everything we needed!!! But what makes me go back again and again is the service. I have had to pick up and the guys have run to send the order even after hours!!! Thank you!!!",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w5SGFtMUpZM1pMV2t0dk1XMWhSMjVEVm01bmVrRRAB!2m1!1s0x0:0x65a753006b9cc561!3m1!1s2@1:CAIQACodChtycF9oOl9Ham1JY3ZLWktvMW1hR25DVm5nekE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5UU5HTldSbVJpU25OMGExQmpkWFJSWDFOelYxRRAB",
+   "stars": 5,
+   "text": "Εξαιρετικό κατάστημα, με ποικιλία από εξαρτήματα, κορδόνια και πέτρες! Οι υπάλληλοι και το αφεντικό ευγενέστατοι! Κάνουν και εκπτώσεις ακόμα και σε νέες παραλαβές! Σας το προτείνω!",
+   "text_en": "Excellent store, with a variety of accessories, laces and stones! The employees and the boss are very kind! They even give discounts on new purchases! I recommend it!",
+   "language": "el",
+   "date_relative": "10 months ago",
+   "date": "2026-01-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5UU5HTldSbVJpU25OMGExQmpkWFJSWDFOelYxRRAB!2m1!1s0x0:0x65a753006b9cc561!3m1!1s2@1:CAIQACodChtycF9oOk9QNGNWRmRiSnN0a1BjdXRRX1NzV1E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnSURxLXVfbVNnEAE",
+   "ChdDSUhNMG9nS0VPdUp1Zl9ubThycjZ3RRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNTNHFLbEt3EAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT21FMVIwMWZOREZETW5wMlQxUmlhRkowWmpKNVNuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2w5SGFtMUpZM1pMV2t0dk1XMWhSMjVEVm01bmVrRRAB"
+  ],
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNTNHFLbEt3EAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT21FMVIwMWZOREZETW5wMlQxUmlhRkowWmpKNVNuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2w5SGFtMUpZM1pMV2t0dk1XMWhSMjVEVm01bmVrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5UU5HTldSbVJpU25OMGExQmpkWFJSWDFOelYxRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURxLXVfbVNnEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.389510+00:00"
+}

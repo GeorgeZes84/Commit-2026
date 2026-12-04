@@ -1,0 +1,216 @@
+{
+ "feature_id": "0x14a1bd75943687df:0x69d6829a7d1ccaee",
+ "place_id": "ChIJ34c2lHW9oRQR7socfZqC1mk",
+ "cid": "7626426619034127086",
+ "kgmid": "/g/11hdqbzdnn",
+ "name": "Mozzart Pizza Center",
+ "category": "Pizza restaurant",
+ "categories": [
+  "Pizza restaurant"
+ ],
+ "address": "Chrisospiliotissis 1, Athina 105 60",
+ "address_local": "Χρυσοσπηλιωτίσσης 1, Αθήνα 105 60",
+ "lat": 37.9791016,
+ "lng": 23.729304799999998,
+ "distance_m": 57.1,
+ "rating": 4.8,
+ "review_count": 1112,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd75943687df:0x69d6829a7d1ccaee?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=7626426619034127086",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "fcZEU8Nuo7mg04kLrJNuqw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97918008160241,
+  "pano_lng": 23.72931316994233,
+  "heading": 184.79758,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=184.79758&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 8.8,
+  "bearing_pano_to_place": 184.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=184.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 8.8 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,pizza"
+  ]
+ },
+ "found_by": [
+  "fast food"
+ ],
+ "star_distribution": {
+  "1": 18,
+  "2": 13,
+  "3": 24,
+  "4": 97,
+  "5": 960
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNleDQtV213RRAB",
+   "stars": 1,
+   "text": "NEVER MORE !!!! Worst pizza in Athens. This should be 5 kind of cheese.. 2 maximum. CHEAPEST INGREDINCE ON MARKET.. Taste like frozen from Tesco. SHAME ON YOU !!!",
+   "text_en": "NEVER MORE !!!! Worst pizza in Athens. This should be 5 kind of cheese.. 2 maximum. CHEAPEST INGREDINCE ON MARKET.. Taste like frozen from Tesco. SHAME ON YOU !!!",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-09-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNleDQtV213RRAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CIHM0ogKEICAgICex4-WmwE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25sM1VqaEhlRUZ1TTJ0aVdWOVBiWFZFY3poTE4wRRAB",
+   "stars": 1,
+   "text": "They have sent me items with ingredients I didn’t order and I was allergic to one of them. I strongly advise you to ORDER your pizza elsewhere if you don’t want to get ACCIDENTALY food poisoned.",
+   "text_en": "They have sent me items with ingredients I didn’t order and I was allergic to one of them. I strongly advise you to ORDER your pizza elsewhere if you don’t want to get ACCIDENTALY food poisoned.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25sM1VqaEhlRUZ1TTJ0aVdWOVBiWFZFY3poTE4wRRAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOnl3UjhHeEFuM2tiWV9PbXVEczhLN0E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25wWmNtUmxlak16V1ZGQmJDMU5URGR3ZVhOTFZWRRAB",
+   "stars": 1,
+   "text": "I ordered a pizza through Wolt, but unfortunately the extra cheese we added wasn't delivered, and part of the pizza is burned. I also didn’t receive any tissues with my order.",
+   "text_en": "I ordered a pizza through Wolt, but unfortunately the extra cheese we added wasn't delivered, and part of the pizza is burned. I also didn’t receive any tissues with my order.",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25wWmNtUmxlak16V1ZGQmJDMU5URGR3ZVhOTFZWRRAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOnpZcmRlejMzWVFBbC1NTDdweXNLVVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT20xM1dESlhjVTk0VkZaVmRGWmtkbGQ0TVdRNU4zYxAB",
+   "stars": 1,
+   "text": "The food was cold and just bad, not recommended",
+   "text_en": "The food was cold and just bad, not recommended",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT20xM1dESlhjVTk0VkZaVmRGWmtkbGQ0TVdRNU4zYxAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOm13WDJXcU94VFZVdFZkdld4MWQ5N3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SdGMwWTJNbTlOU0RCdFFYUXRTM2hZYW1GVGIzYxAB",
+   "stars": 1,
+   "text": "This is the worst client service ever! Delivery guy  never delivered food. They took money and never responded!",
+   "text_en": "This is the worst client service ever! Delivery guy  never delivered food. They took money and never responded!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25SdGMwWTJNbTlOU0RCdFFYUXRTM2hZYW1GVGIzYxAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOnRtc0Y2Mm9NSDBtQXQtS3hYamFTb3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25NeFJVVlZkM3BxZDIwM2JGTmphMUJ6ZUVwNVFXYxAB",
+   "stars": 5,
+   "text": "A small, authentic pizza place in Athens serving absolutely delicious pizza! We tried the zucchini, five cheese, prosciutto, and Margherita pizzas, and every single one was perfectly prepared, full of flavor, and incredibly tasty. The staff were friendly and welcoming, and the whole experience was fantastic. A wonderful little spot for anyone who appreciates genuinely good pizza. Highly recommended!",
+   "text_en": "A small, authentic pizza place in Athens serving absolutely delicious pizza! We tried the zucchini, five cheese, prosciutto, and Margherita pizzas, and every single one was perfectly prepared, full of flavor, and incredibly tasty. The staff were friendly and welcoming, and the whole experience was fantastic. A wonderful little spot for anyone who appreciates genuinely good pizza. Highly recommended!",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25NeFJVVlZkM3BxZDIwM2JGTmphMUJ6ZUVwNVFXYxAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOnMxRUVVd3pqd203bFNja1BzeEp5QWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wZmMwbG9VRUZsWTNSc1lXZFpaVXhDWjIweE1HYxAB",
+   "stars": 5,
+   "text": "Located off a side street, this was worth the find. The pie was absolutely delicious,crust was just perfectly made and flavourful all throughout. Got the Vegan option but asked if they could add normal cheese on half for my partner and they accommodated perfectly. Light cheese on one half and fresh broccoli, eggplant and red onions on the whole pizza. Seating is in the alley way allowing you to enjoy watching the world go by.",
+   "text_en": "Located off a side street, this was worth the find. The pie was absolutely delicious,crust was just perfectly made and flavourful all throughout. Got the Vegan option but asked if they could add normal cheese on half for my partner and they accommodated perfectly. Light cheese on one half and fresh broccoli, eggplant and red onions on the whole pizza. Seating is in the alley way allowing you to enjoy watching the world go by.",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wZmMwbG9VRUZsWTNSc1lXZFpaVXhDWjIweE1HYxAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOmpfc0loUEFlY3RsYWdZZUxCZ20xMGc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCTkxWVlVZalF3WVU0ellXaFBZMDFCVW1WaGNHYxAB",
+   "stars": 5,
+   "text": "Well priced, Neapolitan style pizza in a cool little alley in Athens. Great, simple toppings. The dough and crust are perfect. Super fast, too.",
+   "text_en": "Well priced, Neapolitan style pizza in a cool little alley in Athens. Great, simple toppings. The dough and crust are perfect. Super fast, too.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCTkxWVlVZalF3WVU0ellXaFBZMDFCVW1WaGNHYxAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOlBNLVVUYjQwYU4zYWhPY01BUmVhcGc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pNMWJtUm5Nak5EWlRoWFRUZ3pTMVkyTjJzeU5WRRAB",
+   "stars": 2,
+   "text": "I gave Mozz-Art Pizza a second chance to redeem themselves, but another fail. The dough wasn’t fully cooked, the cheese wasn’t properly melted, and there wasn’t even enough of it to begin with. I don’t have an oven to finish cooking it myself, so I took it downstairs and left it for the homeless. Then I went out for a souvlaki instead. That says it all. Unfortunately, this was my last order from here. Do better.",
+   "text_en": "I gave Mozz-Art Pizza a second chance to redeem themselves, but another fail. The dough wasn’t fully cooked, the cheese wasn’t properly melted, and there wasn’t even enough of it to begin with. I don’t have an oven to finish cooking it myself, so I took it downstairs and left it for the homeless. Then I went out for a souvlaki instead. That says it all. Unfortunately, this was my last order from here. Do better.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pNMWJtUm5Nak5EWlRoWFRUZ3pTMVkyTjJzeU5WRRAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOjM1bmRnMjNDZThXTTgzS1Y2N2syNVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWdFYwZGlialZxWkZBeVUwWlpNRTFIUWtkUFExRRAB",
+   "stars": 5,
+   "text": "Wonderful and yummy pizza place in Athens. We ordered Zucchini pizza and it's awesome. The crust is fluffy, soft and awesome taste. The cheese and plenty of zucchini pieces and it really is good.\n\nYou can even try just a slice if you like for a few other varieties of pizza as well. Great place to stop by either way.\n\nThe fine dine-in is literally on the street side and you may experience a bird dropping as our next table patrons did. So watch out.",
+   "text_en": "Wonderful and yummy pizza place in Athens. We ordered Zucchini pizza and it's awesome. The crust is fluffy, soft and awesome taste. The cheese and plenty of zucchini pieces and it really is good.\n\nYou can even try just a slice if you like for a few other varieties of pizza as well. Great place to stop by either way.\n\nThe fine dine-in is literally on the street side and you may experience a bird dropping as our next table patrons did. So watch out.",
+   "language": "en",
+   "date_relative": "9 months ago",
+   "date": "2026-02-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWdFYwZGlialZxWkZBeVUwWlpNRTFIUWtkUFExRRAB!2m1!1s0x0:0x69d6829a7d1ccaee!3m1!1s2@1:CAIQACodChtycF9oOlVtV0dibjVqZFAyU0ZZME1HQkdPQ1E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNleDQtV213RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25sM1VqaEhlRUZ1TTJ0aVdWOVBiWFZFY3poTE4wRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25wWmNtUmxlak16V1ZGQmJDMU5URGR3ZVhOTFZWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT20xM1dESlhjVTk0VkZaVmRGWmtkbGQ0TVdRNU4zYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25SdGMwWTJNbTlOU0RCdFFYUXRTM2hZYW1GVGIzYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25NeFJVVlZkM3BxZDIwM2JGTmphMUJ6ZUVwNVFXYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21wZmMwbG9VRUZsWTNSc1lXZFpaVXhDWjIweE1HYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xCTkxWVlVZalF3WVU0ellXaFBZMDFCVW1WaGNHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pNMWJtUm5Nak5EWlRoWFRUZ3pTMVkyTjJzeU5WRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xWdFYwZGlialZxWkZBeVUwWlpNRTFIUWtkUFExRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.379714+00:00"
+}

@@ -1,0 +1,245 @@
+{
+ "feature_id": "0x14a198739509a893:0xb4c880e90d54604",
+ "place_id": "ChIJk6gJlXOYoRQRBEbVkA6ITAs",
+ "cid": "814175228788033028",
+ "kgmid": "/g/1v_swmls",
+ "name": "Art & Hobby",
+ "category": "Art supply store",
+ "categories": [
+  "Art supply store",
+  "Handicraft",
+  "Painting"
+ ],
+ "address": "Praxitelous 31, Athina 105 60",
+ "address_local": "Πραξιτέλους 31, Αθήνα 105 60",
+ "lat": 37.978978,
+ "lng": 23.7295353,
+ "distance_m": 55.8,
+ "rating": 4.6,
+ "review_count": 690,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a198739509a893:0xb4c880e90d54604?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=814175228788033028",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "IXRFUEw-5KKpKRtIQthGMQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.97900102137491,
+  "pano_lng": 23.729574751016234,
+  "heading": 213.0377,
+  "pitch": 4.267859999999999,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IXRFUEw-5KKpKRtIQthGMQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=213.0377&pitch=-4.2678633&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 4.3,
+  "bearing_pano_to_place": 233.5,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=IXRFUEw-5KKpKRtIQthGMQ&heading=213.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 4.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 17,
+  "2": 6,
+  "3": 36,
+  "4": 106,
+  "5": 525
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUMxbXJLNjB3RRAB",
+   "stars": 1,
+   "text": "Not helping!",
+   "text_en": "Not helping!",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2023-12-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUMxbXJLNjB3RRAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CIHM0ogKEICAgIC1mrK60wE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We are sorry to hear about your experience. To assist you better, could you please provide additional details regarding the issue? Please contact us through our social media channels or via email at social@hobby.gr.",
+    "date_relative": "2 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWdlFTMVFTekEwZEdWQk5FSldaRWhXY25CTlZrRRAB",
+   "stars": 1,
+   "text": "Λυπάμαι αλλά η συμπεριφορά ενός υπαλλήλου του προσωπικού από τους δύο νεαρούς αυτός με το κοντό μαλλί έχει απαράδεκτη και αγενέστατη συμπεριφορά. Και τις δύο τελευταίες φορές που πήγα.\nΔεν θα ξαναπάω έτσι κι αλλιώς...",
+   "text_en": "I'm sorry but the behavior of one of the two young staff members, the one with the short hair, has been unacceptable and extremely rude. Both last times I went.\nI won't go back anyway...",
+   "language": "el",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWdlFTMVFTekEwZEdWQk5FSldaRWhXY25CTlZrRRAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CAIQACodChtycF9oOkVvQS1QSzA0dGVBNEJWZEhWcnBNVkE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Λυπούμαστε ειλικρινά για τη δυσάρεστη εμπειρία σας στο κατάστημά μας και ακόμη περισσότερο για το γεγονός ότι, όπως μας αναφέρετε, αυτή επαναλήφθηκε στις δύο τελευταίες επισκέψεις σας.\n\nΗ παρατήρησή σας μας προβληματίζει ιδιαίτερα, καθώς η ευγένεια, ο σεβασμός και η δημιουργία ενός φιλικού και ευχάριστου περιβάλλοντος, τόσο για τους πελάτες όσο και για τους εργαζομένους μας, αποτελούν βασικές αρχές της λειτουργίας μας. Είναι σημαντικό για εμάς να γνωρίζουμε πότε κάτι δεν λειτουργεί όπως θα θέλαμε, ιδιαίτερα όταν αφορά την ανθρώπινη επικοινωνία και για το λόγο αυτό, σας ευχαριστούμε που αφιερώσατε χρόνο να μας ενημερώσετε. Σας διαβεβαιώνουμε ότι θα εξετάσουμε όσα μας αναφέρετε με την προσοχή, την ευαισθησία και τον σεβασμό που αξίζουν σε κάθε άνθρωπο, είτε πρόκειται για πελάτη είτε για εργαζόμενό μας, με σκοπό να βελτιωθούμε. \n\nΚατανοούμε την απογοήτευσή σας και το γεγονός ότι η εμπειρία αυτή σας οδήγησε στην απόφαση να μην επισκεφθείτε ξανά το κατάστημά μας. Θα θέλαμε, ωστόσο, να ελπίζουμε ότι η προσπάθειά μας να γινόμαστε καλύτεροι θα μας δώσει κάποια στιγμή την ευκαιρία να κερδίσουμε ξανά την εμπιστοσύνη σας.",
+    "date_relative": "3 weeks ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGTmFtNHlRVlJxU1cxcVYyTXhTbEppZEhWa2NsRRAB",
+   "stars": 1,
+   "text": "Απαράδεκτοι...!!!\nΠαρήγγειλα για πρώτη φορά ηλεκτρονικά κάποια υλικά που χρειαζόμουν ΑΜΕΣΑ και επέλεξα παράδοση που ήθελε 2 έως 3 εργάσιμες μέρες. Την 4η μέρα εφόσον δεν είχα καμία ενημέρωση τους κάλεσα εγώ προκειμένου να δω πού βρίσκεται η παραγγελία μου. Προς έκπληξη μου, μου απάντησαν ότι η παραγγελία δεν είχε ξεκινήσει καν γιατί τους έλειπαν κάποια από τα υλικά που είχα παραγγείλει. Τους ρώτησα πότε θα τα έχουν και μου είπαν ότι δεν ξέρουν εάν θα τα ξανά έχουν. Τους ζήτησα να με πάρει τηλέφωνο κάποιος υπεύθυνος να μιλήσω μαζί του προκειμένου να μου τα στείλουν όταν θα τα έχουν με δική τους χρέωση και να μην κάνουν κάποια διαδικασία μέχρι να μιλήσω μαζί του.  Ξαφνικά αποφάσισαν μόνοι τους να μου κάνουν επιστροφή χρημάτων στο λογαριασμό μου και αποστολή της η υπόλοιπης παραγγελίας και πάλι χωρίς να με ενημερώσει κανείς. Το ποσό που μου επέστρεψαν ήταν λιγότερο από αυτό που έπρεπε και όταν τους ξαναπήρα τηλέφωνο μου είπαν ότι βρήκαν στην αποθήκη μερικά ακόμη υλικά από αυτά που παρήγγειλα. Φυσικά όλα αυτά τα μάθενα εφόσον τους καλούσα εγώ και ποτέ αυτοί.\nΗ παραγγελία μου μετά από μία εβδομάδα και μία μέρα έφτασε κ ελπίζω να είναι σωστή γιατι δεν την έχω παραλάβει ακόμα.\nΟ λόγος που με έκανε εξαλλη πιο πολύ ήταν γιατί χρειαζόμουν τα υλικά και βέθηκα εκτεθειμένη.\n\nΕπανέρχομαι γιατί μόλις παρέλαβα και θέλω να αναφέρθω στο \"φαγωμένο\" φελιζόλ που μου στείλανε.",
+   "text_en": "Unacceptable...!!!\nI ordered some materials online for the first time that I needed IMMEDIATELY and chose delivery that took 2 to 3 business days. On the 4th day, since I had no information, I called them to see where my order was. To my surprise, they told me that the order had not even started because they were missing some of the materials I had ordered. I asked them when they would have them and they told me that they did not know if they would have them again. I asked them to have someone in charge call me to talk to him so that they could send them to me when they had them at their own expense and not do anything until I spoke to him. Suddenly, they decided on their own to refund my account and send the rest of the order again without informing me. The amount they refunded me was less than what was supposed to be refunded and when I called them again they told me that they found some more materials in the warehouse than what I ordered. Of course I learned all this because I called them and never them.\nMy order arrived after a week and a day and I hope it is correct because I have not received it yet.\nThe reason that made me more angry was because I needed the materials and I was exposed.\n\nI am coming back because I just received it and I want to mention the \"eaten\" Styrofoam they sent me.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-11-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGTmFtNHlRVlJxU1cxcVYyTXhTbEppZEhWa2NsRRAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CAIQACodChtycF9oOjFNam4yQVRqSW1qV2MxSlJidHVkclE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε πολύ που μοιραστήκατε την εμπειρία σας και λυπούμαστε ειλικρινά για την αναστάτωση που προκλήθηκε. Η άμεση ενημέρωση και η έγκαιρη αποστολή των παραγγελιών είναι πάντα προτεραιότητα μας και ζητούμε συγγνώμη που στη συγκεκριμένη περίπτωση δεν ανταποκριθήκαμε όπως θα θέλαμε. Το περιστατικό αυτό δεν αντικατοπτρίζει τον τρόπο που φροντίζουμε τις παραγγελίες των πελατών μας και εντός της ημέρας θα σας καλέσουμε για να κατανοήσουμε πλήρως τι συνέβη και να το λύσουμε με τον καλύτερο δυνατό τρόπο. Σας ευχαριστούμε και πάλι θερμά για την κατανόηση σας.",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twZlFYUkVMUzFpYkdSSWRHSmxSSGxYTUhGUVlVRRAB",
+   "stars": 1,
+   "text": "Εξωφρενικά ανεπίτρεπτη εξυπηρέτηση.\nΜετά από τόσες θετικές αξιολογήσεις αυτή είναι η πρώτη αρνητική που γράφω. Στις  30 Νοεμβρίου παραγγέλνω και πληρώνω άμεσα μέσω τραπέζης. Κάνω λάθος και καταθέτω 1 ευρώ λιγότερο. Μου λένε να καταθέσω στην τράπεζα 1 επιπλέον ευρώ!!! Το καταθέτω τους ειδοποιώ και περιμένω.  Ούτε τηλέφωνο ούτε e-mail.Τίποτα.\nΜετά από 5 ημέρες τηλεφωνώ πάλι επειδή δεν έχω καμία μα καμία ειδοποίηση. Δικαιολογούνται (κατ' εμέ ψευδόμενοι) λέγοντας ότι έλειπε ένα προϊόν.\nΈστω ότι έλειπε το προϊόν. Δεν υπήρξε καμία ειδοποίηση 6 ολόκληρες ημέρες για τα ως άνω. Καμία ενημέρωση επίσης  στις 5 Δεκεμβρίου που αποφάσισαν να μου στείλουν την παραγγελία . Καμία ενημέρωση για την πορεία της παραγγελίας και της αποστολής. Καμία!\nΑπαράδεκτοι.",
+   "text_en": "Extremely unacceptable service.\nAfter so many positive reviews, this is the first negative one I'm writing. On November 30th, I order and pay directly through the bank. I make a mistake and deposit 1 euro less. They tell me to deposit 1 extra euro in the bank!!! I deposit it, notify them and wait. No phone call or e-mail. Nothing.\nAfter 5 days, I call again because I have no notification whatsoever. They justify themselves (in my opinion, lying) by saying that a product was missing.\nEven though the product was missing. There was no notification for 6 whole days about the above. No update either on December 5th when they decided to send me the order. No update on the progress of the order and the shipment. None!\nUnacceptable.",
+   "language": "el",
+   "date_relative": "Edited 11 months ago",
+   "date": "2025-12-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twZlFYUkVMUzFpYkdSSWRHSmxSSGxYTUhGUVlVRRAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CAIQACodChtycF9oOkpfQXRELS1ibGRIdGJlRHlXMHFQYUE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε που μοιραστήκατε την εμπειρία σας και λυπούμαστε ειλικρινά για την αναστάτωση που προκλήθηκε. Κατανοούμε απόλυτα την ενόχληση σας. Η ενημέρωση και η άμεση εξυπηρέτηση αποτελούν βασικές μας προτεραιότητες. Η παραγγελία σας πραγματοποιήθηκε στις 30 Νοεμβρίου και τιμολογήθηκε στις 5 Δεκεμβρίου, καθώς υπήρχε προσωρινή έλλειψη σε ένα από τα προϊόντα. Μας καλέσατε σχετικά με τη διαφορά του 1€ στην κατάθεση, η οποία τακτοποιήθηκε αμέσως, ώστε να ολοκληρωθεί η διαδικασία. Σύμφωνα με την πολιτική μας, ο χρόνος παράδοσης κυμαίνεται από 3 έως 6 εργάσιμες ημέρες, εφόσον τα προϊόντα είναι διαθέσιμα. Έχει αποσταλεί σχετική ενημέρωση για την πορεία της παραγγελίας μέσω email. Σε περίπτωση που δεν τη βρείτε στα εισερχόμενα, παρακαλούμε ελέγξτε και τον φάκελο ανεπιθύμητης αλληλογραφίας (spam). Σας ευχαριστούμε για την υπομονή και την κατανόηση και ελπίζουμε να έχουμε την ευκαιρία να σας εξυπηρετήσουμε στο μέλλον με την εμπειρία που αξίζει σε κάθε πελάτη μας. ",
+    "date_relative": "11 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t3NGVEaEpUMWxGT1ZwdWNua3hNeTFQYkhodU1VRRAB",
+   "stars": 1,
+   "text": "Ημερομηνία καταχώρησης παραγγελίας: 30/12/2025. Περιοχή Αμπελόκηποι. Ο Άγιος Βασίλης δεν ήρθε ποτέ. Ακύρωσα την παραγγελία μετά από 21 ημέρες.",
+   "text_en": "Order placed date: 12/30/2025. Ampelokipoi area. Santa Claus never came. I canceled the order after 21 days.",
+   "language": "el",
+   "date_relative": "10 months ago",
+   "date": "2026-01-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t3NGVEaEpUMWxGT1ZwdWNua3hNeTFQYkhodU1VRRAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CAIQACodChtycF9oOkw4eDhJT1lFOVpucnkxMy1PbHhuMUE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Σας ευχαριστούμε που μοιραστήκατε την εμπειρία σας και λυπούμαστε ειλικρινά για την καθυστέρηση που προέκυψε.\n\nΗ παραγγελία σας καταχωρήθηκε στις 30/12 και στάλθηκε από εμάς στις 5/1, έπειτα από τηλεφωνική επικοινωνία μαζί σας σχετικά με την αναμονή για την παραλαβή του μπλοκ. Παρότι υπήρξε συνεχής επικοινωνία εκ μέρους μας με την μεταφορική εταιρεία για την επίσπευση της παράδοσης του δέματος δυστυχώς αυτό έφτασε σε εσάς με μεγάλη καθυστέρηση. Όπως μας ζητήσατε, ακυρώσαμε την παραγγελία και επιστρέψαμε άμεσα τα χρήματα στον λογαριασμό σας.\n\nΗ σωστή και γρήγορη παράδοση των παραγγελιών είναι βασική προτεραιότητα για εμάς και μας στενοχωρεί ιδιαίτερα που παρόλες τις προσπάθειές μας η courier δεν παρέδωσε το δέμα εγκαίρως.\n\nΖητούμε συγγνώμη για την ταλαιπωρία που προκλήθηκε. Θα ήταν χαρά μας, εφόσον το επιθυμείτε, να σας εξυπηρετήσουμε ξανά στο μέλλον και να επανορθώσουμε προσφέροντάς σας την εξυπηρέτηση που επιθυμούμε να λαμβάνει κάθε πελάτης μας.",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTURBME9qQ1ZnEAE",
+   "stars": 5,
+   "text": "I'm only visiting Athens for a week. While I am an artist all I needed yesterday was a few supplies to make a protest sign. I felt a little embarrassed to be buying the cheapest markers available in a fine arts supply store besides the fact that I don't speak Greek, but the handsome man working there was still polite to me (thanks- I travel a lot and that's not always the case). If I did live here this would be my go to place and it should be yours. I didn't take any pictures inside but even my cheap markers worked well. I'll take them back to Spain with me and every time I use them I'll think of my trip to Athens.",
+   "text_en": "I'm only visiting Athens for a week. While I am an artist all I needed yesterday was a few supplies to make a protest sign. I felt a little embarrassed to be buying the cheapest markers available in a fine arts supply store besides the fact that I don't speak Greek, but the handsome man working there was still polite to me (thanks- I travel a lot and that's not always the case). If I did live here this would be my go to place and it should be yours. I didn't take any pictures inside but even my cheap markers worked well. I'll take them back to Spain with me and every time I use them I'll think of my trip to Athens.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-02-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTURBME9qQ1ZnEAE!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CIHM0ogKEICAgMDA0OjCVg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twUmEzTmlWRlpZWTJGUVlsVm1TRzVvZVRCbVkxRRAB",
+   "stars": 5,
+   "text": "Good collection of premium (and more beginner friendly as well) art supplies, including mungyo gallery pastels (both oil and dry). They also have a dedicated basement with more hobby options.",
+   "text_en": "Good collection of premium (and more beginner friendly as well) art supplies, including mungyo gallery pastels (both oil and dry). They also have a dedicated basement with more hobby options.",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twUmEzTmlWRlpZWTJGUVlsVm1TRzVvZVRCbVkxRRAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CAIQACodChtycF9oOkpRa3NiVFZYY2FQYlVmSG5oeTBmY1E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your lovely review!",
+    "date_relative": "6 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WNlQyTTJUWFEzUVdNNGJrODBaM1EzZVhKUGNHYxAB",
+   "stars": 5,
+   "text": "I always shop from the online store. A very reliable art store, it has so many great quality products I can buy. Everything is easily accessible, delivered very fast and correctly. The people who work at the phone service are very responsive, polite, helpful and knowledgeable. Everything is also fairly priced.",
+   "text_en": "I always shop from the online store. A very reliable art store, it has so many great quality products I can buy. Everything is easily accessible, delivered very fast and correctly. The people who work at the phone service are very responsive, polite, helpful and knowledgeable. Everything is also fairly priced.",
+   "language": "en",
+   "date_relative": "10 months ago",
+   "date": "2026-01-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WNlQyTTJUWFEzUVdNNGJrODBaM1EzZVhKUGNHYxAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CAIQACodChtycF9oOnV6T2M2TXQ3QWM4bk80Z3Q3eXJPcGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your wonderful feedback!  We’re delighted that you enjoy shopping with us online and that our products, service and delivery meet your expectations. We appreciate your trust and look forward to serving you again soon!",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWTFJYTXhjakpYVEhJM1RFTm5VVkV3VEdkelJuYxAB",
+   "stars": 5,
+   "text": "Edit: the canvas was indeed faulty but it's the supplier's fault not the store. 5 star for all the helpful staff specially Giorgos as they did their best to resolve this.\n\nI was sold ordering stuff from this store cause of all the amazing reviews. I ordered a  Bounaroti box canvas and just when I unwrapped it at home, I saw how awfully indented the two corners are. I don't even know how to fix this because it's not stretched correctly. Beyond disappointed. One of the lowest quality canvases I've ever seen.",
+   "text_en": "Edit: the canvas was indeed faulty but it's the supplier's fault not the store. 5 star for all the helpful staff specially Giorgos as they did their best to resolve this.\n\nI was sold ordering stuff from this store cause of all the amazing reviews. I ordered a  Bounaroti box canvas and just when I unwrapped it at home, I saw how awfully indented the two corners are. I don't even know how to fix this because it's not stretched correctly. Beyond disappointed. One of the lowest quality canvases I've ever seen.",
+   "language": "en",
+   "date_relative": "Edited a year ago",
+   "date": "2025-10-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pWTFJYTXhjakpYVEhJM1RFTm5VVkV3VEdkelJuYxAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CAIQACodChtycF9oOjVLRXMxcjJXTHI3TENnUVEwTGdzRnc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your feedback. We’re really sorry to hear this happened. Our canvases are known for their quality, so this seems like an isolated case. We’d be happy to take a look at the canvas and arrange a replacement right away. Please contact us so we can resolve this for you as soon as possible.",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURwODdpaHd3RRAB",
+   "stars": 4,
+   "text": "This shop located in the center of the city of Athens seems to be a great option for artists.\nThey offer a wide range of art supplies, making it likely that you will find everything you need.\nThe shop offers a variety of products to accommodate different budgets, which is convenient for artists with different preferences and needs.\nThe staff is helpful. They are always ready and willing to assist you, providing guidance and answering any questions you may have.",
+   "text_en": "This shop located in the center of the city of Athens seems to be a great option for artists.\nThey offer a wide range of art supplies, making it likely that you will find everything you need.\nThe shop offers a variety of products to accommodate different budgets, which is convenient for artists with different preferences and needs.\nThe staff is helpful. They are always ready and willing to assist you, providing guidance and answering any questions you may have.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-08-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURwODdpaHd3RRAB!2m1!1s0x0:0xb4c880e90d54604!3m1!1s2@1:CIHM0ogKEICAgIDp87ihwwE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you very much for your kind words!",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSUMxbXJLNjB3RRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tWdlFTMVFTekEwZEdWQk5FSldaRWhXY25CTlZrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pGTmFtNHlRVlJxU1cxcVYyTXhTbEppZEhWa2NsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2twZlFYUkVMUzFpYkdSSWRHSmxSSGxYTUhGUVlVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t3NGVEaEpUMWxGT1ZwdWNua3hNeTFQYkhodU1VRRAB"
+  ],
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnTURBME9qQ1ZnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2twUmEzTmlWRlpZWTJGUVlsVm1TRzVvZVRCbVkxRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25WNlQyTTJUWFEzUVdNNGJrODBaM1EzZVhKUGNHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pWTFJYTXhjakpYVEhJM1RFTm5VVkV3VEdkelJuYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURwODdpaHd3RRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.378819+00:00"
+}

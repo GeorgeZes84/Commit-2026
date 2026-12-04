@@ -1,0 +1,141 @@
+{
+ "feature_id": "0x14a1bde068132521:0x543d495301678e4d",
+ "place_id": "ChIJISUTaOC9oRQRTY5nAVNJPVQ",
+ "cid": "6070088493619973709",
+ "kgmid": "/g/11kqcks0f4",
+ "name": "Penny Handmade ΕΡΓΑΣΤΗΡΙ",
+ "category": "Jewelry store",
+ "categories": [
+  "Jewelry store",
+  "Souvenir store"
+ ],
+ "address": "Agiou Markou 19, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 19, Αθήνα 105 60",
+ "lat": 37.978588699999996,
+ "lng": 23.728988899999997,
+ "distance_m": 9.7,
+ "rating": 5,
+ "review_count": 13,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bde068132521:0x543d495301678e4d?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=6070088493619973709",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "sdHsRFVch8GmVk1n6_W6rQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.97859949351186,
+  "pano_lng": 23.729055220552425,
+  "heading": 258.28854,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sdHsRFVch8GmVk1n6_W6rQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=258.28854&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.9,
+  "bearing_pano_to_place": 258.3,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sdHsRFVch8GmVk1n6_W6rQ&heading=258.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.9 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops",
+  "jewelry store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 13
+ },
+ "reviews_skipped_reason": "only 13 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNYc2NpcHlnRRAB",
+   "stars": 5,
+   "text": "I am on vacation in Athens and we did a little shopping trip for souvenirs. We came across a shop where the owner of the shop also has her workshop. I highly recommend this beautiful boutique to visit. I bought beautiful bracelets for myself and for friends. We should support such places where beautiful things are made with passion like in this shop called Penny Handmade.",
+   "text_en": "I am on vacation in Athens and we did a little shopping trip for souvenirs. We came across a shop where the owner of the shop also has her workshop. I highly recommend this beautiful boutique to visit. I bought beautiful bracelets for myself and for friends. We should support such places where beautiful things are made with passion like in this shop called Penny Handmade.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-10-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNYc2NpcHlnRRAB!2m1!1s0x0:0x543d495301678e4d!3m1!1s2@1:CIHM0ogKEICAgICXscipygE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNwd01iWThRRRAB",
+   "stars": 5,
+   "text": "Amazing store the product are Beautiful and the price is very correct ! And the girl of the shop is very kind and greatfull !",
+   "text_en": "Amazing store the product are Beautiful and the price is very correct ! And the girl of the shop is very kind and greatfull !",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-07-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNwd01iWThRRRAB!2m1!1s0x0:0x543d495301678e4d!3m1!1s2@1:CIHM0ogKEICAgICpwMbY8QE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN6Mjk2QmpnRRAB",
+   "stars": 5,
+   "text": "Amazing stainless steel jewelry, loveley owner!",
+   "text_en": "Amazing stainless steel jewelry, loveley owner!",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-06-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN6Mjk2QmpnRRAB!2m1!1s0x0:0x543d495301678e4d!3m1!1s2@1:CIHM0ogKEICAgICz296BjgE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25keGFWWklUVlJmWnpaNVZXdFdiVmRFUjB0eVRHYxAB",
+   "stars": 5,
+   "text": "Πανέμορφα, πρωτότυπα κοσμήματα και χειροποίητα δώρα με μεράκι! Κάθε κομμάτι είναι ξεχωριστό και πάντα θα βρεις αυτό που χρειάζεσαι έχοντας πολλές επιλογές!!",
+   "text_en": "Beautiful, original jewelry and handmade gifts with passion! Each piece is unique and you will always find what you need with many choices!!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-10-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25keGFWWklUVlJmWnpaNVZXdFdiVmRFUjB0eVRHYxAB!2m1!1s0x0:0x543d495301678e4d!3m1!1s2@1:CAIQACodChtycF9oOndxaVZITVRfZzZ5VWtWbVdER0tyTGc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCVk0yaEhRbTFhVlZweGIzaHdaazlFVUcxNVZsRRAB",
+   "stars": 5,
+   "text": "Очень красивые украшения всех сортов и видов.",
+   "text_en": "Very beautiful jewelry of all sorts and types.",
+   "language": "ru",
+   "date_relative": "7 months ago",
+   "date": "2026-04-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCVk0yaEhRbTFhVlZweGIzaHdaazlFVUcxNVZsRRAB!2m1!1s0x0:0x543d495301678e4d!3m1!1s2@1:CAIQACodChtycF9oOjBVM2hHQm1aVVpxb3hwZk9EUG15VlE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNYc2NpcHlnRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNwd01iWThRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN6Mjk2QmpnRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25keGFWWklUVlJmWnpaNVZXdFdiVmRFUjB0eVRHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCVk0yaEhRbTFhVlZweGIzaHdaazlFVUcxNVZsRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:33.871106+00:00"
+}

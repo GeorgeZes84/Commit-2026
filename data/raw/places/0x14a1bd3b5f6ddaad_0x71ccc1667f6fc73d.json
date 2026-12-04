@@ -1,0 +1,96 @@
+{
+ "feature_id": "0x14a1bd3b5f6ddaad:0x71ccc1667f6fc73d",
+ "place_id": "ChIJrdptXzu9oRQRPcdvf2bBzHE",
+ "cid": "8200141667503687485",
+ "kgmid": "/g/11h0mbd7g",
+ "name": "Vidalaki, M., & Co. O.E.",
+ "category": "Clothing wholesaler",
+ "categories": [
+  "Clothing wholesaler",
+  "Clothing store",
+  "Store"
+ ],
+ "address": "Miltiadou 19, 3ος Οροφος, Athina 105 60",
+ "address_local": "Μιλτιάδου 19, 3ος Οροφος, Αθήνα 105 60",
+ "lat": 37.9785416,
+ "lng": 23.7286848,
+ "distance_m": 36.9,
+ "rating": 5,
+ "review_count": 2,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5f6ddaad:0x71ccc1667f6fc73d?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8200141667503687485",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "FfXXstGYQLaiCKHlMeef0g",
+  "pano_type_code": 0,
+  "pano_lat": 37.97854251959744,
+  "pano_lng": 23.728659716071768,
+  "heading": 92.653435,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FfXXstGYQLaiCKHlMeef0g&cb_client=search.gws-prod.grass&w=211&h=120&yaw=92.653435&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 2.2,
+  "bearing_pano_to_place": 92.7,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=FfXXstGYQLaiCKHlMeef0g&heading=92.7&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 2.2 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "reviews_skipped_reason": "only 2 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURja0xmSlpnEAE",
+   "stars": 5,
+   "text": "Εξαιρετική ποιότητα, άριστη εφαρμογή, μοναδικές επιλογές για κάθε γούστο και κάθε περίσταση!!!!!",
+   "text_en": "Excellent quality, excellent fit, unique choices for every taste and every occasion!!!!!",
+   "language": "el",
+   "date_relative": "Edited 5 years ago",
+   "date": "2020-05-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURja0xmSlpnEAE!2m1!1s0x0:0x71ccc1667f6fc73d!3m1!1s2@1:CIHM0ogKEICAgIDckLfJZg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNHNHZ6bkVREAE",
+   "stars": 5,
+   "text": "τίμιοι και συνεργάσιμοι.",
+   "text_en": "honest and cooperative.",
+   "language": "el",
+   "date_relative": "5 years ago",
+   "date": "2021-10-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNHNHZ6bkVREAE!2m1!1s0x0:0x71ccc1667f6fc73d!3m1!1s2@1:CIHM0ogKEICAgICG4vznEQ%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnSURja0xmSlpnEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSUNHNHZ6bkVREAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:32:05.296261+00:00"
+}

@@ -1,0 +1,94 @@
+{
+ "feature_id": "0x14a1bd3b5f10b91b:0x1b6c36a503ff0bba",
+ "place_id": "ChIJG7kQXzu9oRQRugv_A6U2bBs",
+ "cid": "1976014418873355194",
+ "kgmid": "/g/1wzqw9q3",
+ "name": "Nikolakopoulos, K., & Son S.A.",
+ "category": "Fabric wholesaler",
+ "categories": [
+  "Fabric wholesaler"
+ ],
+ "address": "Αγίου Μάρκου και, Miltiadou 14 - 16, Athina 105 60",
+ "address_local": "Αγίου Μάρκου και, Μιλτιάδου 14 - 16, Αθήνα 105 60",
+ "lat": 37.9787314,
+ "lng": 23.7288137,
+ "distance_m": 27.8,
+ "rating": 5,
+ "review_count": 2,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5f10b91b:0x1b6c36a503ff0bba?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=1976014418873355194",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "f8qfRJHvhehM_j25_ZqDGA",
+  "pano_type_code": 0,
+  "pano_lat": 37.97862150590074,
+  "pano_lng": 23.72886963492348,
+  "heading": 338.13596,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=f8qfRJHvhehM_j25_ZqDGA&cb_client=search.gws-prod.grass&w=360&h=120&yaw=338.13596&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 13.2,
+  "bearing_pano_to_place": 338.1,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=f8qfRJHvhehM_j25_ZqDGA&heading=338.1&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 13.2 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: wholesal"
+  ]
+ },
+ "found_by": [
+  "wholesaler"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "reviews_skipped_reason": "only 2 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURkZ183MGd3RRAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "2 years ago",
+   "date": "2024-02-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURkZ183MGd3RRAB!2m1!1s0x0:0x1b6c36a503ff0bba!3m1!1s2@1:CIHM0ogKEICAgIDdg_70gwE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURJeDRPUGp3RRAB",
+   "stars": 5,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 years ago",
+   "date": "2019-01-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURJeDRPUGp3RRAB!2m1!1s0x0:0x1b6c36a503ff0bba!3m1!1s2@1:CIHM0ogKEICAgIDIx4OPjwE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSURkZ183MGd3RRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURJeDRPUGp3RRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:27.960114+00:00"
+}

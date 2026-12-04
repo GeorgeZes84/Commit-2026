@@ -1,0 +1,94 @@
+{
+ "feature_id": "0x14a1bd3b5f0a79e3:0x408f560cee0e9a04",
+ "place_id": "ChIJ43kKXzu9oRQRBJoO7gxWj0A",
+ "cid": "4652031553630542340",
+ "kgmid": "/g/11gzlcxzc",
+ "name": "Jordano Iordanoglou Bros & Co. O.E.",
+ "category": "Clothing store",
+ "categories": [
+  "Clothing store"
+ ],
+ "address": "Miltiadou 17, Athina 105 60",
+ "address_local": "Μιλτιάδου 17, Αθήνα 105 60",
+ "lat": 37.978557599999995,
+ "lng": 23.728941499999998,
+ "distance_m": 14.9,
+ "rating": 5,
+ "review_count": 2,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5f0a79e3:0x408f560cee0e9a04?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=4652031553630542340",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "f8qfRJHvhehM_j25_ZqDGA",
+  "pano_type_code": 0,
+  "pano_lat": 37.97862150590074,
+  "pano_lng": 23.72886963492348,
+  "heading": 138.41812,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=f8qfRJHvhehM_j25_ZqDGA&cb_client=search.gws-prod.grass&w=360&h=120&yaw=138.41812&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 9.5,
+  "bearing_pano_to_place": 138.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=f8qfRJHvhehM_j25_ZqDGA&heading=138.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 9.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "shops"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 2
+ },
+ "reviews_skipped_reason": "only 2 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNGLVp5d2dnRRAB",
+   "stars": 5,
+   "text": "The best restaurant in Athens!!! We love Jordan very much! Excellent food! If possible we come back!!!",
+   "text_en": "The best restaurant in Athens!!! We love Jordan very much! Excellent food! If possible we come back!!!",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-10-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNGLVp5d2dnRRAB!2m1!1s0x0:0x408f560cee0e9a04!3m1!1s2@1:CIHM0ogKEICAgICF-ZywggE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURCbWRLbUpBEAE",
+   "stars": 5,
+   "text": "Υπεροχα προιοντα στις καλυτερες τιμες!",
+   "text_en": "Excellent products at the best prices!",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-01-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURCbWRLbUpBEAE!2m1!1s0x0:0x408f560cee0e9a04!3m1!1s2@1:CIHM0ogKEICAgIDBmdKmJA%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VJQ0FnSUNGLVp5d2dnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURCbWRLbUpBEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:44.022038+00:00"
+}

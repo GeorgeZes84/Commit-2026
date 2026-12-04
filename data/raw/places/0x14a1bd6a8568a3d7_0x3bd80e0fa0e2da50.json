@@ -1,0 +1,231 @@
+{
+ "feature_id": "0x14a1bd6a8568a3d7:0x3bd80e0fa0e2da50",
+ "place_id": "ChIJ16NohWq9oRQRUNrioA8O2Ds",
+ "cid": "4312212103493769808",
+ "kgmid": "/g/11t72pgchr",
+ "name": "Aioliki odos",
+ "category": "Greek restaurant",
+ "categories": [
+  "Greek restaurant"
+ ],
+ "address": "Aiolou 57, Athina 105 51",
+ "address_local": "Αιόλου 57, Αθήνα 105 51",
+ "lat": 37.978719999999996,
+ "lng": 23.7280417,
+ "distance_m": 93.1,
+ "rating": 4.4,
+ "review_count": 1381,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd6a8568a3d7:0x3bd80e0fa0e2da50?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=4312212103493769808",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "bi7W9kGzVG37pdvoRLD6rQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.978710864754426,
+  "pano_lng": 23.72807172493914,
+  "heading": 291.13138,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bi7W9kGzVG37pdvoRLD6rQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=291.13138&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 2.8,
+  "bearing_pano_to_place": 291.1,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=bi7W9kGzVG37pdvoRLD6rQ&heading=291.1&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 2.8 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant"
+  ]
+ },
+ "found_by": [
+  "restaurants"
+ ],
+ "star_distribution": {
+  "1": 73,
+  "2": 47,
+  "3": 81,
+  "4": 213,
+  "5": 967
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214S1pHMW5TVEZPV2tGaVV6TjZOemhyWTFoc2QyYxAB",
+   "stars": 1,
+   "text": "Very disappointing experience. The waiter was extremely rude and disrespectful, making us feel unwelcome from the beginning. The food was clearly not fresh, especially the salad, which is one of the country’s signature dishes. I expected much better quality and service. I would not recommend this restaurant and will not be returning.",
+   "text_en": "Very disappointing experience. The waiter was extremely rude and disrespectful, making us feel unwelcome from the beginning. The food was clearly not fresh, especially the salad, which is one of the country’s signature dishes. I expected much better quality and service. I would not recommend this restaurant and will not be returning.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214S1pHMW5TVEZPV2tGaVV6TjZOemhyWTFoc2QyYxAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOmxKZG1nSTFOWkFiUzN6NzhrY1hsd2c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for taking the time to share your feedback with us. We are deeply sorry to hear that your visit did not live up to your expectations. We take immense pride in our cuisine, using only the finest, freshest local ingredients and traditional recipes to ensure that the rich heritage of our country comes through in every single dish. Providing warm, welcoming service is an absolute priority for our team. We would greatly appreciate it if you could share a few more details about what happened during your visit. Understanding the specifics will help us address the situation directly with our team. We hope to have the opportunity to welcome you back in the future for the exceptional dining experience we strive to deliver.",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGWFRrbDRhSEJJU1U4eVlsZHZUMUE1WVZCMGVsRRAB",
+   "stars": 1,
+   "text": "I was very disappointed with my experience at this restaurant. The food quality was poor, and the salad was not fresh and tasted very low quality. On top of that, the waiter was rude and unprofessional, which made the experience even worse. I expected much better service and food. Unfortunately, I cannot recommend this restaurant.",
+   "text_en": "I was very disappointed with my experience at this restaurant. The food quality was poor, and the salad was not fresh and tasted very low quality. On top of that, the waiter was rude and unprofessional, which made the experience even worse. I expected much better service and food. Unfortunately, I cannot recommend this restaurant.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGWFRrbDRhSEJJU1U4eVlsZHZUMUE1WVZCMGVsRRAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOjFXTkl4aHBISU8yYldvT1A5YVB0elE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for sharing your review with us. Our passion is offering authentic, high-quality cuisine crafted from the freshest, premium ingredients to honor our tradition in every plate. Had we known you were dissatisfied with your meal, we would have gladly replaced it on the spot with another dish more to your taste. Delivering hospitable and attentive service is paramount to us. We hope to have the chance to welcome you back and provide you with the genuine experience we aim for every day.",
+    "date_relative": "4 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xCVWIyZExSa1JaU0ZsTU9GSTBaMFpMVGtkTE1XYxAB",
+   "stars": 1,
+   "text": "I went out fora meal with my wife but unfottunately it was a. Disappointment the servis was average and in the end we didnot get a respect for a bill though they did give us some yogurt as a sweet treat",
+   "text_en": "I went out fora meal with my wife but unfottunately it was a. Disappointment the servis was average and in the end we didnot get a respect for a bill though they did give us some yogurt as a sweet treat",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-09-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xCVWIyZExSa1JaU0ZsTU9GSTBaMFpMVGtkTE1XYxAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOlBUb2dLRkRZSFlMOFI0Z0ZLTkdLMWc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWMFptRmFlV2QxVUVaWVRYcDROVFpuTVdSb1VsRRAB",
+   "stars": 1,
+   "text": "We had a very disappointing experience at Aioliki Odos. We specifically ordered a variety platter as a starter, followed by main courses (octopus, chicken souvlaki, and gyros). Despite this, they brought out the main dish (the octopus) before the starters were even served. When we pointed this out, the waiter started shouting at the kitchen staff in Greek, only to bring the same octopus back a minute later anyway.\n​The most insulting part was the waiter’s attitude. When paying, he nonchalantly said, 'I understand, first starters then main course.' If you actually understood how service works, you wouldn't have messed it up twice. It’s clear they just don't care and want to push the food out as fast as possible to flip the table.\n​To top it off, they took advantage of my father’s good mood. The waiter added a 5% tip himself and then overcharged us even further. The bill was €80.50, but they ended up charging €90.00. They use 'friendly' loud behavior ('I love this guy!') as a smokescreen to scam tourists who aren't paying close attention to the receipt.\n​The food was mediocre at best—the gyros looked like cheap frozen meat and the chicken was dry. Avoid this place if you want honest service and decent food. There are plenty of better, more honest places in Athens",
+   "text_en": "We had a very disappointing experience at Aioliki Odos. We specifically ordered a variety platter as a starter, followed by main courses (octopus, chicken souvlaki, and gyros). Despite this, they brought out the main dish (the octopus) before the starters were even served. When we pointed this out, the waiter started shouting at the kitchen staff in Greek, only to bring the same octopus back a minute later anyway.\n​The most insulting part was the waiter’s attitude. When paying, he nonchalantly said, 'I understand, first starters then main course.' If you actually understood how service works, you wouldn't have messed it up twice. It’s clear they just don't care and want to push the food out as fast as possible to flip the table.\n​To top it off, they took advantage of my father’s good mood. The waiter added a 5% tip himself and then overcharged us even further. The bill was €80.50, but they ended up charging €90.00. They use 'friendly' loud behavior ('I love this guy!') as a smokescreen to scam tourists who aren't paying close attention to the receipt.\n​The food was mediocre at best—the gyros looked like cheap frozen meat and the chicken was dry. Avoid this place if you want honest service and decent food. There are plenty of better, more honest places in Athens",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWMFptRmFlV2QxVUVaWVRYcDROVFpuTVdSb1VsRRAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOlV0ZmFaeWd1UEZYTXp4NTZnMWRoUlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GT1NrSmFiSGhoVDJ4VGFFVnRYMjVCVVVKRU0xRRAB",
+   "stars": 1,
+   "text": "One of their staff told us to come 8am for breakfast, then we went, but the other staff was rude and told us \"we need 30 minutes to prepare!, so went a restaurant just opposite which was excellent.",
+   "text_en": "One of their staff told us to come 8am for breakfast, then we went, but the other staff was rude and told us \"we need 30 minutes to prepare!, so went a restaurant just opposite which was excellent.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21GT1NrSmFiSGhoVDJ4VGFFVnRYMjVCVVVKRU0xRRAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOmFOSkJabHhhT2xTaEVtX25BUUJEM1E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTmJGaDVXVGx5WDAxUWMxVk9TemR0TUZGTU9VRRAB",
+   "stars": 4,
+   "text": "Had a lovely dinner! We were a group of about seven people. Our server, Hristos, was very friendly, patient, very informative, and extremely accommodating!\nThe food was overall good. My steak was cooked perfection, rare! However, some other dishes like the chicken Gyro was not something to ride home about, and the beef patties were a little over spiced. Nobody complained about the rest of the dishes.  All I can say is that our Waiter made a huge difference due to his attentiveness and ensuring that we had a good time!\nThank you Hristo!",
+   "text_en": "Had a lovely dinner! We were a group of about seven people. Our server, Hristos, was very friendly, patient, very informative, and extremely accommodating!\nThe food was overall good. My steak was cooked perfection, rare! However, some other dishes like the chicken Gyro was not something to ride home about, and the beef patties were a little over spiced. Nobody complained about the rest of the dishes.  All I can say is that our Waiter made a huge difference due to his attentiveness and ensuring that we had a good time!\nThank you Hristo!",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOTmJGaDVXVGx5WDAxUWMxVk9TemR0TUZGTU9VRRAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOjNNbFh5WTlyX01Qc1VOSzdtMFFMOUE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5aFptOVpOV0o1VURFMVRsbHhVa3BoUlVkZmNtYxAB",
+   "stars": 5,
+   "text": "Amazing experience! The steak was absolutely outstanding, perfectly cooked, incredibly tender, juicy and full of flavor. Definitely one of the best steaks I’ve had and something I would highly recommend.\n\nThe service was also exceptional. Special thanks to Tomas and Chris, who were incredibly attentive, friendly and professional. They really made us feel welcome and made sure everything was perfect throughout the evening.\n\nGreat food, amazing atmosphere and spectacular service. Highly recommended, especially for the steak!",
+   "text_en": "Amazing experience! The steak was absolutely outstanding, perfectly cooked, incredibly tender, juicy and full of flavor. Definitely one of the best steaks I’ve had and something I would highly recommend.\n\nThe service was also exceptional. Special thanks to Tomas and Chris, who were incredibly attentive, friendly and professional. They really made us feel welcome and made sure everything was perfect throughout the evening.\n\nGreat food, amazing atmosphere and spectacular service. Highly recommended, especially for the steak!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5aFptOVpOV0o1VURFMVRsbHhVa3BoUlVkZmNtYxAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOk9hZm9ZNWJ5UDE1TllxUkphRUdfcmc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for this glowing review! We are thrilled to hear that the steak hit the mark for you and that Tomas and Chris took such great care of your evening. We appreciate your recommendation and can't wait to have you back for another great meal!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tOcVNESnRURTUyVlcxVE1EVlZZV1ZCVFU5WVVuYxAB",
+   "stars": 5,
+   "text": "We stopped by just for a drink, but the athmosphere was very nice there. As we can see other people’s dishes - looked perfect and tasty. Maybe next time we’ll try the food too.",
+   "text_en": "We stopped by just for a drink, but the athmosphere was very nice there. As we can see other people’s dishes - looked perfect and tasty. Maybe next time we’ll try the food too.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tOcVNESnRURTUyVlcxVE1EVlZZV1ZCVFU5WVVuYxAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOkNqSDJtTE52VW1TMDVVYWVBTU9YUnc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for stopping by and for your kind words! We are thrilled that you enjoyed the atmosphere. Next time you visit, we would love to welcome you for a full meal so you can try our dishes for yourself. See you soon!",
+    "date_relative": "7 hours ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21nd1RrMVlTVFZCTm1SaE1HcFpRbkZEWVdGdVlsRRAB",
+   "stars": 3,
+   "text": "The food was overall okay.   The saganaki had a heavy coating of flour and needed some seasoning on top.  It tasted more like it was deep fried rather than pan fried or grilled.  The vegan moussaka was tasty.\n\nThe staff wasn’t overly helpful or friendly, but provided decent service.  They congregated and waited around chatting or vaping, instead of checking on the customers.  I had to wait a long while for someone to notice that I was trying to get my bill to pay.  The owner or manager had to come out and tell the workers to make sure the tables and chairs were lined up straight because they were just standing around doing nothing.  It wasn’t pleasant to see this exchange, as it made me feel bad for the workers as I watched them scramble to fix the chairs.",
+   "text_en": "The food was overall okay.   The saganaki had a heavy coating of flour and needed some seasoning on top.  It tasted more like it was deep fried rather than pan fried or grilled.  The vegan moussaka was tasty.\n\nThe staff wasn’t overly helpful or friendly, but provided decent service.  They congregated and waited around chatting or vaping, instead of checking on the customers.  I had to wait a long while for someone to notice that I was trying to get my bill to pay.  The owner or manager had to come out and tell the workers to make sure the tables and chairs were lined up straight because they were just standing around doing nothing.  It wasn’t pleasant to see this exchange, as it made me feel bad for the workers as I watched them scramble to fix the chairs.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21nd1RrMVlTVFZCTm1SaE1HcFpRbkZEWVdGdVlsRRAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOmgwTk1YSTVBNmRhMGpZQnFDYWFuYlE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Good morning! Thank you for visiting our restaurant. We are delighted to hear that you enjoyed some of our dishes. We also appreciate your feedback and suggestions, as we take them very seriously. We remain at your disposal for any other information.",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taWmRuSnpXVzAxTjFGT1NtRnVPSHBmYm14V1ZtYxAB",
+   "stars": 5,
+   "text": "We discovered this place by chance after seeing the beautiful sizzling plates on other tables and noticing the amazing atmosphere. We immediately said we had to come back the next day — and we are so happy we did!\n\nEverything was absolutely perfect. We had the appetizer platter for two people, and I can highly recommend it. The food was incredibly delicious, from the salads and starters to the different main dishes we tried. We also noticed that many guests were ordering traditional cooked dishes like moussaka, which looked fantastic as well.\n\nThe staff was extremely friendly, attentive, and welcoming. Every small or big request was handled with kindness and professionalism. The restaurant itself is very clean, beautifully designed, and the Italian music in the background created such a lovely atmosphere.\n\nService, presentation, food — simply top quality. The restaurant is well visited, which says a lot, but you can still comfortably get a table.\n\nFrom me, this place deserves the highest possible rating. I can truly recommend it to everyone!",
+   "text_en": "We discovered this place by chance after seeing the beautiful sizzling plates on other tables and noticing the amazing atmosphere. We immediately said we had to come back the next day — and we are so happy we did!\n\nEverything was absolutely perfect. We had the appetizer platter for two people, and I can highly recommend it. The food was incredibly delicious, from the salads and starters to the different main dishes we tried. We also noticed that many guests were ordering traditional cooked dishes like moussaka, which looked fantastic as well.\n\nThe staff was extremely friendly, attentive, and welcoming. Every small or big request was handled with kindness and professionalism. The restaurant itself is very clean, beautifully designed, and the Italian music in the background created such a lovely atmosphere.\n\nService, presentation, food — simply top quality. The restaurant is well visited, which says a lot, but you can still comfortably get a table.\n\nFrom me, this place deserves the highest possible rating. I can truly recommend it to everyone!",
+   "language": "en",
+   "date_relative": "6 months ago",
+   "date": "2026-05-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taWmRuSnpXVzAxTjFGT1NtRnVPSHBmYm14V1ZtYxAB!2m1!1s0x0:0x3bd80e0fa0e2da50!3m1!1s2@1:CAIQACodChtycF9oOkZZdnJzWW01N1FOSmFuOHpfbmxWVmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT214S1pHMW5TVEZPV2tGaVV6TjZOemhyWTFoc2QyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pGWFRrbDRhSEJJU1U4eVlsZHZUMUE1WVZCMGVsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xCVWIyZExSa1JaU0ZsTU9GSTBaMFpMVGtkTE1XYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xWMFptRmFlV2QxVUVaWVRYcDROVFpuTVdSb1VsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21GT1NrSmFiSGhoVDJ4VGFFVnRYMjVCVVVKRU0xRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2pOTmJGaDVXVGx5WDAxUWMxVk9TemR0TUZGTU9VRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5aFptOVpOV0o1VURFMVRsbHhVa3BoUlVkZmNtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tOcVNESnRURTUyVlcxVE1EVlZZV1ZCVFU5WVVuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21nd1RrMVlTVFZCTm1SaE1HcFpRbkZEWVdGdVlsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2taWmRuSnpXVzAxTjFGT1NtRnVPSHBmYm14V1ZtYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.414802+00:00"
+}

@@ -1,0 +1,134 @@
+{
+ "feature_id": "0x14a1bd3c9f9fd2ad:0xd95e9ba55efd40ba",
+ "place_id": "ChIJrdKfnzy9oRQRukD9XqWbXtk",
+ "cid": "15663127688606728378",
+ "kgmid": "/g/11_0d6jgjm",
+ "name": "Acropolis View Apartment in the Heart of Monastiraki - One-Bedroom Apartment",
+ "category": "Apartment",
+ "categories": [
+  "Apartment",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9782906,
+ "lng": 23.729150699999998,
+ "distance_m": 36.4,
+ "rating": 4.8333335,
+ "review_count": 12,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c9f9fd2ad:0xd95e9ba55efd40ba?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=15663127688606728378",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "R6ysIDr9bL5KYZk8EoXZ9Q",
+  "pano_type_code": 0,
+  "pano_lat": 37.97834960254349,
+  "pano_lng": 23.72919322939321,
+  "heading": 209.56947,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=R6ysIDr9bL5KYZk8EoXZ9Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=209.56947&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.5,
+  "bearing_pano_to_place": 209.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R6ysIDr9bL5KYZk8EoXZ9Q&heading=209.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 7.5 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: apartment,vacation"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 12 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VKYkh5Wm5ZOUxtYzRRRRAB",
+   "stars": null,
+   "text": "😊: Hot tub and view from massive terrace is lovely.  Complimentary drinks/snacks is a nice touch. Apartment is clean..\n😢: Must pass through a small shopping mall which is closed at night to get to stairs/lift to apartment. There was a lot of mosquitoes in apartment, which disturbed my sleep and unfortunately resulted in me cutting short my stay. Small living area, tv perpendicular to couch, no lamps or soft lighting in kitchen/living area..",
+   "text_en": "😊: Hot tub and view from massive terrace is lovely.  Complimentary drinks/snacks is a nice touch. Apartment is clean..\n😢: Must pass through a small shopping mall which is closed at night to get to stairs/lift to apartment. There was a lot of mosquitoes in apartment, which disturbed my sleep and unfortunately resulted in me cutting short my stay. Small living area, tv perpendicular to couch, no lamps or soft lighting in kitchen/living area..",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-01-02",
+   "url": "https://www.booking.com/hotel/gr/acropolis-view-apartment-athena1.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-5792985_review-5117250789&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-5792985_grp-1_gendate-20261128&tab=4&rid=5117250789",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VPYkhyZWFGbm82d29RRRAB",
+   "stars": null,
+   "text": "😊: Everything from start to finish the communication was excellent.  The little touches in the apartment added to the experience.  Thank you....\n😢: Nothing it was ideal.",
+   "text_en": "😊: Everything from start to finish the communication was excellent.  The little touches in the apartment added to the experience.  Thank you....\n😢: Nothing it was ideal.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-11-18",
+   "url": "https://www.booking.com/hotel/gr/acropolis-view-apartment-athena1.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-5792985_review-5104879880&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-5792985_grp-1_gendate-20261128&tab=4&rid=5104879880",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VPYnU2YjdVdF9iTWRREAE",
+   "stars": null,
+   "text": "😊: Beautiful view! Privacy.\n😢: None.",
+   "text_en": "😊: Beautiful view! Privacy.\n😢: None.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-03-18",
+   "url": "https://www.booking.com/hotel/gr/acropolis-view-apartment-athena1.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-5792985_review-4240903861&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-5792985_grp-1_gendate-20261128&tab=4&rid=4240903861",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VNTEp1c1RHaWZQcVRnEAE",
+   "stars": null,
+   "text": "Best of athens!<br>#128578; Beautiful view! Privacy<br>#128577; None",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-03-18",
+   "url": "https://www.freecancellations.com/search/F2cjQQEGHCUHV1BVXlkEEggLD08wTVxK?lat=37.97829&lng=23.72915&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJYkpzLURwb0ltMm1BRRAB",
+   "stars": null,
+   "text": "Exceptional",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-01-06",
+   "url": "https://www.freecancellations.com/search/F2cjQQEGHCUHV1BVXlkEEggLD08wTVxK?lat=37.97829&lng=23.72915&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VKYkh5Wm5ZOUxtYzRRRRAB",
+   "ChdDSUhNMG9nS0VPYkhyZWFGbm82d29RRRAB",
+   "ChZDSUhNMG9nS0VPYnU2YjdVdF9iTWRREAE",
+   "ChZDSUhNMG9nS0VNTEp1c1RHaWZQcVRnEAE",
+   "ChdDSUhNMG9nS0VJYkpzLURwb0ltMm1BRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:32:02.893162+00:00"
+}

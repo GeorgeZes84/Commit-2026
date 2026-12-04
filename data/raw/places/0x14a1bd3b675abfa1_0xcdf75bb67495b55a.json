@@ -1,0 +1,44 @@
+{
+ "feature_id": "0x14a1bd3b675abfa1:0xcdf75bb67495b55a",
+ "place_id": "ChIJob9aZzu9oRQRWrWVdLZb980",
+ "cid": "14841431936220902746",
+ "kgmid": "/g/11_0mzrn50",
+ "name": "Athens Horizon Acropolis Views Apartment - Property Details",
+ "category": "Lodging",
+ "categories": [
+  "Lodging",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.978809399999996,
+ "lng": 23.7291107,
+ "distance_m": 21.7,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b675abfa1:0xcdf75bb67495b55a?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=14841431936220902746",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:30:58.764079+00:00"
+}

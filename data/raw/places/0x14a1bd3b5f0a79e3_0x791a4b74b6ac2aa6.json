@@ -1,0 +1,220 @@
+{
+ "feature_id": "0x14a1bd3b5f0a79e3:0x791a4b74b6ac2aa6",
+ "place_id": "ChIJ43kKXzu9oRQRpiqstnRLGnk",
+ "cid": "8726370192636783270",
+ "kgmid": "/g/11xggkljp",
+ "name": "Klironomos, Athanasios, - Andreas Klironomos O.E.",
+ "category": "Sewing shop",
+ "categories": [
+  "Sewing shop"
+ ],
+ "address": "Miltiadou 17, Athina 105 60",
+ "address_local": "Μιλτιάδου 17, Αθήνα 105 60",
+ "lat": 37.9785957,
+ "lng": 23.7289225,
+ "distance_m": 15.3,
+ "rating": 4.8,
+ "review_count": 193,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5f0a79e3:0x791a4b74b6ac2aa6?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8726370192636783270",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "f8qfRJHvhehM_j25_ZqDGA",
+  "pano_type_code": 0,
+  "pano_lat": 37.97862150590074,
+  "pano_lng": 23.72886963492348,
+  "heading": 121.74569,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=f8qfRJHvhehM_j25_ZqDGA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=121.74569&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.5,
+  "bearing_pano_to_place": 121.8,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=f8qfRJHvhehM_j25_ZqDGA&heading=121.7&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: shop"
+  ]
+ },
+ "found_by": [
+  "shops",
+  "fabric store"
+ ],
+ "star_distribution": {
+  "1": 2,
+  "2": 2,
+  "3": 5,
+  "4": 24,
+  "5": 160
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURvdzRmRWtnRRAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 years ago",
+   "date": "2019-03-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURvdzRmRWtnRRAB!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CIHM0ogKEICAgIDow4fEkgE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNvamVQT01BEAE",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "7 years ago",
+   "date": "2019-02-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNvamVQT01BEAE!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CIHM0ogKEICAgICojePOMA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGWFRXTXhjSGwzWjFSWVNWSTVaVnB4WkZWV2JtYxAB",
+   "stars": 2,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "Edited a month ago",
+   "date": "2026-10-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGWFRXTXhjSGwzWjFSWVNWSTVaVnB4WkZWV2JtYxAB!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CAIQACodChtycF9oOkFXTWMxcHl3Z1RYSVI5ZVpxZFVWbmc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURDdVlPbkd3EAE",
+   "stars": 2,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "6 years ago",
+   "date": "2020-10-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURDdVlPbkd3EAE!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CIHM0ogKEICAgIDCuYOnGw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNPc0piZ2l3RRAB",
+   "stars": 3,
+   "text": "Μεγάλη ποικιλία σε είδη ραπτικής και καλές τιμές.",
+   "text_en": "Large variety of sewing items and good prices.",
+   "language": "el",
+   "date_relative": "4 years ago",
+   "date": "2022-05-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNPc0piZ2l3RRAB!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CIHM0ogKEICAgICOsJbgiwE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNPcHFERll3EAE",
+   "stars": 5,
+   "text": "I cannot say enough of good things about Klironomos! My fiancé and I stopped by last week while we were in Athens, and Raffaella helped me pick lace that will be used in my wedding gown next year. She was patient and fun, and was such a big help in picking what I needed! I know I'll look great on the big day thanks to her! You all made our visit to Athens very special! Efharisto! :-)",
+   "text_en": "I cannot say enough of good things about Klironomos! My fiancé and I stopped by last week while we were in Athens, and Raffaella helped me pick lace that will be used in my wedding gown next year. She was patient and fun, and was such a big help in picking what I needed! I know I'll look great on the big day thanks to her! You all made our visit to Athens very special! Efharisto! :-)",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-06-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNPcHFERll3EAE!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CIHM0ogKEICAgICOpqDFYw%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKc2JteG5lbTFvTTIxRGFIWldYelZ3UlRoSmJGRRAB",
+   "stars": 5,
+   "text": "Unbelievable variety!",
+   "text_en": "Unbelievable variety!",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pKc2JteG5lbTFvTTIxRGFIWldYelZ3UlRoSmJGRRAB!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CAIQACodChtycF9oOjJsbmxnem1oM21DaHZWXzVwRThJbFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNJdWJ2YUZ3EAE",
+   "stars": 5,
+   "text": "A street full of strings and knitting accessories",
+   "text_en": "A street full of strings and knitting accessories",
+   "language": "en",
+   "date_relative": "8 years ago",
+   "date": "2018-11-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNJdWJ2YUZ3EAE!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CIHM0ogKEICAgICIubvaFw%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN3LXVHS3pnRRAB",
+   "stars": 5,
+   "text": "Excellent service! Nice people!!",
+   "text_en": "Excellent service! Nice people!!",
+   "language": "en",
+   "date_relative": "8 years ago",
+   "date": "2018-04-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN3LXVHS3pnRRAB!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CIHM0ogKEICAgICw-uGKzgE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwQ1JIcDViRVpvTjJWelNIRXhUbFl6TFhoclUyYxAB",
+   "stars": 5,
+   "text": "Great products",
+   "text_en": "Great products",
+   "language": "en",
+   "date_relative": "11 months ago",
+   "date": "2025-12-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xwQ1JIcDViRVpvTjJWelNIRXhUbFl6TFhoclUyYxAB!2m1!1s0x0:0x791a4b74b6ac2aa6!3m1!1s2@1:CAIQACodChtycF9oOlpCRHp5bEZoN2VzSHExTlYzLXhrU2c%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much 🙌🏽",
+    "date_relative": "11 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChdDSUhNMG9nS0VJQ0FnSURvdzRmRWtnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNvamVQT01BEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tGWFRXTXhjSGwzWjFSWVNWSTVaVnB4WkZWV2JtYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURDdVlPbkd3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNPc0piZ2l3RRAB"
+  ],
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNPcHFERll3EAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pKc2JteG5lbTFvTTIxRGFIWldYelZ3UlRoSmJGRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNJdWJ2YUZ3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUN3LXVHS3pnRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xwQ1JIcDViRVpvTjJWelNIRXhUbFl6TFhoclUyYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.354369+00:00"
+}

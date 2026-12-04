@@ -1,0 +1,229 @@
+{
+ "feature_id": "0x14a1bdc1a0fb31bd:0xebf85a1ae92d0a06",
+ "place_id": "ChIJvTH7oMG9oRQRBgot6Rpa-Os",
+ "cid": "17003439464765000198",
+ "kgmid": "/g/11h0ylkccx",
+ "name": "Folk.",
+ "category": "Coffee shop",
+ "categories": [
+  "Coffee shop",
+  "Restaurant"
+ ],
+ "address": "Vissis 2, Athina 105 51",
+ "address_local": "Βύσσης 2, Αθήνα 105 51",
+ "lat": 37.9788034,
+ "lng": 23.727986599999998,
+ "distance_m": 99.4,
+ "rating": 4.4,
+ "review_count": 1265,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdc1a0fb31bd:0xebf85a1ae92d0a06?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=17003439464765000198",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "N2xT3KhZ5EJBMRJ3wjOqsg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97874754532788,
+  "pano_lng": 23.727964132297767,
+  "heading": 17.568989,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N2xT3KhZ5EJBMRJ3wjOqsg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=17.568989&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.5,
+  "bearing_pano_to_place": 17.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=N2xT3KhZ5EJBMRJ3wjOqsg&heading=17.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 6.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,coffee,shop"
+  ]
+ },
+ "found_by": [
+  "coffee shop"
+ ],
+ "star_distribution": {
+  "1": 62,
+  "2": 42,
+  "3": 65,
+  "4": 210,
+  "5": 886
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5RWVGTllXRjlHYVdGb01DMVZXVWhCWW5Wb2NFRRAB",
+   "stars": 1,
+   "text": "Aesthetics are nice but the food was stale. I ordered avacado toast with salmon. The salmon was stale and bad. My stomach got upset. Bad food. Atmosphere is nice tho",
+   "text_en": "Aesthetics are nice but the food was stale. I ordered avacado toast with salmon. The salmon was stale and bad. My stomach got upset. Bad food. Atmosphere is nice tho",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-09-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5RWVGTllXRjlHYVdGb01DMVZXVWhCWW5Wb2NFRRAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CAIQACodChtycF9oOk9EeFNYWF9GaWFoMC1VWUhBYnVocEE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your feedback. However, it is possible that something else may have affected your stomach, as all our dishes are prepared daily using fresh, strictly inspected ingredients to ensure the highest quality and safety. In any case, we would love to welcome you back to try other items from our menu that we are confident you will enjoy much more.",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pSQmNsaGljRzlpUkhCeFZreG9OV3AwYjBoMlpGRRAB",
+   "stars": 1,
+   "text": "One star because of the terrible attitude of the server. We came with a small dog and first she looked at the dog weirdly. When we asked her what the issue is and if she doesn’t like dogs, she replied that it is awkward (I assume the fact that the dog was sitting on the wooden chair). We got two cappuccinos. One was very good, the other was almost cold. We kindly asked for another one that is properly made. They brought a second one, that by the looks of it was the same coffee that was stirred and reheated as it didn’t have the proper foam. This was not the issue but the fact that the coffee didn’t taste like coffee anymore- it tasted like milk only, as i assume that they just added hot milk. When we asked about it and told them the coffee is terrible and doesn’t taste like coffee, they were convincing me that they made a new cup and refused to take it back. As the “coffee” was undrinkable, we left it and didn’t drink it. The waitress came for us to pay after we waited for 20 minutes for the bill and i had to ask three times for it. She didn’t even mention the coffee and charged us, with no apology or acknowledgement of the fact that the coffee was left as they brought it. Terrible service. Will never be coming back again",
+   "text_en": "One star because of the terrible attitude of the server. We came with a small dog and first she looked at the dog weirdly. When we asked her what the issue is and if she doesn’t like dogs, she replied that it is awkward (I assume the fact that the dog was sitting on the wooden chair). We got two cappuccinos. One was very good, the other was almost cold. We kindly asked for another one that is properly made. They brought a second one, that by the looks of it was the same coffee that was stirred and reheated as it didn’t have the proper foam. This was not the issue but the fact that the coffee didn’t taste like coffee anymore- it tasted like milk only, as i assume that they just added hot milk. When we asked about it and told them the coffee is terrible and doesn’t taste like coffee, they were convincing me that they made a new cup and refused to take it back. As the “coffee” was undrinkable, we left it and didn’t drink it. The waitress came for us to pay after we waited for 20 minutes for the bill and i had to ask three times for it. She didn’t even mention the coffee and charged us, with no apology or acknowledgement of the fact that the coffee was left as they brought it. Terrible service. Will never be coming back again",
+   "language": "en",
+   "date_relative": "9 months ago",
+   "date": "2026-02-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pSQmNsaGljRzlpUkhCeFZreG9OV3AwYjBoMlpGRRAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CAIQACodChtycF9oOjRBclhicG9iRHBxVkxoNWp0b0h2ZFE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1cUxLVWJnEAE",
+   "stars": 1,
+   "text": "First off, the restaurant looks fab decor wise which I think is what enticed my boyfriend.\n\nHowever, once seated, my experience was incredibly disappointing - it was awful from start to finish. We waited more than 20 minutes for our drinks orders alone to be taken, meaning someone that came in after us had not only ordered and received their drinks, but also their food before we’d even spoken to the waiter! Coffee was lukewarm but otherwise tasted fine.\n\nFood was absolutely awful. I eat pretty much anything but it really was bad- an entirely cold eggs benedict with something that definitely wasn’t a hollandaise sauce (also cold but this is seemingly deliberate.) the muffin was saturated in oil and I’m not even sure what the ham was, but it just wasn’t good. Every element was just wrong. I’m really not one to complain so I didn’t say anything and chose to just not eat it and pay. I wasn’t asked why 95% remained on my plate (I was actually grateful for this, but just found it a little odd.)\n\nFrom my experience, I really wouldn’t recommend, but maybe it was just an off morning. There are much better places within a minutes walk.",
+   "text_en": "First off, the restaurant looks fab decor wise which I think is what enticed my boyfriend.\n\nHowever, once seated, my experience was incredibly disappointing - it was awful from start to finish. We waited more than 20 minutes for our drinks orders alone to be taken, meaning someone that came in after us had not only ordered and received their drinks, but also their food before we’d even spoken to the waiter! Coffee was lukewarm but otherwise tasted fine.\n\nFood was absolutely awful. I eat pretty much anything but it really was bad- an entirely cold eggs benedict with something that definitely wasn’t a hollandaise sauce (also cold but this is seemingly deliberate.) the muffin was saturated in oil and I’m not even sure what the ham was, but it just wasn’t good. Every element was just wrong. I’m really not one to complain so I didn’t say anything and chose to just not eat it and pay. I wasn’t asked why 95% remained on my plate (I was actually grateful for this, but just found it a little odd.)\n\nFrom my experience, I really wouldn’t recommend, but maybe it was just an off morning. There are much better places within a minutes walk.",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-08-12",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR1cUxLVWJnEAE!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CIHM0ogKEICAgIDuqLKUbg%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OSWJHNXRhV3BKYzBvd2ExOXFhM2RIV1U0MmVsRRAB",
+   "stars": 1,
+   "text": "A fly came out from under the greens on my plate. Since it was at the very bottom, it was clear that it hadn’t fallen in afterward but was already in the greens. There was also a piece of rotten lettuce among them.\n\nWhen I raised this, the owner insisted—quite persistently and in a rather manipulative way—that the fly must have fallen in from outside because it’s spring, and no effort was made to compansate for the situation.\n\nAlso, if you sit outside toward the church side, it’s unfortunately very difficult to get the attention of a waiter.\n\nI visited because the place was highly recommended, but I was disappointed. The brioche bread wasn’t fresh either.",
+   "text_en": "A fly came out from under the greens on my plate. Since it was at the very bottom, it was clear that it hadn’t fallen in afterward but was already in the greens. There was also a piece of rotten lettuce among them.\n\nWhen I raised this, the owner insisted—quite persistently and in a rather manipulative way—that the fly must have fallen in from outside because it’s spring, and no effort was made to compansate for the situation.\n\nAlso, if you sit outside toward the church side, it’s unfortunately very difficult to get the attention of a waiter.\n\nI visited because the place was highly recommended, but I was disappointed. The brioche bread wasn’t fresh either.",
+   "language": "en",
+   "date_relative": "7 months ago",
+   "date": "2026-04-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OSWJHNXRhV3BKYzBvd2ExOXFhM2RIV1U0MmVsRRAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CAIQACodChtycF9oOmNIbG5taWpJc0owa19qa3dHWU42elE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN1dTZpcXVnRRAB",
+   "stars": 1,
+   "text": "Went there for brunch (11am). Eggs benedict were overcoojed and toped with mayo instead of hollandaise. Service was indifferent bordeline anoyed that we were here despite restaurant being nearly empty. It was very slow by any standard. On the bright side the coffee was really good.",
+   "text_en": "Went there for brunch (11am). Eggs benedict were overcoojed and toped with mayo instead of hollandaise. Service was indifferent bordeline anoyed that we were here despite restaurant being nearly empty. It was very slow by any standard. On the bright side the coffee was really good.",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-08-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN1dTZpcXVnRRAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CIHM0ogKEICAgICuu6iqugE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wVk1YSXpVR1o1TmpCelIyTmFORE14VWtWWlVGRRAB",
+   "stars": 5,
+   "text": "Folk is definitely one of the best cafés I visited in Athens. I ordered the scrambled eggs, and they were absolutely delicious—fresh, perfectly cooked, and full of flavor. You can really tell they use high-quality ingredients. The coffee was excellent and paired perfectly with the meal.\n\nThe atmosphere is cozy, stylish, and relaxing, making it a great place to enjoy breakfast or brunch. The staff were welcoming, attentive, and provided excellent service from the moment I arrived.\n\nI highly recommend Folk to anyone visiting Athens, whether you’re a local or a tourist. If you’re looking for a place that serves amazing breakfast, great coffee, and offers a warm atmosphere, this is the place to be. I’ll definitely be coming back on my next visit!",
+   "text_en": "Folk is definitely one of the best cafés I visited in Athens. I ordered the scrambled eggs, and they were absolutely delicious—fresh, perfectly cooked, and full of flavor. You can really tell they use high-quality ingredients. The coffee was excellent and paired perfectly with the meal.\n\nThe atmosphere is cozy, stylish, and relaxing, making it a great place to enjoy breakfast or brunch. The staff were welcoming, attentive, and provided excellent service from the moment I arrived.\n\nI highly recommend Folk to anyone visiting Athens, whether you’re a local or a tourist. If you’re looking for a place that serves amazing breakfast, great coffee, and offers a warm atmosphere, this is the place to be. I’ll definitely be coming back on my next visit!",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wVk1YSXpVR1o1TmpCelIyTmFORE14VWtWWlVGRRAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CAIQACodChtycF9oOmpVMXIzUGZ5NjBzR2NaNDMxUkVZUFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5Mll6Y3hUekpyVERWNWVsTlFVR1J0U0VkbWVWRRAB",
+   "stars": 5,
+   "text": "Both the bruschetta and the cheeseburger were excellent. Specifically, I really liked how they put feta cheese on the bruschetta, adding a uniquely Greek twist to an Italian dish. The cheeseburger was cooked to perfection and had the perfect amount of toppings. The staff was very kind, the prices were reasonable, and the service was very quick. It’s also located in a great neighborhood. I will be back!",
+   "text_en": "Both the bruschetta and the cheeseburger were excellent. Specifically, I really liked how they put feta cheese on the bruschetta, adding a uniquely Greek twist to an Italian dish. The cheeseburger was cooked to perfection and had the perfect amount of toppings. The staff was very kind, the prices were reasonable, and the service was very quick. It’s also located in a great neighborhood. I will be back!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w5Mll6Y3hUekpyVERWNWVsTlFVR1J0U0VkbWVWRRAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CAIQACodChtycF9oOl92YzcxTzJrTDV5elNQUGRtSEdmeVE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your wonderful review! It’s great to know that our staff, service speed, and location made a great impression on you as well. We truly appreciate your kind words and look forward to welcoming you back again soon!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tacVdrSk9ha1JHWTA4MWIzVndVVlk1U1ZsbFlVRRAB",
+   "stars": 2,
+   "text": "It's just less than mediocre. We went there for breakfast because it had decent reviews. For greek standards it's below mediocre. I had the avocado toast. It was a thin slice of bread with avocado. The eggs were nice tho. However, I ordered the greek cured pork with that and, maybe my expectations were wrong, it was just regular cooked ham..I assumed something different. The salad was a disgrace. My partner had the eggs with tomate and feta mousse. The feta mousse was just yoghurt. Maybe a crumble if feta has seen this yoghurt but that's just an assumption. The eggs where watery and not well seasoned.\n\nThe staff was not unfriendly per se but they weren't very welcoming either and the coffee is really expensive. I would not necessarily recommend but it looks nice though.",
+   "text_en": "It's just less than mediocre. We went there for breakfast because it had decent reviews. For greek standards it's below mediocre. I had the avocado toast. It was a thin slice of bread with avocado. The eggs were nice tho. However, I ordered the greek cured pork with that and, maybe my expectations were wrong, it was just regular cooked ham..I assumed something different. The salad was a disgrace. My partner had the eggs with tomate and feta mousse. The feta mousse was just yoghurt. Maybe a crumble if feta has seen this yoghurt but that's just an assumption. The eggs where watery and not well seasoned.\n\nThe staff was not unfriendly per se but they weren't very welcoming either and the coffee is really expensive. I would not necessarily recommend but it looks nice though.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tacVdrSk9ha1JHWTA4MWIzVndVVlk1U1ZsbFlVRRAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CAIQACodChtycF9oOkZqWkJOakRGY081b3VwUVY5SVllYUE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for sharing your feedback. We are truly sorry to hear that your experience fell short of your expectations. We pride ourselves on using quality ingredients, like our local cured pork and traditional feta, so we take your notes about the flavors and textures very seriously. It might be that some of the flavors were simply not to your taste, so it would be our pleasure to welcome you back again. We are confident that other dishes from our menu will win you over!",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25oSWNrNUpVMEV3Ym5kNWRVazNXa1U0VjA0MVNWRRAB",
+   "stars": 5,
+   "text": "Everything about this restaurant is just awesome ❤️ Me and my girlfriend went to brunch there and the service and the food was so good that we were sad that we found this place only at the last day of our stay in Athens. The food was delicious and there’s a big selection. Very enjoyable!",
+   "text_en": "Everything about this restaurant is just awesome ❤️ Me and my girlfriend went to brunch there and the service and the food was so good that we were sad that we found this place only at the last day of our stay in Athens. The food was delicious and there’s a big selection. Very enjoyable!",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25oSWNrNUpVMEV3Ym5kNWRVazNXa1U0VjA0MVNWRRAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CAIQACodChtycF9oOnhIck5JU0Ewbnd5dUk3WkU4V041SVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SRlVWUnFTMUkxY0daaFMyaFBNM2xuVlVKNlRXYxAB",
+   "stars": 5,
+   "text": "10/10! There’s thousands of places to choose to eat around here, but when it comes to breakfast this place is the best we found! Absolutely phenomenal!",
+   "text_en": "10/10! There’s thousands of places to choose to eat around here, but when it comes to breakfast this place is the best we found! Absolutely phenomenal!",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25SRlVWUnFTMUkxY0daaFMyaFBNM2xuVlVKNlRXYxAB!2m1!1s0x0:0xebf85a1ae92d0a06!3m1!1s2@1:CAIQACodChtycF9oOnRFUVRqS1I1cGZhS2hPM3lnVUJ6TWc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for taking the time to leave such a fantastic review. We are delighted to know that our breakfast made such a memorable impression on you among so many great choices in the area. We look forward to welcoming you back on your next visit!",
+    "date_relative": "2 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5RWVGTllXRjlHYVdGb01DMVZXVWhCWW5Wb2NFRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pSQmNsaGljRzlpUkhCeFZreG9OV3AwYjBoMlpGRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUR1cUxLVWJnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT21OSWJHNXRhV3BKYzBvd2ExOXFhM2RIV1U0MmVsRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN1dTZpcXVnRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21wVk1YSXpVR1o1TmpCelIyTmFORE14VWtWWlVGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2w5Mll6Y3hUekpyVERWNWVsTlFVR1J0U0VkbWVWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tacVdrSk9ha1JHWTA4MWIzVndVVlk1U1ZsbFlVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25oSWNrNUpVMEV3Ym5kNWRVazNXa1U0VjA0MVNWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25SRlVWUnFTMUkxY0daaFMyaFBNM2xuVlVKNlRXYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.427542+00:00"
+}

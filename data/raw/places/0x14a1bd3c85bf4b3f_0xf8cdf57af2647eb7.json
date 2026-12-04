@@ -1,0 +1,219 @@
+{
+ "feature_id": "0x14a1bd3c85bf4b3f:0xf8cdf57af2647eb7",
+ "place_id": "ChIJP0u_hTy9oRQRt35k8nr1zfg",
+ "cid": "17928255600033300151",
+ "kgmid": "/g/11b6qjf5rb",
+ "name": "PRIGIPO",
+ "category": "Jewelry store",
+ "categories": [
+  "Jewelry store"
+ ],
+ "address": "Praxitelous 40, Athina 105 61",
+ "address_local": "Πραξιτέλους 40, Αθήνα 105 61",
+ "lat": 37.9792079,
+ "lng": 23.7293923,
+ "distance_m": 70.9,
+ "rating": 4.6,
+ "review_count": 579,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3c85bf4b3f:0xf8cdf57af2647eb7?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=17928255600033300151",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "fcZEU8Nuo7mg04kLrJNuqw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97918008160241,
+  "pano_lng": 23.72931316994233,
+  "heading": 61.45365,
+  "pitch": -1.3674239999999998,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fcZEU8Nuo7mg04kLrJNuqw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=61.45365&pitch=1.3674257&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 7.6,
+  "bearing_pano_to_place": 66.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=fcZEU8Nuo7mg04kLrJNuqw&heading=61.5&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 7.6 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "jewelry store"
+ ],
+ "star_distribution": {
+  "1": 29,
+  "2": 11,
+  "3": 19,
+  "4": 54,
+  "5": 466
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNHMXF1NWN3EAE",
+   "stars": 1,
+   "text": "I don't generally write reviews, let alone negative ones. But after going through other reviews and seeing the attitude of the person replying to other negative comments, I just felt the urge to tell you, Prigipo, how very very sorry I am that I bought those earrings which I never ever wore, because the day I tried to put them on, that part on the picture broke. I passed by your shop-, pre lock-down- and asked if I can bring it for repair and you said \"yes, of course, no problem, as it is probably a  defective product and it should not break so easily, but anyway bring it, it's not such a big deal and it is free to repair\" When I managed to take the earrings to the shop- a year later, due to covid restrictions and pregnancy that did not allow me to go out- the staff told me with attitude that  it would cost 14 euros to fix it  (when the new ones cost 22euros) and they said that it's rusted (!) - very weird since I NEVER wore it and never used it-so this complicates things ! nothing but LOL. keep up the good work and replying with irony to your clients! bye bye!  for evah :)",
+   "text_en": "I don't generally write reviews, let alone negative ones. But after going through other reviews and seeing the attitude of the person replying to other negative comments, I just felt the urge to tell you, Prigipo, how very very sorry I am that I bought those earrings which I never ever wore, because the day I tried to put them on, that part on the picture broke. I passed by your shop-, pre lock-down- and asked if I can bring it for repair and you said \"yes, of course, no problem, as it is probably a  defective product and it should not break so easily, but anyway bring it, it's not such a big deal and it is free to repair\" When I managed to take the earrings to the shop- a year later, due to covid restrictions and pregnancy that did not allow me to go out- the staff told me with attitude that  it would cost 14 euros to fix it  (when the new ones cost 22euros) and they said that it's rusted (!) - very weird since I NEVER wore it and never used it-so this complicates things ! nothing but LOL. keep up the good work and replying with irony to your clients! bye bye!  for evah :)",
+   "language": "en",
+   "date_relative": "5 years ago",
+   "date": "2021-10-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNHMXF1NWN3EAE!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CIHM0ogKEICAgICG1qu5cw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WNFpUQlZYMEZhT1VKQ2JXWkdjV3h0VGxJNGNtYxAB",
+   "stars": 1,
+   "text": "Τα σχέδια του ΠΡΙΓΚΙΠΩ έχουν μια καλλιτεχνική προσέγγιση και ξεχωρίζουν αισθητικά, όμως οι τιμές στα χρυσά κοσμήματα είναι, κατά τη γνώμη μου, υπερβολικές. Η τιμολόγηση δεν ανταποκρίνεται στην ποσότητα ή στην αξία του υλικού, ούτε αντικατοπτρίζει κάτι ιδιαίτερο στην ποιότητα κατασκευής.\n\nΜπορεί κανείς να βρει εξίσου (ή και πιο) ποιοτικά χρυσά κοσμήματα σε καθιερωμένα κοσμηματοπωλεία, σε πολύ πιο λογικές τιμές. Εδώ φαίνεται να πληρώνει κανείς περισσότερο το brand και την ιδέα, παρά το ίδιο το κόσμημα.\n\nΚαταλαβαίνω την αξία του σχεδιασμού και του χειροποίητου, αλλά θεωρώ πως η τιμολογιακή πολιτική είναι δυσανάλογη και δεν σέβεται ιδιαίτερα τον καταναλωτή. Όταν η αισθητική υπερισχύει τόσο έντονα της ουσίας, χάνεται η ισορροπία.",
+   "text_en": "PRIGKIPO's designs have an artistic approach and stand out aesthetically, but the prices for the gold jewelry are, in my opinion, excessive. The pricing does not correspond to the quantity or value of the material, nor does it reflect anything special in the quality of workmanship.\n\nOne can find equally (or even better) quality gold jewelry in established jewelry stores, at much more reasonable prices. Here one seems to pay more for the brand and the idea, than for the jewelry itself.\n\nI understand the value of design and handmade, but I think the pricing policy is disproportionate and does not particularly respect the consumer. When aesthetics so strongly prevail over substance, the balance is lost.",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-08-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WNFpUQlZYMEZhT1VKQ2JXWkdjV3h0VGxJNGNtYxAB!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CAIQACodChtycF9oOnV4ZTBVX0FaOUJCbWZGcWxtTlI4cmc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCSU1sOU1TM055TkRCQmRUbExVbUl4YzNoYVdtYxAB",
+   "stars": 1,
+   "text": "Ίσως η πιο ξινή πωλήτρια των τελευταίων ετών.\nΑν ο/η συνεργάτης σας δεν την παλεύει με τον κόσμο, τοποθετήστε τον σε άλλη θέση. Αν αυτό είναι το στυλ του μαγαζιού, τότε απλά δεν ταιριάζουν τα γούστα μας.\nΣημειώνω πως ψωνίσαμε τα δώρα που θέλαμε παρά την ξινίλα και την εμφανή δυσφορία της πωλήτριας.\nΠελάτες σας από παλιά, αλλά δύσκολα θα σας προτιμήσουμε μελλοντικά σε έναν κόσμο γεμάτο καταστήματα και φιλικό προσωπικό.",
+   "text_en": "Perhaps the most sour saleswoman in recent years.\nIf your associate doesn't deal with people, put them in another position. If that's the style of the store, then they simply don't suit our tastes.\nI note that we bought the gifts we wanted despite the sourness and obvious discomfort of the saleswoman.\nYour customers from the past, but we will hardly prefer you in the future in a world full of stores and friendly staff.",
+   "language": "el",
+   "date_relative": "Edited a year ago",
+   "date": "2025-07-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCSU1sOU1TM055TkRCQmRUbExVbUl4YzNoYVdtYxAB!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CAIQACodChtycF9oOjBIMl9MS3NyNDBBdTlLUmIxc3haWmc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR2dy1lWlh3EAE",
+   "stars": 1,
+   "text": "Πολύ κακό customer service κ πολιτική πελατών.\nΕίχα αγοράσει πριν αρκετα χρονια, 2 δακτυλίδια την ίδια περίοδο κ στους 6 μήνες το ένα απλα έσπασε μόνο ξαφνικά. Επικοινώνησα με την εταιρεία τότε που μου απαντησε πολυ τυπικα κ με ενημέρωση γι τις χρεώσεις της.\n\nΣήμερα πήγα να ζητήσω την δωρεάν επιμεταλωση που διαφημίζουν τόσο πολυ αλλα επειδή τα κοσμήματα που ήθελα ήταν αγορασμένα σε περίοδο με εκπτώσεις, ενημερώθηκα ότι δεν ισχύει η δωρεάν επιμεταλωση. Το γράφει πάνω ή απόδειξη με πολυ μικρά γράμματα. Είναι απλά αστείοι. Στην ερώτηση μου γιατί ισχύει κάτι τέτοιο η απάντηση τους ήταν \"αυτή είναι η πολιτική του καταστήματος. \" Ντροπή τους μόνο αυτό...",
+   "text_en": "Very bad customer service and customer policy.\nI had bought several years ago, 2 rings in the same period and in 6 months one simply broke suddenly. I contacted the company then and they answered me very formally and informed me about their charges.\n\nToday I went to ask for the free metal plating that they advertise so much but because the jewelry I wanted was purchased during a period with discounts, I was informed that the free metal plating does not apply. It says it on the receipt in very small letters. They are just funny. When I asked why something like this is true, their answer was \"this is the store's policy.\" Shame on them for that alone...",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2024-12-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUR2dy1lWlh3EAE!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CIHM0ogKEICAgIDvw-eZXw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNKcExlX2pBRRAB",
+   "stars": 1,
+   "text": "Τραγικοί, Άθλιοι, Απαράδεκτοι !!!\nΈμεινα άφωνος όταν μου είπαν ότι δεν δέχονται να προχωρήσει η αλλαγή ενός δώρου διότι είχαν παρέλθει 40 ημέρες από την ημερομηνία αγοράς!\n\"Αλλαγή εντός 30 ημερών\" είπαν ο κύριος και η κυρία (πωλητές) του καταστήματος και υπερθεμάτισε η υπεύθυνη !!!\nΗ αναφορά μου ότι είχε μεσολαβήσει αργία του Πάσχα και τριήμερο πρωτομαγιάς, ότι πρόκειται για δώρο με κάρτα αλλαγής, ότι δεν θέλω πιστωτικό αλλά απλή αλλαγή, ότι το κατάστημα είναι στο κέντρο της Αθήνας, ότι δεν μου έχει συμβεί ποτέ στο παρελθόν να μην αλλάζουν δώρο για 10 ημέρες, έπεσε στο κενό !!!\nΠροφανώς έχετε μπερδέψει τα γιαούρτια και τα γάλατα με το κόσμημα!\nΛυπάμαι για τα χρήματα που έχουμε σπαταλήσει σε αγορές προσωπικές και δώρων από το κατάστημά σας τα προηγούμενα χρόνια, μετανιώνω για όλα τα θετικά σχόλια που έχω εκφράσει στον κοινωνικό μου κύκλο, αλλά θα προσπαθήσω να διατηρήσω στη μνήμη μου το γεγονός ώστε να το περιγράφω στις παρέες τα επόμενα χρόνια.",
+   "text_en": "Tragic, Miserable, Unacceptable !!!\nI was speechless when they told me that they would not accept the exchange of a gift because 40 days had passed since the date of purchase!\n\"Exchange within 30 days\" said the gentleman and lady (salespeople) of the store and the manager overdid it!!!\nMy statement that it was an Easter holiday and the three-day May Day holiday, that it was a gift with an exchange card, that I did not want a credit card but a simple exchange, that the store is in the center of Athens, that it has never happened to me in the past that they did not exchange a gift for 10 days, fell on deaf ears!!!\nYou have obviously confused yogurts and milks with jewelry!\nI regret the money we have wasted on personal and gift purchases from your store in previous years, I regret all the positive comments I have expressed in my social circle, but I will try to keep the event in my memory so that I can describe it to friends in the years to come.",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-06-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNKcExlX2pBRRAB!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CIHM0ogKEICAgICJpLe_jAE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Καλημέρα!\n\nΕίναι μία στάνταρ πολιτική αυτή σε όλα τα καταστήματα από όσο γνωρίζουμε και ενημερώνουμε τόσο στην απόδειξη όσο και στην κάρτα αλλαγής για το χρονικό διάστημα των 30 ημερολογιακών ημερών. Αποφεύγουμε τις ειδικές μεταχειρίσεις ώστε να είμαστε δίκαιοι προς όλους.\n\nΕυχαριστούμε για το χρόνο που μας αφιερώσατε.\n\nΚαλή συνέχεια!\nPRIGIPO",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twTVNuSmxaMkpMZUZwU2QwSmhObnBTWkdzMlNHYxAB",
+   "stars": 5,
+   "text": "Absolutely gorgeous jewelry and a wonderful place to find the perfect gift for a special lady!",
+   "text_en": "Absolutely gorgeous jewelry and a wonderful place to find the perfect gift for a special lady!",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twTVNuSmxaMkpMZUZwU2QwSmhObnBTWkdzMlNHYxAB!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CAIQACodChtycF9oOkpMSnJlZ2JLeFpSd0JhNnpSZGs2SGc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2dGFESzZBRRAB",
+   "stars": 5,
+   "text": "I love the Prigipo designs and quality 😍 I am fan since forever and I am so happy that today they reshaped for free the ring in the picture which btw five years later I never needed to re do the pink gold plating 🤓Looking forward to all new future designs ♥️",
+   "text_en": "I love the Prigipo designs and quality 😍 I am fan since forever and I am so happy that today they reshaped for free the ring in the picture which btw five years later I never needed to re do the pink gold plating 🤓Looking forward to all new future designs ♥️",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2024-12-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUR2dGFESzZBRRAB!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CIHM0ogKEICAgIDvtaDK6AE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNnODZ5Y2pRRRAB",
+   "stars": 5,
+   "text": "Found this shop by chance on Google map, went on their website and loved their vibe, and decided to go to this store in person after going around touristy jewellery shops. It is a beautiful minimalistic store that sells unique designs with a touch of Greek flare. I loved three of their delicate necklaces and bought one of the Pearl and shell design. The store assistants are helpful but not at all pushy. I highly recommend this store if you like to take something from Greece thats timeless yet unique.",
+   "text_en": "Found this shop by chance on Google map, went on their website and loved their vibe, and decided to go to this store in person after going around touristy jewellery shops. It is a beautiful minimalistic store that sells unique designs with a touch of Greek flare. I loved three of their delicate necklaces and bought one of the Pearl and shell design. The store assistants are helpful but not at all pushy. I highly recommend this store if you like to take something from Greece thats timeless yet unique.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-02-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTUNnODZ5Y2pRRRAB!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CIHM0ogKEICAgMCg86ycjQE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN5amNTTWtRRRAB",
+   "stars": 5,
+   "text": "I first met ’ Prigipo’ few years ago and it grows\nwith the same glow. The new store is definately one of the most attractive and eye-catching spaces in Athens. Pay a visit when you have the chance. Very happy to know that  creative and warm hearted people exist in the local market scene.",
+   "text_en": "I first met ’ Prigipo’ few years ago and it grows\nwith the same glow. The new store is definately one of the most attractive and eye-catching spaces in Athens. Pay a visit when you have the chance. Very happy to know that  creative and warm hearted people exist in the local market scene.",
+   "language": "en",
+   "date_relative": "5 years ago",
+   "date": "2021-02-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN5amNTTWtRRRAB!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CIHM0ogKEICAgICyjcSMkQE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR4NzRlLXF3RRAB",
+   "stars": 5,
+   "text": "I learned about this lovely establishment while in Naxos: I asked someone wearing a beautiful necklace who told me Prigipo had a store in Athens and made it a point to visit it.\n\nA lovely young woman, Kalomiras, started the business. I met her both times I visited and have say that her and her staff, another lovely woman and a cheerful man, delivered some of most easygoing and best shopping experiences I have had recently. I bought beautiful earrings for my niece, which the owner herself designed.\n\nI encourage you to visit, if only to experience the warmth of the establishment and how pretty the building and I interior look.\n\nP.S.: Prigipo means \"I made you a princess\"\n\nDemba.",
+   "text_en": "I learned about this lovely establishment while in Naxos: I asked someone wearing a beautiful necklace who told me Prigipo had a store in Athens and made it a point to visit it.\n\nA lovely young woman, Kalomiras, started the business. I met her both times I visited and have say that her and her staff, another lovely woman and a cheerful man, delivered some of most easygoing and best shopping experiences I have had recently. I bought beautiful earrings for my niece, which the owner herself designed.\n\nI encourage you to visit, if only to experience the warmth of the establishment and how pretty the building and I interior look.\n\nP.S.: Prigipo means \"I made you a princess\"\n\nDemba.",
+   "language": "en",
+   "date_relative": "3 years ago",
+   "date": "2023-06-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUR4NzRlLXF3RRAB!2m1!1s0x0:0xf8cdf57af2647eb7!3m1!1s2@1:CIHM0ogKEICAgIDx74e-qwE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNHMXF1NWN3EAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT25WNFpUQlZYMEZhT1VKQ2JXWkdjV3h0VGxJNGNtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCSU1sOU1TM055TkRCQmRUbExVbUl4YzNoYVdtYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUR2dy1lWlh3EAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNKcExlX2pBRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2twTVNuSmxaMkpMZUZwU2QwSmhObnBTWkdzMlNHYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUR2dGFESzZBRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnTUNnODZ5Y2pRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN5amNTTWtRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUR4NzRlLXF3RRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.392296+00:00"
+}

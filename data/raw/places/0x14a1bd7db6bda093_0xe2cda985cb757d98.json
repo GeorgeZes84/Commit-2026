@@ -1,0 +1,216 @@
+{
+ "feature_id": "0x14a1bd7db6bda093:0xe2cda985cb757d98",
+ "place_id": "ChIJk6C9tn29oRQRmH11y4WpzeI",
+ "cid": "16342905014906617240",
+ "kgmid": "/g/11vy5dvq3s",
+ "name": "Dildo Tattoo Athens Downtown - Monastiraki, Athens - tattoo, tattoo , tattoo artist, τατουάζ, tattoo, custom tattoo",
+ "category": "Tattoo and piercing shop",
+ "categories": [
+  "Tattoo and piercing shop"
+ ],
+ "address": "Miltiadou 7, 2nd Floor, Athina 105 60",
+ "address_local": "Μιλτιάδου 7, 2nd Floor, Αθήνα 105 60",
+ "lat": 37.9784556,
+ "lng": 23.7295575,
+ "distance_m": 44.2,
+ "rating": 4.9,
+ "review_count": 116,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd7db6bda093:0xe2cda985cb757d98?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=16342905014906617240",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "oteYBMePKn3vP04-LBaDBQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.978689041349206,
+  "pano_lng": 23.729602261965184,
+  "heading": 188.59494,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oteYBMePKn3vP04-LBaDBQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=188.59494&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 26.3,
+  "bearing_pano_to_place": 188.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=oteYBMePKn3vP04-LBaDBQ&heading=188.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": -1,
+  "evidence": [
+   "pano 26.3 m from place pin (>25 m)",
+   "category looks like a storefront/venue: shop",
+   "address mentions a floor"
+  ]
+ },
+ "found_by": [
+  "tattoo shop"
+ ],
+ "star_distribution": {
+  "1": 4,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 112
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWVdYaE1iekZzUmt3ME1UQjRWbUp3UkdOR01FRRAB",
+   "stars": 1,
+   "text": "0 επαγγελματιμός, είχα κλεισει ραντεβού με εναν συγκεκριμένο καλλιτέχνη 2-3 εβδομάδες νωρίτερα , φτάνω 15' νωρίτερα και μου λεει πως δεν μπορεί να με εξυπηρετήσει επειδή \"έτυχε κάτι επείγον\" και εχει ένα αλλο ραντεβού με έναν αλλο πελάτη το οποίο δεν μπορεί να ακυρώσει. Καμία προειδοποίηση νωρίτερα,  εννοείται πως πήγα σε άλλο μαγαζί και με εξυπηρετήσαν επιτόπου!",
+   "text_en": "0 professional, I had made an appointment with a specific artist 2-3 weeks in advance, I arrive 15 minutes early and he tells me that he can't serve me because \"something urgent happened\" and he has another appointment with another client that he can't cancel. No warning in advance, of course I went to another shop and they served me on the spot!",
+   "language": "el",
+   "date_relative": "7 months ago",
+   "date": "2026-04-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGWVdYaE1iekZzUmt3ME1UQjRWbUp3UkdOR01FRRAB!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CAIQACodChtycF9oOlFYWXhMbzFsRkw0MTB4VmJwRGNGMEE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Good evening,\n\nThank you for your review, even if its negative cause as helps us improve. We would like to sincerely apologize for the inconvenience and bad experience you had at our store.\n\nUnfortunately, there was a scheduling misunderstanding and human error that led to this appointment mix-up. We recognize that your time is valuable and we sincerely regret that we were unable to serve you as we would have liked and as we are used to.\n\nWe would be very happy if you would give us a second chance in the future to offer you the quality of service that characterizes us.\n\nDILDO TATTOO CREW\n\nATHENS DOWNTOWN",
+    "date_relative": "7 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNIaTZmeVJ3EAE",
+   "stars": 1,
+   "text": "Ηρθαμε τις προαλλες με την κοπελα μου για τατου, αφου της το εκανε η Manu, οταν φυγαμε της εστειλε μηνυμα στο instagram και αρχισε να της την πεφτει, μπηκε και στον κοπο να αντιδρασει σε ενα παλιο highlight της κοπελας μου, οταν η κοπελα μου της ειπε οτι εχει σχεση αυτη ισχυριστηκε οτι δεν το ηξερε ενω πρωτον, συνοδευα εγω την κοπελα μου στο στουντιο και δευτερον το προφιλ της ειχε πολλες φωτογραφιες μας, το θεωρω ασεβεια προς εμενα και τερμα αντιεπαγγελματικο το να προσπαθεις να βγαλεις γκομενα μεσω της δουλειας σου.",
+   "text_en": "We came the other day with my girlfriend for a tattoo, after Manu did it for her, when we left he sent her a message on Instagram and started to tease her, he even went to the trouble of reacting to an old highlight of my girlfriend, when my girlfriend told her that it was related, she claimed that she didn't know, and first of all, I accompanied my girlfriend to the studio and secondly, her profile had a lot of photos of us, I consider it disrespectful to me and extremely unprofessional to try to get a chick through your work.",
+   "language": "el",
+   "date_relative": "2 years ago",
+   "date": "2024-09-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNIaTZmeVJ3EAE!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CIHM0ogKEICAgICHi6fyRw%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4cFdrbEtRbXBxUkd4aFFrRjZhRVV5ZFZnd2MzYxAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a year ago",
+   "date": "2025-10-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t4cFdrbEtRbXBxUkd4aFFrRjZhRVV5ZFZnd2MzYxAB!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CAIQACodChtycF9oOkxpWklKQmpqRGxhQkF6aEUydVgwc3c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tGT1F5MXJWVzlNTkVjNWFUbFRjV2h6WjJsd1VIYxAB",
+   "stars": 1,
+   "text": null,
+   "text_en": null,
+   "language": null,
+   "date_relative": "a year ago",
+   "date": "2025-10-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGT1F5MXJWVzlNTkVjNWFUbFRjV2h6WjJsd1VIYxAB!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CAIQACodChtycF9oOkFOQy1rVW9MNEc5aTlTcWhzZ2lwUHc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KWldFdFZVV2RDWXpWeGJtdFVkSE5pVFdwTVJHYxAB",
+   "stars": 5,
+   "text": "We got spontaneous piercings on our trip, and luckily we stumbled upon this place. Super professional, really sweet and welcoming—it truly warmed our hearts. Thank you so much!! ❤️",
+   "text_en": "We got spontaneous piercings on our trip, and luckily we stumbled upon this place. Super professional, really sweet and welcoming—it truly warmed our hearts. Thank you so much!! ❤️",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KWldFdFZVV2RDWXpWeGJtdFVkSE5pVFdwTVJHYxAB!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CAIQACodChtycF9oOmJZWEtVUWdCYzVxbmtUdHNiTWpMRGc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "❤️❤️❤️",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTURBek92cmlRRRAB",
+   "stars": 5,
+   "text": "Dildo tattoo Athens downtown has assembled an awesome team of tattoo artists. Very talented, kind and helpful. Bonus awesomeness: they are queer friendly.\n\nAlfredo is my go to guy but I ve seen the work from others and I trust them as well. Ou should trust them too. 💚",
+   "text_en": "Dildo tattoo Athens downtown has assembled an awesome team of tattoo artists. Very talented, kind and helpful. Bonus awesomeness: they are queer friendly.\n\nAlfredo is my go to guy but I ve seen the work from others and I trust them as well. Ou should trust them too. 💚",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-02-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTURBek92cmlRRRAB!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CIHM0ogKEICAgMDAzOvriQE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thanks a lot for your kind words and your great vibes ",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WdWVsazJabE5MTWt4MGRtdzRhM2hNYjFsdlJWRRAB",
+   "stars": 5,
+   "text": "Amazing place with amazing, kind and incredibly talented people!\nI had the honor of getting treated and tatted by the amazing artist Angelo, @angelo.oxblood, and he truly gave me an experience I will never forget. Angelo made sure I was feeling okay and kept making sure I was happy with the design, size and placement. Also checked continuously if I was okay and doing well whilst also ensuring me and letting me know how and what, with and during the tattoo. Due to this being my first professionally done tattoo, he gave me very helpful and extensive information about the tattoo and the aftercare as well, which was very much appreciated!\nThank you so much Angelo, you’re an amazing artist and I truly wish you all the best. Thank you for working your magic on me and leaving me beyond satisfied with this beautifully executed artwork and making it your own! If I come to Athens again, I’ll know where and to who I will go for the next tattoo 😁",
+   "text_en": "Amazing place with amazing, kind and incredibly talented people!\nI had the honor of getting treated and tatted by the amazing artist Angelo, @angelo.oxblood, and he truly gave me an experience I will never forget. Angelo made sure I was feeling okay and kept making sure I was happy with the design, size and placement. Also checked continuously if I was okay and doing well whilst also ensuring me and letting me know how and what, with and during the tattoo. Due to this being my first professionally done tattoo, he gave me very helpful and extensive information about the tattoo and the aftercare as well, which was very much appreciated!\nThank you so much Angelo, you’re an amazing artist and I truly wish you all the best. Thank you for working your magic on me and leaving me beyond satisfied with this beautifully executed artwork and making it your own! If I come to Athens again, I’ll know where and to who I will go for the next tattoo 😁",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21WdWVsazJabE5MTWt4MGRtdzRhM2hNYjFsdlJWRRAB!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CAIQACodChtycF9oOmVuelk2ZlNLMkx0dmw4a3hMb1lvRVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xBMVFsVlhXWFpXUTFSRmJHUmtiRE5WUTFScFJGRRAB",
+   "stars": 5,
+   "text": "Best Piercingstudio i have ever visited! Mimo was so nice caring and talking to us while doing the piercing! Also really comfortable place to be :)",
+   "text_en": "Best Piercingstudio i have ever visited! Mimo was so nice caring and talking to us while doing the piercing! Also really comfortable place to be :)",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-09-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xBMVFsVlhXWFpXUTFSRmJHUmtiRE5WUTFScFJGRRAB!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CAIQACodChtycF9oOlA1QlVXWXZWQ1RFbGRkbDNVQ1RpRFE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thanks for your nice review ⭐️",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkbmJUTjVTVUk0YW5od1JETkJZVkF0ZHpscFZWRRAB",
+   "stars": 5,
+   "text": "We walked in spontaneously to pierce our ears and we had the best experience! Kind professional and friendly peoples ❤️ thank you!",
+   "text_en": "We walked in spontaneously to pierce our ears and we had the best experience! Kind professional and friendly peoples ❤️ thank you!",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-08",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkbmJUTjVTVUk0YW5od1JETkJZVkF0ZHpscFZWRRAB!2m1!1s0x0:0xe2cda985cb757d98!3m1!1s2@1:CAIQACodChtycF9oOkdnbTN5SUI4anhwRDNBYVAtdzlpVVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGWVdYaE1iekZzUmt3ME1UQjRWbUp3UkdOR01FRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNIaTZmeVJ3EAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t4cFdrbEtRbXBxUkd4aFFrRjZhRVV5ZFZnd2MzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tGT1F5MXJWVzlNTkVjNWFUbFRjV2h6WjJsd1VIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21KWldFdFZVV2RDWXpWeGJtdFVkSE5pVFdwTVJHYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21KWldFdFZVV2RDWXpWeGJtdFVkSE5pVFdwTVJHYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnTURBek92cmlRRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21WdWVsazJabE5MTWt4MGRtdzRhM2hNYjFsdlJWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xBMVFsVlhXWFpXUTFSRmJHUmtiRE5WUTFScFJGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tkbmJUTjVTVUk0YW5od1JETkJZVkF0ZHpscFZWRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.373221+00:00"
+}

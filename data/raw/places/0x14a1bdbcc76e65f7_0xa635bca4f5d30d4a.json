@@ -1,0 +1,143 @@
+{
+ "feature_id": "0x14a1bdbcc76e65f7:0xa635bca4f5d30d4a",
+ "place_id": "ChIJ92Vux7y9oRQRSg3T9aS8NaY",
+ "cid": "11976686200746609994",
+ "kgmid": "/g/11qnq_dlbw",
+ "name": "The C Edition",
+ "category": "Fashion designer",
+ "categories": [
+  "Fashion designer",
+  "Clothing store"
+ ],
+ "address": "Nikiou 9, Athina 105 60",
+ "address_local": "Νικίου 9, Αθήνα 105 60",
+ "lat": 37.9781495,
+ "lng": 23.728396699999998,
+ "distance_m": 80.2,
+ "rating": 4.9,
+ "review_count": 18,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdbcc76e65f7:0xa635bca4f5d30d4a?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=11976686200746609994",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "dPPANniDjj_evJCoUhX6Zg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97815644144418,
+  "pano_lng": 23.72848765881995,
+  "heading": 264.47275,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dPPANniDjj_evJCoUhX6Zg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=264.47275&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 8.0,
+  "bearing_pano_to_place": 264.5,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dPPANniDjj_evJCoUhX6Zg&heading=264.5&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 8.0 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: store"
+  ]
+ },
+ "found_by": [
+  "clothing store"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 1,
+  "4": 0,
+  "5": 17
+ },
+ "reviews_skipped_reason": "only 18 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTURnbE12QmNnEAE",
+   "stars": 5,
+   "text": "Έχω πάθει πραγματικά εθισμό με το συγκεκριμένο brand! Μοναδικά σχέδια και στρώσιμο. Αναβαθμίζουν το ντύσιμο και σε κάνουν να ξεχωρίζεις,  φορώντας κάτι ποιοτικό και πραγματικά ιδιαίτερο. Από τα καλύτερα ελληνικά brand for sure!",
+   "text_en": "I'm really addicted to this particular brand! Unique designs and layering. They upgrade your outfit and make you stand out, wearing something quality and truly special. One of the best Greek brands for sure!",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-02-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTURnbE12QmNnEAE!2m1!1s0x0:0xa635bca4f5d30d4a!3m1!1s2@1:CIHM0ogKEICAgMDglMvBcg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toTFZFUkVRemN6WkU5bll6QkxRV0ZxUzFKSFgyYxAB",
+   "stars": 5,
+   "text": "Ένα καταπληκτικό ατελιέ που μου θύμισε μαγαζί της Μυκόνου σε ένα στενό του κέντρου με εξαιρετικά ρουχα σχεδιαστού με πολυ ταλεντο",
+   "text_en": "An amazing atelier that reminded me of a Mykonos shop in a downtown alley with excellent designer clothes with a lot of talent",
+   "language": "el",
+   "date_relative": "8 months ago",
+   "date": "2026-03-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2toTFZFUkVRemN6WkU5bll6QkxRV0ZxUzFKSFgyYxAB!2m1!1s0x0:0xa635bca4f5d30d4a!3m1!1s2@1:CAIQACodChtycF9oOkhLVEREQzczZE9nYzBLQWFqS1JHX2c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTUR3Z05xQlBnEAE",
+   "stars": 5,
+   "text": "Φανταστική ιδέα και υπέροχες δημιουργίες! Λατρεύω τα bodysuits και το The C Edition είναι πραγματικά το brand της καρδιάς μου! Εξαιρετική η δουλειά και η ενέργεια σας, σας ευχαριστούμε που υπάρχετε 💜🌹",
+   "text_en": "Fantastic idea and wonderful creations! I love bodysuits and The C Edition is truly a brand close to my heart! Your work and energy are excellent, thank you for being here 💜🌹",
+   "language": "el",
+   "date_relative": "a year ago",
+   "date": "2025-03-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTUR3Z05xQlBnEAE!2m1!1s0x0:0xa635bca4f5d30d4a!3m1!1s2@1:CIHM0ogKEICAgMDwgNqBPg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURCNEtfVHBRRRAB",
+   "stars": 3,
+   "text": "Κορμάκια ,ωραία σχέδια ανεξήγητα ακριβά ,ειδικά τα μακό κάπου προσέχετε τι τιμές βάζετε\n80 ευρώ για μακο κορμάκι απλό που με το πλύσιμο ξεβαφει κιόλας\nΑξίζουν πιο πολυ τα  ας τα χαρακτηρίσω  εορταστικά αλλά φυσικά κ όχι για 150 ευρώ ..\nΤι κρίμα ...να πετάς λεφτά τζάμπα .\nΔεν φταίτε εσείς όμως ο κόσμος που αγοράζει ότι του σερβίρουν",
+   "text_en": "Bodysuits, nice designs inexplicably expensive, especially the ones with a hood, be careful what prices you put\n80 euros for a simple hooded bodysuit that will fade with washing\nThey are worth more, let me describe them as festive, but of course not for 150 euros..\nWhat a shame...to throw money away for nothing.\nIt's not your fault, though, the people who buy whatever they are served",
+   "language": "el",
+   "date_relative": "3 years ago",
+   "date": "2023-01-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURCNEtfVHBRRRAB!2m1!1s0x0:0xa635bca4f5d30d4a!3m1!1s2@1:CIHM0ogKEICAgIDB4K_TpQE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Αγαπητή Νεφέλη, \n\nΛυπούμαστε πολύ που έχετε αυτή την αντίληψη για το brand μας. Θα θέλαμε πάραυτα να σας εξηγήσουμε τον λόγο που το κόστος δεν είναι αντίστοιχο των brands μαζικής παραγωγής. \n\nΌλα τα κορμάκια The C Edition σχεδιάζονται, παράγονται στην Ελλάδα και είναι φτιαγμένα στο \"χέρι\" από μία μικρή ομάδα γυναικών που προσέχουν την κάθε λεπτομέρεια από την αρχή ως το τέλος της παραγωγής τους. Το βαμβακερό ύφασμα που τόσο αγαπούν όσες επιλέγουν τα κορμάκια μας είναι ΑΡΙΣΤΗΣ ποιότητας (96% cotton 4% elastane) και τα εορταστικά κομμάτια είναι αντίστοιχα από πολυτελή υφάσματα. \n\nΤο κόστος παραγωγής τους είναι τέτοιο και κάθε χρόνο ακόμα μεγαλύτερο λόγω της  αύξησης τιμών όλων των πρώτων υλών. Γεγονός που δεν αφήνει περιθώριο για χαμηλότερες τιμές.\n\nΠροσπαθούμε να μένουμε σταθεροί στις τιμές και στην άριστη, διαχρονική ποιότητα των προϊόντων μας και για αυτό έχουμε πελάτισσες από όλο τον κόσμο που αγαπούν το brand κι έχουν περισσότερα από ένα κορμάκι στην γκαρνταρόμπα τους. \n\nΝα είστε καλά και σας ευχαριστούμε για τον χρόνο που αφιερώσατε ώστε να μας γράψετε την κριτική σας.",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNPMXRhY0dnEAE",
+   "stars": 5,
+   "text": "Υπέροχες δημιουργίες, καταπληκτική ποιότητα, άριστη εξυπηρέτηση πελατών.",
+   "text_en": "Wonderful creations, amazing quality, excellent customer service.",
+   "language": "el",
+   "date_relative": "Edited 4 years ago",
+   "date": "2022-06-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNPMXRhY0dnEAE!2m1!1s0x0:0xa635bca4f5d30d4a!3m1!1s2@1:CIHM0ogKEICAgICO1tacGg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VJQ0FnTURnbE12QmNnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2toTFZFUkVRemN6WkU5bll6QkxRV0ZxUzFKSFgyYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnTUR3Z05xQlBnEAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURCNEtfVHBRRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNPMXRhY0dnEAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:33:27.946955+00:00"
+}

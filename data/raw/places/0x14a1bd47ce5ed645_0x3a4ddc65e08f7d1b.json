@@ -1,0 +1,216 @@
+{
+ "feature_id": "0x14a1bd47ce5ed645:0x3a4ddc65e08f7d1b",
+ "place_id": "ChIJRdZezke9oRQRG32P4GXcTTo",
+ "cid": "4201256357523848475",
+ "kgmid": "/g/11jn_nwgx1",
+ "name": "The Dazzling Glimpse Acropolis Suites",
+ "category": "Hotel",
+ "categories": [
+  "Hotel"
+ ],
+ "address": "Miltiadou 14-16, Athina 105 60",
+ "address_local": "Μιλτιάδου 14-16, Αθήνα 105 60",
+ "lat": 37.978691399999995,
+ "lng": 23.7288171,
+ "distance_m": 25.8,
+ "rating": 4.5,
+ "review_count": 76,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd47ce5ed645:0x3a4ddc65e08f7d1b?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=4201256357523848475",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "f8qfRJHvhehM_j25_ZqDGA",
+  "pano_type_code": 0,
+  "pano_lat": 37.97862150590074,
+  "pano_lng": 23.72886963492348,
+  "heading": 329.3443,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=f8qfRJHvhehM_j25_ZqDGA&cb_client=search.gws-prod.grass&w=211&h=120&yaw=329.3443&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 9.0,
+  "bearing_pano_to_place": 329.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=f8qfRJHvhehM_j25_ZqDGA&heading=329.3&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 9.0 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: hotel"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": {
+  "1": 6,
+  "2": 0,
+  "3": 2,
+  "4": 10,
+  "5": 58
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kWFpraHJNbEZyTlVWMk1qVjFlVlJHVkZSMkxYYxAB",
+   "stars": 1,
+   "text": "החדרים יפים ומאובזרים המקום קרוב ולא צריך רכב. הגענו למקום כבר בכניסה במדרגות היה ריח מסריח ומאוד לא נעים. בהמשך לא הגיעו כל הימים ששהינו במקום לנקות ולא להוריד אשפה כל יום נאלצנו לנקות ולהוריד את האשפה לא היה גם עם מי לדבר בכלל. ממליצה עם כל הכבוד לחשוב פעמיים אם הגעתם לחופשה או לעבודת ניקיון......\nאולי שווה להוסיף מעט יותר ולהנות חומר למחשבה למטייל",
+   "text_en": "The rooms are beautiful and well-equipped, the place is close and you don't need a car. We arrived at the place at the entrance, there was a stinking and very unpleasant smell. Later, they didn't come all the days we stayed, they didn't clean the place and didn't take out the trash every day, we had to clean and take out the trash, and there was no one to talk to at all. I recommend with all due respect to think twice if you came for a vacation or for cleaning work......\nMaybe it's worth adding a little more and enjoying food for thought for the traveler",
+   "language": "iw",
+   "date_relative": "5 months ago",
+   "date": "2026-06-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kWFpraHJNbEZyTlVWMk1qVjFlVlJHVkZSMkxYYxAB!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CAIQACodChtycF9oOndXZkhrMlFrNUV2MjV1eVRGVFR2LXc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21vdFZ5MTJTRFZrTFVJMmFtVjBNR0ZWT0d0NlFVRRAB",
+   "stars": 1,
+   "text": "לא להתקרב!!\nלא באו לנקות יום אחד\nמענה קלוקל\nיחס מחפיר\nגועל נפש",
+   "text_en": "Don't come near!!\nThey didn't come to clean one day\nA bad place\nDisgraceful treatment\nDisgusting",
+   "language": "iw",
+   "date_relative": "5 months ago",
+   "date": "2026-06-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21vdFZ5MTJTRFZrTFVJMmFtVjBNR0ZWT0d0NlFVRRAB!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CAIQACodChtycF9oOmotVy12SDVkLUI2amV0MGFVOGt6QUE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMzdS03bFRREAE",
+   "stars": 1,
+   "text": "Sehr enttäuschende Erfahrung. Unten gibt es eine Bar, die es uns unmöglich machte vor 4 Uhr morgens zu schlafen. Sehr dünne und undichte Fenster. Wir haben uns ein anderes Hotel gesucht. Dieses Apartment ist absolut nicht zu empfehlen.",
+   "text_en": "A very disappointing experience. There's a bar downstairs that made it impossible for us to sleep before 4 a.m. The windows are very thin and drafty. We found another hotel. This apartment is absolutely not recommended.",
+   "language": "de",
+   "date_relative": "2 years ago",
+   "date": "2024-11-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUMzdS03bFRREAE!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CIHM0ogKEICAgIC3u-7lTQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNlci1HNGdBRRAB",
+   "stars": 1,
+   "text": "Veramente pessimo, partendo dal fatto che siamo arrivati e non abbiamo trovato nessuno, dopo alcune ora tramite un ragazzo che ci ha aiutati siamo riusciti a farci consegnare le chiavi. Ho soggiornato venerdì sabato e domenica e nessuno dei tre giorni era aperta la reception per informarli che la mia camera era piena di formiche vicino al letto e al bagno, per non parlare dei capelli nella doccia e dei rumori proveniente dalle altre camere che non ci hanno fatto dormire 😭\nTutto sommato la posizione era buona ma é stata un esperienza orribile",
+   "text_en": "It was truly awful, starting with the fact that we arrived and found no one there. After a few hours, a guy who helped us managed to get the keys. I stayed Friday, Saturday, and Sunday, and none of the three days was the front desk open to inform them that my room was full of ants near the bed and bathroom, not to mention the hair in the shower and the noises coming from other rooms that kept us awake.\n\nOverall, the location was good, but it was a horrible experience.",
+   "language": "it",
+   "date_relative": "4 years ago",
+   "date": "2022-09-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNlci1HNGdBRRAB!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CIHM0ogKEICAgICer-G4gAE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURHaXNLUmJBEAE",
+   "stars": 1,
+   "text": "Dieses Apartment Haus versucht Gäste ganz bewusst mit falschen Beschreibungen und missverständlichen Fotos zu täuschen. Wir wollten gern etwas mehr Platz und haben ganz bewusst, das teurere 30 m2 große Studio / Ferienwohnung (laut Beschreibung) mit Sitzbereich, Küchenzeile und Patio gebucht und nicht das kleine Hotelzimmer.\nAls wir ankamen wurden wir in ein winziges (sicher nicht 30 m2 großes) Zimmer gebracht und es wurde darauf verwiesen, dass das ein Fehler von Booking.com sei. Als Sitzbereich wurde uns ein einzelner Plastikstuhl in der Ecke angepriesen. Das Personal war absolut unverschämt und gar nicht hilfsbereit oder lösungsorientiert. Immer wieder wurde hingegen gesagt, dass Booking.com schuld sei und wie es dort klären sollten. Es wurde sogar zugegeben, dass das regelmäßig vorkommt. Ein anderes Zimmer wollten sie uns sogar gegen Aufpreis nicht geben.\nSehr enttäuschend!",
+   "text_en": "This apartment building deliberately tries to deceive guests with false descriptions and misleading photos. We wanted more space and specifically booked the more expensive 30 m² studio/apartment (as described) with a sitting area, kitchenette, and patio, not the small hotel room.\n\nUpon arrival, we were shown to a tiny room (certainly not 30 m²) and told it was a mistake on Booking.com's part. A single plastic chair in the corner was presented as the seating area. The staff was incredibly rude and not at all helpful or solution-oriented. Instead, they repeatedly insisted that Booking.com was at fault and that we should sort it out with them. They even admitted that this happens regularly. They refused to give us a different room, even for an extra charge.\n\nVery disappointing!",
+   "language": "de",
+   "date_relative": "5 years ago",
+   "date": "2021-11-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURHaXNLUmJBEAE!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CIHM0ogKEICAgIDGisKRbA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSMllWRjRhWHBxUkROMFoyeGtkVWRPTVY4d1VFRRAB",
+   "stars": 5,
+   "text": "We were 4 couples staying for 2 nights pre cruise. Everything was perfect and everyone in the group loved the apartment. We could not stop talking about how incredible the view from the rooftop is as we enjoyed spending each evening there. The host communicated well, check-in was easy and she explained how everything worked in the apartment. We had no problem having enough hot water for all of us to shower. Everything was just as described and looked like the photos. The location was perfect with the flea market and lots of shops and restaurants in walking distance. I actually purchased 2 beautiful purses from a shop right next door for a great price. It was definitely a great value and I would love to stay her again.",
+   "text_en": "We were 4 couples staying for 2 nights pre cruise. Everything was perfect and everyone in the group loved the apartment. We could not stop talking about how incredible the view from the rooftop is as we enjoyed spending each evening there. The host communicated well, check-in was easy and she explained how everything worked in the apartment. We had no problem having enough hot water for all of us to shower. Everything was just as described and looked like the photos. The location was perfect with the flea market and lots of shops and restaurants in walking distance. I actually purchased 2 beautiful purses from a shop right next door for a great price. It was definitely a great value and I would love to stay her again.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSMllWRjRhWHBxUkROMFoyeGtkVWRPTVY4d1VFRRAB!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CAIQACodChtycF9oOlR2YVF4aXpqRDN0Z2xkdUdOMV8wUEE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURPN292NmJnEAE",
+   "stars": 4,
+   "text": "Great modern and clean apartments, but could be improved with better service. As a group of 6, we received a message saying it will be ready for 2pm, but the receptionist knew nothing about this and told us to come back at 3pm. When returned, we were sent away for another 30mins. We heard other guests being sent away until 4.30pm. The receptionist seemed stressed, but kindly showed us around the apartment. The hot water has to be turned on manually once it runs out which is a little inconvenient, and meant cold showers for two of our party who weren't there for check in. This could have been avoided with instructions in the bathroom. The management could do better to employ more cleaners if they cannot clean all the apartments between 11-3, and make sure correct messages are sent out. Although we only stayed for one night which we were grateful for, if an increase in cleaners isn't possible, the management might want to consider increasing the minimum duration to better handle demand. The check out process was also not made clear, we assumed we had to leave the key in the apartment, as the reception is only open during limited hours and not at checkout time. Check in is only 3-6pm, so quite limited. Overall I'd potentially stay again in a 6+ group now knowing all of this if I visited Athens again, but for 1-2 people I'd probably look elsewhere.",
+   "text_en": "Great modern and clean apartments, but could be improved with better service. As a group of 6, we received a message saying it will be ready for 2pm, but the receptionist knew nothing about this and told us to come back at 3pm. When returned, we were sent away for another 30mins. We heard other guests being sent away until 4.30pm. The receptionist seemed stressed, but kindly showed us around the apartment. The hot water has to be turned on manually once it runs out which is a little inconvenient, and meant cold showers for two of our party who weren't there for check in. This could have been avoided with instructions in the bathroom. The management could do better to employ more cleaners if they cannot clean all the apartments between 11-3, and make sure correct messages are sent out. Although we only stayed for one night which we were grateful for, if an increase in cleaners isn't possible, the management might want to consider increasing the minimum duration to better handle demand. The check out process was also not made clear, we assumed we had to leave the key in the apartment, as the reception is only open during limited hours and not at checkout time. Check in is only 3-6pm, so quite limited. Overall I'd potentially stay again in a 6+ group now knowing all of this if I visited Athens again, but for 1-2 people I'd probably look elsewhere.",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-07-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURPN292NmJnEAE!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CIHM0ogKEICAgIDO7ov6bg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSURlci15MUJnEAE",
+   "stars": 4,
+   "text": "Newly renovated property. Very modernized and clean. Rooftop accessible for tenants provides a great view to the Acropolis. Walking distance to many attractions but located a bit off from the tourist area. Not feeling safe after dark. Nearby restaurants are quite noisy late at night.",
+   "text_en": "Newly renovated property. Very modernized and clean. Rooftop accessible for tenants provides a great view to the Acropolis. Walking distance to many attractions but located a bit off from the tourist area. Not feeling safe after dark. Nearby restaurants are quite noisy late at night.",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-10-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURlci15MUJnEAE!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CIHM0ogKEICAgIDer-y1Bg%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURqdUl5SXdRRRAB",
+   "stars": 3,
+   "text": "Very noisy! We stayed for 3 nights and for 3 mornings we went to sleep with noise from the bar downstairs and woke up with ringing bells at 6:50-7:30 and construction noise.\nBesides the fact that we slept bad in our vacation, it's modern and equipped, and we got the room earlier than the check in time.",
+   "text_en": "Very noisy! We stayed for 3 nights and for 3 mornings we went to sleep with noise from the bar downstairs and woke up with ringing bells at 6:50-7:30 and construction noise.\nBesides the fact that we slept bad in our vacation, it's modern and equipped, and we got the room earlier than the check in time.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-04-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURqdUl5SXdRRRAB!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CIHM0ogKEICAgIDjuIyIwQE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnTURvN3IyU2tBRRAB",
+   "stars": 5,
+   "text": "We rented a complete \"appartment\" in this hotel. It is a very high standard. Equipment is top notch and new. Everything is clean.\nGreat find !",
+   "text_en": "We rented a complete \"appartment\" in this hotel. It is a very high standard. Equipment is top notch and new. Everything is clean.\nGreat find !",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-04-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnTURvN3IyU2tBRRAB!2m1!1s0x0:0x3a4ddc65e08f7d1b!3m1!1s2@1:CIHM0ogKEICAgMDo7r2SkAE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25kWFpraHJNbEZyTlVWMk1qVjFlVlJHVkZSMkxYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21vdFZ5MTJTRFZrTFVJMmFtVjBNR0ZWT0d0NlFVRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUMzdS03bFRREAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNlci1HNGdBRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURHaXNLUmJBEAE"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSMllWRjRhWHBxUkROMFoyeGtkVWRPTVY4d1VFRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSURPN292NmJnEAE",
+   "ChZDSUhNMG9nS0VJQ0FnSURlci15MUJnEAE",
+   "ChdDSUhNMG9nS0VJQ0FnSURqdUl5SXdRRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnTURvN3IyU2tBRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.360780+00:00"
+}

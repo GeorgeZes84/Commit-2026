@@ -1,0 +1,44 @@
+{
+ "feature_id": "0x14a1bd3b7b94b075:0x1e997765fd8e74b0",
+ "place_id": "ChIJdbCUezu9oRQRsHSO_WV3mR4",
+ "cid": "2204924772503942320",
+ "kgmid": "/g/11p2qjbfvt",
+ "name": "Stunning Acropolis view at City Center - Studio Apartment",
+ "category": "Lodging",
+ "categories": [
+  "Lodging",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.978241,
+ "lng": 23.729850799999998,
+ "distance_m": 78.2,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b7b94b075:0x1e997765fd8e74b0?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=2204924772503942320",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:33:24.600026+00:00"
+}

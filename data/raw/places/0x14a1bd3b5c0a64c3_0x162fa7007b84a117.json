@@ -1,0 +1,57 @@
+{
+ "feature_id": "0x14a1bd3b5c0a64c3:0x162fa7007b84a117",
+ "place_id": "ChIJw2QKXDu9oRQRF6GEewCnLxY",
+ "cid": "1598680013253943575",
+ "kgmid": "/g/11mky296m6",
+ "name": "Triple A - Stylish Seven On The Pedestrian - FREE Parking!",
+ "category": "Vacation Rental",
+ "categories": [
+  "Vacation Rental",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.978919999999995,
+ "lng": 23.728700699999997,
+ "distance_m": 48.4,
+ "rating": 4.4,
+ "review_count": 3,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5c0a64c3:0x162fa7007b84a117?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=1598680013253943575",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "a6-GZUMs3xWAPTT972UyPg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97896549192635,
+  "pano_lng": 23.728709562726976,
+  "heading": 188.76137,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=a6-GZUMs3xWAPTT972UyPg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=188.76137&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.1,
+  "bearing_pano_to_place": 188.7,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=a6-GZUMs3xWAPTT972UyPg&heading=188.8&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 5.1 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: vacation"
+  ]
+ },
+ "found_by": [
+  "parking"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 3 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:32:26.675746+00:00"
+}

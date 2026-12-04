@@ -1,0 +1,57 @@
+{
+ "feature_id": "0x14a1bdbd73347341:0x8bb5e879d5f5f2f8",
+ "place_id": "ChIJQXM0c729oRQR-PL11XnotYs",
+ "cid": "10067208152034964216",
+ "kgmid": "/g/11qnvplb8s",
+ "name": "Το Πρατηριο Elina La Nuit - To Pratirio Elina La Nuit",
+ "category": "Clothes market",
+ "categories": [
+  "Clothes market",
+  "Clothes and fabric wholesaler"
+ ],
+ "address": "Agiou Markou 23, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 23, Αθήνα 105 60",
+ "lat": 37.9788899,
+ "lng": 23.7288113,
+ "distance_m": 39.4,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdbd73347341:0x8bb5e879d5f5f2f8?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=10067208152034964216",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "qTfo_VFi-p1S_JZZDL3dNw",
+  "pano_type_code": 0,
+  "pano_lat": 37.97890809419863,
+  "pano_lng": 23.72886455038479,
+  "heading": 246.54285,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qTfo_VFi-p1S_JZZDL3dNw&cb_client=search.gws-prod.grass&w=211&h=120&yaw=246.54285&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.1,
+  "bearing_pano_to_place": 246.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=qTfo_VFi-p1S_JZZDL3dNw&heading=246.5&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.1 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: market"
+  ]
+ },
+ "found_by": [
+  "wholesaler"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [],
+ "review_ids_by_sort": {
+  "embedded_in_details": []
+ },
+ "scraped_at": "2026-12-04T17:32:07.554103+00:00"
+}

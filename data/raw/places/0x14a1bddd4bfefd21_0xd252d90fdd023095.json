@@ -1,0 +1,222 @@
+{
+ "feature_id": "0x14a1bddd4bfefd21:0xd252d90fdd023095",
+ "place_id": "ChIJIf3-S929oRQRlTAC3Q_ZUtI",
+ "cid": "15155414358210785429",
+ "kgmid": "/g/11rw9zw7jm",
+ "name": "Pure Hotel by Athens Prime Hotels",
+ "category": "Hotel",
+ "categories": [
+  "Hotel"
+ ],
+ "address": "Nikiou 8, Athina 105 60",
+ "address_local": "Νικίου 8, Αθήνα 105 60",
+ "lat": 37.9780576,
+ "lng": 23.7286742,
+ "distance_m": 72.1,
+ "rating": 4.4,
+ "review_count": 284,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bddd4bfefd21:0xd252d90fdd023095?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=15155414358210785429",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "CIHM0ogKEICAgICBtdfjXQ",
+  "pano_type_code": 10,
+  "pano_lat": 37.978057572929764,
+  "pano_lng": 23.72867424333059,
+  "heading": 0,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEpOwOPqsB2LHRv9U3Kj2sphFw6_w7M_Y0DNEjmUq9zFk6iCpnNhikH2CIs8OX8E_jDlQQlXXNNnxLQXoVGYAYsAAQT8PAK_wuGwsAJZlaI8vsfrOhdic6yduvtiDvhthRpWkE=w114-h120-k-no-pi0-ya0-ro0-fo100",
+  "label": "Street View",
+  "pano_distance_m": 0.0,
+  "bearing_pano_to_place": 308.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICBtdfjXQ&heading=0.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 0.0 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: hotel"
+  ]
+ },
+ "found_by": [
+  "hotel"
+ ],
+ "star_distribution": {
+  "1": 20,
+  "2": 3,
+  "3": 17,
+  "4": 47,
+  "5": 197
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25weFFqRk1jRGt0VWsxa1ZWcDFTRVJCTW05SVkwRRAB",
+   "stars": 1,
+   "text": "This hotel was absolutely awful. One of the worst experiences I’ve ever had. We arrived after being on the road for 24 hours without sleep, completely exhausted, and they simply didn’t care. There were available rooms, but they refused to give us one. No explanation, no timing, nothing. Just made us sit and wait like it was normal.\n\nThe service is terrible. The staff is useless and unprofessional. The girl at the reception on April 20 (morning shift) was unbelievably rude. She spoke to me like I was stupid, didn’t listen, didn’t help, and clearly didn’t care at all. Completely unacceptable behavior.\n\nThe hotel itself is not worth the money at all. Breakfast was disgusting — poor quality, no taste, just terrible. Definitely not what you expect for this price.\n\nAlso, they lie. It clearly said “all inclusive”, but at the reception they forced us to pay an extra 50 euros, even though it said all taxes were included. This is pure deception.\n\nI would never recommend this place to anyone. Avoid this hotel. Total disappointment.\n\nOn top of everything, a very serious incident occurred: 3,500 euros were stolen from our room while we were sleeping. I went to sleep with the money in my wallet, and when I woke up, it was gone. When we asked the hotel to check the security cameras, they refused and said they could not show them to us. I am convinced the money was taken from our room during the night.\n\nI would never recommend this place to anyone. Avoid this hotel. Total disappointment.",
+   "text_en": "This hotel was absolutely awful. One of the worst experiences I’ve ever had. We arrived after being on the road for 24 hours without sleep, completely exhausted, and they simply didn’t care. There were available rooms, but they refused to give us one. No explanation, no timing, nothing. Just made us sit and wait like it was normal.\n\nThe service is terrible. The staff is useless and unprofessional. The girl at the reception on April 20 (morning shift) was unbelievably rude. She spoke to me like I was stupid, didn’t listen, didn’t help, and clearly didn’t care at all. Completely unacceptable behavior.\n\nThe hotel itself is not worth the money at all. Breakfast was disgusting — poor quality, no taste, just terrible. Definitely not what you expect for this price.\n\nAlso, they lie. It clearly said “all inclusive”, but at the reception they forced us to pay an extra 50 euros, even though it said all taxes were included. This is pure deception.\n\nI would never recommend this place to anyone. Avoid this hotel. Total disappointment.\n\nOn top of everything, a very serious incident occurred: 3,500 euros were stolen from our room while we were sleeping. I went to sleep with the money in my wallet, and when I woke up, it was gone. When we asked the hotel to check the security cameras, they refused and said they could not show them to us. I am convinced the money was taken from our room during the night.\n\nI would never recommend this place to anyone. Avoid this hotel. Total disappointment.",
+   "language": "en",
+   "date_relative": "Edited 7 months ago",
+   "date": "2026-04-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25weFFqRk1jRGt0VWsxa1ZWcDFTRVJCTW05SVkwRRAB!2m1!1s0x0:0xd252d90fdd023095!3m1!1s2@1:CAIQACodChtycF9oOnpxQjFMcDktUk1kVVp1SERBMm9IY0E%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Dear Mrs. Akopova Zina,\n\nI am writing to personally address your comments regarding your recent stay at our hotel. While I respect your feedback, I must clarify the facts to ensure a clear understanding of the situation. Regarding your arrival, our official check-in time is at 15:00. Although we fully understood your exhaustion after your journey, the hotel was at full capacity and your room was still being prepared. We did not \"make you wait\" without reason; in fact, we provided you with the room the very moment it was ready, which was actually well before the scheduled check-in time.\n\nRegarding the 50 euro charge, this is the mandatory Government Climate Crisis Resilience Fee required by Greek law. This is a state tax that applies to all guests and is not a hidden hotel fee or part of the \"all-inclusive\" service, as the hotel is legally required to collect it and pass it directly to the state.\n\nConcerning the very serious matter of the missing money, I want to be absolutely clear that during the night, the only person on the premises is the night receptionist, who remains strictly at the front desk and never enters guest rooms. There is no other staff present during those hours. We were the ones who immediately urged you to contact the police and file an official report, as they are the only authority legally permitted to conduct an investigation and review security footage under privacy laws.\n\nFinally, I have taken note of your comments regarding our breakfast and the behavior of our morning staff, and I will be looking into these matters personally to ensure our service standards are being met.\n\nWe followed all professional and legal protocols to assist you, and we remain at the disposal of the authorities for any further investigation.\n\nBest Regards,\n\nNikos Aftias\nPure By Athens Prime Hotels.",
+    "date_relative": "6 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSURIN29fdWtBRRAB",
+   "stars": 1,
+   "text": "Writing this review so other travellers don’t get mislead. This is NOT a 4.5 star quality hotel. The rooms are dingy and dark - also quite small. There wasn’t enough room for the two of us to have our suitcases opened up at the same time.\n\nThe beds are decently comfy but very cheap linens, you can hear the waterproof mattress cover anyway you move in the bed. The hotel offers no room service as well.\n\nGreat for people who want a cheap convenient option for the location, but for travellers who are used to typical 5 star hotels, don’t be fooled.",
+   "text_en": "Writing this review so other travellers don’t get mislead. This is NOT a 4.5 star quality hotel. The rooms are dingy and dark - also quite small. There wasn’t enough room for the two of us to have our suitcases opened up at the same time.\n\nThe beds are decently comfy but very cheap linens, you can hear the waterproof mattress cover anyway you move in the bed. The hotel offers no room service as well.\n\nGreat for people who want a cheap convenient option for the location, but for travellers who are used to typical 5 star hotels, don’t be fooled.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-09-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURIN29fdWtBRRAB!2m1!1s0x0:0xd252d90fdd023095!3m1!1s2@1:CIHM0ogKEICAgIDH7o_ukAE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21neGQydERSR05QZFVaaVZIaFRNRjlpWmtkWFZuYxAB",
+   "stars": 1,
+   "text": "I would rank it as a max. 3 stars hotel .. the bed was so hard and not comfortable..",
+   "text_en": "I would rank it as a max. 3 stars hotel .. the bed was so hard and not comfortable..",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21neGQydERSR05QZFVaaVZIaFRNRjlpWmtkWFZuYxAB!2m1!1s0x0:0xd252d90fdd023095!3m1!1s2@1:CAIQACodChtycF9oOmgxd2tDRGNPdUZiVHhTMF9iZkdXVnc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214b1ltVjVaM1ZHYzFWU1dEVnBiMUZ4V1hwQ2QwRRAB",
+   "stars": 1,
+   "text": "The rooms were so small and the Hotel in general was really small.\nNo fictional air conditioner in the lobby because of electricity problems so we had to wait in a sweaty air.\nAlthough the staff were really nice.",
+   "text_en": "The rooms were so small and the Hotel in general was really small.\nNo fictional air conditioner in the lobby because of electricity problems so we had to wait in a sweaty air.\nAlthough the staff were really nice.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-08-02",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214b1ltVjVaM1ZHYzFWU1dEVnBiMUZ4V1hwQ2QwRRAB!2m1!1s0x0:0xd252d90fdd023095!3m1!1s2@1:CAIQACodChtycF9oOmxoYmV5Z3VGc1VSWDVpb1FxWXpCd0E%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your feedback.\nWe would like to clarify that we are a boutique hotel, and this is clearly stated at the time of booking. As such, our concept focuses on offering a cozy and personalized experience in a central location, rather than large-scale hotel facilities.\n\nRegarding the room size, we offer multiple room types, and the square meter information is available online during the booking process, allowing guests to choose the accommodation that best suits their preferences.\n\nAs for the air conditioning, we would like to emphasize that all air conditioning units in both rooms and public areas are fully functional. Unfortunately, during your stay, a temporary electricity issue affected the entire city center of Athens due to exceptionally high temperatures. This was beyond our control, and we did our best to handle the situation as smoothly as possible.\n\nWe're glad to hear that you found our staff to be nice – we truly appreciate that acknowledgment.\n\nWe hope to have the opportunity to welcome you again under better circumstances.",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNlMHV2bjNnRRAB",
+   "stars": 1,
+   "text": "Very bad service\nExpensive for a hotel with this level of service, breakfast is low quality and you have to wait long time to get refills or even cutlery - basic necessities are not available in the room such as tea! Why pay 180 euro a night for a room in a hotel that’s doesn’t even offer simply tea! The staff are very slow to respond to requests and every time you have to request basic things and wait, orange juice in breakfast is “do it yourself” so you have to wait in line then squeeze in a “stone age” machine each orange one by one then clean the tool while another guest is waiting behind you to squeeze his orange juice! The lady in breakfast does not add tomatoes or cucumber unless it finishes and only according to the number of guests eating! So long delay in refills of breakfast! Same for cups and dishes, terrible hotel and service a huge scam!",
+   "text_en": "Very bad service\nExpensive for a hotel with this level of service, breakfast is low quality and you have to wait long time to get refills or even cutlery - basic necessities are not available in the room such as tea! Why pay 180 euro a night for a room in a hotel that’s doesn’t even offer simply tea! The staff are very slow to respond to requests and every time you have to request basic things and wait, orange juice in breakfast is “do it yourself” so you have to wait in line then squeeze in a “stone age” machine each orange one by one then clean the tool while another guest is waiting behind you to squeeze his orange juice! The lady in breakfast does not add tomatoes or cucumber unless it finishes and only according to the number of guests eating! So long delay in refills of breakfast! Same for cups and dishes, terrible hotel and service a huge scam!",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-09-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNlMHV2bjNnRRAB!2m1!1s0x0:0xd252d90fdd023095!3m1!1s2@1:CIHM0ogKEICAgICe0uvn3gE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VNRzhrLW10NjgyeU53EAE",
+   "stars": null,
+   "text": "We just had one night to spend in Athens before a cruise, so chose this small boutique hotel as it was right in the historic centre.  It is on a pedestrian only street, and our taxi dropped us off just steps away on the main road. When we were leaving, however, the taxi pulled right up to the hotel, as did other cars.  Exhausted from jet lag, we were glad our room was ready early, and they let us check in right away. There is a small elevator, just big enough for the 2 of us and our suitcases.  Our classic double room was nice, comfy bed with a firm mattress, and lots of pillows.  Unfortunately no view.  Good WiFi.  Small fridge, coffeemaker, and safe - we had a bit of trouble setting it, but the front desk person came right up to assist us. Nice, modern bathroom, with a lovely big walk-in shower, it was a gorgeous rainfall shower with lots of hot water, and Olivamo bath products. The tile floor is a little slippery and there is no grab bar of any sort.  Because of the plumbing, you can’t flush any paper in the toilet, which we weren’t used to. ☹️ Went up to the Roof Top Bar in the evening - it is pretty, although there isn’t really too much of a view. Bartender was very nice, and we stayed to enjoy a fancy coffee.  The hotel itself is in a good location, lots of shops and cafes all within walking distance. Down to the breakfast room on the lower level in the morning - it’s spacious, with lots of seating.  The young woman in attendance was doing a great job of keeping things refilled, and tidy.  A great selection of yogurt and toppings, eggs fried, scrambled, boiled and in omelette, spanakopita, bread, cheese, meat, olives, toast and jams, croissants, donuts, little cakes.  Also a fancy automatic coffee machine, and juicer.  Front desk staff was helpful, suggesting a nearby restaurant, arranging a taxi to the port. Really enjoyed our stay.",
+   "text_en": "We just had one night to spend in Athens before a cruise, so chose this small boutique hotel as it was right in the historic centre.  It is on a pedestrian only street, and our taxi dropped us off just steps away on the main road. When we were leaving, however, the taxi pulled right up to the hotel, as did other cars.  Exhausted from jet lag, we were glad our room was ready early, and they let us check in right away. There is a small elevator, just big enough for the 2 of us and our suitcases.  Our classic double room was nice, comfy bed with a firm mattress, and lots of pillows.  Unfortunately no view.  Good WiFi.  Small fridge, coffeemaker, and safe - we had a bit of trouble setting it, but the front desk person came right up to assist us. Nice, modern bathroom, with a lovely big walk-in shower, it was a gorgeous rainfall shower with lots of hot water, and Olivamo bath products. The tile floor is a little slippery and there is no grab bar of any sort.  Because of the plumbing, you can’t flush any paper in the toilet, which we weren’t used to. ☹️ Went up to the Roof Top Bar in the evening - it is pretty, although there isn’t really too much of a view. Bartender was very nice, and we stayed to enjoy a fancy coffee.  The hotel itself is in a good location, lots of shops and cafes all within walking distance. Down to the breakfast room on the lower level in the morning - it’s spacious, with lots of seating.  The young woman in attendance was doing a great job of keeping things refilled, and tidy.  A great selection of yogurt and toppings, eggs fried, scrambled, boiled and in omelette, spanakopita, bread, cheese, meat, olives, toast and jams, croissants, donuts, little cakes.  Also a fancy automatic coffee machine, and juicer.  Front desk staff was helpful, suggesting a nearby restaurant, arranging a taxi to the port. Really enjoyed our stay.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-21",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g189400-d24099344-r1065254677?m=68573&staydates=2026_12_13_2026_12_14&uguests=1_2_0&supdv=unknown&supuc=GR&supul=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOb1pFSlFiVzlNVEVkUldHZ3dhRk00U2xsT1NtYxAB",
+   "stars": 5,
+   "text": "This is an intimate, boutique hotel in a perfect location with a rooftop bar manned by a wonderful bartender and the front end staff was friendly, quick and effective in helping us with a room situation. It’s close to the action but yet quiet for a restful sleep. It might sound trivial but little things do matter when you’re away from home for an extended period - the blow dryer had multiple heat settings with a cool set button, they had separate bottles for shampoo and conditioner and a bottle for body\nlotion.  The breakfast had self serve fresh squeezed orange juice. And keypad entry so you don’t have to make sure everyone has a room card. Very good English is spoken.",
+   "text_en": "This is an intimate, boutique hotel in a perfect location with a rooftop bar manned by a wonderful bartender and the front end staff was friendly, quick and effective in helping us with a room situation. It’s close to the action but yet quiet for a restful sleep. It might sound trivial but little things do matter when you’re away from home for an extended period - the blow dryer had multiple heat settings with a cool set button, they had separate bottles for shampoo and conditioner and a bottle for body\nlotion.  The breakfast had self serve fresh squeezed orange juice. And keypad entry so you don’t have to make sure everyone has a room card. Very good English is spoken.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOb1pFSlFiVzlNVEVkUldHZ3dhRk00U2xsT1NtYxAB!2m1!1s0x0:0xd252d90fdd023095!3m1!1s2@1:CAIQACodChtycF9oOlNoZEJQbW9MTEdRWGgwaFM4SllOSmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ5bzdialRnEAE",
+   "stars": null,
+   "text": "The hotel is new and in a great location. The rooms are comfortable, the breakfast tasty with a great variety of foods. We had an issue with the room’s bed size. They are described as king-size while in the same price we got one queen size room and one king size room. The reception staff rotates often and is more focused on avoiding the customers rather than coming forward with customer service. I would anyway recommend the place as the stay was comfortable overall",
+   "text_en": "The hotel is new and in a great location. The rooms are comfortable, the breakfast tasty with a great variety of foods. We had an issue with the room’s bed size. They are described as king-size while in the same price we got one queen size room and one king size room. The reception staff rotates often and is more focused on avoiding the customers rather than coming forward with customer service. I would anyway recommend the place as the stay was comfortable overall",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-03-05",
+   "url": "https://www.trip.com/hotels/detail?hotelid=96124618&Allianceid=810504&Sid=1394411&utm_medium=cpc&utm_campaign=HPA&utm_source=google#review",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tzeVJFNUVkVkpNVFVSb1MzTndSMnBHVnpoMUxWRRAB",
+   "stars": 5,
+   "text": "Such a lovely friendly hotel in a central location. Everything we wanted to see was 30 minutes or less walk away. There are a huge number of restaurants and shops nearby. The guys on reception are chatty and helpful. Special mention to the guy who works tirelessly to keep breakfast running smoothly, always with a smile on his face. Brilliant hotel!",
+   "text_en": "Such a lovely friendly hotel in a central location. Everything we wanted to see was 30 minutes or less walk away. There are a huge number of restaurants and shops nearby. The guys on reception are chatty and helpful. Special mention to the guy who works tirelessly to keep breakfast running smoothly, always with a smile on his face. Brilliant hotel!",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tzeVJFNUVkVkpNVFVSb1MzTndSMnBHVnpoMUxWRRAB!2m1!1s0x0:0xd252d90fdd023095!3m1!1s2@1:CAIQACodChtycF9oOksyRE5EdVJMTURoS3NwR2pGVzh1LVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poSE5IRlJRMGhEUW5JMU1DMXFiVWsxYVZvdFoyYxAB",
+   "stars": 3,
+   "text": "First impression: Construction work directly in front of the entrance door; uninterested lady at the reception, behaviour not customer orientated. Our room was on the 4th floor just below the rooftop bar, consequently very noisy till around midnight. The breakfast variety okay, but quality medium, the location in the cellar, no daylight and therefore not very inviting. Room was clean and cozy, the location of the hotel perfect to explore the city by foot, also close to public transportation. All in all, we expected more for the money we paid. However the reception manager took the feedback in a professional manner.",
+   "text_en": "First impression: Construction work directly in front of the entrance door; uninterested lady at the reception, behaviour not customer orientated. Our room was on the 4th floor just below the rooftop bar, consequently very noisy till around midnight. The breakfast variety okay, but quality medium, the location in the cellar, no daylight and therefore not very inviting. Room was clean and cozy, the location of the hotel perfect to explore the city by foot, also close to public transportation. All in all, we expected more for the money we paid. However the reception manager took the feedback in a professional manner.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poSE5IRlJRMGhEUW5JMU1DMXFiVWsxYVZvdFoyYxAB!2m1!1s0x0:0xd252d90fdd023095!3m1!1s2@1:CAIQACodChtycF9oOjhHNHFRQ0hDQnI1MC1qbUk1aVotZ2c%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25weFFqRk1jRGt0VWsxa1ZWcDFTRVJCTW05SVkwRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSURIN29fdWtBRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21neGQydERSR05QZFVaaVZIaFRNRjlpWmtkWFZuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT214b1ltVjVaM1ZHYzFWU1dEVnBiMUZ4V1hwQ2QwRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNlMHV2bjNnRRAB"
+  ],
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VNRzhrLW10NjgyeU53EAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xOb1pFSlFiVzlNVEVkUldHZ3dhRk00U2xsT1NtYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUQ5bzdialRnEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tzeVJFNUVkVkpNVFVSb1MzTndSMnBHVnpoMUxWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2poSE5IRlJRMGhEUW5JMU1DMXFiVWsxYVZvdFoyYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.396438+00:00"
+}

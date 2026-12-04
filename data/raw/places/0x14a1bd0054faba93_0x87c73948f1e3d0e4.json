@@ -1,0 +1,167 @@
+{
+ "feature_id": "0x14a1bd0054faba93:0x87c73948f1e3d0e4",
+ "place_id": "ChIJk7r6VAC9oRQR5NDj8Ug5x4c",
+ "cid": "9783851700944359652",
+ "kgmid": "/g/11x16y9fjd",
+ "name": "SuiHub Athens",
+ "category": "Coworking space",
+ "categories": [
+  "Coworking space",
+  "Corporate office"
+ ],
+ "address": "Agiou Markou 22, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 22, Αθήνα 105 60",
+ "lat": 37.978615,
+ "lng": 23.729094999999997,
+ "distance_m": 0.0,
+ "rating": 5,
+ "review_count": 40,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd0054faba93:0x87c73948f1e3d0e4?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=9783851700944359652",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "sdHsRFVch8GmVk1n6_W6rQ",
+  "pano_type_code": 0,
+  "pano_lat": 37.97859949351186,
+  "pano_lng": 23.729055220552425,
+  "heading": 63.702732,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sdHsRFVch8GmVk1n6_W6rQ&cb_client=search.gws-prod.grass&w=211&h=120&yaw=63.702732&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 3.9,
+  "bearing_pano_to_place": 63.7,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=sdHsRFVch8GmVk1n6_W6rQ&heading=63.7&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 3.9 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: office,coworking"
+  ]
+ },
+ "found_by": [
+  "SuiHub Athens",
+  "office",
+  "coworking space"
+ ],
+ "star_distribution": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 1,
+  "5": 39
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OTGJqRnlVRVpsYkdOTWRIbGFhSFZuT0c5Q09XYxAB",
+   "stars": 4,
+   "text": "Συμπαθητικό μέρος, καλό για χαλαρή εργασία και PR.",
+   "text_en": "Nice place, good for relaxed work and PR.",
+   "language": "el",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-16",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OTGJqRnlVRVpsYkdOTWRIbGFhSFZuT0c5Q09XYxAB!2m1!1s0x0:0x87c73948f1e3d0e4!3m1!1s2@1:CAIQACodChtycF9oOnNLbjFyUEZlbGNMdHlaaHVnOG9COWc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t4WlVqZEtZbW90VVcxdU1HWlZSblpOT1Y4eloyYxAB",
+   "stars": 5,
+   "text": "Amazing co-working space, in the center of Athens. Great vibes and cool people! A great initiative for the ecosystem and the community.",
+   "text_en": "Amazing co-working space, in the center of Athens. Great vibes and cool people! A great initiative for the ecosystem and the community.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t4WlVqZEtZbW90VVcxdU1HWlZSblpOT1Y4eloyYxAB!2m1!1s0x0:0x87c73948f1e3d0e4!3m1!1s2@1:CAIQACodChtycF9oOkxZUjdKYmotUW1uMGZVRnZNOV8zZ2c%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWSGIyRnRjMDF6T0hoTGVuaEtkemRwYUVwc1RtYxAB",
+   "stars": 5,
+   "text": "Really nice coworking space I visited a few times during my stay in Athens. It's very spacious and has a really cool vibe.\n\nThey also host events multiple times per month and have a lovely community.",
+   "text_en": "Really nice coworking space I visited a few times during my stay in Athens. It's very spacious and has a really cool vibe.\n\nThey also host events multiple times per month and have a lovely community.",
+   "language": "en",
+   "date_relative": "9 months ago",
+   "date": "2026-03-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWSGIyRnRjMDF6T0hoTGVuaEtkemRwYUVwc1RtYxAB!2m1!1s0x0:0x87c73948f1e3d0e4!3m1!1s2@1:CAIQACodChtycF9oOlVHb2Ftc01zOHhLenhKdzdpaEpsTmc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pVelNWSllPVWhGYm1STFl6WktkVGszTkdReFNuYxAB",
+   "stars": 5,
+   "text": "One of the best coworking spaces in Athens! Wonderful people, positive vibes, excellent hospitality!",
+   "text_en": "One of the best coworking spaces in Athens! Wonderful people, positive vibes, excellent hospitality!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pVelNWSllPVWhGYm1STFl6WktkVGszTkdReFNuYxAB!2m1!1s0x0:0x87c73948f1e3d0e4!3m1!1s2@1:CAIQACodChtycF9oOjUzSVJYOUhFbmRLYzZKdTk3NGQxSnc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w4ME1tMXNhRTQ1VDJaSFpDMWlaRGhwVW0xbU5rRRAB",
+   "stars": 5,
+   "text": "Beautiful and completely free co-working space, centrally located, the manager is extremely nice. Highly recommend.",
+   "text_en": "Beautiful and completely free co-working space, centrally located, the manager is extremely nice. Highly recommend.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w4ME1tMXNhRTQ1VDJaSFpDMWlaRGhwVW0xbU5rRRAB!2m1!1s0x0:0x87c73948f1e3d0e4!3m1!1s2@1:CAIQACodChtycF9oOl80Mm1saE45T2ZHZC1iZDhpUm1mNkE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VMLUhvTDJCdHJiWEJ3EAE",
+   "stars": 5,
+   "text": "Pizza Dao community in Athens celebrated their own Global Pizza Event there. It was amazing!",
+   "text_en": "Pizza Dao community in Athens celebrated their own Global Pizza Event there. It was amazing!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-05-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VMLUhvTDJCdHJiWEJ3EAE!2m1!1s0x0:0x87c73948f1e3d0e4!3m1!1s2@1:CIHM0ogKEL-HoL2BtrbXBw%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25OTGJqRnlVRVpsYkdOTWRIbGFhSFZuT0c5Q09XYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2t4WlVqZEtZbW90VVcxdU1HWlZSblpOT1Y4eloyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xWSGIyRnRjMDF6T0hoTGVuaEtkemRwYUVwc1RtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pVelNWSllPVWhGYm1STFl6WktkVGszTkdReFNuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2w4ME1tMXNhRTQ1VDJaSFpDMWlaRGhwVW0xbU5rRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2t4WlVqZEtZbW90VVcxdU1HWlZSblpOT1Y4eloyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xWSGIyRnRjMDF6T0hoTGVuaEtkemRwYUVwc1RtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pVelNWSllPVWhGYm1STFl6WktkVGszTkdReFNuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2w4ME1tMXNhRTQ1VDJaSFpDMWlaRGhwVW0xbU5rRRAB",
+   "ChZDSUhNMG9nS0VMLUhvTDJCdHJiWEJ3EAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.352441+00:00"
+}

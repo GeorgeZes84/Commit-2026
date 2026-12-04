@@ -1,0 +1,140 @@
+{
+ "feature_id": "0x14a1bd3f0009cad1:0xadc1b57301ff2b23",
+ "place_id": "ChIJ0coJAD-9oRQRIyv_AXO1wa0",
+ "cid": "12520487944626055971",
+ "kgmid": "/g/11xsrb3g0v",
+ "name": "Triple A - Family hospitality Near Ermou - FREE Parking!",
+ "category": "Serviced accommodation",
+ "categories": [
+  "Serviced accommodation"
+ ],
+ "address": "Agiou Markou 11, Athina 105 60",
+ "address_local": "Αγίου Μάρκου 11, Αθήνα 105 60",
+ "lat": 37.9783194,
+ "lng": 23.729127,
+ "distance_m": 33.0,
+ "rating": 4.5,
+ "review_count": 12,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3f0009cad1:0xadc1b57301ff2b23?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=12520487944626055971",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "R6ysIDr9bL5KYZk8EoXZ9Q",
+  "pano_type_code": 0,
+  "pano_lat": 37.97834960254349,
+  "pano_lng": 23.72919322939321,
+  "heading": 239.90356,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=R6ysIDr9bL5KYZk8EoXZ9Q&cb_client=search.gws-prod.grass&w=211&h=120&yaw=239.90356&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.7,
+  "bearing_pano_to_place": 239.9,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=R6ysIDr9bL5KYZk8EoXZ9Q&heading=239.9&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "score": 0,
+  "evidence": [
+   "pano 6.7 m from place pin (<=25 m)",
+   "category looks like office/upper-floor use: service"
+  ]
+ },
+ "found_by": [
+  "hotel",
+  "parking"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 0,
+  "3": 0,
+  "4": 2,
+  "5": 9
+ },
+ "reviews_skipped_reason": "only 12 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s1YVFXdE1aRnAzWW13NFdHTkxSRGxOZWs5b09WRRAB",
+   "stars": 1,
+   "text": "I got locked inside the building at check-out because the main gate was locked from the inside with no key. Because I couldn't get out in time, I had to pay over €50 for a taxi so I wouldn't miss my flight. When I reached out to the host about it, he was completely uncooperative and refused to cover the costs. Wouldn't recommend staying here.",
+   "text_en": "I got locked inside the building at check-out because the main gate was locked from the inside with no key. Because I couldn't get out in time, I had to pay over €50 for a taxi so I wouldn't miss my flight. When I reached out to the host about it, he was completely uncooperative and refused to cover the costs. Wouldn't recommend staying here.",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s1YVFXdE1aRnAzWW13NFdHTkxSRGxOZWs5b09WRRAB!2m1!1s0x0:0xadc1b57301ff2b23!3m1!1s2@1:CAIQACodChtycF9oOk5aQWtMZFp3Ymw4WGNLRDlNek9oOVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSdlh6RnhaWGh3WjJ4S05uZDVVMUJPTWxOcGNWRRAB",
+   "stars": 4,
+   "text": "I didn’t have many expectations apart from the excellent location and cleanliness, which were the main reasons I chose this place. I was pleasantly surprised to find that the room looks exactly like the photos and is truly well-equipped with all the essentials.\n\nThe location is perfect if you want to explore major attractions like Syntagma, Plaka, and Monastiraki, as it’s right in the heart of the city and within walking distance of everything.\n\nEntering the building felt a bit like an escape room 🤣 as multiple digital codes are required for different doors. While the keyless system is convenient, it can be slightly annoying having to remember several codes.\n\nI was initially concerned about noise, but it turned out to be relatively quiet. It might get noisier on weekends, but during my stay the only sounds were neighbours entering their rooms, which didn’t bother me at all.\n\n📍The main area for improvement is ventilation. As entering the room, there was a strong bleach smell from recent cleaning. I had to keep the window open to air it out, but the scent lingered throughout the night. Unfortunately, due to very bad weather, there was water leaking from the window, leaving the floor near the bed wet and damp. The room does tend to retain moisture, so opening the window occasionally is necessary.\n\nAlso, bear in mind that parking is about a 10-minute walk away. Overall, this is a nice budget accommodation in the heart of Athens. You don’t need a car- everything is easily accessible on foot.\n\nI’d rate this place 3.5 out of 5 because I did struggle with the damp in the room but there’s no such option and 3 stars would be unfair so let’s do 4.",
+   "text_en": "I didn’t have many expectations apart from the excellent location and cleanliness, which were the main reasons I chose this place. I was pleasantly surprised to find that the room looks exactly like the photos and is truly well-equipped with all the essentials.\n\nThe location is perfect if you want to explore major attractions like Syntagma, Plaka, and Monastiraki, as it’s right in the heart of the city and within walking distance of everything.\n\nEntering the building felt a bit like an escape room 🤣 as multiple digital codes are required for different doors. While the keyless system is convenient, it can be slightly annoying having to remember several codes.\n\nI was initially concerned about noise, but it turned out to be relatively quiet. It might get noisier on weekends, but during my stay the only sounds were neighbours entering their rooms, which didn’t bother me at all.\n\n📍The main area for improvement is ventilation. As entering the room, there was a strong bleach smell from recent cleaning. I had to keep the window open to air it out, but the scent lingered throughout the night. Unfortunately, due to very bad weather, there was water leaking from the window, leaving the floor near the bed wet and damp. The room does tend to retain moisture, so opening the window occasionally is necessary.\n\nAlso, bear in mind that parking is about a 10-minute walk away. Overall, this is a nice budget accommodation in the heart of Athens. You don’t need a car- everything is easily accessible on foot.\n\nI’d rate this place 3.5 out of 5 because I did struggle with the damp in the room but there’s no such option and 3 stars would be unfair so let’s do 4.",
+   "language": "en",
+   "date_relative": "Edited 10 months ago",
+   "date": "2026-01-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSdlh6RnhaWGh3WjJ4S05uZDVVMUJPTWxOcGNWRRAB!2m1!1s0x0:0xadc1b57301ff2b23!3m1!1s2@1:CAIQACodChtycF9oOlRvXzFxZXhwZ2xKNnd5U1BOMlNpcVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OeVRHazRiVlJ0Tms0dGFVNUpWVzVLZVV0SWFWRRAB",
+   "stars": 5,
+   "text": "Best place to stay in Athens. Near to the center, clean and practical. Very efficient and effective online communication with the reception. I cannot give more stars but i wish i could. I do really recommend it 🌟🌟🌟🌟🌟🌟🌟.\nJust one thing, if you order breakfast as room service, its not always good so better book a table or a place with the restaurants they recommend.",
+   "text_en": "Best place to stay in Athens. Near to the center, clean and practical. Very efficient and effective online communication with the reception. I cannot give more stars but i wish i could. I do really recommend it 🌟🌟🌟🌟🌟🌟🌟.\nJust one thing, if you order breakfast as room service, its not always good so better book a table or a place with the restaurants they recommend.",
+   "language": "en",
+   "date_relative": "8 months ago",
+   "date": "2026-03-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OeVRHazRiVlJ0Tms0dGFVNUpWVzVLZVV0SWFWRRAB!2m1!1s0x0:0xadc1b57301ff2b23!3m1!1s2@1:CAIQACodChtycF9oOnNyTGk4bVRtNk4taU5JVW5KeUtIaVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WclRuTllWRVF6Y0RkVlVHZHRablJPZDNGSE5sRRAB",
+   "stars": 5,
+   "text": "Welcome to our apartments at Agiou Markou 11!\n\nThe entrance is located inside the arcade.Look for the women’s clothing store “Apostolakos.”At the end of the store’s showcase (on the right side), you’ll find the key boxes with room numbers.\n\nTo reach the elevators:\n\nEnter the lobby just past the key boxes.\n\nTurn right, and you’ll see two elevators.\n\nTake either one to the third floor, where our apartments are located.",
+   "text_en": "Welcome to our apartments at Agiou Markou 11!\n\nThe entrance is located inside the arcade.Look for the women’s clothing store “Apostolakos.”At the end of the store’s showcase (on the right side), you’ll find the key boxes with room numbers.\n\nTo reach the elevators:\n\nEnter the lobby just past the key boxes.\n\nTurn right, and you’ll see two elevators.\n\nTake either one to the third floor, where our apartments are located.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-08-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WclRuTllWRVF6Y0RkVlVHZHRablJPZDNGSE5sRRAB!2m1!1s0x0:0xadc1b57301ff2b23!3m1!1s2@1:CAIQACodChtycF9oOnVrTnNYVEQzcDdVUGdtZnROd3FHNlE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aVmMxRm9WM1l3WkhsdU9HWTFhMkUzWmtwRVJIYxAB",
+   "stars": 5,
+   "text": "Byłam zachwycona pobytem. Świetna lokalizacja, idealna czystość, miły klimat mieszkanka",
+   "text_en": "I was delighted with my stay. Great location, perfect cleanliness, and a pleasant atmosphere.",
+   "language": "pl",
+   "date_relative": "5 months ago",
+   "date": "2026-06-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21aVmMxRm9WM1l3WkhsdU9HWTFhMkUzWmtwRVJIYxAB!2m1!1s0x0:0xadc1b57301ff2b23!3m1!1s2@1:CAIQACodChtycF9oOmZVc1FoV3YwZHluOGY1a2E3ZkpERHc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2s1YVFXdE1aRnAzWW13NFdHTkxSRGxOZWs5b09WRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSdlh6RnhaWGh3WjJ4S05uZDVVMUJPTWxOcGNWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25OeVRHazRiVlJ0Tms0dGFVNUpWVzVLZVV0SWFWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25WclRuTllWRVF6Y0RkVlVHZHRablJPZDNGSE5sRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21aVmMxRm9WM1l3WkhsdU9HWTFhMkUzWmtwRVJIYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:31:53.009159+00:00"
+}

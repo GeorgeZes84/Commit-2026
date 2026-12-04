@@ -1,0 +1,219 @@
+{
+ "feature_id": "0x14a1bd2b5bef9b39:0x1dcc03c4f7c1f302",
+ "place_id": "ChIJOZvvWyu9oRQRAvPB98QDzB0",
+ "cid": "2147095266854040322",
+ "kgmid": "/g/11r_dmhnfn",
+ "name": "Athens Dom Hotel",
+ "category": "Hotel",
+ "categories": [
+  "Hotel"
+ ],
+ "address": "Nikiou 12, Athina 105 60",
+ "address_local": "Νικίου 12, Αθήνα 105 60",
+ "lat": 37.9781951,
+ "lng": 23.7285288,
+ "distance_m": 68.1,
+ "rating": 4.6,
+ "review_count": 114,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd2b5bef9b39:0x1dcc03c4f7c1f302?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=2147095266854040322",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "dPPANniDjj_evJCoUhX6Zg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97815644144418,
+  "pano_lng": 23.72848765881995,
+  "heading": 40.000492,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dPPANniDjj_evJCoUhX6Zg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=40.000492&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 5.6,
+  "bearing_pano_to_place": 40.0,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=dPPANniDjj_evJCoUhX6Zg&heading=40.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 5.6 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: hotel"
+  ]
+ },
+ "found_by": [
+  "hotel"
+ ],
+ "star_distribution": {
+  "1": 5,
+  "2": 3,
+  "3": 7,
+  "4": 4,
+  "5": 95
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT213eWQycHVla1UzU1dnNWJGWnhaMGxxUjBObVFsRRAB",
+   "stars": 1,
+   "text": "If I can give this room a negative rating I would. We acquired the room with the pool, the front desk clerk was very nice and escorted us to our room. It was our last day in Greece and wanted to relax and enjoy the pool . Once we arrived at the room, we found the conditions of the pool to be very deceptive and unkept. Dead plants , no privacy but Needless to say, we were very tired and wanted to get inside the pool. Once we got inside the pool, the button that sends the Jets, sent us an electric volt Throughout our bodies. We immediately got outside the pool still scared by that volt since we were wet therefore triggered a higher velocity. Given the severity of the shock received, we went ahead and googled to try to understand what was happening and realize that it actually was a very potentially dangerous and serious problem. This is where we decided to go to management and explain the situation because there was no use using that pool after having come to the realization that it was dangerous.We went to the front desk and spoke to another front desk clerk whom was very nice and explained the whole situation. He was very understanding and said he would speak w management to see what can be done. We waited a little and he said they couldn’t put us in another room since it was sold out , and that they can only lower $100 from the bill. Mind you , the room costs $360 and the lower grade rooms cost $241 . But the inconvenience of the whole thing and us not being able to use the pool which is why we chose this hotel and the waiting time should at least merit a 50% off at the very least. This could have been much worse for someone w a heart condition or a child, and once we said we were not satisfied he simply said that’s all we can do . Most hotels would’ve comped the room entirely and I wasn’t asking for that , but a mere $100 , is not satisfactory. Very angered I had to end my vacation like this.",
+   "text_en": "If I can give this room a negative rating I would. We acquired the room with the pool, the front desk clerk was very nice and escorted us to our room. It was our last day in Greece and wanted to relax and enjoy the pool . Once we arrived at the room, we found the conditions of the pool to be very deceptive and unkept. Dead plants , no privacy but Needless to say, we were very tired and wanted to get inside the pool. Once we got inside the pool, the button that sends the Jets, sent us an electric volt Throughout our bodies. We immediately got outside the pool still scared by that volt since we were wet therefore triggered a higher velocity. Given the severity of the shock received, we went ahead and googled to try to understand what was happening and realize that it actually was a very potentially dangerous and serious problem. This is where we decided to go to management and explain the situation because there was no use using that pool after having come to the realization that it was dangerous.We went to the front desk and spoke to another front desk clerk whom was very nice and explained the whole situation. He was very understanding and said he would speak w management to see what can be done. We waited a little and he said they couldn’t put us in another room since it was sold out , and that they can only lower $100 from the bill. Mind you , the room costs $360 and the lower grade rooms cost $241 . But the inconvenience of the whole thing and us not being able to use the pool which is why we chose this hotel and the waiting time should at least merit a 50% off at the very least. This could have been much worse for someone w a heart condition or a child, and once we said we were not satisfied he simply said that’s all we can do . Most hotels would’ve comped the room entirely and I wasn’t asking for that , but a mere $100 , is not satisfactory. Very angered I had to end my vacation like this.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT213eWQycHVla1UzU1dnNWJGWnhaMGxxUjBObVFsRRAB!2m1!1s0x0:0x1dcc03c4f7c1f302!3m1!1s2@1:CAIQACodChtycF9oOmwyd2puekU3SWg5bFZxZ0lqR0NmQlE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SeWEzaG9OMmQ0YTNVMFRITjRRVE5CTURWblkwRRAB",
+   "stars": 1,
+   "text": "Do Not Stay At This Hotel. We Booked A Room With The Pool / Jacuzzi And When We Got In I Was Severely Shocked When I Touched The Button To Activate The Jets. When I Goggled This I Realized How Serious And Dangerous The Situation Was And Went Down To The Front Desk To Voice My Concerns. I NEED To Repeat It Was A Severe Shock And When You Goggle It This Is A Very Dangerous Situation. The Hotel Management Apologized And Said The Best They Could Do Was To Remove 100 Off Our Bill Because They Had No Other Rooms Available. ABSOLUTELY Unexceptable By All Accounts. DO NOT STAY HERE AND IF YOU BOOK IT ALREADY CANCEL YOU BOOKING NOW!",
+   "text_en": "Do Not Stay At This Hotel. We Booked A Room With The Pool / Jacuzzi And When We Got In I Was Severely Shocked When I Touched The Button To Activate The Jets. When I Goggled This I Realized How Serious And Dangerous The Situation Was And Went Down To The Front Desk To Voice My Concerns. I NEED To Repeat It Was A Severe Shock And When You Goggle It This Is A Very Dangerous Situation. The Hotel Management Apologized And Said The Best They Could Do Was To Remove 100 Off Our Bill Because They Had No Other Rooms Available. ABSOLUTELY Unexceptable By All Accounts. DO NOT STAY HERE AND IF YOU BOOK IT ALREADY CANCEL YOU BOOKING NOW!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SeWEzaG9OMmQ0YTNVMFRITjRRVE5CTURWblkwRRAB!2m1!1s0x0:0x1dcc03c4f7c1f302!3m1!1s2@1:CAIQACodChtycF9oOmRya3hoN2d4a3U0THN4QTNBMDVnY0E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNyaU16T3ZnRRAB",
+   "stars": 1,
+   "text": "We prepaid for a stay here, and due to a delay in our flight arrival, we asked if we could change our dates. The property not only refused — which is understandable — but the general manager called us on our mobile number and demanded we change our review. When we politely declined, she said “this is really rude and I’m so happy you never stayed with us”, then HUNG UP the phone.\n\nIncredibly rude and unacceptable way to treat a guest. I found the phone call, demand to change our honest review, and hanging up the phone on someone absolutely horrific.\n\nWe are visiting from London and NYC and will never be staying at this property, nor can we recommend it to anyone given this insane experience with the general manager! A nightmare",
+   "text_en": "We prepaid for a stay here, and due to a delay in our flight arrival, we asked if we could change our dates. The property not only refused — which is understandable — but the general manager called us on our mobile number and demanded we change our review. When we politely declined, she said “this is really rude and I’m so happy you never stayed with us”, then HUNG UP the phone.\n\nIncredibly rude and unacceptable way to treat a guest. I found the phone call, demand to change our honest review, and hanging up the phone on someone absolutely horrific.\n\nWe are visiting from London and NYC and will never be staying at this property, nor can we recommend it to anyone given this insane experience with the general manager! A nightmare",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-07-03",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNyaU16T3ZnRRAB!2m1!1s0x0:0x1dcc03c4f7c1f302!3m1!1s2@1:CIHM0ogKEICAgICriMzOvgE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN1aE9tMmRREAE",
+   "stars": 1,
+   "text": "I had a very bad experience last week, in my second night I found insects (Flying ants) in the suit (Pool view) all Over the Room,   and I informed the property to change my room with similar or higher, unfortunately that was the highest suite and the only one their.. so they transferred me to lower grade suite which also lower in price. I request to have a refund of the difference between the two suites and they refused I disappointment from them. lastly I totally not recommend it to any one looking got luxurious stay and clean places. I forgot the wifi wasn't working the first day",
+   "text_en": "I had a very bad experience last week, in my second night I found insects (Flying ants) in the suit (Pool view) all Over the Room,   and I informed the property to change my room with similar or higher, unfortunately that was the highest suite and the only one their.. so they transferred me to lower grade suite which also lower in price. I request to have a refund of the difference between the two suites and they refused I disappointment from them. lastly I totally not recommend it to any one looking got luxurious stay and clean places. I forgot the wifi wasn't working the first day",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-07-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUN1aE9tMmRREAE!2m1!1s0x0:0x1dcc03c4f7c1f302!3m1!1s2@1:CIHM0ogKEICAgICuhOm2dQ%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "First of all, when you came to the property you had a complimentary welcome that left you speechless (as per your reaction). The suite was properly neat and ready to welcome you since the first day and no problem came up during your first day. During your second night, around midnight, you realized that it was a really bad idea to leave the balcony door open with lights on, as you were suggested. This resulted to a room full of mosquitos due to your misjudgment. Although it was so late in the evening and it was not our fault we immediately offered to relocate you for the night so as to clean once again your room and spray. In the morning, we informed you that your suite is ready for you to come back. Then, it became apparent your true intentions. You started negotiating the refund of 90% of your 8 night stay!!! You even refused to return to the original suite just for you to get a bigger refund of the room difference. The hostess Valeria was daily asking if everything is ok, providing wine fruits etc. showing the goodwill of the management and trying to correct an unpleasant instant that happened.  Also wi fi signal is extremely fast as we have taken into consideration evry spot inside the building. Thanks again for sharing\n\nEdit\n \nRemove",
+    "date_relative": "3 years ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKMWRYY3pjRVpqVmpkMU5UY3ROMmRITFRSVWNuYxAB",
+   "stars": 1,
+   "text": "Had a horrible experience at this hotel. The staff was rude, and not understanding of an emergency situation which we experienced. They were not accommodating or forthcoming. Would not recommend booking with them or visiting this hotel",
+   "text_en": "Had a horrible experience at this hotel. The staff was rude, and not understanding of an emergency situation which we experienced. They were not accommodating or forthcoming. Would not recommend booking with them or visiting this hotel",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-06-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKMWRYY3pjRVpqVmpkMU5UY3ROMmRITFRSVWNuYxAB!2m1!1s0x0:0x1dcc03c4f7c1f302!3m1!1s2@1:CAIQACodChtycF9oOlJ1dXczcEZjVjd1NTctN2dHLTRUcnc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CeVpWTnBaV2xvTFY5QmREQTVNSEV0YzNSTGNWRRAB",
+   "stars": 2,
+   "text": "The room was lovely and had plenty of space for my husband, me, and our baby. There is no bathroom door so it was a bit challenging to keep our toddler away, but we made do. (Though would have been awkward if traveling with friends since the shower door was clear.) the receptionists were lovely during our stay and gave us a few recommendations of places to eat. My low review comes from our chaotic departure, though.\n\nWe had six bags plus a car seat and stroller, and the baby, of course who is like another bag but squirmy. We had spoken to the receptionist in the evening about our plans to leave for the ferry in the morning, the timing, whether we’d be able to find a taxi, etc. In the morning, we came down right when we had planned to leave because our baby of course needed a diaper change right when we’re had originally planned to come downstairs. Obviously we were rushing and receptionist was not only unhelpful, but it felt like she was trying to make things worse. First, we asked her to call a taxi and she gave us a lecture on it being last minute. Then she helped several other people, including running upstairs for something before she even called for us. Then, she said it would be ten minutes. After ten minutes, we asked if they were almost here and she said another ten minutes. At that point, we ordered an uber to see which would be quicker (she originally said an uber would be slower, but because it took her so long to even call we figured we would risk the cancellation fee). Then, she asked if we called an uber to which I responded “yes, but we will cancel if the taxi arrives first”. After our third uber driver canceled on us, we asked again when our taxi would arrive. This is now 25 minutes after we were supposed to leave. The receptionist then told me that she canceled the order for the taxi. Her reasoning was that if we ordered an uber she would have to pay for the taxi cancellation fee (at most 40 euro which would have been the full cost of the ride). I honestly lost it at that point because we were going to miss our ferry, the only one for the day, which would then ruin our whole trip. We had so many bags and a small child and we didn’t really have the flexibility to replan our trip on the fly.\n\nThis experience was so incredibly stressful and unnecessary. It felt like she was trying to ruin our trip. I still don’t quite understand why she canceled that taxi and left us to fed for ourselves by literally flagging someone down in the street, all our bags and baby in tow. I’ve never felt more kicked to the curb by a “luxury” hotel.",
+   "text_en": "The room was lovely and had plenty of space for my husband, me, and our baby. There is no bathroom door so it was a bit challenging to keep our toddler away, but we made do. (Though would have been awkward if traveling with friends since the shower door was clear.) the receptionists were lovely during our stay and gave us a few recommendations of places to eat. My low review comes from our chaotic departure, though.\n\nWe had six bags plus a car seat and stroller, and the baby, of course who is like another bag but squirmy. We had spoken to the receptionist in the evening about our plans to leave for the ferry in the morning, the timing, whether we’d be able to find a taxi, etc. In the morning, we came down right when we had planned to leave because our baby of course needed a diaper change right when we’re had originally planned to come downstairs. Obviously we were rushing and receptionist was not only unhelpful, but it felt like she was trying to make things worse. First, we asked her to call a taxi and she gave us a lecture on it being last minute. Then she helped several other people, including running upstairs for something before she even called for us. Then, she said it would be ten minutes. After ten minutes, we asked if they were almost here and she said another ten minutes. At that point, we ordered an uber to see which would be quicker (she originally said an uber would be slower, but because it took her so long to even call we figured we would risk the cancellation fee). Then, she asked if we called an uber to which I responded “yes, but we will cancel if the taxi arrives first”. After our third uber driver canceled on us, we asked again when our taxi would arrive. This is now 25 minutes after we were supposed to leave. The receptionist then told me that she canceled the order for the taxi. Her reasoning was that if we ordered an uber she would have to pay for the taxi cancellation fee (at most 40 euro which would have been the full cost of the ride). I honestly lost it at that point because we were going to miss our ferry, the only one for the day, which would then ruin our whole trip. We had so many bags and a small child and we didn’t really have the flexibility to replan our trip on the fly.\n\nThis experience was so incredibly stressful and unnecessary. It felt like she was trying to ruin our trip. I still don’t quite understand why she canceled that taxi and left us to fed for ourselves by literally flagging someone down in the street, all our bags and baby in tow. I’ve never felt more kicked to the curb by a “luxury” hotel.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CeVpWTnBaV2xvTFY5QmREQTVNSEV0YzNSTGNWRRAB!2m1!1s0x0:0x1dcc03c4f7c1f302!3m1!1s2@1:CAIQACodChtycF9oOnByZVNpZWloLV9BdDA5MHEtc3RLcVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJSEotTU8xb2ZIaGVBEAE",
+   "stars": null,
+   "text": "room was very good and clean as per the entire hotel. i suggest it",
+   "text_en": "room was very good and clean as per the entire hotel. i suggest it",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-08",
+   "url": "https://www.trip.com/hotels/detail?hotelid=86373998&Allianceid=810504&Sid=1394411&utm_medium=cpc&utm_campaign=HPA&utm_source=google#review",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKSmFrSmpTWHBrVDNwcmVrSm9SbU5YVGtNd1ZGRRAB",
+   "stars": 5,
+   "text": "A wonderful stay at the Dom Hotel Athens.\n\nThe hotel is exceptionally clean and well maintained, and the service is warm and professional. One of the things I appreciated most was how quiet it was at night  no noise at all, which made for a great night’s sleep.\nThe attention to detail throughout the room is impressive, with thoughtful touches that make the stay feel comfortable and effortless.\n\nA special thank you to Sofi, who was incredibly kind, helpful, and welcoming throughout my stay.\n\nHighly recommended, and I would happily stay here again.",
+   "text_en": "A wonderful stay at the Dom Hotel Athens.\n\nThe hotel is exceptionally clean and well maintained, and the service is warm and professional. One of the things I appreciated most was how quiet it was at night  no noise at all, which made for a great night’s sleep.\nThe attention to detail throughout the room is impressive, with thoughtful touches that make the stay feel comfortable and effortless.\n\nA special thank you to Sofi, who was incredibly kind, helpful, and welcoming throughout my stay.\n\nHighly recommended, and I would happily stay here again.",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKSmFrSmpTWHBrVDNwcmVrSm9SbU5YVGtNd1ZGRRAB!2m1!1s0x0:0x1dcc03c4f7c1f302!3m1!1s2@1:CAIQACodChtycF9oOlJJakJjSXpkT3prekJoRmNXTkMwVFE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kdU9HVjJhRWRNYjNORldsUXhabTlhTTJvM1pXYxAB",
+   "stars": 5,
+   "text": "One of the best hotels I have ever stayed in my life after travelling the world. The hotel has a great history and the design and achitecture is beyond worlds can describe.\nValerie and her team where very professional , kind and friendly. Athens Dom is my final destination in Athens City. Thank you for everything.",
+   "text_en": "One of the best hotels I have ever stayed in my life after travelling the world. The hotel has a great history and the design and achitecture is beyond worlds can describe.\nValerie and her team where very professional , kind and friendly. Athens Dom is my final destination in Athens City. Thank you for everything.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25kdU9HVjJhRWRNYjNORldsUXhabTlhTTJvM1pXYxAB!2m1!1s0x0:0x1dcc03c4f7c1f302!3m1!1s2@1:CAIQACodChtycF9oOnduOGV2aEdMb3NFWlQxZm9aM2o3ZWc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VMdm91ZS0ybV9TSmR3EAE",
+   "stars": null,
+   "text": "We originally chose Athens Dom: Nikiou Suites because we needed to move locations for our last evening in Athens ... and it was literally just around the corner from our previous accommodations. We decided to check it out [the day before we had to move] before we booked the room. We met Valerie ... who was very helpful and friendly. She was the reason we booked the room on the spot.||The following day, we moved our luggage to the hotel [expecting to just store our luggage in the office] ... and to our surprise, Valerie informed us that our room was ready & available. Valerie gave us a fabulous recommendation for lunch ... and suggested we go to Balthazar for dinner. She secured the reservation ... and let me tell you, it was possibly the best meal we had in Athens. She also organized a taxi to pick us up in front of the hotel the following morning ... early.||The room was typical European-sized room [small]. It was decorated in a very classic style and was spotless. She also informed us that this building used to be the Prime Minister's home in 1975 [?] ... which we thought was pretty cool.",
+   "text_en": "We originally chose Athens Dom: Nikiou Suites because we needed to move locations for our last evening in Athens ... and it was literally just around the corner from our previous accommodations. We decided to check it out [the day before we had to move] before we booked the room. We met Valerie ... who was very helpful and friendly. She was the reason we booked the room on the spot.||The following day, we moved our luggage to the hotel [expecting to just store our luggage in the office] ... and to our surprise, Valerie informed us that our room was ready & available. Valerie gave us a fabulous recommendation for lunch ... and suggested we go to Balthazar for dinner. She secured the reservation ... and let me tell you, it was possibly the best meal we had in Athens. She also organized a taxi to pick us up in front of the hotel the following morning ... early.||The room was typical European-sized room [small]. It was decorated in a very classic style and was spotless. She also informed us that this building used to be the Prime Minister's home in 1975 [?] ... which we thought was pretty cool.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-19",
+   "url": "https://www.tripadvisor.com/ShowUserReviews-g189400-d23864451-r1019448928?m=68573&staydates=2026_12_13_2026_12_14&uguests=1_2_0&supdv=unknown&supuc=GR&supul=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT213eWQycHVla1UzU1dnNWJGWnhaMGxxUjBObVFsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21SeWEzaG9OMmQ0YTNVMFRITjRRVE5CTURWblkwRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNyaU16T3ZnRRAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUN1aE9tMmRREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKMWRYY3pjRVpqVmpkMU5UY3ROMmRITFRSVWNuYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25CeVpWTnBaV2xvTFY5QmREQTVNSEV0YzNSTGNWRRAB",
+   "ChZDSUhNMG9nS0VJSEotTU8xb2ZIaGVBEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xKSmFrSmpTWHBrVDNwcmVrSm9SbU5YVGtNd1ZGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25kdU9HVjJhRWRNYjNORldsUXhabTlhTTJvM1pXYxAB",
+   "ChZDSUhNMG9nS0VMdm91ZS0ybV9TSmR3EAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.386595+00:00"
+}

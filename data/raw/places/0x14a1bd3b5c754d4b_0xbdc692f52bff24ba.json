@@ -1,0 +1,121 @@
+{
+ "feature_id": "0x14a1bd3b5c754d4b:0xbdc692f52bff24ba",
+ "place_id": "ChIJS011XDu9oRQRuiT_K_WSxr0",
+ "cid": "13674778900259873978",
+ "kgmid": "/g/11p2_kpwsj",
+ "name": "Triple A - Stylish Seven On The Pedestrian - FREE Parking! - King Studio with Sofa Bed",
+ "category": "House",
+ "categories": [
+  "House",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9789314,
+ "lng": 23.728700699999997,
+ "distance_m": 49.3,
+ "rating": 5,
+ "review_count": 8,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5c754d4b:0xbdc692f52bff24ba?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=13674778900259873978",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "parking"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 8 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VOeTB3ci0tME9uaDhRRRAB",
+   "stars": null,
+   "text": "Amazing location! Safe and secure....<br>#128578; Location was amazing. So close to all the major Athens sites and Metro station. Everything was within easy walking distance. \nThe facilities were clean and fresh. Very secure, with many keypad codes to allow us easy access.\nGreat accomodations. Had a safe, mini fridge, kettle, cooktop, microwave and TV. \nBathroom was top notch. Shower had great pressure and was of decent size.\nThe power black-out shades made for easy sleeping. \nStreet noise was almost totally blocked out except for the church ...<br>#128577; The Wi-Fi was a bit spotty. We didn't depend on it, but anyone doing remote work would have had issues.\nWater temperature fluctuated wildly. Could get hot enough to produce steam! Should have a temperature regulator installed for safety purposes.\nThe bathroom sink faucet had a \"wonky\" downspout that would spray water in random directions if used at more than a trickle.\nSometimes, the outer door would be propped open, reducing the security.\nIt was great at cancelling street noise, ...",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-25",
+   "url": "https://www.bluepillow.com/search/65ca0f16671b07d23c6c6331?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VLQ0t5TmpDLU1lNEZ3EAE",
+   "stars": null,
+   "text": "Eccezionale<br>#128578; Posizione fantastica, in zona sicura e a pochi passi da piazza Monastiraki. L'appartamento è molto carino, nuovo, confortevole e molto pulito. È possibile cambio asciugamani, cosa molto apprezzata stando una settimana. Il piano del palazzo dove si trovano gli appartamenti è tutto digitalizzato (entrata con codici), e c'è self check-in. Una bella chiesa è letteralmente di fronte alla finestra, quindi la sveglia è con le prime campane, ma la struttura è comunque insonorizzata e soprattutto...<br>#128577; Andava tutto bene, aggiungerei solo una poltroncina per non sedersi sempre sugli sgabelli, ma presumo sia stata una scelta per ottimizzare gli spazi.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-21",
+   "url": "https://www.bluepillow.com/search/65ca0f16671b07d23c6c6331?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VLSEQ1ZXFka3NiQ0ZBEAE",
+   "stars": null,
+   "text": "I recommend this property. I...<br>#128578; I really appreciated the level of security, it was update and very clean.  The location was fantastic.   Next door was a church that did ring its bells every half hour and on the hour, but stopped around d 10 pm.  I found it charming,   The property managers were Very responsive with information and transfers.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-24",
+   "url": "https://www.bluepillow.com/search/65ca0f16671b07d23c6c6331?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VNV0cxcHVyNjZ2VkhREAE",
+   "stars": null,
+   "text": "Best place in Athens in...<br>#128578; Thank you for an amazing stay! We were really happy with the apartment! The place is very centrally located! Location is !!! It’s not physical people present, but they do a great job to follow you up on WhatsApp. It’s so fantastic, especially considering the location and the ability to store our luggage 😊😊",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-22",
+   "url": "https://www.bluepillow.com/search/65ca0f16671b07d23c6c6331?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VMTFhrdV9ENV83el9nRRAB",
+   "stars": null,
+   "text": "Exceptional<br>#128578; Best place to stay in Greece and also quiet at night and very safe 10/10 and in the center near shopping streets and tasty food<br>#128577; Nothing",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-14",
+   "url": "https://www.bluepillow.com/search/65ca0f16671b07d23c6c6331?dest=bkng&cat=House&p_id=589df5157c00cb10c8da5208&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VOeTB3ci0tME9uaDhRRRAB",
+   "ChZDSUhNMG9nS0VLQ0t5TmpDLU1lNEZ3EAE",
+   "ChZDSUhNMG9nS0VLSEQ1ZXFka3NiQ0ZBEAE",
+   "ChZDSUhNMG9nS0VNV0cxcHVyNjZ2VkhREAE",
+   "ChdDSUhNMG9nS0VMTFhrdV9ENV83el9nRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:32:33.970270+00:00"
+}

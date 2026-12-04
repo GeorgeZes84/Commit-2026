@@ -1,0 +1,240 @@
+{
+ "feature_id": "0x14a1bded8eb71c95:0x7f1af7e7fbd306d5",
+ "place_id": "ChIJlRy3ju29oRQR1QbT--f3Gn8",
+ "cid": "9158905367945742037",
+ "kgmid": "/g/11h7b5lg35",
+ "name": "Shedia Home - Cafe, Restaurant & Giftshop",
+ "category": "Brunch restaurant",
+ "categories": [
+  "Brunch restaurant",
+  "Breakfast restaurant",
+  "Cafe",
+  "Gift shop",
+  "Restaurant"
+ ],
+ "address": "Kolokotroni 56, Athina 105 60",
+ "address_local": "Κολοκοτρώνη 56, Αθήνα 105 60",
+ "lat": 37.977826199999996,
+ "lng": 23.7287513,
+ "distance_m": 92.7,
+ "rating": 4.7,
+ "review_count": 685,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bded8eb71c95:0x7f1af7e7fbd306d5?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=9158905367945742037",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "CIHM0ogKEICAgICR-rfccA",
+  "pano_type_code": 10,
+  "pano_lat": 37.97782616671473,
+  "pano_lng": 23.728751328591155,
+  "heading": 0,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctrx8VRgulyPTF-iLB4_b_b2sfsFRqVfINn99urKSCbyuxr6hyWGqItSGrGLtV-Pb895j0XpP8PLbmmEWwNwIOb2G2sXSFupeM2of_N8Iw1hYqntjIJsQGNoIUHc_meVSodhrB=w114-h120-k-no-pi-0-ya269.5-ro0-fo100",
+  "label": "Street View",
+  "pano_distance_m": 0.0,
+  "bearing_pano_to_place": 325.9,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=CIHM0ogKEICAgICR-rfccA&heading=0.0&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 0.0 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,cafe,shop"
+  ]
+ },
+ "found_by": [
+  "restaurants",
+  "cafe",
+  "ice cream"
+ ],
+ "star_distribution": {
+  "1": 18,
+  "2": 8,
+  "3": 17,
+  "4": 49,
+  "5": 593
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNPaTRXaFJBEAE",
+   "stars": 1,
+   "text": "What looked like a ‘fancy organic place’ from the outside with superfood options turned out to be, well, bizarre. Even though there were only two tables occupied in the whole place, they took about 15 mins to come get our order. The waiter, who otherwise seemed like a very nice person, couldn’t take the order in English and was also confused in Greek (the menu didn’t help) with the result of us ordering what we didn’t intend. So the kinoa salad that we got by mistake was impossible  to eat even though we tried not to make a fuss. The iceberg lettuce didn’t feel particularly fresh and it was full of dry fruit and sweet dressing. They were kind enough not to charge us for that salad though. In sum, not going back to that place.",
+   "text_en": "What looked like a ‘fancy organic place’ from the outside with superfood options turned out to be, well, bizarre. Even though there were only two tables occupied in the whole place, they took about 15 mins to come get our order. The waiter, who otherwise seemed like a very nice person, couldn’t take the order in English and was also confused in Greek (the menu didn’t help) with the result of us ordering what we didn’t intend. So the kinoa salad that we got by mistake was impossible  to eat even though we tried not to make a fuss. The iceberg lettuce didn’t feel particularly fresh and it was full of dry fruit and sweet dressing. They were kind enough not to charge us for that salad though. In sum, not going back to that place.",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-06-19",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNPaTRXaFJBEAE!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CIHM0ogKEICAgICOi4WhRA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w4MVdHNVNTbTFRWDNSRVJXOW1kbVZUVUhWMVIyYxAB",
+   "stars": 1,
+   "text": "We came as a family of five to eat and ordered from the menu. The coffee arrived quickly, but the food… we sat for over an hour and it never came. We asked the staff, and they said there was a problem in the kitchen and that it would be out soon. We asked again and were told “five more minutes,” but after five minutes the food still hadn’t arrived. We then asked to cancel the order, otherwise we would have missed our hotel checkout.\n\nWe waited for a very long time, and no one bothered to update us that there was a problem in the kitchen, nor did anyone mention when we entered the restaurant that the dishes would take so long. From a restaurant with such a high rating, we expected at least a warning about issues and delays.\n\nIt should be noted that we were not the only ones who left with this impression, and not the only ones who ended up canceling their order.",
+   "text_en": "We came as a family of five to eat and ordered from the menu. The coffee arrived quickly, but the food… we sat for over an hour and it never came. We asked the staff, and they said there was a problem in the kitchen and that it would be out soon. We asked again and were told “five more minutes,” but after five minutes the food still hadn’t arrived. We then asked to cancel the order, otherwise we would have missed our hotel checkout.\n\nWe waited for a very long time, and no one bothered to update us that there was a problem in the kitchen, nor did anyone mention when we entered the restaurant that the dishes would take so long. From a restaurant with such a high rating, we expected at least a warning about issues and delays.\n\nIt should be noted that we were not the only ones who left with this impression, and not the only ones who ended up canceling their order.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-09-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w4MVdHNVNTbTFRWDNSRVJXOW1kbVZUVUhWMVIyYxAB!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CAIQACodChtycF9oOl81WG5SSm1QX3RERW9mdmVTUHV1R2c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you so much for your note. You are absolutely right — there was a serious, unexpected challenge in our kitchen that we had to deal with. We should have done a much better job of informing our guests about these unforeseen difficulties, and we truly appreciate your understanding.\n\nWith warm regards,\nShedia Home Team",
+    "date_relative": "Edited a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNYeEpfY0NBEAE",
+   "stars": 1,
+   "text": "Sadly I have to say that the coffe was one of the worst  ones I've had in my live. We had 4 different drinks and all of them tasted bad. The waiter and the atmosphere was nice.",
+   "text_en": "Sadly I have to say that the coffe was one of the worst  ones I've had in my live. We had 4 different drinks and all of them tasted bad. The waiter and the atmosphere was nice.",
+   "language": "en",
+   "date_relative": "2 years ago",
+   "date": "2024-10-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSUNYeEpfY0NBEAE!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CIHM0ogKEICAgICXxJ_cCA%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNldElyei1BRRAB",
+   "stars": 1,
+   "text": "Moderate brunch. Very low service. Chaos. Forgotten elements of order. Simple, tasteless tea served after a few reminders - 20 minutes after first order. Quick only bills.",
+   "text_en": "Moderate brunch. Very low service. Chaos. Forgotten elements of order. Simple, tasteless tea served after a few reminders - 20 minutes after first order. Quick only bills.",
+   "language": "en",
+   "date_relative": "4 years ago",
+   "date": "2022-09-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNldElyei1BRRAB!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CIHM0ogKEICAgICetIrz-AE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNNdFpDaDN3RRAB",
+   "stars": 1,
+   "text": "The waitress was really rude to us for no reason. Coffee was ok but a bit overpriced. Honestly such a shame because it is a lovely place. Please try to be kinder to your customers next time.",
+   "text_en": "The waitress was really rude to us for no reason. Coffee was ok but a bit overpriced. Honestly such a shame because it is a lovely place. Please try to be kinder to your customers next time.",
+   "language": "en",
+   "date_relative": "7 years ago",
+   "date": "2019-11-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNNdFpDaDN3RRAB!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CIHM0ogKEICAgICMtZCh3wE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2kxUk0wRklWVlJVWlRaa1YwUmllVGhNVVU1cmJWRRAB",
+   "stars": 5,
+   "text": "Today i was looking for a beautiful place to eat for the day and finally i reached this amazhing cafe.\nEverything was good and perfect. I didnt ask for the names but both of them served good in manner.\nI recommend this place for your breakfast or brunch if you are in Athens",
+   "text_en": "Today i was looking for a beautiful place to eat for the day and finally i reached this amazhing cafe.\nEverything was good and perfect. I didnt ask for the names but both of them served good in manner.\nI recommend this place for your breakfast or brunch if you are in Athens",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-20",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2kxUk0wRklWVlJVWlRaa1YwUmllVGhNVVU1cmJWRRAB!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CAIQACodChtycF9oOi1RM0FIVVRUZTZkV0RieThMUU5rbVE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your wonderful words! 🌞\nWe’re delighted you discovered our café and had such a lovely experience with us.\nYour kind recommendation truly means a lot — we’ll be here with a warm welcome (and great coffee!) whenever you’re in Athens again. ☕💛\n\nWith warm regards,\nShedia Home Team",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wU2R6UkhjekpCZGtkTlRWSTRZVGc1V2pKbUxVRRAB",
+   "stars": 5,
+   "text": "Where great coffee meets meaningful impact\nShedia Home is not just a beautiful café—it’s a social project with heart. Every cup of coffee, every delicious bite supports the life-changing work of Shedia, offering dignity, employment, and opportunity to people facing homelessness.\n\nThe atmosphere is warm, inclusive, and thoughtfully designed, reflecting the values of community and social responsibility. The staff are welcoming and the service is exceptional—it feels like you’re part of something bigger the moment you walk in.\n\nWhether you’re stopping by for coffee or joining a cultural event, Shedia Home is a must-visit spot in Athens where social change is brewed daily. ☕❤️ Best regards from Moldova!",
+   "text_en": "Where great coffee meets meaningful impact\nShedia Home is not just a beautiful café—it’s a social project with heart. Every cup of coffee, every delicious bite supports the life-changing work of Shedia, offering dignity, employment, and opportunity to people facing homelessness.\n\nThe atmosphere is warm, inclusive, and thoughtfully designed, reflecting the values of community and social responsibility. The staff are welcoming and the service is exceptional—it feels like you’re part of something bigger the moment you walk in.\n\nWhether you’re stopping by for coffee or joining a cultural event, Shedia Home is a must-visit spot in Athens where social change is brewed daily. ☕❤️ Best regards from Moldova!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-07-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21wU2R6UkhjekpCZGtkTlRWSTRZVGc1V2pKbUxVRRAB!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CAIQACodChtycF9oOmpSdzRHczJBdkdNTVI4YTg5WjJmLUE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for the lovely review! We’re really happy you enjoyed your time at Shedia Home and even more so that you loved the food. 😊\n\nIt’s great to hear you liked the salad, bruschettas, and sandwiches - our team puts a lot of love into preparing every dish, and your kind words mean the world to us.\n\nThanks again for your support and for being part of something bigger. Sending warm greetings from Athens - hope to welcome you back soon! 🥗🥪❤️",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOTVZVOVRla3d0YjJkT1RVdENWRVZaUmpWQlkxRRAB",
+   "stars": 5,
+   "text": "Lovely place with delicious food and great prices. You can really taste the quality of the ingredients. I love that they give back to the community by helping to train young people and displaying their artwork. Highly recommend!",
+   "text_en": "Lovely place with delicious food and great prices. You can really taste the quality of the ingredients. I love that they give back to the community by helping to train young people and displaying their artwork. Highly recommend!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-11-04",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pOTVZVOVRla3d0YjJkT1RVdENWRVZaUmpWQlkxRRAB!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CAIQACodChtycF9oOjNMVU9Tekwtb2dOTUtCVEVZRjVBY1E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your beautiful review! We’re truly happy that you enjoyed the food and felt the care we put into choosing quality ingredients. Your kind words about our social mission mean the world to us — they remind us why we do what we do. Hope to see you again soon! 🌿\n\nBest regards,\nShedia Home Team",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WcGRrNUZUR1ZmTWxOQlUzZHpiMHBWTkZoQmNuYxAB",
+   "stars": 5,
+   "text": "Loved this place so much we went for breakfast on 3 occasions during our short stay in Athens.\nTheir philosophy is brilliant, the food was delightfully tasty and healthy and staff were friendly and happy to chat about the work that Shedia does.",
+   "text_en": "Loved this place so much we went for breakfast on 3 occasions during our short stay in Athens.\nTheir philosophy is brilliant, the food was delightfully tasty and healthy and staff were friendly and happy to chat about the work that Shedia does.",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-10-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21WcGRrNUZUR1ZmTWxOQlUzZHpiMHBWTkZoQmNuYxAB!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CAIQACodChtycF9oOmVpdk5FTGVfMlNBU3dzb0pVNFhBcnc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "It was so nice to welcome you in Shedia Home. Thank you for your kind words, your support. We wish you all the very best. And see you soon!\n",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VJQ0FnSUN2Z1ktMjZ3RRAB",
+   "stars": 5,
+   "text": "This place was our GO-TO breakfast in Athens!\nLocated in a lovely corner at the city center, this is a nice cafe with kind service. We came here twice for its good coffee and delicious Greek yogurt a with granola. All the products are organic and the yogurt is full and creamy, served with muesli, bananas, pears and honey.\nHighly recommended!",
+   "text_en": "This place was our GO-TO breakfast in Athens!\nLocated in a lovely corner at the city center, this is a nice cafe with kind service. We came here twice for its good coffee and delicious Greek yogurt a with granola. All the products are organic and the yogurt is full and creamy, served with muesli, bananas, pears and honey.\nHighly recommended!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2024-12-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUN2Z1ktMjZ3RRAB!2m1!1s0x0:0x7f1af7e7fbd306d5!3m1!1s2@1:CIHM0ogKEICAgICvgY-26wE%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Kalimera! Thank you so much for your kind words, your kindness! We really care, we really try! \nSo comments like yours do make us really happy. We are looking forward to welcoming you next time you are around.\nHappy Xmas!",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnSUNPaTRXaFJBEAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2w4MVdHNVNTbTFRWDNSRVJXOW1kbVZUVUhWMVIyYxAB",
+   "ChZDSUhNMG9nS0VJQ0FnSUNYeEpfY0NBEAE",
+   "ChdDSUhNMG9nS0VJQ0FnSUNldElyei1BRRAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUNNdFpDaDN3RRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2kxUk0wRklWVlJVWlRaa1YwUmllVGhNVVU1cmJWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21wU2R6UkhjekpCZGtkTlRWSTRZVGc1V2pKbUxVRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pOTVZVOVRla3d0YjJkT1RVdENWRVZaUmpWQlkxRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21WcGRrNUZUR1ZmTWxOQlUzZHpiMHBWTkZoQmNuYxAB",
+   "ChdDSUhNMG9nS0VJQ0FnSUN2Z1ktMjZ3RRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.413890+00:00"
+}

@@ -1,0 +1,121 @@
+{
+ "feature_id": "0x14a1bd3ca714dd4d:0x703c6a6a107712b2",
+ "place_id": "ChIJTd0Upzy9oRQRshJ3EGpqPHA",
+ "cid": "8087456034625884850",
+ "kgmid": "/g/11_0gj1rzl",
+ "name": "Athens' Best Location- Stunning Spacious Studio - One-Bedroom Apartment",
+ "category": "Lodging",
+ "categories": [
+  "Lodging",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9784813,
+ "lng": 23.72859,
+ "distance_m": 46.7,
+ "rating": null,
+ "review_count": 0,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3ca714dd4d:0x703c6a6a107712b2?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=8087456034625884850",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": "only 0 reviews (< 20); lowest-rated reviews not requested to limit requests. Any reviews listed came embedded in the details response.",
+ "reviews": [
+  {
+   "review_id": "ChdDSUhNMG9nS0VNNjMyYjNpOGNmNnFBRRAB",
+   "stars": null,
+   "text": "Passable<br>#128577; Such a nice room and good location, but unfortunately it wasn’t very clean. There was dust into the room and toilet and bathroom seemed like it wasn’t cleaned well.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "3 years ago",
+   "date": "2023-01-07",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3sAXFIBVVhYTQ8KVxhhFlZG?lat=37.97848&lng=23.72859&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VKWFNtX3ZCaTl6TnpRRRAB",
+   "stars": null,
+   "text": "Exceptional<br>#128578; The host gave excellent recommendations and the location was brilliant.",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "3 years ago",
+   "date": "2023-09-27",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3sAXFIBVVhYTQ8KVxhhFlZG?lat=37.97848&lng=23.72859&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VPZU9zdVNwNXUzbUt3EAE",
+   "stars": null,
+   "text": "Erg goed",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-05-27",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3sAXFIBVVhYTQ8KVxhhFlZG?lat=37.97848&lng=23.72859&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VPaXg5clRWaEk2eFlBEAE",
+   "stars": null,
+   "text": "Ottimo",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "2 years ago",
+   "date": "2024-09-29",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3sAXFIBVVhYTQ8KVxhhFlZG?lat=37.97848&lng=23.72859&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VLN2tfOGJabmVxSWZ3EAE",
+   "stars": null,
+   "text": "Passable",
+   "text_en": null,
+   "language": "pt",
+   "date_relative": "3 years ago",
+   "date": "2023-10-16",
+   "url": "https://www.freecancellations.com/search/F2giQ1NcT3sAXFIBVVhYTQ8KVxhhFlZG?lat=37.97848&lng=23.72859&language=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "embedded_in_details": [
+   "ChdDSUhNMG9nS0VNNjMyYjNpOGNmNnFBRRAB",
+   "ChdDSUhNMG9nS0VKWFNtX3ZCaTl6TnpRRRAB",
+   "ChZDSUhNMG9nS0VPZU9zdVNwNXUzbUt3EAE",
+   "ChZDSUhNMG9nS0VPaXg5clRWaEk2eFlBEAE",
+   "ChZDSUhNMG9nS0VLN2tfOGJabmVxSWZ3EAE"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:32:19.403506+00:00"
+}

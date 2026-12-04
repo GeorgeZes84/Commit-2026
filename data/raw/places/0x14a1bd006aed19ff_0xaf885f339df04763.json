@@ -1,0 +1,243 @@
+{
+ "feature_id": "0x14a1bd006aed19ff:0xaf885f339df04763",
+ "place_id": "ChIJ_xntagC9oRQRY0fwnTNfiK8",
+ "cid": "12648464228767778659",
+ "kgmid": "/g/11vy3rm601",
+ "name": "Kapsa Souvlaki",
+ "category": "Greek restaurant",
+ "categories": [
+  "Greek restaurant"
+ ],
+ "address": "Skouleniou 4, Athina 105 61",
+ "address_local": "Σκουλενίου 4, Αθήνα 105 61",
+ "lat": 37.9791124,
+ "lng": 23.7296437,
+ "distance_m": 73.3,
+ "rating": 4,
+ "review_count": 2172,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd006aed19ff:0xaf885f339df04763?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=12648464228767778659",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "-D7BTuLT2cxdYODjouRMVg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97907108287421,
+  "pano_lng": 23.729693329551786,
+  "heading": 316.5698,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-D7BTuLT2cxdYODjouRMVg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=316.5698&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 6.3,
+  "bearing_pano_to_place": 316.6,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=-D7BTuLT2cxdYODjouRMVg&heading=316.6&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 6.3 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant"
+  ]
+ },
+ "found_by": [
+  "souvlaki"
+ ],
+ "star_distribution": {
+  "1": 224,
+  "2": 159,
+  "3": 222,
+  "4": 271,
+  "5": 1296
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2t0cWNFd3lXVXhsY2tvM1pIbHpZa2gzWkVkUVZGRRAB",
+   "stars": 1,
+   "text": "Tasty food. Quick service. But the man at the cashier tried to shortchange me. I ordered late at night so he probably assumed I had been drinking. He gave me change for a 10 instead of a 20. When I said what he had done, he never apologise or questioned it he immediately gave me the correct change which makes me think he knew exactly what he had done.",
+   "text_en": "Tasty food. Quick service. But the man at the cashier tried to shortchange me. I ordered late at night so he probably assumed I had been drinking. He gave me change for a 10 instead of a 20. When I said what he had done, he never apologise or questioned it he immediately gave me the correct change which makes me think he knew exactly what he had done.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-08-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t0cWNFd3lXVXhsY2tvM1pIbHpZa2gzWkVkUVZGRRAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOktqcEwyWUxlcko3ZHlzYkh3ZEdQVFE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your feedback. We’re glad you enjoyed the food and quick service, but we’re very sorry to hear about what happened with your change. We take matters concerning payments very seriously and will look into the incident with our team. We apologize that you did not receive the courtesy and professionalism you should expect from us.",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xvek0zcHFkRzAzYjJKYVpGaENaM1pYYkRaTWEzYxAB",
+   "stars": 1,
+   "text": "Completely unprofessional! Was waiting>5 minutes to order. I ordered 2 pieces also got a badge! After 10-15’ minutes the guy came and game me the cash back tell i. Me they cannot service me that moment the 2 pieces!\n\nI lost 20 minutes just waiting!",
+   "text_en": "Completely unprofessional! Was waiting>5 minutes to order. I ordered 2 pieces also got a badge! After 10-15’ minutes the guy came and game me the cash back tell i. Me they cannot service me that moment the 2 pieces!\n\nI lost 20 minutes just waiting!",
+   "language": "en",
+   "date_relative": "5 months ago",
+   "date": "2026-06-26",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvek0zcHFkRzAzYjJKYVpGaENaM1pYYkRaTWEzYxAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOlozM3pqdG03b2JaZFhCZ3ZXbDZMa3c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for your feedback. We’re truly sorry for the inconvenience and frustration you experienced. This is certainly not the level of service we aim to provide. We appreciate you bringing this to our attention, and your comments will be shared with our team so we can improve. We hope to have the opportunity to serve you better in the future.",
+    "date_relative": "5 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21SQmRqSXdkMHA1TmxSVlRHaFZZVEE1ZVd4eFYyYxAB",
+   "stars": 1,
+   "text": "Food not that good. Service is bad. Bad attitude from this  greek guy with beard and mustache, medium built who took our orders never smiles, as soon as I seated he looked at me like I don't belong in there, makes me very uncomfortable even my husband doesn't like his attitude too. Other staff are not smiling at all. We jjust don't have a choice to go somewhere else becoz we already walked too far and our legs are too tired to go further more.\n\nThe food is not that good, service and staff attitude are awful. Not going back in there!!",
+   "text_en": "Food not that good. Service is bad. Bad attitude from this  greek guy with beard and mustache, medium built who took our orders never smiles, as soon as I seated he looked at me like I don't belong in there, makes me very uncomfortable even my husband doesn't like his attitude too. Other staff are not smiling at all. We jjust don't have a choice to go somewhere else becoz we already walked too far and our legs are too tired to go further more.\n\nThe food is not that good, service and staff attitude are awful. Not going back in there!!",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-08-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SQmRqSXdkMHA1TmxSVlRHaFZZVEE1ZVd4eFYyYxAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOmRBdjIwd0p5NlRVTGhVYTA5eWxxV2c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re sorry to hear that your experience did not meet your expectations. We take your comments about both the food and the service seriously, and we regret that you felt uncomfortable during your visit. We’ll share your feedback with our team and review it carefully.",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taUVJtaEtjbEZtTms1MVdsSkVTa2MzWXpaVlYxRRAB",
+   "stars": 1,
+   "text": "this is the wort place are ever have eaten in my life it took 2 hours to get a waffel and then are got a icecrem",
+   "text_en": "this is the wort place are ever have eaten in my life it took 2 hours to get a waffel and then are got a icecrem",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taUVJtaEtjbEZtTms1MVdsSkVTa2MzWXpaVlYxRRAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOkZQRmhKclFmNk51WlJESkc3YzZVV1E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VQYks3c3o5bV9yUWhnRRAB",
+   "stars": 1,
+   "text": "I had high expectations as Mr. Pescias is a well known cook in Greece. Unfortunately I found it to be hoghly overestimated. Soggy pre- prepared fries and an average souvlaki. Sorry!",
+   "text_en": "I had high expectations as Mr. Pescias is a well known cook in Greece. Unfortunately I found it to be hoghly overestimated. Soggy pre- prepared fries and an average souvlaki. Sorry!",
+   "language": "en",
+   "date_relative": "a year ago",
+   "date": "2025-06-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VQYks3c3o5bV9yUWhnRRAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CIHM0ogKEPbK7sz9m_rQhgE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for sharing your feedback. We’re sorry to hear that your experience didn’t meet your expectations. We appreciate your honesty and will take your comments into consideration as we strive to improve. We hope you might give us another chance in the future.",
+    "date_relative": "a year ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21ZeVdEWnphRVZrYzNOVFVscENkbVV5WjFSSE1HYxAB",
+   "stars": 5,
+   "text": "Very good quality meat. It has a modern taste and this makes it really tasty. The atmosphere is good for a quick lunch during work or during the afternoon. You order at the counter and then they give you a buzzer which informs you when your food is ready. Fully recommend this shop is has a real value for money and you will remember eating there for a long time.",
+   "text_en": "Very good quality meat. It has a modern taste and this makes it really tasty. The atmosphere is good for a quick lunch during work or during the afternoon. You order at the counter and then they give you a buzzer which informs you when your food is ready. Fully recommend this shop is has a real value for money and you will remember eating there for a long time.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21ZeVdEWnphRVZrYzNOVFVscENkbVV5WjFSSE1HYxAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOmYyWDZzaEVkc3NTUlpCdmUyZ1RHMGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your wonderful review! We’re delighted you enjoyed the quality of the meat, our modern take on the flavors, and the overall experience. We truly appreciate the recommendation and hope to welcome you back soon!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21oWVZrWmZlRjlhUVhGRVVuUkVkMGs1UWprM1gwRRAB",
+   "stars": 3,
+   "text": "The food was tasty and well prepared, with small portions and nice flavors. The souvlaki wraps were enjoyable, although there is some room for improvement.\n\nThe service was average and could be more attentive. Unfortunately, the atmosphere was disappointing and took away from the overall experience.\n\nOverall, a good option if you’re mainly looking for tasty souvlaki, but the service and atmosphere could definitely be better.",
+   "text_en": "The food was tasty and well prepared, with small portions and nice flavors. The souvlaki wraps were enjoyable, although there is some room for improvement.\n\nThe service was average and could be more attentive. Unfortunately, the atmosphere was disappointing and took away from the overall experience.\n\nOverall, a good option if you’re mainly looking for tasty souvlaki, but the service and atmosphere could definitely be better.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-11",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21oWVZrWmZlRjlhUVhGRVVuUkVkMGs1UWprM1gwRRAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOmhYVkZfeF9aQXFEUnREd0k5Qjk3X0E%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your feedback! We’re glad you enjoyed the food and flavors. We’re sorry the service and atmosphere didn’t fully meet your expectations, and we’ll keep your comments in mind as we work to improve. We hope to welcome you again for a better overall experience!",
+    "date_relative": "a month ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21KbFRVdDNSa041UWxOV1RWTm5VVmhIV1VaUmRIYxAB",
+   "stars": 4,
+   "text": "Slightly higher end of the common street food. “Kebap” here is more of a köfte than a kebap but still good. A feedback I would give would be to go easier on cumin and use slightly more sumac. Gyros is very good. I would pick this gyros to any other knockoff German döner any day. Fried potatoes are frozen. Did not eat them. They use a cashier where you pay and get an device that alarms you when your food is ready to pick up. Makes life easy. Thank you to everyone who works there.",
+   "text_en": "Slightly higher end of the common street food. “Kebap” here is more of a köfte than a kebap but still good. A feedback I would give would be to go easier on cumin and use slightly more sumac. Gyros is very good. I would pick this gyros to any other knockoff German döner any day. Fried potatoes are frozen. Did not eat them. They use a cashier where you pay and get an device that alarms you when your food is ready to pick up. Makes life easy. Thank you to everyone who works there.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21KbFRVdDNSa041UWxOV1RWTm5VVmhIV1VaUmRIYxAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOmJlTUt3RkN5QlNWTVNnUVhHWUZRdHc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you for your detailed and thoughtful feedback! We’re glad you enjoyed the gyros and found our service convenient. Thank you for recognizing our team, and we hope to see you again!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGU2VIRlpTbUpFYzNab01GRXRUbUZaYWtKTGRHYxAB",
+   "stars": 5,
+   "text": "Ordered the Kapsa Signature Chicken Skewer Souvlaki, which comes with tomato, onions and curry mayo.\nI could smell the grilled pita bread before I even took a bite, and it exceeded my expectations from the very first bite! Definitely one of the best souvlaki I've ever had.\nPerfectly grilled pita, juicy chicken, and the curry mayo tied everything together.\nWould definitely come back for this again!",
+   "text_en": "Ordered the Kapsa Signature Chicken Skewer Souvlaki, which comes with tomato, onions and curry mayo.\nI could smell the grilled pita bread before I even took a bite, and it exceeded my expectations from the very first bite! Definitely one of the best souvlaki I've ever had.\nPerfectly grilled pita, juicy chicken, and the curry mayo tied everything together.\nWould definitely come back for this again!",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-30",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGU2VIRlpTbUpFYzNab01GRXRUbUZaYWtKTGRHYxAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOlFSeHFZSmJEc3ZoMFEtTmFZakJLdGc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for the amazing review! We’re thrilled you loved our Signature Chicken Souvlaki and especially the grilled pita and curry mayo. We can’t wait to welcome you back for another one!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGSVNUVklialZMWWt0QlRqTnBabFExUjJaR1VYYxAB",
+   "stars": 5,
+   "text": "We came to Athens a couple of days ago and kept walking by this place. Finally went in and ordered the pork souvlaki with spicy tomatoe sauce. Amazing. Highly recommend. Under 9 euros with beer!  Clean and friendly staff!  A must to grab a bite.",
+   "text_en": "We came to Athens a couple of days ago and kept walking by this place. Finally went in and ordered the pork souvlaki with spicy tomatoe sauce. Amazing. Highly recommend. Under 9 euros with beer!  Clean and friendly staff!  A must to grab a bite.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-31",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGSVNUVklialZMWWt0QlRqTnBabFExUjJaR1VYYxAB!2m1!1s0x0:0xaf885f339df04763!3m1!1s2@1:CAIQACodChtycF9oOjFISTVIbjVLYktBTjNpZlQ1R2ZGUXc%7C%7C?hl=en-GB",
+   "owner_reply": {
+    "text": "Thank you so much for your lovely review! We’re delighted you enjoyed the pork souvlaki, especially the spicy tomato sauce. We truly appreciate the recommendation and hope to see you again soon!",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2t0cWNFd3lXVXhsY2tvM1pIbHpZa2gzWkVkUVZGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xvek0zcHFkRzAzYjJKYVpGaENaM1pYYkRaTWEzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21SQmRqSXdkMHA1TmxSVlRHaFZZVEE1ZVd4eFYyYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2taUVJtaEtjbEZtTms1MVdsSkVTa2MzWXpaVlYxRRAB",
+   "ChdDSUhNMG9nS0VQYks3c3o5bV9yUWhnRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT21ZeVdEWnphRVZrYzNOVFVscENkbVV5WjFSSE1HYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21oWVZrWmZlRjlhUVhGRVVuUkVkMGs1UWprM1gwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21KbFRVdDNSa041UWxOV1RWTm5VVmhIV1VaUmRIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGU2VIRlpTbUpFYzNab01GRXRUbUZaYWtKTGRHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pGSVNUVklialZMWWt0QlRqTnBabFExUjJaR1VYYxAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.401007+00:00"
+}

@@ -1,0 +1,164 @@
+{
+ "feature_id": "0x14a1bd00246fba1d:0xbbc6ecdcf5d528bb",
+ "place_id": "ChIJHbpvJAC9oRQRuyjV9dzsxrs",
+ "cid": "13530762564242581691",
+ "kgmid": "/g/11yy_rgp4r",
+ "name": "ATHENSIS Apartments",
+ "category": "Hotel",
+ "categories": [
+  "Hotel"
+ ],
+ "address": "Kolokotroni 58-60, Athina 105 60",
+ "address_local": "Κολοκοτρώνη 58-60, Αθήνα 105 60",
+ "lat": 37.977854799999996,
+ "lng": 23.7284853,
+ "distance_m": 100.0,
+ "rating": 4.9,
+ "review_count": 41,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd00246fba1d:0xbbc6ecdcf5d528bb?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=13530762564242581691",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "agqb8MQdrwV_HsPkVt18jg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97778348697617,
+  "pano_lng": 23.72851934641297,
+  "heading": 339.37497,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=agqb8MQdrwV_HsPkVt18jg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=339.37497&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 8.5,
+  "bearing_pano_to_place": 339.4,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=agqb8MQdrwV_HsPkVt18jg&heading=339.4&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 8.5 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: hotel"
+  ]
+ },
+ "found_by": [
+  "apartments"
+ ],
+ "star_distribution": {
+  "1": 1,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 40
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VJQ0FnTURJZ2NqT0VREAE",
+   "stars": 1,
+   "text": "Wir hatten kein warmes Wasser zum duschen.\nEs war viel zu laut in der Nacht.\nDas Apartment ist nicht weiter zu empfehlen.",
+   "text_en": "We had no hot water for showering.\n\nIt was far too noisy at night.\n\nI would not recommend this apartment.",
+   "language": "de",
+   "date_relative": "a year ago",
+   "date": "2025-04-10",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTURJZ2NqT0VREAE!2m1!1s0x0:0xbbc6ecdcf5d528bb!3m1!1s2@1:CIHM0ogKEICAgMDIgcjOEQ%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTk16bE9YMGhTYzBoS1RqUjFXamRFYzFsZllYYxAB",
+   "stars": 5,
+   "text": "We had such a lovely stay in Athens! The apartment is perfectly located, just a few minutes walk from the Acropolis, 5min away from metro station Monastiraki and is surrounded by lots of great restaurants. The rooms were spotless, comfortable, and very well equipped with everything we needed to feel at home.\n\nOur experience was made even better by the wonderful host, who always made the communication so easy and pleasant.\n\nWe truly enjoyed our stay and would happily come back! Highly recommend this place to anyone visiting Athens.",
+   "text_en": "We had such a lovely stay in Athens! The apartment is perfectly located, just a few minutes walk from the Acropolis, 5min away from metro station Monastiraki and is surrounded by lots of great restaurants. The rooms were spotless, comfortable, and very well equipped with everything we needed to feel at home.\n\nOur experience was made even better by the wonderful host, who always made the communication so easy and pleasant.\n\nWe truly enjoyed our stay and would happily come back! Highly recommend this place to anyone visiting Athens.",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-06",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSTk16bE9YMGhTYzBoS1RqUjFXamRFYzFsZllYYxAB!2m1!1s0x0:0xbbc6ecdcf5d528bb!3m1!1s2@1:CAIQACodChtycF9oOlRNMzlOX0hSc0hKTjR1WjdEc1lfYXc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poRVozbEdVRVZsTkV0WWNVbFlZVVJJZFY5dGVtYxAB",
+   "stars": 5,
+   "text": "The studio was excellent. It was clean and fully furnished with a dryer, iron etc. and a small kitchen with a coffee machine. It felt like a hotel room with additional perks that everyone needs while traveling.\nThe location was also really good and walking distance away from all major must see places in Athens.\nAdditionally, the host was always available through WhatsApp and super helpful!\nWould definitely consider this accomodation again.",
+   "text_en": "The studio was excellent. It was clean and fully furnished with a dryer, iron etc. and a small kitchen with a coffee machine. It felt like a hotel room with additional perks that everyone needs while traveling.\nThe location was also really good and walking distance away from all major must see places in Athens.\nAdditionally, the host was always available through WhatsApp and super helpful!\nWould definitely consider this accomodation again.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-11-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2poRVozbEdVRVZsTkV0WWNVbFlZVVJJZFY5dGVtYxAB!2m1!1s0x0:0xbbc6ecdcf5d528bb!3m1!1s2@1:CAIQACodChtycF9oOjhEZ3lGUEVlNEtYcUlYYURIdV9temc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pkT1IzcElkVE5rTUU5Vk5YVTVlVVp0UkdOUmRrRRAB",
+   "stars": 5,
+   "text": "Great place to stay in Athens! The location is excellent, very close to the city center and convenient for getting around. The host was very friendly, helpful, and always available whenever I needed anything. I really enjoyed my stay and would definitely recommend it!",
+   "text_en": "Great place to stay in Athens! The location is excellent, very close to the city center and convenient for getting around. The host was very friendly, helpful, and always available whenever I needed anything. I really enjoyed my stay and would definitely recommend it!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pkT1IzcElkVE5rTUU5Vk5YVTVlVVp0UkdOUmRrRRAB!2m1!1s0x0:0xbbc6ecdcf5d528bb!3m1!1s2@1:CAIQACodChtycF9oOjdOR3pIdTNkME9VNXU5eUZtRGNRdkE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2taUWNHNDFhR1Y1V1V4VFJHSkZWMUY0VmpkU2VrRRAB",
+   "stars": 5,
+   "text": "Simply the best apartment I have stayed in Athens and I visit 2-3 times the City per year.\nAll is well organized and the contact fast and efficient.\nThe place is spacious and equipped with all an more amenities needed for a short or longer stay.\n\nReturning will be a pleasure!",
+   "text_en": "Simply the best apartment I have stayed in Athens and I visit 2-3 times the City per year.\nAll is well organized and the contact fast and efficient.\nThe place is spacious and equipped with all an more amenities needed for a short or longer stay.\n\nReturning will be a pleasure!",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2taUWNHNDFhR1Y1V1V4VFJHSkZWMUY0VmpkU2VrRRAB!2m1!1s0x0:0xbbc6ecdcf5d528bb!3m1!1s2@1:CAIQACodChtycF9oOkZQcG41aGV5WUxTRGJFV1F4VjdSekE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest",
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xkMVVFZHdURlJRT0VWRFowRTJXV1ZrVFcxd2VWRRAB",
+   "stars": 5,
+   "text": "Love the apartment. Location was awesome and it was near to everything. Conveniently located around restaurants , train station - Monastiraki Square,\nSupermarket, shopping, etc.\nThe apartment itself was spacious, clean and had everything we need for 2 weeks stay. Bed was comfortable, towels adequate, working washing machine with dryer, oven, big fridge, WiFi, hot water for shower, and I love how the room lights up with the light outside through the windows.\nThe entrance was safe, lift to every floor and well lit corridors.\nOverall, I would highly recommend this apartment and would come back again if I come back to Athens.\nThanks for providing such a wonderful place for our vacations.",
+   "text_en": "Love the apartment. Location was awesome and it was near to everything. Conveniently located around restaurants , train station - Monastiraki Square,\nSupermarket, shopping, etc.\nThe apartment itself was spacious, clean and had everything we need for 2 weeks stay. Bed was comfortable, towels adequate, working washing machine with dryer, oven, big fridge, WiFi, hot water for shower, and I love how the room lights up with the light outside through the windows.\nThe entrance was safe, lift to every floor and well lit corridors.\nOverall, I would highly recommend this apartment and would come back again if I come back to Athens.\nThanks for providing such a wonderful place for our vacations.",
+   "language": "en",
+   "date_relative": "Edited 5 months ago",
+   "date": "2026-06-23",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xkMVVFZHdURlJRT0VWRFowRTJXV1ZrVFcxd2VWRRAB!2m1!1s0x0:0xbbc6ecdcf5d528bb!3m1!1s2@1:CAIQACodChtycF9oOld1UEdwTFRQOEVDZ0E2WWVkTW1weVE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "ChZDSUhNMG9nS0VJQ0FnTURJZ2NqT0VREAE",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSTk16bE9YMGhTYzBoS1RqUjFXamRFYzFsZllYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2poRVozbEdVRVZsTkV0WWNVbFlZVVJJZFY5dGVtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pkT1IzcElkVE5rTUU5Vk5YVTVlVVp0UkdOUmRrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2taUWNHNDFhR1Y1V1V4VFJHSkZWMUY0VmpkU2VrRRAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSTk16bE9YMGhTYzBoS1RqUjFXamRFYzFsZllYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2poRVozbEdVRVZsTkV0WWNVbFlZVVJJZFY5dGVtYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pkT1IzcElkVE5rTUU5Vk5YVTVlVVp0UkdOUmRrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2taUWNHNDFhR1Y1V1V4VFJHSkZWMUY0VmpkU2VrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xkMVVFZHdURlJRT0VWRFowRTJXV1ZrVFcxd2VWRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.430735+00:00"
+}

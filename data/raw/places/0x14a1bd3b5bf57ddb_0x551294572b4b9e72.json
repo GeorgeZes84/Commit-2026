@@ -1,0 +1,92 @@
+{
+ "feature_id": "0x14a1bd3b5bf57ddb:0x551294572b4b9e72",
+ "place_id": "ChIJ2331Wzu9oRQRcp5LK1eUElU",
+ "cid": "6130125144914108018",
+ "kgmid": "/g/11_1nkf8m4",
+ "name": "Triple A - Stylish Seven On The Pedestrian - FREE Parking!",
+ "category": "Vacation Rental",
+ "categories": [
+  "Vacation Rental",
+  "Vacation rental"
+ ],
+ "address": "Athens 105 60",
+ "address_local": "Αθήνα 105 60",
+ "lat": 37.9789238,
+ "lng": 23.7286969,
+ "distance_m": 49.0,
+ "rating": 4.55,
+ "review_count": 1039,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bd3b5bf57ddb:0x551294572b4b9e72?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=6130125144914108018",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "parking"
+ ],
+ "star_distribution": null,
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "ChZDSUhNMG9nS0VLR1YyS0RNbl9Eclh3EAE",
+   "stars": null,
+   "text": "😊: ადგილი ძალიან კარგია. პირსახოცებს ყოველ დღე ცვლიან. უწერიათ, რომ პირველ სართულზეა, თუმცა მეორე სართულია (რაც კარგია, რადგან პირველ სართულზე არ გვინდოდა), ლიფტი არის..\n😢: ღია ფანჯარაში საღამოს ხმა ისმის ბარებიდან, მაგრამ როგორც კი ფანჯარას დახურავ, სიმშვიდეა. ამის გარდა ყურის საცობებიც დაგვახვედრეს, მაგრამ არ დაგვჭირვებია გამოყენება..",
+   "text_en": "😊: ადგილი ძალიან კარგია. პირსახოცებს ყოველ დღე ცვლიან. უწერიათ, რომ პირველ სართულზეა, თუმცა მეორე სართულია (რაც კარგია, რადგან პირველ სართულზე არ გვინდოდა), ლიფტი არის..\n😢: ღია ფანჯარაში საღამოს ხმა ისმის ბარებიდან, მაგრამ როგორც კი ფანჯარას დახურავ, სიმშვიდეა. ამის გარდა ყურის საცობებიც დაგვახვედრეს, მაგრამ არ დაგვჭირვებია გამოყენება..",
+   "language": "en",
+   "date_relative": "4 weeks ago",
+   "date": "2026-11-06",
+   "url": "https://www.booking.com/hotel/gr/triple-a-stylish-seven-on-the-pedestrian-free-parking.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-11426956_review-5360389447&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11426956_grp-0_gendate-20261125&tab=4&rid=5360389447",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChZDSUhNMG9nS0VKdlB2b0hSNVBhbUpREAE",
+   "stars": null,
+   "text": "😢: The only thing I can complain about, is the church next to the place witch was little annoying.",
+   "text_en": "😢: The only thing I can complain about, is the church next to the place witch was little annoying.",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-12",
+   "url": "https://www.booking.com/hotel/gr/triple-a-stylish-seven-on-the-pedestrian-free-parking.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-11426956_review-5362010612&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11426956_grp-0_gendate-20261125&tab=4&rid=5362010612",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "ChdDSUhNMG9nS0VPaXkzOTdRaXR1VGx3RRAB",
+   "stars": null,
+   "text": "😊: The studio is as advertised. It is modern, clean, spacious, and comfortable. Triple A offers great service. Parking was important to me, and their parking options were within walking distance of the building.\nThe staff is very helpful and professional. I received all the information needed to access the room and the parking space..",
+   "text_en": "😊: The studio is as advertised. It is modern, clean, spacious, and comfortable. Triple A offers great service. Parking was important to me, and their parking options were within walking distance of the building.\nThe staff is very helpful and professional. I received all the information needed to access the room and the parking space..",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-26",
+   "url": "https://www.booking.com/hotel/gr/triple-a-stylish-seven-on-the-pedestrian-free-parking.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=review&utm_term=hotel-11426956_review-5365709229&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-11426956_grp-0_gendate-20261128&tab=4&rid=5365709229",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [],
+  "embedded_in_details": [
+   "ChZDSUhNMG9nS0VLR1YyS0RNbl9Eclh3EAE",
+   "ChZDSUhNMG9nS0VKdlB2b0hSNVBhbUpREAE",
+   "ChdDSUhNMG9nS0VPaXkzOTdRaXR1VGx3RRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.375664+00:00"
+}

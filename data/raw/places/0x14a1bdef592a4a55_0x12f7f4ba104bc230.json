@@ -1,0 +1,204 @@
+{
+ "feature_id": "0x14a1bdef592a4a55:0x12f7f4ba104bc230",
+ "place_id": "ChIJVUoqWe-9oRQRMMJLELr09xI",
+ "cid": "1366830091904729648",
+ "kgmid": "/g/11wbp15m2d",
+ "name": "Manári Taverna",
+ "category": "Greek restaurant",
+ "categories": [
+  "Greek restaurant"
+ ],
+ "address": "Pl. Agion Theodoron 3, Athina 105 61",
+ "address_local": "Πλ. Αγίων Θεοδώρων 3, Αθήνα 105 61",
+ "lat": 37.9791418,
+ "lng": 23.7296563,
+ "distance_m": 76.5,
+ "rating": 4.4,
+ "review_count": 2212,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdef592a4a55:0x12f7f4ba104bc230?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=1366830091904729648",
+ "street_view": false,
+ "street_view_data": {
+  "street_view": false,
+  "pano_id": null,
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": false,
+  "evidence": [
+   "no panorama reference in response"
+  ]
+ },
+ "found_by": [
+  "restaurants",
+  "taverna"
+ ],
+ "star_distribution": {
+  "1": 124,
+  "2": 78,
+  "3": 145,
+  "4": 290,
+  "5": 1575
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xscU16SnhWVFJGYW5sblJFSTRkRk01TUZCV2VHYxAB",
+   "stars": 1,
+   "text": "Very disappointing experience – do not blindly trust influencer recommendations.\n\nWe  came to Manári Taverna after seeing it recommended by a Lebanese influencer.. we follow, and unfortunately, our experience was a huge disappointment.\nThe food was nowhere near what we expected. The quality did not justify the prices at all, and considering that this restaurant is supposed to be focused on grilled meat, we were particularly disappointed by what was served.\nWhat surprised us most was the huge gap between the enthusiastic recommendations we had seen online and our actual experience as paying customers.\nIt honestly made us wonder whether some influencers receive complimentary meals or other benefits when promoting restaurants like this. We have no evidence that this happened here, so this is simply a question raised by the enormous difference between the promotion we saw and what we experienced.\nThe setting is pleasant, but a nice setting does not make up for disappointing food and high prices.\nFor us, this was a one-time visit and we would not recommend it.\nOur advice: don't rely solely on influencer recommendations. Read independent reviews and make up your own mind before spending your money here.",
+   "text_en": "Very disappointing experience – do not blindly trust influencer recommendations.\n\nWe  came to Manári Taverna after seeing it recommended by a Lebanese influencer.. we follow, and unfortunately, our experience was a huge disappointment.\nThe food was nowhere near what we expected. The quality did not justify the prices at all, and considering that this restaurant is supposed to be focused on grilled meat, we were particularly disappointed by what was served.\nWhat surprised us most was the huge gap between the enthusiastic recommendations we had seen online and our actual experience as paying customers.\nIt honestly made us wonder whether some influencers receive complimentary meals or other benefits when promoting restaurants like this. We have no evidence that this happened here, so this is simply a question raised by the enormous difference between the promotion we saw and what we experienced.\nThe setting is pleasant, but a nice setting does not make up for disappointing food and high prices.\nFor us, this was a one-time visit and we would not recommend it.\nOur advice: don't rely solely on influencer recommendations. Read independent reviews and make up your own mind before spending your money here.",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-29",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xscU16SnhWVFJGYW5sblJFSTRkRk01TUZCV2VHYxAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOllqMzJxVTRFanlnREI4dFM5MFBWeGc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21OWmExSjRRVU41VlMxNlRTMUpSVTR5WkVWU1lWRRAB",
+   "stars": 1,
+   "text": "A very disappointing experience. Yesterday, my wife and I visited your restaurant around 9:30 to celebrate my birthday. We were told the wait time would be about an hour, so we decided to take a walk and have a snack while we waited to return for dinner.\n\nUnfortunately, upon our return, we received extremely poor and unprofessional service. The staff were unfriendly, unwelcoming, and showed no respect for customers.\n\nWhat was completely unacceptable was the manager's behavior. Instead of addressing us directly and respectfully, she was talking to another employee right in front of us, as if we weren't even there, which made us feel utterly unwelcome.\n\nThis is not how customers should be treated. Good food is not enough with such poor service and disgraceful behavior. You must drastically improve your customer service and staff conduct. We will definitely not be returning.",
+   "text_en": "A very disappointing experience. Yesterday, my wife and I visited your restaurant around 9:30 to celebrate my birthday. We were told the wait time would be about an hour, so we decided to take a walk and have a snack while we waited to return for dinner.\n\nUnfortunately, upon our return, we received extremely poor and unprofessional service. The staff were unfriendly, unwelcoming, and showed no respect for customers.\n\nWhat was completely unacceptable was the manager's behavior. Instead of addressing us directly and respectfully, she was talking to another employee right in front of us, as if we weren't even there, which made us feel utterly unwelcome.\n\nThis is not how customers should be treated. Good food is not enough with such poor service and disgraceful behavior. You must drastically improve your customer service and staff conduct. We will definitely not be returning.",
+   "language": "en",
+   "date_relative": "3 weeks ago",
+   "date": "2026-11-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21OWmExSjRRVU41VlMxNlRTMUpSVTR5WkVWU1lWRRAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOmNZa1J4QUN5VS16TS1JRU4yZEVSYVE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5U1ZWSlZkamRyUjNGQlgxZFpkbFJxTVVGeFEwRRAB",
+   "stars": 1,
+   "text": "Food is alright, nothing special. However on both visits the hostess was too pretentious. We had a reservation on a Sunday for lunch recently, showed her the confirmation, and she said we didn’t and that we cancelled it. Not true. Later offered us a table for an hour when it was empty. Also maybe Sunday at 13:30 the hostess shouldn’t sound and be dressed like she just came from the bouzoukia. I sent them an email with feedback and was ignored.",
+   "text_en": "Food is alright, nothing special. However on both visits the hostess was too pretentious. We had a reservation on a Sunday for lunch recently, showed her the confirmation, and she said we didn’t and that we cancelled it. Not true. Later offered us a table for an hour when it was empty. Also maybe Sunday at 13:30 the hostess shouldn’t sound and be dressed like she just came from the bouzoukia. I sent them an email with feedback and was ignored.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-24",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w5U1ZWSlZkamRyUjNGQlgxZFpkbFJxTVVGeFEwRRAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOl9SVVJVdjdrR3FBX1dZdlRqMUFxQ0E%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CQ1QzTndPSEF0VEVsdFYzTk1iM2RtY1ZobVRGRRAB",
+   "stars": 1,
+   "text": "They forgot our order. I asked about it for 5 times &  they didn’t even care until I insisted more. We waited for 1.5 hours and they still told us to wait. It was ridiculous and very frustrating. They didn’t even apologize properly. Very unprofessional for a restaurant that’s very hard to find a seat at. We were almost late to our flight & got to our plane hungry because of this restaurant.\nAlso there are no fish options, I wouldn’t call this a “tavern”. I don’t recommend this place.",
+   "text_en": "They forgot our order. I asked about it for 5 times &  they didn’t even care until I insisted more. We waited for 1.5 hours and they still told us to wait. It was ridiculous and very frustrating. They didn’t even apologize properly. Very unprofessional for a restaurant that’s very hard to find a seat at. We were almost late to our flight & got to our plane hungry because of this restaurant.\nAlso there are no fish options, I wouldn’t call this a “tavern”. I don’t recommend this place.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-09",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CQ1QzTndPSEF0VEVsdFYzTk1iM2RtY1ZobVRGRRAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOnBCT3NwOHAtTEltV3NMb3dmcVhmTFE%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pobFRFODRiWE4wY2xCMFJsRTNVazlzU1ZOclRYYxAB",
+   "stars": 1,
+   "text": "We tried to walk in on Tuesday night, aome tables outside where empty. They took my phone number and said they would call in bout an hour when something is available. Well.. luckily we had some other food right away at a different place because this call never came. Why lying in such a way? I don’t care how good the food is, they will not reinvent the wheel there - very bad attitude from staff 🤥",
+   "text_en": "We tried to walk in on Tuesday night, aome tables outside where empty. They took my phone number and said they would call in bout an hour when something is available. Well.. luckily we had some other food right away at a different place because this call never came. Why lying in such a way? I don’t care how good the food is, they will not reinvent the wheel there - very bad attitude from staff 🤥",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-09-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pobFRFODRiWE4wY2xCMFJsRTNVazlzU1ZOclRYYxAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOjhlTE84bXN0clB0RlE3Uk9sSVNrTXc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aV2RtOUhWMEZQZWw5UlVsVXRSMEppYVU5d1VuYxAB",
+   "stars": 5,
+   "text": "Definitely top 10 places to eat in Athens based on the high quality food compared to the prices.\nPersonal top 3 if you take in consideration the price/quality level.\nI love  tartar but this steak tartar was definitely  10/10 the combo with the Greek h cheese was an incredible touch.\n\nVeal lever… beautiful & incredible 10/10.\nLamb kidneys with the sourdough bread a bit of salt and it was mouthwatering.\n\nWe finished with dry aged ribeye incredible…\nYou could taste a bit of sweetener from the grilling in different levels so the fat was being captured and infused inside the stake by the lower cooking level until it got seared on the lower and hotter level on real wooden fire tasting a smooth and light charcoal/grilled flavor.\n10/10\n\nWe the sheep with the Greek rice slow cooked 4h super tender and interestingly very light way of cooking the local rice , usually it’s much heavier but this was perfection.\nDrunk some local Greek wines as we wanted that but they did have an incredible as well international wine list from borduex to Italian super toscan wines for the enjoyers of wine such as sassicaia and solaia!\nVery wonderful sommelier and engaging.\nSpecial thanks to the head chef Stayros for the chit chat and the main man who came up with the concept Aris vezenes and the rest of the  team.\nDefinitely we coming back.",
+   "text_en": "Definitely top 10 places to eat in Athens based on the high quality food compared to the prices.\nPersonal top 3 if you take in consideration the price/quality level.\nI love  tartar but this steak tartar was definitely  10/10 the combo with the Greek h cheese was an incredible touch.\n\nVeal lever… beautiful & incredible 10/10.\nLamb kidneys with the sourdough bread a bit of salt and it was mouthwatering.\n\nWe finished with dry aged ribeye incredible…\nYou could taste a bit of sweetener from the grilling in different levels so the fat was being captured and infused inside the stake by the lower cooking level until it got seared on the lower and hotter level on real wooden fire tasting a smooth and light charcoal/grilled flavor.\n10/10\n\nWe the sheep with the Greek rice slow cooked 4h super tender and interestingly very light way of cooking the local rice , usually it’s much heavier but this was perfection.\nDrunk some local Greek wines as we wanted that but they did have an incredible as well international wine list from borduex to Italian super toscan wines for the enjoyers of wine such as sassicaia and solaia!\nVery wonderful sommelier and engaging.\nSpecial thanks to the head chef Stayros for the chit chat and the main man who came up with the concept Aris vezenes and the rest of the  team.\nDefinitely we coming back.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-21",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aV2RtOUhWMEZQZWw5UlVsVXRSMEppYVU5d1VuYxAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOnZWdm9HV0FPel9RUlUtR0JiaU9wUnc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGWFRrVllkWGhQTW04MVdXbEZRekk0ZFVwbGJHYxAB",
+   "stars": 5,
+   "text": "A wonderful, authentic Greek hasapotaverna with refined dishes and incredible flavours. Everything is prepared beautifully and tastes amazing. I’ve been several times and always leave delighted. Some of my absolute favourites are the grilled liver, the pasta, and the lamb chops — all delicious! The only small downside is that the service can sometimes be a little slow, but the quality of the food and the overall experience make it well worth visiting.",
+   "text_en": "A wonderful, authentic Greek hasapotaverna with refined dishes and incredible flavours. Everything is prepared beautifully and tastes amazing. I’ve been several times and always leave delighted. Some of my absolute favourites are the grilled liver, the pasta, and the lamb chops — all delicious! The only small downside is that the service can sometimes be a little slow, but the quality of the food and the overall experience make it well worth visiting.",
+   "language": "en",
+   "date_relative": "a week ago",
+   "date": "2026-11-25",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGWFRrVllkWGhQTW04MVdXbEZRekk0ZFVwbGJHYxAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOlFXTkVYdXhPMm81WWlFQzI4dUplbGc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoaGVqQldVRGR4YmpkWGJEZFlYemN3Y21SSE9HYxAB",
+   "stars": 5,
+   "text": "We visited Manari this afternoon with four friends and sat outside, since the weather was perfect. We ordered plenty of starters and mains and paired them with a bottle of Naoussa red from Dalamaras.\n\nWe tried the spicy feta dip (tyrokafteri), grilled bread with olive oil and oregano, wild greens, a beetroot salad with graviera, beef tartare, a shoulder chop, pasta in meat broth, and a beef patty. Everything was enjoyable and made for a really nice shared meal.\n\nThe place has a great aesthetic, and the attention to detail extends all the way to the restroom. One note: the stairs leading down to it were slippery in several spots, so take care going down. The dessert menu was also limited to just four options, and a wider selection would have been welcome.\n\nThe staff could have been friendlier overall, though Achilleas stood out as the warmest and most welcoming. Overall, a place I'd happily return to.",
+   "text_en": "We visited Manari this afternoon with four friends and sat outside, since the weather was perfect. We ordered plenty of starters and mains and paired them with a bottle of Naoussa red from Dalamaras.\n\nWe tried the spicy feta dip (tyrokafteri), grilled bread with olive oil and oregano, wild greens, a beetroot salad with graviera, beef tartare, a shoulder chop, pasta in meat broth, and a beef patty. Everything was enjoyable and made for a really nice shared meal.\n\nThe place has a great aesthetic, and the attention to detail extends all the way to the restroom. One note: the stairs leading down to it were slippery in several spots, so take care going down. The dessert menu was also limited to just four options, and a wider selection would have been welcome.\n\nThe staff could have been friendlier overall, though Achilleas stood out as the warmest and most welcoming. Overall, a place I'd happily return to.",
+   "language": "en",
+   "date_relative": "2 weeks ago",
+   "date": "2026-11-14",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoaGVqQldVRGR4YmpkWGJEZFlYemN3Y21SSE9HYxAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOlhhejBWUDdxbjdXbDdYXzcwcmRHOGc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xodmFESmtRbnAwV2pRd1ZEbGtNMVIzWVdWNmFIYxAB",
+   "stars": 5,
+   "text": "I really liked that at the restaurant we were able to sit at a long communal table with the other guests, facing the open kitchen. This part of the restaurant is very well thought out, with guests seated on one side of the table and food preparation and grilling taking place on the other. I really like the clean, minimalist space, which is made very cozy by a few decorative touches. I really like the restaurant's name, too. It goes well with the communal table inside.\nThe dishes we tried were very tasty. The service was a little slow, but the waitstaff’s friendliness and our conversation with the people sitting next to us made up for it. I hope to sit here many more times and enjoy delicious food.",
+   "text_en": "I really liked that at the restaurant we were able to sit at a long communal table with the other guests, facing the open kitchen. This part of the restaurant is very well thought out, with guests seated on one side of the table and food preparation and grilling taking place on the other. I really like the clean, minimalist space, which is made very cozy by a few decorative touches. I really like the restaurant's name, too. It goes well with the communal table inside.\nThe dishes we tried were very tasty. The service was a little slow, but the waitstaff’s friendliness and our conversation with the people sitting next to us made up for it. I hope to sit here many more times and enjoy delicious food.",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-22",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xodmFESmtRbnAwV2pRd1ZEbGtNMVIzWVdWNmFIYxAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOlhvaDJkQnp0WjQwVDlkM1R3YWV6aHc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OQ1JEQkhSVWQxZFV3NFNIWmZUblprTW5KeWNsRRAB",
+   "stars": 5,
+   "text": "Absolutely loved this restaurant! Atmosphere was amazing! We sat outside but they had a cool indoor space as well. Made a reservation in advance (which is recommended). Orange wine was great! We had the tomato salad, linguine, pastitso and chicken, all 10/10. Very flavourful and generous portions! Great attentive service as well!",
+   "text_en": "Absolutely loved this restaurant! Atmosphere was amazing! We sat outside but they had a cool indoor space as well. Made a reservation in advance (which is recommended). Orange wine was great! We had the tomato salad, linguine, pastitso and chicken, all 10/10. Very flavourful and generous portions! Great attentive service as well!",
+   "language": "en",
+   "date_relative": "2 months ago",
+   "date": "2026-09-27",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OQ1JEQkhSVWQxZFV3NFNIWmZUblprTW5KeWNsRRAB!2m1!1s0x0:0x12f7f4ba104bc230!3m1!1s2@1:CAIQACodChtycF9oOnNCRDBHRUd1dUw4SHZfTnZkMnJyclE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT2xscU16SnhWVFJGYW5sblJFSTRkRk01TUZCV2VHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT21OWmExSjRRVU41VlMxNlRTMUpSVTR5WkVWU1lWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2w5U1ZWSlZkamRyUjNGQlgxZFpkbFJxTVVGeFEwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25CQ1QzTndPSEF0VEVsdFYzTk1iM2RtY1ZobVRGRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pobFRFODRiWE4wY2xCMFJsRTNVazlzU1ZOclRYYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25aV2RtOUhWMEZQZWw5UlVsVXRSMEppYVU5d1VuYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xGWFRrVllkWGhQTW04MVdXbEZRekk0ZFVwbGJHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xoaGVqQldVRGR4YmpkWGJEZFlYemN3Y21SSE9HYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xodmFESmtRbnAwV2pRd1ZEbGtNMVIzWVdWNmFIYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25OQ1JEQkhSVWQxZFV3NFNIWmZUblprTW5KeWNsRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.402282+00:00"
+}

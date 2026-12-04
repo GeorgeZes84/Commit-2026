@@ -1,0 +1,232 @@
+{
+ "feature_id": "0x14a1bdd56a1e95eb:0xd98317991e8ad460",
+ "place_id": "ChIJ65UeatW9oRQRYNSKHpkXg9k",
+ "cid": "15673397074589308000",
+ "kgmid": "/g/11xzs9c7l1",
+ "name": "Savvikos - Great Greek Grill",
+ "category": "Fast food restaurant",
+ "categories": [
+  "Fast food restaurant",
+  "Breakfast restaurant",
+  "Barbecue restaurant",
+  "Greek restaurant",
+  "Sandwich shop"
+ ],
+ "address": "Praxitelous 43, Athina 105 60",
+ "address_local": "Πραξιτέλους 43, Αθήνα 105 60",
+ "lat": 37.9794256,
+ "lng": 23.7286742,
+ "distance_m": 97.4,
+ "rating": 4.7,
+ "review_count": 1551,
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x14a1bdd56a1e95eb:0xd98317991e8ad460?hl=en",
+ "maps_url_cid": "https://www.google.com/maps?cid=15673397074589308000",
+ "street_view": true,
+ "street_view_data": {
+  "street_view": true,
+  "pano_id": "moPxlF6WkObfJTLYPrwGzg",
+  "pano_type_code": 0,
+  "pano_lat": 37.97959179034589,
+  "pano_lng": 23.728858739483382,
+  "heading": 221.19252,
+  "pitch": 0,
+  "fov": 75,
+  "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=moPxlF6WkObfJTLYPrwGzg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=221.19252&pitch=0&thumbfov=100",
+  "label": "Street View",
+  "pano_distance_m": 24.6,
+  "bearing_pano_to_place": 221.2,
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=moPxlF6WkObfJTLYPrwGzg&heading=221.2&pitch=0",
+  "source": "place-details response"
+ },
+ "street_facing_guess": {
+  "is_guess": true,
+  "value": true,
+  "score": 2,
+  "evidence": [
+   "pano 24.6 m from place pin (<=25 m)",
+   "category looks like a storefront/venue: restaurant,bar,shop"
+  ]
+ },
+ "found_by": [
+  "fast food"
+ ],
+ "star_distribution": {
+  "1": 39,
+  "2": 26,
+  "3": 19,
+  "4": 140,
+  "5": 1327
+ },
+ "reviews_skipped_reason": null,
+ "reviews": [
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214eGNsbFVlRlZ5VUhGUWRsTnRXRWt5WVZWTldWRRAB",
+   "stars": 1,
+   "text": "All I wanted was to end my journey in Athens with a scrumptious chicken skewer knowing it had been consistently great in Athens.\nI wanted a takeaway and it ended up being unnecessarily long with bad quality burnt and charded chicken.\n\nFood: Textured lacked the softness or any of the fresh qualities of a chicken that was just done. It was hard and taste of too many remanent burns and overcooking. The tomato that was left super slimy and tasteless. For €2.90 it wasnt really something to look forward to.\nDespite even the little spring of chives on top.\nService: Despite the lovely service from the girl at the country and the patience navigating the menu for what I wanted. To wait 25mins for 1 chicken skewer of terrible quality is a discrepancy in itself.\nAtmosphere: Family party going on and I guess everyone looked happy, bright vibrant colours all around.\nOverall wanted one last unforgettable chicken skewer and got one last unforgettable bad taste",
+   "text_en": "All I wanted was to end my journey in Athens with a scrumptious chicken skewer knowing it had been consistently great in Athens.\nI wanted a takeaway and it ended up being unnecessarily long with bad quality burnt and charded chicken.\n\nFood: Textured lacked the softness or any of the fresh qualities of a chicken that was just done. It was hard and taste of too many remanent burns and overcooking. The tomato that was left super slimy and tasteless. For €2.90 it wasnt really something to look forward to.\nDespite even the little spring of chives on top.\nService: Despite the lovely service from the girl at the country and the patience navigating the menu for what I wanted. To wait 25mins for 1 chicken skewer of terrible quality is a discrepancy in itself.\nAtmosphere: Family party going on and I guess everyone looked happy, bright vibrant colours all around.\nOverall wanted one last unforgettable chicken skewer and got one last unforgettable bad taste",
+   "language": "en",
+   "date_relative": "9 months ago",
+   "date": "2026-02-15",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214eGNsbFVlRlZ5VUhGUWRsTnRXRWt5WVZWTldWRRAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOmxxcllUeFVyUHFQdlNtWEkyYVVNWVE%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Good evening,\nWe sincerely apologize that your order was not as you expected. \n\nAt Savvikos, we always strive to offer the best possible quality, using meats from selected Greek and Cypriot farms, as well as fresh, local products.\n\nWe sincerely apologize for the waiting time and the delay. During peak hours, delays may occasionally occur, as all of our products are always freshly prepared and grilled at the time of ordering, in order to ensure the best possible quality and taste.\n\nYou are welcome to contact us via email at savvikosmail@gmail.com or through a direct message, so we can ensure the best possible experience for you in the future.\n\nKind regards,\nThe Savvikos Team\n",
+    "date_relative": "9 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25GT1N6RjVjblIwVTJ4bFVIWklSMFpwVW13MVRYYxAB",
+   "stars": 1,
+   "text": "Eat like Greek  pay like King....\nRidiculously expensive...\nThe size of a pita was a tiny one for a 4.80e\nTouristic trap...\nSo shame...the location  was excellent and nice interior...\nThe staff unpleasant",
+   "text_en": "Eat like Greek  pay like King....\nRidiculously expensive...\nThe size of a pita was a tiny one for a 4.80e\nTouristic trap...\nSo shame...the location  was excellent and nice interior...\nThe staff unpleasant",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25GT1N6RjVjblIwVTJ4bFVIWklSMFpwVW13MVRYYxAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOnFOSzF5cnR0U2xlUHZIR0ZpUmw1TXc%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Thank you for taking the time to share your feedback. We are glad you enjoyed our location and interior, but we are truly sorry to hear that you felt disappointed with your experience.\nWe would like to gently clarify that we take great pride in using high quality, local ingredients and maintaining strict standards in our food preparation, which reflects in our pricing. Our menu and prices are always fully visible before ordering, as we aim to be completely transparent with all our guests.\nRegarding our portions, we continuously monitor our sizes and recipes to ensure we deliver a great balance of traditional taste and quality. As an established business, our goal is never to operate as a tourist trap, but rather to offer genuine hospitality to everyone who walks through our doors.\nWe regret that we did not meet your expectations on this occasion, but we appreciate your comments as they help us keep evaluating and improving our service.",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2s5NVlsVnlPSHB3Ukd4emMxbEZUa2x5TFhveVEzYxAB",
+   "stars": 1,
+   "text": "The place is supposed to be open until 1:00 am. We wanted to order at around 0:20, but the lady told us they weren’t taking any new orders (the self-service kiosks were still open by the way). It is ridiculous for a fast-food place to not take new orders 40 MINUTES before closing",
+   "text_en": "The place is supposed to be open until 1:00 am. We wanted to order at around 0:20, but the lady told us they weren’t taking any new orders (the self-service kiosks were still open by the way). It is ridiculous for a fast-food place to not take new orders 40 MINUTES before closing",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-05",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2s5NVlsVnlPSHB3Ukd4emMxbEZUa2x5TFhveVEzYxAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOk95YlVyOHpwRGxzc1lFTklyLXoyQ3c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "We’re sorry that you were unable to place your order that evening. We would like to clarify that this was not a decision to stop taking orders 40 minutes before closing.\n\nOn that particular night, we experienced a technical problem in the kitchen, which temporarily prevented us from safely and properly processing new orders. Unfortunately, the kiosks remained active while the kitchen issue was being dealt with, which understandably caused confusion.\n\nWe sincerely apologize for the inconvenience and hope you’ll give us another chance to welcome you and provide you with the experience we strive for every day.",
+    "date_relative": "3 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25aTE4xVTJjVkIzWXpOYU0zRnFRMWt6Vld0VmJHYxAB",
+   "stars": 1,
+   "text": "Expensive for the small portions and bad tzatziki.",
+   "text_en": "Expensive for the small portions and bad tzatziki.",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-13",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25aTE4xVTJjVkIzWXpOYU0zRnFRMWt6Vld0VmJHYxAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOnZLN1U2cVB3YzNaM3FqQ1kzVWtVbGc%7C%7C?hl=en",
+   "owner_reply": null,
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pNdE5tSXpOV0pSTWtkbFdWUkhOV1ZPWWxRNE0yYxAB",
+   "stars": 1,
+   "text": "Very bad",
+   "text_en": "Very bad",
+   "language": "en",
+   "date_relative": "11 months ago",
+   "date": "2025-12-18",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pNdE5tSXpOV0pSTWtkbFdWUkhOV1ZPWWxRNE0yYxAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOjMtNmIzNWJRMkdlWVRHNWVOYlQ4M2c%7C%7C?hl=en",
+   "owner_reply": {
+    "text": "Good afternoon Dimitra,\n\nWe’re truly sorry to hear about your experience. We appreciate your honest feedback and would like to learn more so we can improve our service. \n\nPlease feel free to send us a message or email us at savvikosmail@gmail.com so we can look into the matter. \n\nBest regards, \nThe Savvikos Team\n",
+    "date_relative": "10 months ago"
+   },
+   "from_sorts": [
+    "lowest"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25BelZUQlROa0o1V0ZwSGRqQndiSFphTTNkSllsRRAB",
+   "stars": 5,
+   "text": "Lovely gem just outside of all the hustle and bustle of the amazing Monastiraki/Plaka area. Had a delicious marinated mushroom vegetarian 'souvlaki'. The bread was delicious and mushrooms (not a favourite of mine) were incredibly tasty. The Greek salad was yummy too. Very reasonably priced with friendly and helpful staff",
+   "text_en": "Lovely gem just outside of all the hustle and bustle of the amazing Monastiraki/Plaka area. Had a delicious marinated mushroom vegetarian 'souvlaki'. The bread was delicious and mushrooms (not a favourite of mine) were incredibly tasty. The Greek salad was yummy too. Very reasonably priced with friendly and helpful staff",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-17",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25BelZUQlROa0o1V0ZwSGRqQndiSFphTTNkSllsRRAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOnAzVTBTNkJ5WFpHdjBwbHZaM3dJYlE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSUmRqWTVOVEpUY0RaVU1qRkpUblZ5YlZseWVrRRAB",
+   "stars": 5,
+   "text": "After eating at the restaurant in Thessaloniki, we searched out the Athens location so we could enjoy the experience again!  Super Greens salad is my new favorite!!  My husband loves the Greek salad!  We shared chicken skewers!  So yummy!!I wish we had your restaurant at home!",
+   "text_en": "After eating at the restaurant in Thessaloniki, we searched out the Athens location so we could enjoy the experience again!  Super Greens salad is my new favorite!!  My husband loves the Greek salad!  We shared chicken skewers!  So yummy!!I wish we had your restaurant at home!",
+   "language": "en",
+   "date_relative": "a month ago",
+   "date": "2026-10-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSUmRqWTVOVEpUY0RaVU1qRkpUblZ5YlZseWVrRRAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOlRRdjY5NTJTcDZUMjFJTnVybVlyekE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKTlRIZzBVRTVOVEZsQ05rcHNZM1o2V2xOMU1tYxAB",
+   "stars": 5,
+   "text": "A very nice place to eat classic Greek Gyros and much more. I would recommend it to anyone that wants something different from the classic taverns near Monastiraki. If you come here, you should definitely try the Beef & Mushrooms Gyrlou dish. The only downside is I would have liked the dishes to be bigger in size compared to the price.",
+   "text_en": "A very nice place to eat classic Greek Gyros and much more. I would recommend it to anyone that wants something different from the classic taverns near Monastiraki. If you come here, you should definitely try the Beef & Mushrooms Gyrlou dish. The only downside is I would have liked the dishes to be bigger in size compared to the price.",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-08-01",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKTlRIZzBVRTVOVEZsQ05rcHNZM1o2V2xOMU1tYxAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOkJNTHg0UE5NTFlCNkpsY3Z6WlN1Mmc%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xRNVdsaFdVbkZZUjBGWlNHVnljMVpEVGpVNVQwRRAB",
+   "stars": 5,
+   "text": "Went here the first day at Athens, and went here the last day at Athens. Amazing authentic Greek grilled food, amazing service and friendly staff! The food is amazing, and good portions too. My sister rarely finishes her food, but she finished both meals we have been here.\n\nWould recommend!!!!!",
+   "text_en": "Went here the first day at Athens, and went here the last day at Athens. Amazing authentic Greek grilled food, amazing service and friendly staff! The food is amazing, and good portions too. My sister rarely finishes her food, but she finished both meals we have been here.\n\nWould recommend!!!!!",
+   "language": "en",
+   "date_relative": "3 months ago",
+   "date": "2026-08-28",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xRNVdsaFdVbkZZUjBGWlNHVnljMVpEVGpVNVQwRRAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOlQ5WlhWUnFYR0FZSGVyc1ZDTjU5T0E%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  },
+  {
+   "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCWWJHcDRXSGQ2UWtaQk4yeGZObmxtWTBkcE5VRRAB",
+   "stars": 5,
+   "text": "Very cozy place for a lunch. We sat outside in the wonderful weather and enjoyed a delicious sandwich and a super yummy tzatziki. Sooooo good! Definitely recommend this place. The service was quick and the staff friendly. So happy we ran into this place on our way around Athens 🥰🇬🇷☀️👌🏼",
+   "text_en": "Very cozy place for a lunch. We sat outside in the wonderful weather and enjoyed a delicious sandwich and a super yummy tzatziki. Sooooo good! Definitely recommend this place. The service was quick and the staff friendly. So happy we ran into this place on our way around Athens 🥰🇬🇷☀️👌🏼",
+   "language": "en",
+   "date_relative": "4 months ago",
+   "date": "2026-07-07",
+   "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pCWWJHcDRXSGQ2UWtaQk4yeGZObmxtWTBkcE5VRRAB!2m1!1s0x0:0xd98317991e8ad460!3m1!1s2@1:CAIQACodChtycF9oOjBYbGp4WHd6QkZBN2xfNnlmY0dpNUE%7C%7C?hl=en-GB",
+   "owner_reply": null,
+   "from_sorts": [
+    "embedded_in_details"
+   ]
+  }
+ ],
+ "review_ids_by_sort": {
+  "lowest": [
+   "Ci9DQUlRQUNvZENodHljRjlvT214eGNsbFVlRlZ5VUhGUWRsTnRXRWt5WVZWTldWRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25GT1N6RjVjblIwVTJ4bFVIWklSMFpwVW13MVRYYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2s5NVlsVnlPSHB3Ukd4emMxbEZUa2x5TFhveVEzYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT25aTE4xVTJjVkIzWXpOYU0zRnFRMWt6Vld0VmJHYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pNdE5tSXpOV0pSTWtkbFdWUkhOV1ZPWWxRNE0yYxAB"
+  ],
+  "embedded_in_details": [
+   "Ci9DQUlRQUNvZENodHljRjlvT25BelZUQlROa0o1V0ZwSGRqQndiSFphTTNkSllsRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xSUmRqWTVOVEpUY0RaVU1qRkpUblZ5YlZseWVrRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2tKTlRIZzBVRTVOVEZsQ05rcHNZM1o2V2xOMU1tYxAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2xRNVdsaFdVbkZZUjBGWlNHVnljMVpEVGpVNVQwRRAB",
+   "Ci9DQUlRQUNvZENodHljRjlvT2pCWWJHcDRXSGQ2UWtaQk4yeGZObmxtWTBkcE5VRRAB"
+  ]
+ },
+ "scraped_at": "2026-12-04T17:30:30.418272+00:00"
+}

@@ -26,7 +26,7 @@ function pump(r){
  driverLine(p.kind,r).then(result=>r.resolve(p.id,result.text,result.source,Date.now())).catch(()=>r.resolve(p.id,"Φίλε μου, συνεχίζουμε.","mock-fallback",Date.now()));
 }
 const timer=setInterval(()=>{const now=Date.now();for(const [id,r] of rooms){if(now-r.created>7200000){rooms.delete(id);for(const k of audio.keys())if(k.startsWith(id+":"))audio.delete(k);}else pump(r);}for(const [k,v] of rate)if(now>v.until)rate.delete(k);},200);timer.unref();
-const staticFiles={"/kostas.mjs":["kostas.mjs","text/javascript"],"/kostas.jpg":["kostas.jpg","image/jpeg"],"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/demo.mjs":["demo.mjs","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"]};
+const staticFiles={"/kostas.mjs":["kostas.mjs","text/javascript"],"/kostas.jpg":["kostas.jpg","image/jpeg"],"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/demo.mjs":["demo.mjs","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"],"/img/hero.jpg":["img/hero.jpg","image/jpeg"],"/img/driver.jpg":["img/driver.jpg","image/jpeg"],"/img/taxi.svg":["img/taxi.svg","image/svg+xml"]};
 const server=http.createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,"http://localhost"),p=url.pathname,m=req.method;
