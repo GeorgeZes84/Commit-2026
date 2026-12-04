@@ -8,17 +8,24 @@
   "radius_m": 1500,
   "source": "Google Maps reviews via Apify (compass/google-maps-reviews-scraper), lowest rating first",
   "counts": {
-   "places": 21,
-   "places_with_image": 21,
-   "places_with_street_view_known": 21,
-   "curated_places": 21,
-   "total_picks": 102,
-   "reviews": 697
+   "places": 22,
+   "places_with_image": 22,
+   "places_with_street_view_known": 22,
+   "curated_places": 22,
+   "total_picks": 106,
+   "reviews": 717
   },
   "curated_files_loaded": [
    "part_1.json",
+   "part_10.json",
+   "part_11.json",
    "part_2.json",
-   "part_3.json"
+   "part_3.json",
+   "part_4.json",
+   "part_5.json",
+   "part_6.json",
+   "part_7.json",
+   "part_9.json"
   ],
   "notes": [
    "Reviews are individual customers' claims, not verified facts. Attribute them as such ('one reviewer says...'); never state them as true about a business.",
@@ -7248,6 +7255,289 @@
      "language": "en",
      "date": "2026-02-21",
      "owner_reply": "Good afternoon,\nWe’re truly sorry to hear about your experience. \n\nWe appreciate your honest feedback and would like to learn more so we can improve our service. \n\nPlease feel free to send us a message or email us at savvikosmail@gmail.com so we can look into the matter. \n\nBest regards, \nThe Savvikos Team",
+     "likes": 0
+    }
+   ]
+  },
+  {
+   "place_id": "ChIJN3wIkVO9oRQRXN9PJUTmr2I",
+   "name": "Evripidou Suites",
+   "category": "Hotel",
+   "address": "Evripidou 9, Athina 105 61, Greece",
+   "lat": 37.9794896,
+   "lng": 23.7292272,
+   "distance_m": 97.9,
+   "rating": 4.7,
+   "review_count": 211,
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Evripidou%20Suites&query_place_id=ChIJN3wIkVO9oRQRXN9PJUTmr2I",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9XSnQ4uV-epHoLgX3vHAKxZZiK0X5J2A6XcqkGaDdtmFAINyX9pl9JzbLOdlkgdVUnnfOSGanHHZgYz3kU6KJB6m_7mK8X7UfsxlIm57VbjNDal9gS1flt1W-HWoW3c9G2LA=w408-h647-k-no",
+   "has_street_view": true,
+   "street_view": {
+    "pano_id": "DUIavgPRNVds2DK6221ldg",
+    "pano_lat": 37.97954373725776,
+    "pano_lng": 23.729204760393422,
+    "heading": 161.92761,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DUIavgPRNVds2DK6221ldg&cb_client=search.gws-prod.grass&w=211&h=120&yaw=161.92761&pitch=0&thumbfov=100",
+    "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=DUIavgPRNVds2DK6221ldg&heading=161.9&pitch=0"
+   },
+   "street_view_check": {
+    "has_street_view": true,
+    "pano_id": "14HnGJWNTDE-sdDmKhf-uw",
+    "pano_lat": 37.97950637127347,
+    "pano_lng": 23.72931770970521,
+    "pano_distance_m": 8.1,
+    "heading": 256.8,
+    "pano_date": "2026-09",
+    "is_official_google_pano": true,
+    "source": "apify"
+   },
+   "road_distance_m": 4.4,
+   "road_name": "Evripidou",
+   "road_type": "tertiary",
+   "road_point": {
+    "lat": 37.9795281,
+    "lng": 23.7292374
+   },
+   "walkway_distance_m": 0.4,
+   "walkway_type": "footway",
+   "walkway_name": "Στοά Ευριπίδου",
+   "service_road_distance_m": 55.4,
+   "on_road": true,
+   "on_road_basis": "OSM-based estimate: drivable tertiary 'Evripidou' 4 m away",
+   "curated": true,
+   "picks": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNxak43YkVnEAE",
+     "stars": 3,
+     "quote": "paying extra for a balcony that's only 1 meter long by 0.5 meters wide and overlooks dilapidated buildings is excessive",
+     "hook": "Premium balcony: half a square metre of ruin view",
+     "funny": 4,
+     "date": "2021-05-29"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURVbVpXVk5nEAE",
+     "stars": 2,
+     "quote": "There is no parking, not even a sample, we had no Wi-Fi, the view was of some abandoned buildings",
+     "hook": "Not even a sample of parking",
+     "funny": 4,
+     "date": "2019-08-28"
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhOHNYREpREAE",
+     "stars": 4,
+     "quote": "the breakfast portions are limited to the number of guests; you can't get more if you want a little extra. 😬",
+     "hook": "Breakfast rationed strictly one per human",
+     "funny": 3,
+     "date": "2021-07-27"
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OTmFWRnpkMHBEV1hBeGMxcHRRbVEwWjNsWE4zYxAB",
+     "stars": 2,
+     "quote": "you have to go to another building to get to the rooftop and breakfast",
+     "hook": "Breakfast requires a commute to another building",
+     "funny": 3,
+     "date": "2025-09-28"
+    }
+   ],
+   "reviews": [
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ2N292OGJ3EAE",
+     "stars": 1,
+     "text_en": "We booked a suite for the night of September 4th to 5th, 2021. Upon arrival, it was occupied, and we were offered a replacement (only 20 square meters instead of 49). Of course, without a refund – we were told to leave and find something else (at 7:30 pm!!). The reception canceled the suite reservation on Booking.com – very convenient – ​​so we can't leave a review there. At least Booking.com refunded €25 to our wallet, but otherwise offered no help.\n\nNow, on to the location – the replacement room was on the 6th floor. The stairwell leading there was nothing but dirt and construction. The rooftop terrace and breakfast aren't even in this hotel, but in the Mansion Suites, one entrance further down. The balcony overlooked a dilapidated building and was filthy on both sides.\n\nThe rooms on the third floor seem quite alright. The service and customer service at reception: scammers, renting out suites multiple times and sending guests to a construction site.",
+     "text_original": "Wir hatten vom 4.9.21 auf den 5.9.21 eine Suite gebucht. Diese war bei der Ankunft belegt und uns wurde ein Ersatz angeboten (anstatt 49 nur 20m²). Natürlich ohne Kostenerstattung - Sie können ja gehen und etwas anderes suchen (um 19:30!!). Bei Booking wurde die Suite von der Rezeption storniert - ganz praktisch - somit können wir bei booking keine Rezension verfassen. Immerhin hat booking und 25 € in das Wallet erstattet, ansonsten aber nicht geholfen.\nJetzt weiter zur Lokation - Das Ersatzzimmer war im 6.ten Stock - der Weg dorthin im Treppenhaus nur Dreck und Baustelle - die Dachterrasse und Frühstück sind auch nicht in diesem Hotel, sondern in den Mansion-Suites, einen Eingang weiter. Der Balkon mit Aussicht auf ein zerfallenes Aus und Dreck rechts und links.\n\nDie Zimmer im dritten Stock scheinen ganz ok. Der Service und Kulanz bei der Rezeption: Betrüger, vermieten Suites mehrfach und verfrachten Gäste in die Baustelle",
+     "language": "de",
+     "date": "2021-09-30",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toR1FteElkV0ptWm5SbGRURjBhVEprYXpSWU1WRRAB",
+     "stars": 1,
+     "text_en": "Worst stay and service in Athens in 25 years.\nWe were given room 302 that was supposed to be a deluxe room. As soon as we got into the room, we could here the blasting sound from the bar below, almost like we were in the bar. We requested another room and the answer we got from reception was that they had no other room available and that they gave us this room since it was bigger and nicer than the others. They said that almost no one has complaint before but they could offer us earplugs and, by the way (surprise surprise!!!), they had some available in the room as well.\nCan you name another hotel that provides earplugs without any reason.No double glazing windows. Worst stay and service in Athens ever and we have been coming almost every year for the last 25 years.",
+     "text_original": "Worst stay and service in Athens in 25 years.\nWe were given room 302 that was supposed to be a deluxe room. As soon as we got into the room, we could here the blasting sound from the bar below, almost like we were in the bar. We requested another room and the answer we got from reception was that they had no other room available and that they gave us this room since it was bigger and nicer than the others. They said that almost no one has complaint before but they could offer us earplugs and, by the way (surprise surprise!!!), they had some available in the room as well.\nCan you name another hotel that provides earplugs without any reason.No double glazing windows. Worst stay and service in Athens ever and we have been coming almost every year for the last 25 years.",
+     "language": "en",
+     "date": "2026-03-13",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURVbVpXVk5nEAE",
+     "stars": 2,
+     "text_en": "A very nice room with a nice bathroom and bed but not for the money. I don't consider it a suite. There is no parking, not even a sample, we had no Wi-Fi, the view was of some abandoned buildings and at night it is a bit dangerous to walk around on this street.",
+     "text_original": "Ένα πολύ ωραίο δωμάτιο με ωραιο μπανιο κ κρεβάτι αλλά όχι για τα λεφτά του. Δε το θεωρω σουΐτα. Δεν έχει πάρκινγκ ούτε για δείγμα, δεν είχαμε Wi-Fi, η θέα ήταν κάτι εγκαταλελειμμένα κτίρια κ το βράδυ είναι λιγο επικίνδυνα να γυρνάς σε αυτό το δρόμο.",
+     "language": "el",
+     "date": "2019-08-28",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OTmFWRnpkMHBEV1hBeGMxcHRRbVEwWjNsWE4zYxAB",
+     "stars": 2,
+     "text_en": "More like an Airbnb than a hotel; there's no lobby, no reception, the staff do their best, the Wi-Fi is terrible, you have to go to another building to get to the rooftop and breakfast, very expensive for a clean room",
+     "text_original": "Plus une chambre Rbnb qu’un hôtel  il n’y a pas de lobby pas de réception, un personnel qui fait de son mieux, le wifi est catastrophique, faut changer d’immeuble pour aller sur le rooftop et le petit déjeuner, très cher pour une chambre propre",
+     "language": "fr",
+     "date": "2025-09-28",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNXbzctUmxRRRAB",
+     "stars": 3,
+     "text_en": "I paid for the Deluxe Double room high flour, for one night. The room has pleasant colours, but awkward room shape. 4th floor, nice view but much smaller balcony than the photo. The tv was lagging signal reception was problematic. The room was not in the main hotel building but to the next condominium, lone among other scary and old or abandoned offices. Not so quite as i expected. Card unlock door system. Air condition working good. Mini fridge inside. The room was generally good for stay or holidays in Athens centre, with bathing products and slippers and clean towels, hair blower also. Only minor negatives the small balcony with no chairs not so clean, the small uncomfortable toilet seat, the small fridge and the lagging tv.\nBreakfast is +++ really good quality and well served.",
+     "text_original": "I paid for the Deluxe Double room high flour, for one night. The room has pleasant colours, but awkward room shape. 4th floor, nice view but much smaller balcony than the photo. The tv was lagging signal reception was problematic. The room was not in the main hotel building but to the next condominium, lone among other scary and old or abandoned offices. Not so quite as i expected. Card unlock door system. Air condition working good. Mini fridge inside. The room was generally good for stay or holidays in Athens centre, with bathing products and slippers and clean towels, hair blower also. Only minor negatives the small balcony with no chairs not so clean, the small uncomfortable toilet seat, the small fridge and the lagging tv.\nBreakfast is +++ really good quality and well served.",
+     "language": "en",
+     "date": "2022-03-05",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsQ1VXTTVVMjVFWlRoVVEzSTJWMUZHVmt4MU5FRRAB",
+     "stars": 3,
+     "text_en": "The best thing about the hotel is its very central location. It's within walking distance of almost everything. There are many nice bars and restaurants around the hotel. The cleanliness wasn't great. On the first day, I found hair on the bed and insects in the bathroom. When I reported this to the management, a thorough cleaning was done. After that, we didn't have any problems. However, encountering the problem on the first day was a bit annoying. Breakfast was included. Having breakfast at the adjacent hotel, which the hotel partners with, with a view of the Acropolis was fantastic.",
+     "text_original": "Otelin en iyi tarafı konumu çok merkezi. Hemen hemen her yere yürüme mesafesinde. Otelin etrafında çok güzel bar ve restorantlar var. Temizlik açısından çok iyi değildi. İlk gün yatakta kıl ve banyoda böcek gördüm. Bunu yetkililere ilettiğimde detaylı temizlik yapıldı. Daha sonra herhangi bir sorun yaşamadık. Fakat  ilk gün sorunla karşılaşınca biraz can sıkıcı oldu. Kahvaltı dahildi. Otelin iş birliği yaptığı bitişik oteldeki Akropolis manzarası eşliğinde kahvaltı müthişti.",
+     "language": "tr",
+     "date": "2026-05-04",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNxak43YkVnEAE",
+     "stars": 3,
+     "text_en": "Excellent location...top-notch staff...magnificent rooftop...but paying extra for a balcony that's only 1 meter long by 0.5 meters wide and overlooks dilapidated buildings is excessive...we stayed two nights and our room wasn't cleaned...nor was the bed...the bin wasn't emptied...the towels weren't changed...no complimentary toiletries were provided...a shame",
+     "text_original": "Excellent emplacement...personnel au top...roof top magnifique...mais payer un supplément pour un balcon qui ne fait que 1m de long sur 0,5 de large et qui donne sur des bâtiments délabrés, c'est exagéré.....nous y avons passé 2nuits et notre chambre n'a pas été faite...ni le lit...pas de poubelle vidée...pas de serviettes changées ...pas d'échantillons remis....dommage",
+     "language": "fr",
+     "date": "2021-05-29",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUROZzluNVF3EAE",
+     "stars": 3,
+     "text_en": "The rooms were large and comfortable, but the cleanliness was not satisfactory.There was long hair on the towels and bed.There was no duvet in the room in January. There was a bedspread on the sheet. However, it is not hygienic to sleep with the bedspread that everyone uses and does not change. Location was good but little loud.",
+     "text_original": "The rooms were large and comfortable, but the cleanliness was not satisfactory.There was long hair on the towels and bed.There was no duvet in the room in January. There was a bedspread on the sheet. However, it is not hygienic to sleep with the bedspread that everyone uses and does not change. Location was good but little loud.",
+     "language": "en",
+     "date": "2024-01-25",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSURid01PTmFnEAE",
+     "stars": 3,
+     "text_en": "The internet is bad. The hotel pictures showed completely different rooms. The floor is quite dirty, your feet are sticky.",
+     "text_original": "Плохой интернет. На картинках отеля были совсем другие номера. Пол довольно грязный, ноги липнут.",
+     "language": "ru",
+     "date": "2024-07-31",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNUdi1PQk9BEAE",
+     "stars": 3,
+     "text_en": "In a seedy part of town felt unsafe. Rooms were good and low noise",
+     "text_original": "In a seedy part of town felt unsafe. Rooms were good and low noise",
+     "language": "en",
+     "date": "2024-05-21",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25CWU1sUk1OV3RtYkVScFUzTlZTWFk1VUcxQ1QyYxAB",
+     "stars": 4,
+     "text_en": "Stayed here for one night and was pleasantly surprised. The bed was comfortable with good linen, bathroom/shower worked well and there was even a sauna in there! Air-conditioning was great and it was clean. The room also came with a large balcony although the view was the next building.  Its not a hotel but more like a service suite mixed with offices in the same building. Reception is tiny but the young man there was pleasant and helpful. You might feel a little spooked by all the many graffiti on the street but we didn't feel unsafe. Next door to hotel is a lovely group of trendy restaurants which were well patronised for dinner. Our room rate was pretty fair.",
+     "text_original": "Stayed here for one night and was pleasantly surprised. The bed was comfortable with good linen, bathroom/shower worked well and there was even a sauna in there! Air-conditioning was great and it was clean. The room also came with a large balcony although the view was the next building.  Its not a hotel but more like a service suite mixed with offices in the same building. Reception is tiny but the young man there was pleasant and helpful. You might feel a little spooked by all the many graffiti on the street but we didn't feel unsafe. Next door to hotel is a lovely group of trendy restaurants which were well patronised for dinner. Our room rate was pretty fair.",
+     "language": "en",
+     "date": "2025-10-07",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNSd1pxSVNREAE",
+     "stars": 4,
+     "text_en": "The location of the hotel was perfect. Everything was within walking distance and it was far enough away from the noise of the city. I forget his name but the guy who checked me in let me check in early since the room was ready and gave me a map and suggestions of things to do/see in Athens.\n\nI had some trouble initially finding the entrance since it is actually in between the two streets. My only complaint is that the shower barrier did not cover enough to block water from getting out.\n\nMy room was clean. Temperature for March was comfortable without needing to turn on heat or air conditioning. Great lighting.",
+     "text_original": "The location of the hotel was perfect. Everything was within walking distance and it was far enough away from the noise of the city. I forget his name but the guy who checked me in let me check in early since the room was ready and gave me a map and suggestions of things to do/see in Athens.\n\nI had some trouble initially finding the entrance since it is actually in between the two streets. My only complaint is that the shower barrier did not cover enough to block water from getting out.\n\nMy room was clean. Temperature for March was comfortable without needing to turn on heat or air conditioning. Great lighting.",
+     "language": "en",
+     "date": "2023-04-03",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnTUNndDduajhRRRAB",
+     "stars": 4,
+     "text_en": "The rooms are super good! The room was extremely clean, comfy bed and great space. It seems new and has art hanged on the wall. It’s close enough to all the touristic things but not too close to the parties so you can rest. I recommend this if you are not picky about the view and you will be out all day in the attractions and walking in the streets.",
+     "text_original": "The rooms are super good! The room was extremely clean, comfy bed and great space. It seems new and has art hanged on the wall. It’s close enough to all the touristic things but not too close to the parties so you can rest. I recommend this if you are not picky about the view and you will be out all day in the attractions and walking in the streets.",
+     "language": "en",
+     "date": "2025-02-21",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNDaUtqVURBEAE",
+     "stars": 4,
+     "text_en": "Lots to like. Our bedroom suite was great with kids. Netflix tvs, quiet, could walk to most places. Only need to know to check in at the hotel next door. There you can get the keys. The hotel is expanding into the buildibg next door and have a floor there. Great beds...super comfortable.  Staff very helpful",
+     "text_original": "Lots to like. Our bedroom suite was great with kids. Netflix tvs, quiet, could walk to most places. Only need to know to check in at the hotel next door. There you can get the keys. The hotel is expanding into the buildibg next door and have a floor there. Great beds...super comfortable.  Staff very helpful",
+     "language": "en",
+     "date": "2020-08-08",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2Z2NtejdBRRAB",
+     "stars": 4,
+     "text_en": "A good stay if you are traveling on budget. Very quite neighborhood and close to everywhere literally. Staff are nice. Breakfast is delicious but not diverse and very limited dishes all with traditional flavor with Acropolis view. Our room was a bit smaller than others, try to avoid corners room.",
+     "text_original": "A good stay if you are traveling on budget. Very quite neighborhood and close to everywhere literally. Staff are nice. Breakfast is delicious but not diverse and very limited dishes all with traditional flavor with Acropolis view. Our room was a bit smaller than others, try to avoid corners room.",
+     "language": "en",
+     "date": "2021-10-02",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMwdlBfcGJ3EAE",
+     "stars": 4,
+     "text_en": "very nice and clean rooms i like it nice staff  working in the front helpfull good food and drinks . close to the center restaurants and bars Grocery and Shoopking stores . I recommended to stay here for 👍",
+     "text_original": "very nice and clean rooms i like it nice staff  working in the front helpfull good food and drinks . close to the center restaurants and bars Grocery and Shoopking stores . I recommended to stay here for 👍",
+     "language": "en",
+     "date": "2019-09-18",
+     "owner_reply": "Dear guests, thank you for staying at Evripidou suites and for your kind review. We are looking forward to your next stay.",
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhOHNYREpREAE",
+     "stars": 4,
+     "text_en": "The staff and rooms are great.\n\nUnfortunately, the breakfast portions are limited to the number of guests; you can't get more if you want a little extra. 😬",
+     "text_original": "Das Personal und die Zimmer sind top.\nLeider ist das Frühstück Mengen beschenkt auf den Gast abgestimmt, es gibt nicht mehr wenn du etwas mehr willst😬",
+     "language": "de",
+     "date": "2021-07-27",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChdDSUhNMG9nS0VJQ0FnSURNMnBiSGt3RRAB",
+     "stars": 4,
+     "text_en": "Everything was great, the only downside was the street noise from early in the morning.",
+     "text_original": "Todo muy bien, lo único el ruido de la calle desde temprano",
+     "language": "es",
+     "date": "2019-12-27",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21Wc1NURmxiVVpmYWtReWVqQldSMGxPUmpBeVlXYxAB",
+     "stars": 4,
+     "text_en": "Very convenient location. Very nice rooftop for breakfast.",
+     "text_original": "Location comodissima. Molto bello rooftop per la colazione.",
+     "language": "it",
+     "date": "2026-05-25",
+     "owner_reply": null,
+     "likes": 0
+    },
+    {
+     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMzbm9MOExBEAE",
+     "stars": 4,
+     "text_en": "Right",
+     "text_original": "giusto",
+     "language": "it",
+     "date": "2024-11-05",
+     "owner_reply": null,
      "likes": 0
     }
    ]

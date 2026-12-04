@@ -3,7 +3,7 @@
 
 Inputs : data/worst_reviews.json, data/apify/reviews_*.json, data/curated/*.json (optional),
          data/osm/roads_1700m.json (optional cache, made once by scraper/fetch_osm_roads.py)
-         data/apify/streetview/streetview_by_place.json (optional Street View check)
+         data/apify/streetview/streetview_by_place*.json (optional Street View checks, all merged)
 Outputs: data/app_places.json, data/app_places_streetview.json, data/app_places_drivable.json,
          data/places_ready.json (demo set: drivable + Street View + image, picks only)
 
@@ -238,24 +238,30 @@ SV_CHECK_KEYS = ["has_street_view", "pano_id", "pano_lat", "pano_lng", "pano_dis
 
 
 def load_streetview_check():
-    """place_id -> Street View check from the Apify run, or {} when the file is absent."""
-    path = os.path.join(DATA, "apify", "streetview", "streetview_by_place.json")
-    if not os.path.exists(path):
-        return {}
-    try:
-        with open(path, encoding="utf-8") as f:
-            rows = json.load(f)
-        if not isinstance(rows, list):
-            raise ValueError("expected a list")
-    except (OSError, ValueError) as e:
-        warn("streetview_by_place.json is not usable, skipped (%s)" % e)
-        return {}
+    """place_id -> Street View check from the Apify runs, or {} when no file is present.
+
+    Reads every streetview_by_place*.json in filename order. A later file never replaces
+    an earlier has_street_view true with a non-true result.
+    """
     out = {}
-    for r in rows:
-        if isinstance(r, dict) and r.get("place_id"):
-            check = {k: r.get(k) for k in SV_CHECK_KEYS}
-            check["source"] = "apify"
-            out[r["place_id"]] = check
+    pattern = os.path.join(DATA, "apify", "streetview", "streetview_by_place*.json")
+    for path in sorted(glob.glob(pattern)):
+        try:
+            with open(path, encoding="utf-8") as f:
+                rows = json.load(f)
+            if not isinstance(rows, list):
+                raise ValueError("expected a list")
+        except (OSError, ValueError) as e:
+            warn("%s is not usable, skipped (%s)" % (os.path.basename(path), e))
+            continue
+        for r in rows:
+            if isinstance(r, dict) and r.get("place_id"):
+                old = out.get(r["place_id"])
+                if old and old["has_street_view"] is True and r.get("has_street_view") is not True:
+                    continue
+                check = {k: r.get(k) for k in SV_CHECK_KEYS}
+                check["source"] = "apify"
+                out[r["place_id"]] = check
     return out
 
 
@@ -392,17 +398,21 @@ def main():
     dr_places = [p for p in places if p["on_road"]]
     out_dr = os.path.join(DATA, "app_places_drivable.json")
     dr_sv = sum(1 for p in dr_places if p["has_street_view"])
+    dr_sv_dist = [p["distance_m"] for p in dr_places if p["has_street_view"]
+                  and p["distance_m"] is not None]
+    dr_sv_reach = "the farthest confirmed one is %d m from SuiHub" % math.ceil(max(dr_sv_dist)) \
+        if dr_sv_dist else "none confirmed"
     write_json(out_dr, {"meta": meta_for(
         dr_places,
         "Subset of app_places.json: only places with on_road true, i.e. places a taxi can drive "
         "past. on_road is an ESTIMATE from OpenStreetMap geometry: nearest drivable way within "
         "%d m (%d m for primary/secondary/tertiary roads) and no car-free street within %d m "
         "that is more than %d m nearer. Street View presence is CONFIRMED only where "
-        "has_street_view is true (%d of the %d places here; all confirmed ones are within 100 m "
-        "of SuiHub) and is otherwise ASSUMED, on the basis that Google Street View covers "
+        "has_street_view is true (%d of the %d places here; %s) "
+        "and is otherwise ASSUMED, on the basis that Google Street View covers "
         "drivable streets in central Athens. That assumption was NOT checked. road_point is the "
         "closest point on the road: use it as the spot where the taxi passes the place." % (
-            ROAD_MAX_M, ROAD_MAX_WIDE_M, PED_ON_M, PED_MARGIN_M, dr_sv, len(dr_places)),
+            ROAD_MAX_M, ROAD_MAX_WIDE_M, PED_ON_M, PED_MARGIN_M, dr_sv, len(dr_places), dr_sv_reach),
         {"drivable_places": len(dr_places),
          "drivable_with_confirmed_street_view": dr_sv,
          "drivable_street_view_assumed_not_checked": len(dr_places) - dr_sv,
@@ -411,10 +421,11 @@ def main():
     if roads is None:
         warn("app_places_drivable.json is empty: no OSM road cache")
 
-    # places_ready.json: the demo set. Drivable + Street View confirmed + has an image,
+    # places_ready.json: the demo set. Drivable + Street View confirmed + has an image
+    # + at least one curated pick (uncurated places appear after their curated file lands),
     # and without the raw reviews (they contain serious allegations; picks are the vetted excerpts).
     ready = [{k: v for k, v in p.items() if k != "reviews"} for p in places
-             if p["on_road"] is True and p["image_url"]
+             if p["on_road"] is True and p["image_url"] and p["picks"]
              and (p.get("street_view_check") or {}).get("has_street_view") is True]
     out_ready = os.path.join(DATA, "places_ready.json")
     ready_counts = {"places": len(ready), "picks": sum(len(p["picks"]) for p in ready),
@@ -423,7 +434,8 @@ def main():
         "status": "PRELIMINARY: more places will be appended. Key on place_id / review_id, "
                   "never on array position.",
         "selection_rule": "Subset of app_places.json: on_road is true AND "
-                          "street_view_check.has_street_view is true AND image_url is non-empty.",
+                          "street_view_check.has_street_view is true AND image_url is non-empty "
+                          "AND the place has at least one curated pick.",
         "center": sm.get("center"),
         "radius_m": sm.get("radius_m"),
         "source": sm.get("source"),
@@ -446,7 +458,7 @@ def main():
     print("places_ready.json (%.1f KB): %s" % (os.path.getsize(out_ready) / 1024.0,
                                                json.dumps(ready_counts)))
     if not sv_checks:
-        warn("places_ready.json is empty: no data/apify/streetview/streetview_by_place.json")
+        warn("places_ready.json is empty: no data/apify/streetview/streetview_by_place*.json")
 
     for label, path, subset in (("app_places.json", out_all, places),
                                 ("app_places_streetview.json", out_sv, sv_places),
