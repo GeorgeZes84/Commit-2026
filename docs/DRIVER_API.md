@@ -26,7 +26,7 @@ node --env-file-if-exists=.env scripts/driver-story.mjs    # print the planned s
 
 Base: `https://aua-commit-2026.vercel.app/api/driver/rides` (live) or `http://localhost:3000/api/driver/rides` (local). If `HOST_ACCESS_CODE` is set (it is on Vercel), send it as the `x-host-code` header. Local limit: 40 requests per minute per IP.
 
-**Always send `state` back.** Every response carries `state`: a signed, compressed snapshot of the ride (about 2-4 KB). Send the latest one unchanged in the body of the next `next`/`ask`/`audio` call. Vercel keeps no memory between requests, so on Vercel this is required; locally it is optional (the server also remembers rides). Don't edit it: a changed state is rejected with 400.
+**Always send `state` back.** Every response carries `state`: a signed, compressed snapshot of the ride, including its whole transcript (about 2 KB at pickup, growing with the ride; under 18 KB for a 10-stop ride with a passenger message after every line, see [Ride memory](#ride-memory)). Send the latest one unchanged in the body of the next `next`/`ask`/`audio` call. Vercel keeps no memory between requests, so on Vercel this is required; locally it is optional (the server also remembers rides). Don't edit it: a changed state is rejected with 400.
 
 | Call | Body | Returns |
 |---|---|---|
@@ -35,7 +35,7 @@ Base: `https://aua-commit-2026.vercel.app/api/driver/rides` (live) or `http://lo
 | `POST /api/driver/rides/:rideId/ask` | `{"text": "Γιατί πάμε από εδώ;", "state": "…"}` (text max 180 chars) | `200 {line, done, state}`: the driver's answer. The ride position does not move; call `next` to continue the story. |
 | `GET /api/driver/rides/:rideId` | none | `200 {rideId, plan, position, done, history}`: the transcript so far. Local server only. |
 | `GET /api/driver/rides/:rideId/lines/:lineId/audio` | none | `200 audio/mpeg` from the configured ElevenLabs driver voice, or `204` if TTS isn't configured. Optional: use this if you don't want to call ElevenLabs yourself. Local server only. |
-| `POST /api/driver/rides/:rideId/lines/:lineId/audio` | `{"state": "…"}` | Same, works on Vercel. Only lines from this ride's recent transcript. |
+| `POST /api/driver/rides/:rideId/lines/:lineId/audio` | `{"state": "…"}` | Same, works on Vercel. Only lines from this ride's transcript. |
 
 ### Custom destination
 
@@ -84,6 +84,14 @@ loop:
 ```
 
 Play one line at a time. Don't call `next` while an `ask` is still pending, because the answer must finish before the story moves on.
+
+### Ride memory
+
+The driver's memory of a ride is its transcript, nothing else: every line he and the passenger said, in order and in full, including passenger lines with words the safety filter blocks in his own lines (the filter still checks everything he says). Every model call after the intro gets all of it as `conversationSoFar`, one string per line tagged with where it was said, e.g. `"[intro] Οδηγός: …"`, `"[stop 2/4: Draxmi] Επιβάτης: …"`, `"[stop 2/4: Draxmi, answer] Οδηγός: …"`, `"[arrival] Οδηγός: …"`. There are no notes, summaries or mood fields: how he reacts to what was said (a callback, a running joke, staying put out after a rude remark) comes from his character and the conversation. The room/solo flow (`src/providers.mjs`) still sends only its last 4 lines, untagged.
+
+The `state` carries the same transcript as `history: [{speaker, text, kind, id?, step}]` (`kind`: intro, poi, arrival, question, answer; `step`: 0 = intro, n = stop n, last = arrival), next to `step`, `plan`, `interrupted` and `lastBeatAsked`. States issued before this (12 history lines plus `passengerLog` and `said`) still load; the lines they had already dropped come back as far as they kept them (the start of each stop line, the passenger's lines with the start of each reply, tagged `[earlier]` when the place is unknown). If the plan and transcript ever pass 24 000 characters compressed (far beyond a 10-stop ride; the state limit is 30 000), the oldest stop lines are cut to their start first, then the driver's other old lines, and passenger lines only last; the newest four lines are never touched.
+
+Watch out: the whole-transcript memory has only been tested with scripted fake models, not yet against the real model (no API key was available).
 
 ### curl
 
