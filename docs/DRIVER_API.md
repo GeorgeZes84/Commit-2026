@@ -1,6 +1,6 @@
 # Driver API: interactive story (text)
 
-The driver agent tells one story along the prototype route, **SuiHub → Parliament (Syntagma)**. From the 10 stops in `data/routes/suihub_to_parliament.json` it picks the **4 with the funniest reviews** (send `{"stops": n}` when creating a ride to change it) and talks longer at each. It is a conversation: the intro ends with a question to the passenger, and so do some stops, never two in a row (the others end on the punchline); send what the passenger says with `ask`, the driver reacts briefly, then call `next` for the next stop. Each review is told as the story of a passenger he once drove («Είχα πάρει έναν πελάτη που μου είπε ότι…»), and the ride always ends with «Καλό βράδυ, φτάσατε!». At pickup it reads every stop's reviews, picks the cheesiest comment at each stop and plans one running story. It then tells the story one stop at a time. A passenger can interrupt with text at any moment: the driver answers in character, steers back to the story, and picks the thread up again at the next stop.
+The driver agent tells one story along the prototype route, **SuiHub → Parliament (Syntagma)**. The ride makes as many stops as the booker chose: send `{"stops": n}` (1-10, default 4) when creating a ride. From the 10 stops in `data/routes/suihub_to_parliament.json` it keeps the `n` best (highest score of the route builder: 10 × the funniest review + the number of reviews up to 6, ties by place id), in driving order, and talks at **every one** of them; the room and solo routes (`POST /api/rooms`, `GET /api/route`) keep the same `n`, so the map shows exactly the stops the driver talks at. It is a conversation: the intro ends with a question to the passenger, and so do some stops, never two in a row (the others end on the punchline); send what the passenger says with `ask`, the driver reacts briefly, then call `next` for the next stop. Each review is told as the story of a passenger he once drove («Είχα πάρει έναν πελάτη που μου είπε ότι…»), and the ride always ends with «Καλό βράδυ, φτάσατε!». At pickup it reads every stop's reviews, picks the cheesiest comment at each stop and plans one running story. It then tells the story one stop at a time. A passenger can interrupt with text at any moment: the driver answers in character, steers back to the story, and picks the thread up again at the next stop.
 
 All lines are in Greek and are returned as **text**. The voice side sends `line.text` to ElevenLabs.
 
@@ -30,8 +30,8 @@ Base: `https://aua-commit-2026.vercel.app/api/driver/rides` (live) or `http://lo
 
 | Call | Body | Returns |
 |---|---|---|
-| `POST /api/driver/rides` | `{}` (optional `{"route": "suihub_to_parliament"}` or `{"destination": {"lat": 37.9755, "lng": 23.7348, "name": "Σύνταγμα"}}`, see below) | `201 {rideId, plan, line, done, state}`: plans the story and speaks the pickup intro. Takes a few seconds (one planning call plus one line). |
-| `POST /api/driver/rides/:rideId/next` | `{"state": "…"}` | `200 {line, done, state}`: the next part of the story (stop 1…10, then arrival). `line: null` once the ride is over. |
+| `POST /api/driver/rides` | `{}` (optional `{"stops": 6}`, `{"route": "suihub_to_parliament"}` or `{"destination": {"lat": 37.9755, "lng": 23.7348, "name": "Σύνταγμα"}}`, see below) | `201 {rideId, plan, line, done, state}`: plans the story and speaks the pickup intro. Takes a few seconds (one planning call plus one line). |
+| `POST /api/driver/rides/:rideId/next` | `{"state": "…"}` | `200 {line, done, state}`: the next part of the story (stop 1…n, then arrival). `line: null` once the ride is over. |
 | `POST /api/driver/rides/:rideId/ask` | `{"text": "Γιατί πάμε από εδώ;", "state": "…"}` (text max 180 chars) | `200 {line, done, state}`: the driver's answer. The ride position does not move; call `next` to continue the story. |
 | `GET /api/driver/rides/:rideId` | none | `200 {rideId, plan, position, done, history}`: the transcript so far. Local server only. |
 | `GET /api/driver/rides/:rideId/lines/:lineId/audio` | none | `200 audio/mpeg` from the configured ElevenLabs driver voice, or `204` if TTS isn't configured. Optional: use this if you don't want to call ElevenLabs yourself. Local server only. |
@@ -39,9 +39,11 @@ Base: `https://aua-commit-2026.vercel.app/api/driver/rides` (live) or `http://lo
 
 ### Custom destination
 
-An optional `destination` `{lat, lng, name}` (numbers or numeric strings; `name` is cleaned and cut to 60 characters, default «Προορισμός») starts a ride from SuiHub to a point within 1,500 m of SuiHub instead of the built-in route. The route and its stops come from the runtime route builder (fewer than 10 stops for short trips), and the driver arrives at `name`. When `destination` is present, `route` is ignored. Bad destinations return `400 {"error": "<code>", "message": "<Greek text>"}` with `out_of_zone`, `off_road`, `no_route`, `too_short` or `invalid_destination`; if the builder is unavailable, 503.
+An optional `destination` `{lat, lng, name}` (numbers or numeric strings; `name` is cleaned and cut to 60 characters, default «Προορισμός») starts a ride from SuiHub to a point within 1,500 m of SuiHub instead of the built-in route. The route and its stops come from the runtime route builder, asked for at most `stops` stops (fewer when the road is short: at most one per 100 m of direct distance; `plan.stops` says how many), and the driver arrives at `name`. When `destination` is present, `route` is ignored. Bad destinations return `400 {"error": "<code>", "message": "<Greek text>"}` with `out_of_zone`, `off_road`, `no_route`, `too_short` or `invalid_destination`; if the builder is unavailable, 503.
 
 The signed `state` of a custom ride holds `dest: {lat, lng, name}` and `route: null`; the ride is rebuilt from `dest` on every call. States without `dest` (all earlier ones) are still accepted and use `route`. Both shapes are `v: 2`.
+
+`stops` is validated on the server: an integer or numeric string, clamped to 1-10; missing or invalid means 4. The state carries it as `stops`, so every call rebuilds the same stops. States without `stops` (from before it existed) rebuild the full route (custom: up to 10 stops) and keep the stops their saved plan chose.
 
 ### `line`
 

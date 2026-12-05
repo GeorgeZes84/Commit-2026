@@ -147,9 +147,9 @@ test("a route whose stops have no comments still makes a story ride; story ids m
   try {
     const created = await call(make(), "POST", base, { destination: { lat: 37.9753, lng: 23.7369, name: "Χωρίς σχόλια" }, stops: 5 });
     assert.equal(created.status, 201);
-    const roomIds = (await makeRoute({ lat: 37.9753, lng: 23.7369, name: "Χωρίς σχόλια" })).pois.map((p) => p.id);
+    const roomIds = (await makeRoute({ lat: 37.9753, lng: 23.7369, name: "Χωρίς σχόλια" }, { stops: 5 })).pois.map((p) => p.id);
     assert.equal(created.body.plan.stops.length, 5);
-    for (const st of created.body.plan.stops) assert.ok(roomIds.includes(st.placeId), st.placeId);
+    assert.deepEqual(created.body.plan.stops.map((st) => st.placeId), roomIds);
     assert.equal(calls.length, 2);
     assert.deepEqual(calls[0], calls[1]);
   } finally {
@@ -162,11 +162,10 @@ test("POI id parity: room route and story ride draw from the same ids and call t
   setGeoDeps({ zone: { CENTER, RADIUS_M: 1500, inZone: (c) => haversine(CENTER, c) <= 1500 }, buildRoute: async (d) => { calls.push(d); return withGeometry(fakeRaw(d)); } });
   try {
     const d = { lat: 37.9753, lng: 23.7369, name: "Ίδιο" };
-    const room = await makeRoute(d);
+    const room = await makeRoute(d, { stops: 5 });
     const created = await call(make(), "POST", base, { destination: d, stops: 5 });
-    const roomIds = new Set(room.pois.map((p) => p.id));
     assert.equal(created.body.plan.stops.length, 5);
-    for (const st of created.body.plan.stops) assert.ok(roomIds.has(st.placeId), st.placeId);
+    assert.deepEqual(created.body.plan.stops.map((st) => st.placeId), room.pois.map((p) => p.id));
     assert.equal(calls.length, 2);
     assert.deepEqual(calls[0], calls[1]);
   } finally {

@@ -16,5 +16,6 @@ test("Supabase route row converts to the app's route shape",()=>{
  assert.throws(()=>routeFromSupabase({...row,geometry:[{lat:0,lng:0}]}));
 });
 test("makeRoute uses the built-in SuiHub route when Supabase is not configured",{skip:Boolean(process.env.SUPABASE_URL||process.env.MAPBOX_SERVER_TOKEN||process.env.MAPBOX_PUBLIC_TOKEN)},async()=>{
- const r=await makeRoute("syntagma");assert.equal(r.source,"builtin");assert.equal(r.pois.length,10);assert.equal(r.pois[0].name,"Tarzan The Souvlaki Project");assert.ok(r.pois[0].picks.length>0);
+ const r=await makeRoute("syntagma",{stops:10});assert.equal(r.source,"builtin");assert.equal(r.pois.length,10);assert.equal(r.pois[0].name,"Tarzan The Souvlaki Project");assert.ok(r.pois[0].picks.length>0);
+ const d=await makeRoute("syntagma");assert.equal(d.pois.length,4); // default: the 4 best stops
 });

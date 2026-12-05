@@ -28,6 +28,29 @@ test("custom destination fetches the custom route and uses its stops",async()=>{
   }finally{s.restore();}
 });
 
+test("the stop count goes to /api/route and /api/line; the schematic fallback shows no more stops than asked",async()=>{
+  let s=stub(okHandler);
+  try{
+    resetDemo();
+    await demoApi("/api/rooms",{destination:dest,name:"Γ",stops:6},"code");
+    assert.equal(new URL(s.calls[0].url,"http://x").searchParams.get("stops"),"6");
+    await demoApi("/api/rooms/DEMO/start",{},"code");
+    await drive("code",2);
+    const lines=s.calls.filter(c=>c.url==="/api/line");
+    assert.ok(lines.length>=1);
+    for(const c of lines)assert.equal(c.body.stops,6);
+  }finally{s.restore();}
+  s=stub(url=>url.startsWith("/api/route")?json(500,{}):okHandler(url));
+  try{
+    resetDemo();
+    const one=await demoApi("/api/rooms",{destinationId:"omonia",name:"Γ",stops:1});
+    assert.equal(new URL(s.calls[0].url,"http://x").searchParams.get("stops"),"1");
+    assert.equal(one.state.route.pois.length,1);
+    resetDemo();
+    assert.equal((await demoApi("/api/rooms",{destinationId:"omonia",name:"Γ"})).state.route.pois.length,3); // default 4, but the schematic route has 3
+  }finally{s.restore();}
+});
+
 test("destination errors carry their code; other errors carry the server message",async()=>{
   let s=stub(()=>json(400,{error:"too_short",message:"Πολύ κοντά."}));
   try{await assert.rejects(demoApi("/api/rooms",{destination:dest}),e=>e.code==="too_short"&&e.message==="Πολύ κοντά.");}finally{s.restore();}

@@ -106,6 +106,28 @@ test("short trip gets fewer stops and a sane length", async () => {
   assert.ok(r.meta.length_m <= 2.5 * direct);
 });
 
+test("maxStops caps the stops, each count is cached apart, and a short road gets fewer", { skip: skipRoads }, async () => {
+  _clearCache();
+  const c = [23.7369, 37.9753]; // Parliament: room for 10
+  const before = _stats().builds;
+  const counts = [];
+  for (const maxStops of [1, 6, 10]) counts.push((await buildRoute({ coord: c, maxStops })).pois.length);
+  assert.deepEqual(counts, [1, 6, 10]);
+  assert.equal(_stats().builds - before, 3); // three cache entries, not one
+  assert.equal((await buildRoute({ coord: c, maxStops: 6 })).pois.length, 6); // cached
+  assert.equal(_stats().builds - before, 3);
+  assert.deepEqual(await buildRoute({ coord: c }), await buildRoute({ coord: c, maxStops: 10 })); // default: up to 10, same entry
+  assert.equal(_stats().builds - before, 3);
+  for (const bad of [0, -1, 99, 2.5, "6", null]) {
+    const n = (await buildRoute({ coord: c, maxStops: bad })).pois.length;
+    assert.equal(n, bad === 0 || bad === -1 ? 1 : 10, String(bad));
+  }
+  // A short road fits fewer than asked (at most one stop per 100 m of direct distance).
+  const short = await buildRoute({ coord: [23.7327, 37.9783], maxStops: 10 });
+  assert.ok(short.pois.length >= 1 && short.pois.length < 10, String(short.pois.length));
+  assert.ok(short.pois.length <= Math.floor(short.meta.direct_shortest_m / 100));
+});
+
 test("determinism, cache clearing and sub-5-decimal coordinates", async () => {
   _clearCache();
   const a = await buildRoute({ coord: [23.7345, 37.9769], name: "A", id: "a" });

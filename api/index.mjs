@@ -78,14 +78,15 @@ if(p==="reply"&&m==="POST"){
 }
 if(p==="route"&&m==="GET"){
  // Real route (Supabase, else built-in) for the single-user ride, so its stops and reviews reach the browser.
+ // `stops` (1..10, default 4) cuts the route to the stops the driver will talk at; /api/line must get the same value.
  // Custom form (lat/lng/name): solo mode only (shared rooms don't need it); public on purpose (solo mode has no host code); protected by a per-IP limiter and the route builder cache.
  const q=k=>u.searchParams.get(k)??req.query?.[k];
  if(q("lat")!=null||q("lng")!=null){
   if(shared())throw new DestinationError("invalid_destination");
   if(!routeAllowed(req))return send(res,429,{error:"rate_limited",message:"Πάρα πολλά αιτήματα· δοκίμασε ξανά σε λίγο."});
-  return send(res,200,await makeRoute({lat:q("lat"),lng:q("lng"),name:q("name")}));
+  return send(res,200,await makeRoute({lat:q("lat"),lng:q("lng"),name:q("name")},{stops:q("stops")}));
  }
- return send(res,200,await makeRoute(u.searchParams.get("destinationId")||req.query?.destinationId));
+ return send(res,200,await makeRoute(u.searchParams.get("destinationId")||req.query?.destinationId,{stops:q("stops")}));
 }
 if(p==="line"&&m==="POST"){
  // Driver line for the intro, one stop (from that stop's reviews) or the arrival, without shared storage.
@@ -95,7 +96,7 @@ if(p==="line"&&m==="POST"){
  const kind=["intro","poi","arrival"].includes(input.kind)?input.kind:null;
  if(!kind)throw fail("Άγνωστο είδος ατάκας");
  if(input.destination!=null&&!plain(input.destination))throw new DestinationError("invalid_destination");
- const route=await makeRoute(input.destination!=null?input.destination:typeof input.destinationId==="string"?input.destinationId:null);
+ const route=await makeRoute(input.destination!=null?input.destination:typeof input.destinationId==="string"?input.destinationId:null,{stops:input.stops});
  const index=Math.max(0,Math.min(route.pois.length-1,Number.parseInt(input.index,10)||0));
  const recent=Array.isArray(input.recent)?input.recent.slice(-4).map(entry=>({kind:value(entry?.kind,12),text:value(entry?.text,320)})):[];
  return send(res,200,await driverLine(kind,{route,index,previous:recent,selected:null}));
@@ -121,7 +122,7 @@ if(p==="rooms"&&m==="POST"){
 const c=config();if((c.llmConfigured||c.ttsConfigured)&&!process.env.HOST_ACCESS_CODE)throw fail("Όρισε κωδικός οικοδεσπότη πριν ενεργοποιήσεις τις πληρωμένες υπηρεσίες",503);
 if(process.env.HOST_ACCESS_CODE&&!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);
 const name=value(input.name,30)||"Οικοδεσπότης";
-const route=await makeRoute(input.destination!=null?(typeof input.destination==="object"?input.destination:null):(typeof input.destinationId==="string"?input.destinationId:null));
+const route=await makeRoute(input.destination!=null?(typeof input.destination==="object"?input.destination:null):(typeof input.destinationId==="string"?input.destinationId:null),{stops:input.stops});
 const session=claimSession(await occupiedCodes());
 const member=token();
 const r=new Room(session.code,member,route);

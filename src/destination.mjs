@@ -34,9 +34,10 @@ export async function parseDestination(input){
  return {id:`custom:${lat5.toFixed(5)},${lng5.toFixed(5)}`,name:cleanName(input.name)||DEFAULT_NAME,coord:[lng5,lat5]};
 }
 function unavailable(cause){console.error("Custom destination module unavailable:",cause);return Object.assign(Error("Η διαδρομή δεν είναι διαθέσιμη αυτή τη στιγμή."),{status:503});}
-export async function buildCustomRoute(dest){
+// stops: the most stops the rider wants (1..10); the builder gives fewer when the road is short. Omitted: up to 10.
+export async function buildCustomRoute(dest,{stops}={}){
  let build=override.buildRoute;
  if(!build){try{build=(await import("./route/builder.mjs")).buildRoute;}catch(e){throw unavailable(e);}}
- try{return await build({coord:dest.coord,name:dest.name,id:dest.id});}
+ try{return await build({coord:dest.coord,name:dest.name,id:dest.id,...(stops!=null?{maxStops:stops}:{})});}
  catch(e){if(DEST_CODES.includes(e?.code))throw new DestinationError(e.code);throw unavailable(e);}
 }

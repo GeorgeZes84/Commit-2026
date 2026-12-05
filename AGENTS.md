@@ -49,7 +49,8 @@ Run `npm run check` and `npm test` before opening a pull request.
 - `src/geo/`: the service zone (centre, radius, snap limit). `src/route/`: the
   runtime route builder for custom destinations (reads `data/osm/` and
   `data/places_ready.json`). `src/destination.mjs`: destination validation and
-  error codes. `src/geocode.mjs`: address search (Mapbox, else Nominatim).
+  error codes. `src/stops.mjs`: how many stops a ride makes and which ones.
+  `src/geocode.mjs`: address search (Mapbox, else Nominatim).
 - `data/`: place, review and route data (see `data/README.md`). `scraper/`:
   offline Python builders for that data. `supabase/`: schema and upload data.
 

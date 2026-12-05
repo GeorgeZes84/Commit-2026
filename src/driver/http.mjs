@@ -12,6 +12,9 @@
 // from buildCustomRoute (src/destination.mjs) and the driver arrives at `name`. Without it the built-in `route`
 // (default suihub_to_parliament) is used. Bad destinations fail with a DestinationError (HTTP 400, see its .code).
 // Custom rides keep `dest` in the state instead of a route name and are rebuilt from it on every call.
+// `stops` (1..10, default 4, src/stops.mjs) is how many stops the booker chose: the ride's places are cut to
+// exactly those (the same ones the room/solo route shows on the map) and the driver talks at every one. The
+// count travels in the state; states from before it existed rebuild the full route and keep their plan.
 //
 // Two ways to keep a ride between calls:
 // - memory (local `npm start`): the server remembers rides (max 50, 2 hours).
@@ -19,17 +22,19 @@
 //   snapshot of the ride. Send it back unchanged in the body of the next call. A `state` in the body
 //   always wins over memory, so the same client works on both.
 import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { deflateRawSync, inflateRawSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 import { createRideSession } from "./session.mjs";
-import { loadRide, rideFromRoute } from "./places.mjs";
+import { rideFromRoute } from "./places.mjs";
 import { parseDestination, buildCustomRoute, DestinationError } from "../destination.mjs";
+import { DEFAULT_STOPS, MAX_STOPS, parseStops, routeWithStops } from "../stops.mjs";
 
 const ROUTES = {
   suihub_to_parliament: fileURLToPath(new URL("../../data/routes/suihub_to_parliament.json", import.meta.url))
 };
 const MAX_RIDES = 50;
-const DEFAULT_STOPS = 4; // the driver talks at 4 of the route's stops (the funniest), a bit longer at each
+export { DEFAULT_STOPS }; // without `stops` the ride makes 4 stops (the route's best 4), a bit longer at each
 const TTL_MS = 2 * 60 * 60 * 1000;
 const MAX_STATE_CHARS = 30000;
 const MAX_CUSTOM_CACHE = 50;
@@ -46,18 +51,23 @@ function stateKey(env = process.env) {
 export function createDriverApi({ agent, speech = null, memory = true, secret = stateKey() }) {
   const rides = new Map(); // id → { session, route, created, touched }
   const routeCache = new Map();
-  const customCache = new Map(); // dest id + name → { places, destination } (the builder caches the route itself)
+  const customCache = new Map(); // dest id + name + stops → { places, destination } (the builder caches the route itself)
 
-  const ride = (route) => {
-    if (!routeCache.has(route)) routeCache.set(route, loadRide(ROUTES[route]));
-    return routeCache.get(route);
+  // A built-in route cut to its `stops` best places (null: all of them, for states from before `stops`).
+  const ride = (route, stops = null) => {
+    const key = route + "|" + (stops ?? "all");
+    if (!routeCache.has(key)) {
+      const json = JSON.parse(readFileSync(ROUTES[route], "utf8"));
+      routeCache.set(key, rideFromRoute(stops == null ? json : routeWithStops(json, stops)));
+    }
+    return routeCache.get(key);
   };
-  // A custom ride from a destination ({lat, lng, name}); the ride's destination name is the cleaned one the passenger chose.
-  const customRide = async (input) => {
+  // A custom ride from a destination ({lat, lng, name}) with at most `stops` stops; the ride's destination name is the cleaned one the passenger chose.
+  const customRide = async (input, stops) => {
     const dest = await parseDestination(input);
-    const key = dest.id + "|" + dest.name;
+    const key = dest.id + "|" + dest.name + "|" + stops;
     if (!customCache.has(key)) {
-      const raw = await buildCustomRoute(dest);
+      const raw = routeWithStops(await buildCustomRoute(dest, { stops }), stops);
       let { places } = rideFromRoute(raw);
       // The room flow shows every POI; do not reject a route whose stops have no review comments yet.
       if (!places.length) ({ places } = rideFromRoute(raw, { requireComments: false }));
@@ -74,7 +84,7 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
 
   // v2: the snapshot carries the ride memory (passengerLog, said); older states are rejected cleanly.
   const encodeState = (id, r) => {
-    const json = JSON.stringify({ v: 2, id, route: r.dest ? null : r.route, ...(r.dest ? { dest: r.dest } : {}), created: r.created, ...r.session.snapshot() });
+    const json = JSON.stringify({ v: 2, id, route: r.dest ? null : r.route, ...(r.dest ? { dest: r.dest } : {}), ...(r.stops != null ? { stops: r.stops } : {}), created: r.created, ...r.session.snapshot() });
     const data = deflateRawSync(Buffer.from(json, "utf8")).toString("base64url");
     return data + "." + sign(data);
   };
@@ -88,12 +98,14 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
     let s;
     try { s = JSON.parse(inflateRawSync(Buffer.from(data, "base64url"), { maxOutputLength: 200000 }).toString("utf8")); } catch { throw bad(); }
     if (s?.v !== 2 || s.id !== id) throw bad();
-    if (s.dest == null && !ROUTES[s.route]) throw bad();
+    if (s.dest == null && !Object.hasOwn(ROUTES, s.route)) throw bad();
     if (Date.now() - s.created > TTL_MS) throw error("Η διαδρομή έληξε", 404);
-    const custom = s.dest != null ? await customRide(s.dest) : null;
-    const { places, destination } = custom ?? ride(s.route);
+    // No `stops` (older state): the full route as before (custom: up to 10), and the saved plan picks the places.
+    const stops = s.stops != null ? parseStops(s.stops) : null;
+    const custom = s.dest != null ? await customRide(s.dest, stops ?? MAX_STOPS) : null;
+    const { places, destination } = custom ?? ride(s.route, stops);
     const session = createRideSession({ agent, places, destination, state: s, customDestination: custom != null });
-    return { session, route: custom ? null : s.route, dest: custom?.dest ?? null, created: s.created, touched: Date.now() };
+    return { session, route: custom ? null : s.route, dest: custom?.dest ?? null, stops, created: s.created, touched: Date.now() };
   };
 
   const sweep = () => {
@@ -132,13 +144,14 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
       sweep();
       if (memory && rides.size >= MAX_RIDES) throw error("Πάρα πολλές ενεργές διαδρομές· δοκίμασε ξανά σε λίγο", 503);
       const route = input.route ?? "suihub_to_parliament";
-      const custom = input.destination != null ? await customRide(input.destination) : null;
-      if (!custom && !ROUTES[route]) throw error("Άγνωστη διαδρομή: " + String(route).slice(0, 40));
-      const { places, destination } = custom ?? ride(route);
-      const count = Number.isInteger(input.stops) && input.stops >= 1 && input.stops <= places.length ? input.stops : DEFAULT_STOPS;
-      const session = createRideSession({ agent, places, destination, stops: count, customDestination: custom != null });
+      const stops = parseStops(input.stops);
+      const custom = input.destination != null ? await customRide(input.destination, stops) : null;
+      if (!custom && !Object.hasOwn(ROUTES, route)) throw error("Άγνωστη διαδρομή: " + String(route).slice(0, 40));
+      const { places, destination } = custom ?? ride(route, stops);
+      // The places are already the chosen stops: the driver talks at all of them (no further pick by the model).
+      const session = createRideSession({ agent, places, destination, customDestination: custom != null });
       const rideId = randomBytes(9).toString("base64url");
-      const r = { session, route: custom ? null : route, dest: custom?.dest ?? null, created: Date.now(), touched: Date.now() };
+      const r = { session, route: custom ? null : route, dest: custom?.dest ?? null, stops, created: Date.now(), touched: Date.now() };
       const line = await session.start();
       if (memory) rides.set(rideId, r);
       send(res, 201, { rideId, plan: publicPlan(session.plan), line: publicLine(line), done: session.done, state: encodeState(rideId, r) });

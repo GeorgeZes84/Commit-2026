@@ -33,7 +33,7 @@ test("makeRoute custom",async()=>{
  const r=await makeRoute({...ok,name:" Στάση {1} "});
  assert.equal(r.source,"custom");assert.deepEqual(r.destination,{id:"custom:37.98000,23.73300",name:"Στάση 1",coord:[23.733,37.98]});
  assert.deepEqual(r.origin,[23.729095,37.978615]);assert.equal(r.geometry.length,3);assert.equal(r.pois.length,2);
- assert.deepEqual(calls,[{coord:[23.733,37.98],name:"Στάση 1",id:"custom:37.98000,23.73300"}]);
+ assert.deepEqual(calls,[{coord:[23.733,37.98],name:"Στάση 1",id:"custom:37.98000,23.73300",maxStops:4}]); // default: 4 stops
  const again=await makeRoute({...ok,name:" Στάση {1} "});assert.deepEqual(again.pois.map(p=>p.id),r.pois.map(p=>p.id));
 });
 test("makeRoute maps builder errors, junk and unknown presets",async()=>{

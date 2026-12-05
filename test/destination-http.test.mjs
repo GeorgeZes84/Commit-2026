@@ -76,6 +76,23 @@ test("/api/line accepts a custom destination and resolves the stop server-side",
   e=await call("/api/line","POST",{accessCode:"secret-code",kind:"intro",destinationId:null});assert.equal(e.status,400);assert.equal(e.body.error,"invalid_destination");
  });
 });
+test("solo ride: /api/route and /api/line honour the stop count, so the map and the stop index agree",async t=>{if(missing)return t.skip(missing);
+ const ids=async q=>(await call("/api/route?"+q,"GET",null,ip(6))).body.pois.map(p=>p.id);
+ assert.equal((await ids("destinationId=syntagma")).length,4);
+ assert.equal((await ids("destinationId=syntagma&stops=abc")).length,4);
+ assert.equal((await ids("destinationId=syntagma&stops=1")).length,1);
+ assert.equal((await ids("destinationId=syntagma&stops=99")).length,10);
+ const six=(await call("/api/route?destinationId=syntagma&stops=6","GET",null,ip(6))).body;assert.equal(six.pois.length,6);
+ const calls=installFakes([]);
+ try{await call("/api/route?lat=37.98&lng=23.733&stops=3","GET",null,ip(6));assert.equal(calls.at(-1).maxStops,3);
+  await call("/api/route?lat=37.98&lng=23.733","GET",null,ip(6));assert.equal(calls.at(-1).maxStops,4);}
+ finally{installFakes([]);}
+ await withSolo(async()=>{
+  // The last of the 6 stops: /api/line rebuilds the same 6-stop route, so index 5 is that stop.
+  const r=await call("/api/line","POST",{accessCode:"secret-code",kind:"poi",index:5,destinationId:"syntagma",stops:6});
+  assert.equal(r.status,200);assert.equal(prompts.length,1);assert.ok(prompts[0].includes(JSON.stringify(six.pois[5].name).slice(1,-1)),six.pois[5].name);
+ });
+});
 test("/api/reply accepts a custom destination",async t=>{if(missing)return t.skip(missing);
  await withSolo(async()=>{
   const r=await call("/api/reply","POST",{accessCode:"secret-code",question:"τι κάνεις;",destination:dest});

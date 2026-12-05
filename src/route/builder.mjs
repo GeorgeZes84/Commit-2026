@@ -9,11 +9,12 @@
 // Constants (also exported):
 //   MIN_TRIP_M = 250       direct driving distance below which no ride is worth building.
 //   STOP_SPACING_M = 100   at most one stop per 100 m of direct distance:
-//                          kmax = min(10, #candidates, max(1, floor(direct / 100))).
-//   MAX_STOPS = 10         what the app shows at most.
+//                          kmax = min(maxStops, #candidates, max(1, floor(direct / 100))).
+//   MAX_STOPS = 10         what the app shows at most (src/stops.mjs); the rider's choice
+//                          (buildRoute's maxStops, 1..10, default 10) can lower it.
 //   MAX_DETOUR = 2.0       Python's soft target of the lambda search (--max-detour).
 //   HARD_DETOUR = 2.5      Python's validation limit: a route longer than 2.5 x direct is rejected.
-//   CACHE_SIZE = 32        finished routes kept (LRU), keyed by the 5-decimal coordinate.
+//   CACHE_SIZE = 32        finished routes kept (LRU), keyed by the 5-decimal coordinate and maxStops.
 //   MAX_SNAP_M (zone.mjs)  see there.
 //
 // Snapping: the destination snaps to the nearest road node inside the start's strongly connected
@@ -24,10 +25,11 @@
 // Errors: RouteError.code is "out_of_zone" | "off_road" | "no_route" | "too_short".
 import { readFileSync } from "node:fs";
 import { CENTER, RADIUS_M, MAX_SNAP_M, inZone, havLatLng } from "../geo/zone.mjs";
+import { MAX_STOPS, stopScore } from "../stops.mjs";
 
 export const MIN_TRIP_M = 250;
 export const STOP_SPACING_M = 100;
-export const MAX_STOPS = 10;
+export { MAX_STOPS };
 export const MAX_DETOUR = 2.0;
 export const HARD_DETOUR = 2.5;
 export const CACHE_SIZE = 32;
@@ -308,8 +310,8 @@ function placeSnap(o, places, idx, p) {
 
 // ---------------------------------------------------------------- core build
 
-// Public for tests. opts: { dest:[lat,lng], pois:K | undefined (adaptive), id, name, destNote,
-// places, enforceSnap (default true), generator }.
+// Public for tests. opts: { dest:[lat,lng], pois:K | undefined (adaptive), maxStops (adaptive only,
+// default MAX_STOPS), id, name, destNote, places, enforceSnap (default true), generator }.
 export function buildRouteCore(opts) {
   const { dest, id, name } = opts;
   const adaptive = opts.pois === undefined || opts.pois === null;
@@ -346,9 +348,7 @@ export function buildRouteCore(opts) {
     const [n, d] = placeSnap(o, places, idx, p);
     if (d > 30 || n === start || n === end) continue;
     if (dFromStart[n] + dToEnd[n] > 1.6 * direct) continue;
-    let best = -Infinity;
-    for (const k of p.picks) best = Math.max(best, k.funny || 0);
-    cands.push({ p, node: n, score: 10 * best + Math.min(p.picks.length, 6) });
+    cands.push({ p, node: n, score: stopScore(p.picks) }); // 10 * funniest pick + min(#picks, 6)
   }
   const byCat = new Map();
   cands.sort((a, b) => cmpNum(-a.score, -b.score) || cmpStr(a.p.place_id, b.p.place_id));
@@ -376,7 +376,7 @@ export function buildRouteCore(opts) {
   }
   if (m === 0) throw new RouteError("too_short", "no places along this route");
   // max(1, ..) is defensive: direct >= MIN_TRIP_M already gives floor(direct / 100) >= 2.
-  const kmax = Math.min(MAX_STOPS, m, Math.max(1, Math.floor(direct / STOP_SPACING_M)));
+  const kmax = Math.min(maxStopsOf(opts.maxStops), m, Math.max(1, Math.floor(direct / STOP_SPACING_M)));
   for (let k = kmax; k >= 1; k--) {
     const r = attempt(ctx, k, MAX_DETOUR);
     if (r.route && !r.errs.length) return r.route;
@@ -584,6 +584,11 @@ function attempt(ctx, k, maxDetour) {
 
 // ---------------------------------------------------------------- public API (cached)
 
+// The rider's stop limit: an integer clamped to 1..MAX_STOPS; anything else means MAX_STOPS.
+function maxStopsOf(v) {
+  return Number.isInteger(v) ? Math.min(MAX_STOPS, Math.max(1, v)) : MAX_STOPS;
+}
+
 const cache = new Map(); // key -> template route (id/name placeholders)
 const inflight = new Map();
 let generation = 0, builds = 0;
@@ -598,13 +603,15 @@ function stamp(template, id, name) {
   return r;
 }
 
-export async function buildRoute({ coord, name, id } = {}) {
+// maxStops: at most this many stops (1..10, default 10); a short road still gets fewer.
+export async function buildRoute({ coord, name, id, maxStops } = {}) {
   if (!Array.isArray(coord) || coord.length !== 2 || !Number.isFinite(coord[0]) || !Number.isFinite(coord[1])) {
     throw new RouteError("out_of_zone", "invalid coordinate");
   }
   const lng = pyRound(coord[0], 5), lat = pyRound(coord[1], 5);
   if (!inZone([lng, lat])) throw new RouteError("out_of_zone", "destination is outside the service area");
-  const key = `${lat},${lng}`;
+  const k = maxStopsOf(maxStops);
+  const key = `${lat},${lng}|${k}`;
   const outName = typeof name === "string" && name.trim() ? name.trim() : "Custom destination";
   const outId = typeof id === "string" && id.trim() ? id.trim() : `custom-${lat.toFixed(5)}-${lng.toFixed(5)}`;
 
@@ -617,7 +624,7 @@ export async function buildRoute({ coord, name, id } = {}) {
       setImmediate(() => {
         try {
           builds++;
-          const route = buildRouteCore({ dest: [lat, lng], id: "", name: "", destNote: RUNTIME_DEST_NOTE, generator: GENERATOR });
+          const route = buildRouteCore({ dest: [lat, lng], maxStops: k, id: "", name: "", destNote: RUNTIME_DEST_NOTE, generator: GENERATOR });
           if (gen === generation) {
             cache.set(key, route);
             while (cache.size > CACHE_SIZE) cache.delete(cache.keys().next().value);

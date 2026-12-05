@@ -5,6 +5,7 @@ import {fallbackText} from "./driver/fallback.mjs";
 import {fetchRoute} from "./supabase.mjs";
 import {readFileSync} from "node:fs";
 import {DestinationError,parseDestination,buildCustomRoute} from "./destination.mjs";
+import {parseStops,routeWithStops} from "./stops.mjs";
 const env=process.env;
 const destinations=[
  {id:"monastiraki",name:"Μοναστηράκι",coord:[23.7257,37.9763]},
@@ -42,30 +43,35 @@ export function routeFromSupabase(row){
  if(!pois.length||!pois[0].name)throw Error("no POIs");
  return {origin:lngLat(row.origin),destination:{id:String(row.id),name:short(row.meta?.destination_name||row.destination?.name,80)||"Σύνταγμα",coord:lngLat(row.destination)},geometry,pois,source:"supabase"};
 }
-async function supabaseRoute(){
+// stops (optional): keep only the route's n best stops (src/stops.mjs), the same ones the driver talks at.
+const trim=(row,stops)=>stops==null?row:routeWithStops(row,stops);
+async function supabaseRoute(stops){
  if(!env.SUPABASE_URL||!env.SUPABASE_ANON_KEY)return null;
  const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),4000);
- try{const row=await fetchRoute(env.AUA_ROUTE_ID||"suihub-parliament-v1",abort.signal);if(!row)throw Error("route not found");return routeFromSupabase(row);}
+ try{const row=await fetchRoute(env.AUA_ROUTE_ID||"suihub-parliament-v1",abort.signal);if(!row)throw Error("route not found");return routeFromSupabase(trim(row,stops));}
  catch(e){console.warn("Supabase route unavailable, using the built-in route: "+(abort.signal.aborted?"timeout":e?.message||"error"));return null;}
  finally{clearTimeout(timer);}
 }
 // The real route shipped in the repo (same shape as the Supabase row), used when Supabase is not configured.
-export function builtinRoute(){
- try{return {...routeFromSupabase(JSON.parse(readFileSync(new URL("../data/routes/suihub_to_parliament.json",import.meta.url),"utf8"))),source:"builtin"};}
+export function builtinRoute(stops){
+ try{return {...routeFromSupabase(trim(JSON.parse(readFileSync(new URL("../data/routes/suihub_to_parliament.json",import.meta.url),"utf8")),stops)),source:"builtin"};}
  catch(e){console.warn("Built-in route unavailable: "+(e?.message||"error"));return null;}
 }
-async function customRoute(dest){
- const d=await parseDestination(dest),raw=await buildCustomRoute(d);let route;
- try{route=routeFromSupabase(raw);}catch(e){console.warn("Custom route unusable: "+(e?.message||"error"));throw new DestinationError("no_route");}
+async function customRoute(dest,stops){
+ const d=await parseDestination(dest),raw=await buildCustomRoute(d,{stops});let route;
+ try{route=routeFromSupabase(routeWithStops(raw,stops));}catch(e){console.warn("Custom route unusable: "+(e?.message||"error"));throw new DestinationError("no_route");}
  return {...route,destination:{id:d.id,name:d.name,coord:route.destination.coord},source:"custom"};
 }
-export async function makeRoute(destinationId){
- if(destinationId!==null&&typeof destinationId==="object")return customRoute(destinationId);
+// The route for a ride: a preset id or a custom {lat,lng,name}. stops: what the booker asked for (parseStops: 1..10,
+// default 4). The route holds exactly the stops the driver talks at; a short custom road may fit fewer.
+export async function makeRoute(destinationId,{stops}={}){
+ const n=parseStops(stops);
+ if(destinationId!==null&&typeof destinationId==="object")return customRoute(destinationId,n);
  const destination=destinations.find(d=>d.id===destinationId);if(!destination)throw new DestinationError("invalid_destination");
- const stored=await supabaseRoute();if(stored)return stored;
- const local=builtinRoute();if(local)return local;
+ const stored=await supabaseRoute(n);if(stored)return stored;
+ const local=builtinRoute(n);if(local)return local;
  const coords=[origin,...waypointList.map(p=>p.coord),destination.coord];
- const fixture={origin:coords[0],destination,geometry:coords,pois:waypointList.map((p,i)=>({...p,progress:(i+1)/(coords.length-1)})),source:"fixture"};
+ const fixture={origin:coords[0],destination,geometry:coords,pois:waypointList.map((p,i)=>({...p,progress:(i+1)/(coords.length-1)})).slice(0,n),source:"fixture"};
  const token=env.MAPBOX_SERVER_TOKEN||env.MAPBOX_PUBLIC_TOKEN;if(!token)return fixture;
  try{
   const path=coords.map(c=>c.join(",")).join(";");
@@ -75,7 +81,7 @@ export async function makeRoute(destinationId){
   let previous=0;
   const pois=waypointList.map((p,i)=>{let nearest=previous+1,best=Infinity;const limit=g.length-1-(waypointList.length-i);for(let n=previous+1;n<=limit;n++){const d=(g[n][0]-p.coord[0])**2+(g[n][1]-p.coord[1])**2;if(d<best){best=d;nearest=n;}}previous=nearest;return {...p,progress:nearest/(g.length-1)};});
   if(pois.some(p=>p.progress<=0||p.progress>=1))throw Error("Invalid waypoint order");
-  return {...fixture,geometry:g,pois,source:"mapbox"};
+  return {...fixture,geometry:g,pois:pois.slice(0,n),source:"mapbox"};
  }catch{return fixture;}
 }
 // Driver dialogue is produced by the driver agent (src/driver/agent.mjs, workstream C).
