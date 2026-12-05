@@ -49,3 +49,10 @@ test("ttsBody puts a break between the driver's sentences, in the request only",
  for(const off of ["0","-1"])assert.equal(pause(off),"Ένα. Δύο.",off);
  assert.equal(ttsText(line).length,line.length);
 });
+test("ttsBody trims the model id from the env, so a stray space or newline does not turn the breaks off",()=>{
+ for(const model of ["eleven_multilingual_v2 ","eleven_multilingual_v2\n"," eleven_turbo_v2_5\r\n","  "])withEnv({ELEVENLABS_MODEL_ID:model,ELEVENLABS_SENTENCE_BREAK:undefined},()=>{
+  const body=ttsBody("Ένα. Δύο.","driver");
+  assert.equal(body.model_id,model.trim()||"eleven_multilingual_v2",JSON.stringify(model));
+  assert.equal(body.text,'Ένα. <break time="0.4s" /> Δύο.',JSON.stringify(model));
+ });
+});

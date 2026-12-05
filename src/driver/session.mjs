@@ -14,6 +14,8 @@ const MAX_SAVED = 12; // history entries kept in a snapshot
 const MAX_REPLY_CHARS = 120; // driver reply kept next to each passenger line
 const MAX_LOG_CHARS = 4000; // passengerLog budget: oldest replies go first, then oldest passenger lines are shortened
 const MAX_SAID_CHARS = 80; // start of each stop line, so the next stops do not repeat its person/wording
+// A line ends with a question: Greek «;» (or ";", "?"), maybe followed by a closing quote or bracket.
+export const endsWithQuestion = (text) => /[;\u037E?][»"'”’)]*\s*$/.test(String(text ?? ""));
 
 // stops: how many of the places to stop and talk at (the plan picks the funniest); default all.
 export function createRideSession({ agent, places: allPlaces = [], destination = null, state = null, stops = null }) {
@@ -38,6 +40,10 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
   let history = []; // { speaker: "driver" | "passenger", text, kind, id? }
   let passengerLog = []; // { passenger, driver? }: everything the passenger said, with the driver's reply
   let said = []; // said[n - 1]: start of the line spoken at stop n (LLM lines only)
+  // Whether the last intro/stop line actually ended with a question. The intro always asks; a stop asks only when
+  // the beat before it did not, so never two in a row. Set from the spoken text, so a fallback line or a model
+  // that ignored the instruction cannot lock the ride into always or never asking.
+  let lastBeatAsked = false;
   // Resume a ride from snapshot() (serverless: the client sends the state back with each call).
   if (state) {
     plan = state.plan ?? null;
@@ -47,6 +53,7 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
     history = Array.isArray(state.history) ? state.history.slice(-MAX_SAVED) : [];
     passengerLog = Array.isArray(state.passengerLog) ? state.passengerLog.filter((e) => typeof e?.passenger === "string") : [];
     said = Array.isArray(state.said) ? state.said.map((t) => (typeof t === "string" ? t : null)) : [];
+    lastBeatAsked = Boolean(state.lastBeatAsked);
   }
 
   const remember = (speaker, text, kind, id) => {
@@ -105,13 +112,17 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
       comments: s.kind === "poi" ? commentsOf(s.place) : [],
       focusCommentId: s.kind === "poi" ? planFor(i)?.commentId ?? null : null,
       destination,
-      story: storyContext(i, interrupted && s.kind !== "intro" ? { resumeAfterInterruption: true } : {}),
+      story: storyContext(i, {
+        ...(interrupted && s.kind !== "intro" ? { resumeAfterInterruption: true } : {}),
+        ...(s.kind === "poi" ? { askPassenger: !lastBeatAsked } : {})
+      }),
       rideMemory: rideMemory(),
       recent: recent(),
       seed: i
     });
     step = i;
     interrupted = false;
+    if (s.kind === "intro" || s.kind === "poi") lastBeatAsked = endsWithQuestion(line.text);
     if (s.kind === "poi" && line.source === "llm") said[stopNumber(i) - 1] = line.text.slice(0, MAX_SAID_CHARS);
     remember("driver", line.text, s.kind, line.id);
     return {
@@ -160,7 +171,7 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
 
     // Everything needed to continue this ride later with createRideSession({ ..., state }).
     snapshot() {
-      return { step, plan, interrupted, history: history.slice(-MAX_SAVED), passengerLog, said };
+      return { step, plan, interrupted, history: history.slice(-MAX_SAVED), passengerLog, said, lastBeatAsked };
     },
 
     get plan() { return plan; },

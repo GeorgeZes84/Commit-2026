@@ -92,7 +92,7 @@ const spoken=text=>SPOKEN.reduce((t,[from,to])=>t.replace(from,to),String(text??
 const BREAK_MODELS=/^eleven_(multilingual_v2|turbo_v2|turbo_v2_5|flash_v2|flash_v2_5)$/,MAX_BREAKS=6;
 const sentenceBreak=()=>{const s=Number(env.ELEVENLABS_SENTENCE_BREAK||0.4);return Number.isNaN(s)?0.4:Math.min(3,Math.max(0,s));};
 const withBreaks=(text,seconds)=>{let n=0;return text.replace(/[.!?…]+[»"'”’)]*(?=\s+\S)/g,end=>++n<=MAX_BREAKS?end+` <break time="${seconds}s" />`:end);};
-export const ttsBody=(text,role)=>{const model=env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2",pause=role==="driver"&&BREAK_MODELS.test(model)?sentenceBreak():0;const said=ttsText(spoken(text));return {text:pause?withBreaks(said,pause):said,model_id:model,...(/_v2_5$|^eleven_v3/.test(model)?{language_code:"el"}:{}),...(role==="driver"?{voice_settings:driverSettings()}:{})};};
+export const ttsBody=(text,role)=>{const model=(env.ELEVENLABS_MODEL_ID||"").trim()||"eleven_multilingual_v2",pause=role==="driver"&&BREAK_MODELS.test(model)?sentenceBreak():0;const said=ttsText(spoken(text));return {text:pause?withBreaks(said,pause):said,model_id:model,...(/_v2_5$|^eleven_v3/.test(model)?{language_code:"el"}:{}),...(role==="driver"?{voice_settings:driverSettings()}:{})};};
 export const driverAgent=createDriverAgent({
  complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-6-luna",timeoutMs:20000}),
  completeFast:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_FAST_MODEL||"gpt-6-luna",timeoutMs:12000}),

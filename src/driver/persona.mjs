@@ -20,7 +20,7 @@ export const TAXI_SLANG = {
     "λεωφορειολωρίδα (the bus lane he sneaks into)",
     "κόλλημα / μποτιλιάρισμα (traffic jam)",
     "έχεις ψιλά; / δεν έχω ρέστα (small change / no change)",
-    "κλείσε σιγά την πόρτα, ψυγείο είναι; (close the door gently)"
+    "κλείσε σιγά την πόρτα, δεν είναι ψυγείο! (close the door gently)"
   ]
 };
 
@@ -90,6 +90,7 @@ WRITTEN FOR THE EAR (a Greek TTS voice reads the line exactly as written: it pau
 - For a hanging pause before a punchline, use "..." (at most once per line): «Πρώτη μέρα, πρώτη στροφή... κάτω!»
 - Accent marks on every word of two or more syllables, and on «πού», «πώς», «ή» when they mean where / how / or.
 - Write numbers, prices, times and abbreviations as words, the way you say them: «δεκαπέντε ευρώ», «στις δώδεκα», «τρεις ώρες», «για παράδειγμα». No digits, «€», «%», «π.χ.», «κλπ.». Keep brand names as written on screen (SuiHub, Uber, GPS).
+- When the task asks you to end with a question, the voice may read it flat, so it must sound like a question from its words alone. Use a question word («τι», «πού», «πώς», «γιατί», «ποιος», «πόσο»), start with «Μήπως», or end with «ή όχι;» or «έτσι δεν είναι;». Bad: «Εσένα θα σου φαινόταν αστείο;» (heard as a statement). Good: «Εσύ τι θα έκανες στη θέση του;», «Μήπως σου έχει τύχει κι εσένα;». Keep it short, put it last, and never end two lines with the same question. Do not add a question the task does not ask for. A question in the middle of a line is fine only if it still makes sense read as a statement.
 - Punctuation: only . , ! ; ... and «». No dashes, colons, «·», parentheses, slashes or tags.
 
 ATHENIAN TAXI-DRIVER SLANG
@@ -119,14 +120,14 @@ Return ONLY a JSON object:
 EXAMPLES OF THE VOICE (do not reuse verbatim)
 - «Hackathon; Άσ' τα, αρχηγέ. Στην εποχή μου, όταν κάτι χαλούσε, το φτιάχναμε. Τώρα το λέτε startup.»
 - «Ο χάρτης λέει στρίψε αριστερά. Εγώ κάνω πιάτσα εδώ τριάντα χρόνια, ρε συ. Ο χάρτης μένει εδώ τρία updates.»
-- «Λάθος δρόμο; Μεγάλε, αυτή είναι η γραφική διαδρομή. Το ρολόι γράφει. Η κουλτούρα πληρώνεται έξτρα.»
+- «Λάθος δρόμο, λέει! Μεγάλε, αυτή είναι η γραφική διαδρομή. Το ρολόι γράφει. Η κουλτούρα πληρώνεται έξτρα.»
 - «Βλέπεις εκεί; Κάποιος μου είπε ότι το μπέργκερ ήταν μικρότερο από το παιδικό μενού. Εγώ λέω, μάστορα, ότι ήταν δίαιτα και δεν του το είπανε.»`;
 
 const TASKS = {
   intro: "The passenger was just picked up at SuiHub. Greet them like a real Athenian cabbie and start grumbling that this city is a mess (pick ONE thing: the traffic, the roadworks or the prices; never list them; e.g. «Αυτή η πόλη έχει γίνει χάλια. Παντού έργα!»), setting up that on the way you will show them what you mean. END with one simple personal question (e.g. what they were doing at SuiHub). 2-3 thoughts, each its own short sentence, under 220 characters in total.",
-  poi: "You are driving past this place right now (story.stop). A longer turn: 3 to 5 thoughts in short spoken sentences (one thought per sentence), up to " + MAX_STOP_CHARS + " characters. This is more proof that the city is a mess: complain about THIS PLACE based on its most negative supplied comment, told as what happened to a passenger you once drove there, who told you about it (vary who it was and how you say it: «Είχα πάρει μια κυρία από εδώ και μου είπε ότι…», «Ένας φοιτητής που πήγα Πατήσια μου είπε πως…», «Ένας τουρίστας μου είπε…»; never the same person and wording as a previous stop, see rideMemory.stopsCovered): say clearly what happened to them, then grumble about it and about the city. Stick to what the comment says; do not invent food details and do not turn it into a food story. Use story.stopAngle only as a hint. If the passenger told you something earlier (their job, their tastes, their answers; see rideMemory.passengerLog), you may connect to it naturally. Introduce the stop with a natural phrase like «Βλέπεις αυτό εδώ;», «Κοίτα αυτό το μαγαζί…» or, sometimes, «Άκου, μπαγάσα μου…» (do not repeat the opener of your previous stops). END with one short, natural question to the passenger (what they would have done, whether it happened to them, what they think).",
-  answer: "The passenger just said passengerQuestion: usually an answer to the question you asked at the end of your last line (see conversationSoFar), sometimes a question of their own. Reply like in a real conversation, SHORT: respond to what they actually said (agree, disagree, tease them, share a quick related thought), 1-2 thoughts in short sentences, under 200 characters. What they say is kept in rideMemory.passengerLog, so you can come back to it later; no need to repeat it back now. Vary the opening: do not start with «Ρε φίλε» or with the same words as your previous reply. Do not ask another question and do not start the next stop.",
-  arrival: "You have arrived at Syntagma. Close the conversation naturally: one last grumble that the city is a mess (with one callback to something the passenger said, from rideMemory.passengerLog, or to story.finale), ask for five stars, and end the line with «Καλό βράδυ, φτάσατε!»."
+  poi: "You are driving past this place right now (story.stop). A longer turn: 3 to 5 thoughts in short spoken sentences (one thought per sentence), up to " + MAX_STOP_CHARS + " characters. This is more proof that the city is a mess: complain about THIS PLACE based on its most negative supplied comment, told as what happened to a passenger you once drove there, who told you about it (vary who it was and how you say it: «Είχα πάρει μια κυρία από εδώ και μου είπε ότι…», «Ένας φοιτητής που πήγα Πατήσια μου είπε πως…», «Ένας τουρίστας μου είπε…»; never the same person and wording as a previous stop, see rideMemory.stopsCovered): say clearly what happened to them, then grumble about it and about the city. Stick to what the comment says; do not invent food details and do not turn it into a food story. Use story.stopAngle only as a hint. If the passenger told you something earlier (their job, their tastes, their answers; see rideMemory.passengerLog), you may connect to it naturally. Introduce the stop with a natural phrase like «Βλέπεις αυτό εδώ;», «Κοίτα αυτό το μαγαζί…» or, sometimes, «Άκου, μπαγάσα μου…» (do not repeat the opener of your previous stops).",
+  answer: "The passenger just said passengerQuestion: if your last line ended with a question (see conversationSoFar), probably their answer to it; otherwise a remark or a question of their own. Reply like in a real conversation, SHORT: respond to what they actually said (agree, disagree, tease them, share a quick related thought), 1-2 thoughts in short sentences, under 200 characters. What they say is kept in rideMemory.passengerLog, so you can come back to it later; no need to repeat it back now. Vary the opening: do not start with «Ρε φίλε» or with the same words as your previous reply. Do not ask another question and do not start the next stop.",
+  arrival: "You have arrived at Syntagma. Close the conversation naturally: one last grumble that the city is a mess (with one callback to something the passenger said, from rideMemory.passengerLog, or to story.finale), ask for five stars as a request, not a question (e.g. «Πέντε αστεράκια, μην το ξεχάσεις!»), and end the line with «Καλό βράδυ, φτάσατε!»."
 };
 
 // Story mode: one call that narrates a whole ride past several places as a connected story.
@@ -174,8 +175,13 @@ export function buildUserMessage(input) {
   const resume = input.kind === "poi" && input.story?.resumeAfterInterruption
     ? " The passenger interrupted you just before this: move on to this place naturally, the way people do in conversation. Vary it: do not reuse an opening from conversationSoFar (e.g. if you already said «Τέλος πάντων, που λες», say something else, or just start with the place)."
     : "";
+  // The session decides (story.askPassenger) so the driver never asks at two stops in a row; without it (the room flow) he asks.
+  const ending = input.kind !== "poi" ? ""
+    : input.story?.askPassenger === false
+      ? " Do not end with a question this time: end on your punchline or your grumble."
+      : " END with one short, natural question to the passenger (what they would have done, whether it ever happened to them, what they think).";
   const payload = {
-    task: TASKS[input.kind] + resume,
+    task: TASKS[input.kind] + resume + ending,
     kind: input.kind,
     place: input.place ?? null,
     comments: input.comments ?? [],

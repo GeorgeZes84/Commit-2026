@@ -1,7 +1,8 @@
 // Drives one host/solo ride through the driver story API (docs/DRIVER_API.md).
-// A conversation: intro → (your turn) → stop 1 → (your turn) → … → arrival. The driver ends the intro
-// and every stop with a question; the ride waits `pauseMs` (Infinity = until you answer or call skip())
-// for the passenger. An answer gets a short reaction, then the story moves to the next stop.
+// A conversation: intro → (your turn) → stop 1 → (your turn) → … → arrival. The driver ends the intro with a
+// question and asks again at some stops, never two in a row; after the intro and every stop the ride waits
+// `pauseMs` (Infinity = until you answer or call skip()) for the passenger. An answer gets a short reaction,
+// then the story moves to the next stop.
 // One request at a time: /ask jumps the queue, /next never runs while /ask is pending.
 // Every reply carries a signed `state` that is sent back with the next call (needed on Vercel).
 export function createStory({fetchJson,speak,onEnd=()=>{},onPause=()=>{},pauseMs=0}){

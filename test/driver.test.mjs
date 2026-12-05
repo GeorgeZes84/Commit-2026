@@ -510,3 +510,118 @@ test("a run-on line is returned as-is after one LLM call (speakability never tri
     assert.ok(line.text.startsWith(spliced.text), kind); // arrival gets the goodbye appended
   }
 });
+
+// Scripted LLM for the "ask only sometimes" tests: a plan for the plan call, then a line that ends with a question or not.
+// mode "obey": asks when the task says END with a question; "always" / "never": ignores the instruction.
+function questionLLM(calls, stops, mode = "obey") {
+  const plan = fakeLLM([], stops);
+  return async (messages) => {
+    if (messages[0].content.includes("PLAN MODE")) return plan(messages);
+    const p = payloadOf(messages[1].content);
+    calls.push(p);
+    const ask = mode === "always" || (mode === "obey" && /END with one (simple personal|short, natural) question/.test(p.task));
+    const text = ask ? "Ο χάρτης λέει άλλα, μεγάλε. Εσύ τι θα έκανες στη θέση μου;" : "Ο χάρτης λέει άλλα, μεγάλε. Εγώ ξέρω καλύτερα από τον χάρτη.";
+    return JSON.stringify({ text, contextType: "fictional", usedCommentIds: [] });
+  };
+}
+const askedAtStops = (calls) => calls.filter((p) => p.kind === "poi").map((p) => p.story.askPassenger);
+
+test("endsWithQuestion: Greek ; (also before a closing quote), Greek question mark and ?; not ; in the middle", async () => {
+  const { endsWithQuestion } = await import("../src/driver/session.mjs");
+  for (const t of ["Τι λες;", "Είπε «Κάρτα;»", "Τι λες;", "Τι λες? ", "Hackathon;"]) assert.equal(endsWithQuestion(t), true, t);
+  for (const t of ["Βλέπεις αυτό εδώ; Χάλια.", "Τέλος.", "Καλό βράδυ, φτάσατε!", "", undefined]) assert.equal(endsWithQuestion(t), false, String(t));
+});
+
+test("the driver asks in the intro and at every second stop, never at two stops in a row", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const calls = [];
+  const ride = createRideSession({ agent: createDriverAgent({ complete: questionLLM(calls, places) }), places, destination: "Βουλή" });
+  assert.match((await ride.start()).text, /;$/); // the intro always asks
+  assert.match(calls[0].task, /END with one simple personal question/);
+  const lines = [await ride.next(), await ride.next(), await ride.next()];
+  assert.deepEqual(askedAtStops(calls), [false, true, false]);
+  assert.deepEqual(lines.map((l) => /;$/.test(l.text)), [false, true, false]);
+  assert.match(calls[1].task, /Do not end with a question this time/);
+  assert.doesNotMatch(calls[1].task, /END with one short/);
+  assert.match(calls[2].task, /END with one short, natural question/);
+  assert.doesNotMatch(calls[2].task, /Do not end with a question/);
+  await ride.next();
+  assert.equal(calls.at(-1).kind, "arrival");
+  assert.equal("askPassenger" in calls.at(-1).story, false);
+});
+
+test("asking follows what was actually said, so a model that ignores the instruction does not get stuck", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  for (const [mode, expected] of [["never", [true, true, true]], ["always", [false, false, false]]]) {
+    const calls = [];
+    const ride = createRideSession({ agent: createDriverAgent({ complete: questionLLM(calls, places, mode) }), places, destination: "Βουλή" });
+    await ride.start();
+    for (let i = 0; i < places.length; i++) await ride.next();
+    assert.deepEqual(askedAtStops(calls), expected, mode); // never asked → asked again; always asks → never told to ask on top
+  }
+});
+
+test("after a fallback line without a question the next stop asks", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  const stops = places.slice(0, 2);
+  const calls = [];
+  const plan = fakeLLM([], stops);
+  // Every line is rejected (English), so each beat ends up as a canned fallback line.
+  const llm = async (messages) => {
+    if (messages[0].content.includes("PLAN MODE")) return plan(messages);
+    calls.push(payloadOf(messages[1].content));
+    return JSON.stringify({ text: "Hello there, this is English.", contextType: "fictional", usedCommentIds: [] });
+  };
+  const ride = createRideSession({ agent: createDriverAgent({ complete: llm }), places: stops, destination: "Βουλή" });
+  const intro = await ride.start();
+  assert.notEqual(intro.source, "llm");
+  assert.doesNotMatch(intro.text, /;$/);
+  const stop1 = await ride.next();
+  assert.notEqual(stop1.source, "llm");
+  assert.ok(calls.filter((p) => p.kind === "poi").every((p) => p.story.askPassenger === true));
+  await ride.next();
+  assert.equal(askedAtStops(calls).at(-1), !/;$/.test(stop1.text));
+});
+
+test("whether the last beat asked survives snapshot → restore", async () => {
+  const { createRideSession } = await import("../src/driver/session.mjs");
+  for (const [stopsBefore, expected] of [[0, false], [1, true], [2, false]]) {
+    const ride = createRideSession({ agent: createDriverAgent({ complete: questionLLM([], places) }), places, destination: "Βουλή" });
+    await ride.start();
+    for (let i = 0; i < stopsBefore; i++) await ride.next();
+    await ride.ask("Δεν ξέρω, εσύ;"); // a passenger turn in between does not change it
+    const state = JSON.parse(JSON.stringify(ride.snapshot()));
+    assert.equal(state.lastBeatAsked, stopsBefore !== 1);
+    const calls = [];
+    const again = createRideSession({ agent: createDriverAgent({ complete: questionLLM(calls, places) }), places, destination: "Βουλή", state });
+    await again.next();
+    assert.equal(calls.at(-1).story.askPassenger, expected, "after " + stopsBefore + " stops");
+  }
+  // A state saved before this change has no lastBeatAsked: the next stop asks.
+  const ride = createRideSession({ agent: createDriverAgent({ complete: questionLLM([], places) }), places, destination: "Βουλή" });
+  await ride.start();
+  const { lastBeatAsked, ...old } = ride.snapshot();
+  const calls = [];
+  await createRideSession({ agent: createDriverAgent({ complete: questionLLM(calls, places) }), places, destination: "Βουλή", state: old }).next();
+  assert.equal(calls.at(-1).story.askPassenger, true);
+});
+
+test("buildUserMessage: a stop asks or ends on the punchline as the session decides; intro, answer and arrival are unchanged", async () => {
+  const { buildUserMessage } = await import("../src/driver/persona.mjs");
+  const task = (input) => payloadOf(buildUserMessage(input)).task;
+  const ASK = /END with one short, natural question to the passenger/, NO = /Do not end with a question this time: end on your punchline/;
+  for (const story of [{ askPassenger: true }, null, { premise: "x" }]) { // no flag (the room flow): he asks, as before
+    assert.match(task({ kind: "poi", story }), ASK);
+    assert.doesNotMatch(task({ kind: "poi", story }), NO);
+  }
+  assert.match(task({ kind: "poi", story: { askPassenger: false } }), NO);
+  assert.doesNotMatch(task({ kind: "poi", story: { askPassenger: false } }), ASK);
+  assert.match(task({ kind: "poi", story: { askPassenger: false, resumeAfterInterruption: true } }), /interrupted you[\s\S]*Do not end with a question/);
+  assert.match(task({ kind: "intro" }), /END with one simple personal question/);
+  for (const kind of ["intro", "answer", "arrival"]) {
+    assert.doesNotMatch(task({ kind, story: { askPassenger: false } }), NO, kind);
+    assert.doesNotMatch(task({ kind, story: { askPassenger: true } }), ASK, kind);
+  }
+  assert.match(task({ kind: "answer" }), /if your last line ended with a question/);
+  assert.match(task({ kind: "arrival" }), /five stars as a request, not a question/);
+});
