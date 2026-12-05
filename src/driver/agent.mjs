@@ -6,7 +6,7 @@
 //
 // Never throws: any LLM/validation failure returns a deterministic Greek fallback line.
 
-import { SYSTEM_PROMPT, MAX_LINE_CHARS, MAX_STOP_CHARS, buildUserMessage, STORY_INSTRUCTIONS, buildStoryMessage, PLAN_INSTRUCTIONS, buildPlanMessage } from "./persona.mjs";
+import { SYSTEM_PROMPT, MAX_LINE_CHARS, MAX_STOP_CHARS, TAXI_SLANG, buildUserMessage, STORY_INSTRUCTIONS, buildStoryMessage, PLAN_INSTRUCTIONS, buildPlanMessage } from "./persona.mjs";
 import { selectComments, isRisky } from "./comments.mjs";
 import { fallbackText } from "./fallback.mjs";
 import { MAX_RECENT } from "./session.mjs";
@@ -19,6 +19,22 @@ const PLAN_COMMENTS = 5; // comments per place the planner chooses from
 const ATTRIBUTION = /μου (είπ|ειπ|'πε|λέγαν|λεγαν)|κριτικ|έγραψ|γράφ|σχόλι|πελάτ|λέει (ένας|μια|κάποι)|λένε|στο ίντερνετ|στο google/i;
 const GREEK = /[Ͱ-Ͽἀ-῿]/g;
 const LATIN = /[a-z]/gi;
+
+// Soft check, never a rejection: the TTS voice pauses at . ! ; and ... but hardly at a comma, so a sentence
+// that strings several clauses together with commas runs on. Commas that only set off an address word or a filler
+// («Άσ' τα, ...», «..., μεγάλε») do not count. Returns a list of issues (empty = fine).
+const SET_OFF = new Set([...TAXI_SLANG.address, ...TAXI_SLANG.fillers, "ε", "ρε φίλε"].map((w) => w.toLowerCase()));
+export function speakability(text) {
+  const issues = [];
+  for (const sentence of String(text ?? "").split(/(?<=[.!;?…])\s+/)) {
+    const parts = sentence.replace(/[.!;?…]+$/, "").split(/,\s*/).map((p) => p.trim().toLowerCase());
+    const commas = parts.slice(1).filter((p, i) => !SET_OFF.has(p) && !SET_OFF.has(parts[i])).length;
+    const words = sentence.split(/\s+/).filter(Boolean).length;
+    if (commas >= 3 || (commas >= 2 && words > 16) || sentence.length > 150) issues.push("run-on: " + sentence.slice(0, 60));
+  }
+  if (/\d|€|%/.test(String(text ?? ""))) issues.push("digits");
+  return issues;
+}
 
 let counter = 0;
 const newId = () => "line-" + Date.now().toString(36) + "-" + (++counter).toString(36);
@@ -62,13 +78,13 @@ export function validateOutput(raw, allowedIds, maxChars = MAX_LINE_CHARS) {
   // A line that leans on a real review must say it is someone's review.
   if ((used.length || contextType !== "fictional") && !ATTRIBUTION.test(text)) return { ok: false, reason: "unattributed-review" };
 
-  return { ok: true, line: { text, contextType, usedCommentIds: used } };
+  return { ok: true, line: { text, contextType, usedCommentIds: used }, hardToSay: speakability(text) };
 }
 
 const RETRY_HINTS = {
   "unattributed-review": "Rejected: you used something from the comments without saying it is what someone told you. Rewrite the same line, either starting that part with «Κάποιος μου είπε ότι...», or without using the comments at all (then usedCommentIds: [] and contextType: \"fictional\"). Same JSON format.",
   "not-greek": "Rejected: the line must be in Greek. Rewrite it in casual Athenian Greek. Same JSON format.",
-  "too-long": "Rejected: too long. Rewrite it in 1-2 short sentences. Same JSON format.",
+  "too-long": "Rejected: too long. Say less: keep only the one or two best ideas, in short sentences with one thought each. Same JSON format.",
   "too-short": "Rejected: too short. Rewrite it as 1-2 full sentences. Same JSON format.",
   "risky-content": "Rejected by the safety check: do not mention hygiene, illness, crime, police, theft, fraud, violence or discrimination, not even as a joke. Rewrite the same line about a harmless complaint (waiting, prices, service, attitude). Same JSON format.",
   "not-json": "Return ONLY the JSON object described in the instructions."
@@ -153,6 +169,7 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
         logger?.warn?.("[driver-agent] rejected LLM output:", result.reason);
         return fallback("fallback", result.reason);
       }
+      if (result.hardToSay.length) logger?.warn?.("[driver-agent] line hard to say:", kind, result.hardToSay.join("; "));
       return { ...base, ...result.line, text: closing(kind, result.line.text), source: "llm" };
     } catch (err) {
       logger?.warn?.("[driver-agent] LLM error:", err?.message);
@@ -214,6 +231,7 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
         logger?.warn?.("[driver-agent] story beat rejected:", kind, p?.id ?? "", r.reason);
         return fallbackBeat(kind, p, i, "fallback", r.reason);
       }
+      if (r.hardToSay.length) logger?.warn?.("[driver-agent] story beat hard to say:", kind, p?.id ?? "", r.hardToSay.join("; "));
       return { id: newId(), kind, ...(p ? { poiId: p.id } : {}), ...r.line, source: "llm" };
     };
 

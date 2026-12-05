@@ -3,6 +3,7 @@ import {get,put,BlobPreconditionFailedError} from "@vercel/blob";
 import {Room} from "../src/room.mjs";
 import {config,makeRoute,driverLine,driverAgent,speech} from "../src/providers.mjs";
 import {createDriverApi} from "../src/driver/http.mjs";
+import {MAX_STOP_CHARS} from "../src/driver/persona.mjs";
 import {claimSession,isKnownSession,joinAssets,listSessions} from "../src/sessions.mjs";
 import {createTranslator} from "../src/translate.mjs";
 
@@ -75,7 +76,7 @@ if(p==="line"&&m==="POST"){
  const recent=Array.isArray(input.recent)?input.recent.slice(-4).map(entry=>({kind:value(entry?.kind,12),text:value(entry?.text,320)})):[];
  return send(res,200,await driverLine(kind,{route,index,previous:recent,selected:null}));
 }
-if(p==="speak"&&m==="POST"){if(!soloVoice())throw fail("Η φωνή ElevenLabs δεν είναι διαθέσιμη",404);const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);if(input.check===true)return send(res,200,{ok:true});const text=value(input.text,320);if(!text)throw fail("Δεν υπάρχει κείμενο για ομιλία");const timed=input.timing===true;const clip=await speech({role:input.role==="passenger"?"passenger":"driver",text},timed);res.setHeader("Cache-Control","no-store");if(!clip)return res.status(204).end();if(timed)return send(res,200,clip);res.setHeader("Content-Type","audio/mpeg");return res.status(200).send(clip);}
+if(p==="speak"&&m==="POST"){if(!soloVoice())throw fail("Η φωνή ElevenLabs δεν είναι διαθέσιμη",404);const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);if(input.check===true)return send(res,200,{ok:true});const text=value(input.text,MAX_STOP_CHARS);if(!text)throw fail("Δεν υπάρχει κείμενο για ομιλία");const timed=input.timing===true;const clip=await speech({role:input.role==="passenger"?"passenger":"driver",text},timed);res.setHeader("Cache-Control","no-store");if(!clip)return res.status(204).end();if(timed)return send(res,200,clip);res.setHeader("Content-Type","audio/mpeg");return res.status(200).send(clip);}
 if(p==="translate"&&m==="POST"){
  // English subtitles for the Greek captions (public/subtitles.mjs). Stateless and open to passengers, so no host code.
  let input;try{input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};}catch{throw fail("Invalid JSON");}

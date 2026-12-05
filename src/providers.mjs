@@ -78,8 +78,13 @@ export async function makeRoute(destinationId){
 // The driver gets livelier settings than the ElevenLabs defaults (less monotone, more character);
 // ELEVENLABS_DRIVER_SETTINGS (JSON, e.g. {"stability":0.3,"style":0.5}) overrides them.
 const driverSettings=()=>{let extra={};try{extra=JSON.parse(env.ELEVENLABS_DRIVER_SETTINGS||"{}");}catch{/* keep defaults */}return {stability:0.4,similarity_boost:0.8,style:0.35,use_speaker_boost:true,...extra};};
-// Greek writes "?" as ";" but ElevenLabs reads it as a semicolon (no rising tone), so a ";" ending a Greek question becomes "?" for TTS only; 1:1 so /with-timestamps alignment still maps onto line.text.
-export const ttsText=text=>String(text??"").replace(/(?<=[\u0370-\u03FF\u1F00-\u1FFF][»"'”’)\]}›…]*)[;\u037E](?=[\s»"'”’)\]}›]|$)/g,"?");
+// Greek writes "?" as ";" but ElevenLabs reads it as a semicolon (no rising tone), so a ";" ending a Greek question becomes "?" for TTS only.
+// In a mostly Greek line a ";" is always a question mark, so one right after a Latin word counts too («Τι έκανες στο SuiHub;»).
+// Same length; nothing maps the alignment onto line.text (public/kostas.mjs reads alignment.characters), it is kept for future caption sync.
+const GREEK_Q=/(?<=[\u0370-\u03FF\u1F00-\u1FFF][»"'”’)\]}›…]*)[;\u037E](?=[\s»"'”’)\]}›]|$)/g;
+const GREEK_OR_LATIN_Q=/(?<=[A-Za-z\u0370-\u03FF\u1F00-\u1FFF][»"'”’)\]}›…]*)[;\u037E](?=[\s»"'”’)\]}›]|$)/g;
+const mostlyGreek=t=>{const greek=(t.match(/[\u0370-\u03FF\u1F00-\u1FFF]/g)||[]).length;return greek>(t.match(/[A-Za-z]/g)||[]).length;};
+export const ttsText=text=>{const t=String(text??"");return t.replace(mostlyGreek(t)?GREEK_OR_LATIN_Q:GREEK_Q,"?");};
 export const ttsBody=(text,role)=>{const model=env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2";return {text:ttsText(text),model_id:model,...(/_v2_5$|^eleven_v3/.test(model)?{language_code:"el"}:{}),...(role==="driver"?{voice_settings:driverSettings()}:{})};};
 export const driverAgent=createDriverAgent({
  complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-6-luna",timeoutMs:20000}),

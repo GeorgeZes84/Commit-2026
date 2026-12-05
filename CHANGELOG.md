@@ -11,6 +11,30 @@ what changed, why, and anything to watch out for.
 
 ## 2026-12-05
 
+### Driver: write lines for the ear, so the voice pauses and stresses in the right places (direct push, no pull request)
+
+By @yorgossot.
+
+Kostas's lines ran several complete thoughts together with commas («Άνω κάτω η Αθήνα,
+τον έναν δρόμο τον σκάβουν, στον άλλον…»), and the ElevenLabs voice barely pauses at a
+comma. The persona prompt caused this by limiting lines by sentence count, so the model
+packed more into each sentence. Lines are now limited by characters only, and the prompt
+has a "WRITTEN FOR THE EAR" block (`src/driver/persona.mjs`): one thought per sentence,
+the word that matters last in its sentence, numbers and abbreviations as words, no
+capitals for emphasis. The example lines that modelled comma splices are fixed.
+
+`speakability()` in `src/driver/agent.mjs` logs a warning (`line hard to say`) when a line
+still has a run-on sentence or digits. It never rejects or regenerates a line, so there
+is no extra wait.
+
+Two fixes on the way: `ttsText()` now also turns `;` into `?` after a Latin-script word in
+a Greek line, so «Τι έκανες στο SuiHub;» sounds like a question; and `/api/speak` accepts
+up to `MAX_STOP_CHARS` (520) characters, where it used to cut solo stop lines at 320.
+
+Watch out: this has not been heard through the real voice yet (no ElevenLabs key on the
+machine it was written on). Listen to a few intro and stop lines after deploying. Lines
+will have more, shorter sentences than before.
+
 ### Add a hand-maintained changelog and rules for changing the code ([#43](https://github.com/GeorgeZes84/Commit-2026/pull/43))
 
 By @yorgossot.

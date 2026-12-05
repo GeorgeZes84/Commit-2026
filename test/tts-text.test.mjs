@@ -19,3 +19,9 @@ test("ttsBody sends the converted text",()=>{
  assert.equal(ttsBody("Πού πας; Στο Σύνταγμα.","driver").text,"Πού πας? Στο Σύνταγμα.");
  assert.equal(ttsBody("Έτοιμοι;","passenger").text,"Έτοιμοι?");
 });
+test("in a mostly Greek line a ; after a Latin word is a question too",()=>{
+ assert.equal(ttsText("Τι έκανες στο SuiHub;"),"Τι έκανες στο SuiHub?");
+ assert.equal(ttsText("Από το SuiHub; Hackathon; Άσ' τα, αρχηγέ. Στην εποχή μου, όταν κάτι χαλούσε, το φτιάχναμε."),"Από το SuiHub? Hackathon? Άσ' τα, αρχηγέ. Στην εποχή μου, όταν κάτι χαλούσε, το φτιάχναμε."); // the canned intro
+ assert.equal(ttsText("Πήγες με «Uber»; Καλά έκανες."),"Πήγες με «Uber»? Καλά έκανες.");
+ for(const s of ["Τι έκανες στο SuiHub;","Από το SuiHub; Hackathon; Άσ' τα, αρχηγέ. Στην εποχή μου, όταν κάτι χαλούσε, το φτιάχναμε."])assert.equal(ttsText(s).length,s.length);
+});
