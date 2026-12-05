@@ -107,5 +107,6 @@ curl -s $B/<rideId>/lines/<lineId>/audio -o line.mp3
 | `ELEVENLABS_DRIVER_VOICE_ID` | none | The driver's voice. Pick a **native Greek** voice (ElevenLabs Voice Library → Language: Greek) for a real Greek accent. |
 | `ELEVENLABS_MODEL_ID` | `eleven_multilingual_v2` | `eleven_v3` is the most expressive; `eleven_flash_v2_5` is the fastest. v2.5 and v3 are also told the text is Greek (`language_code: el`). |
 | `ELEVENLABS_DRIVER_SETTINGS` | `{"stability":0.4,"similarity_boost":0.8,"style":0.35,"use_speaker_boost":true}` | JSON voice settings for the driver. Lower `stability` = more expressive, higher `style` = more character. |
+| `ELEVENLABS_SENTENCE_BREAK` | `0.4` | Seconds of silence between the driver's sentences (the voice barely pauses at a full stop on its own). Sent as `<break>` tags in the ElevenLabs request only, never in the line text; at most 6 per line, max 3 s, `0` turns it off. Only for `eleven_multilingual_v2` and the v2/v2.5 Turbo and Flash models; v3 does not get them. |
 
 After changing a variable, redeploy the project in Vercel so it takes effect.

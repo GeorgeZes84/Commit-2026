@@ -11,6 +11,33 @@ what changed, why, and anything to watch out for.
 
 ## 2026-12-05
 
+### Driver voice: a pause between sentences, and «SuiHub» said the Greek way (direct push, no pull request)
+
+By @yorgossot.
+
+With the lines now written as short sentences, the ElevenLabs voice still ran them
+together: it did not pause at the full stops. The request to ElevenLabs now carries a
+`<break time="0.4s" />` after each of the driver's sentences except the last
+(`ttsBody()` in `src/providers.mjs`). The tag is only in the request: captions, stored
+lines and translations never see it. At most 6 per line, because ElevenLabs warns that
+many break tags make the voice unstable, and only for the v2 and v2.5 models (v3 and
+later read the tag aloud or ignore it). In the room and solo flows the driver's mouth
+stays closed on any tag characters that come back in the timing data
+(`public/kostas.mjs`).
+
+New optional env var `ELEVENLABS_SENTENCE_BREAK`: the pause in seconds (default 0.4,
+max 3, `0` turns it off). See `.env.example` and `docs/DRIVER_API.md`.
+
+Questions ending on «SuiHub» sounded abrupt after the earlier change today that turned
+`;` into `?` after a Latin-script word. That part is reverted: `ttsText()` again
+converts only a `;` after a Greek word. Instead, «SuiHub» is sent to the voice as
+«Σούι Χαμπ» (captions keep «SuiHub»), so the question ends on a Greek word and gets its
+`?` as before. Other Latin-script words before a `;` («Uber;», «Hackathon;») are again
+sent with the `;`.
+
+Watch out: none of this has been heard through the real voice yet. If the pauses are
+too long, too short or cause noise, tune or turn them off with the env var.
+
 ### Driver intro: stop listing the city's problems in one sentence (direct push, no pull request)
 
 By @yorgossot.

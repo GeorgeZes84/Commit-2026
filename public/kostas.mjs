@@ -62,16 +62,22 @@ export function rest() {
   cancelAnimationFrame(frame);
   pose(0,0);
 }
+// The server adds <break time="…" /> tags between driver sentences; if the alignment returns their characters, they are silent.
+export function tagged(chars) {
+  let open = false;
+  return chars.map(c => { if (c === "<") open = true; const inside = open; if (c === ">") open = false; return inside; });
+}
 export function animate(audio, alignment, text) {
   const row = emotion(text);
   const starts = alignment?.character_start_times_seconds || [];
   const ends = alignment?.character_end_times_seconds || [];
   const chars = alignment?.characters || [];
+  const silent = tagged(chars);
   let i = 0;
   function tick() {
     const t = audio.currentTime;
     while (i+1 < starts.length && starts[i+1] <= t) i++;
-    const speaking = !audio.paused && t >= starts[i] && t < ends[i];
+    const speaking = !audio.paused && t >= starts[i] && t < ends[i] && !silent[i];
     pose(row, speaking ? mouth(chars,i) : 0);
     if (!audio.ended) frame = requestAnimationFrame(tick);
   }

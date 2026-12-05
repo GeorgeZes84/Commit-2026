@@ -79,13 +79,20 @@ export async function makeRoute(destinationId){
 // ELEVENLABS_DRIVER_SETTINGS (JSON, e.g. {"stability":0.3,"style":0.5}) overrides them.
 const driverSettings=()=>{let extra={};try{extra=JSON.parse(env.ELEVENLABS_DRIVER_SETTINGS||"{}");}catch{/* keep defaults */}return {stability:0.4,similarity_boost:0.8,style:0.35,use_speaker_boost:true,...extra};};
 // Greek writes "?" as ";" but ElevenLabs reads it as a semicolon (no rising tone), so a ";" ending a Greek question becomes "?" for TTS only.
-// In a mostly Greek line a ";" is always a question mark, so one right after a Latin word counts too («Τι έκανες στο SuiHub;»).
 // Same length; nothing maps the alignment onto line.text (public/kostas.mjs reads alignment.characters), it is kept for future caption sync.
 const GREEK_Q=/(?<=[\u0370-\u03FF\u1F00-\u1FFF][»"'”’)\]}›…]*)[;\u037E](?=[\s»"'”’)\]}›]|$)/g;
-const GREEK_OR_LATIN_Q=/(?<=[A-Za-z\u0370-\u03FF\u1F00-\u1FFF][»"'”’)\]}›…]*)[;\u037E](?=[\s»"'”’)\]}›]|$)/g;
-const mostlyGreek=t=>{const greek=(t.match(/[\u0370-\u03FF\u1F00-\u1FFF]/g)||[]).length;return greek>(t.match(/[A-Za-z]/g)||[]).length;};
-export const ttsText=text=>{const t=String(text??"");return t.replace(mostlyGreek(t)?GREEK_OR_LATIN_Q:GREEK_Q,"?");};
-export const ttsBody=(text,role)=>{const model=env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2";return {text:ttsText(text),model_id:model,...(/_v2_5$|^eleven_v3/.test(model)?{language_code:"el"}:{}),...(role==="driver"?{voice_settings:driverSettings()}:{})};};
+export const ttsText=text=>String(text??"").replace(GREEK_Q,"?");
+// Names the Greek voice should say the Greek way, in the request only; captions keep the Latin spelling. A question ending on one
+// then ends on a Greek word, so it still gets its "?" («Τι έκανες στο SuiHub;» is sent as «Τι έκανες στο Σούι Χαμπ?»).
+const SPOKEN=[[/\bSui\s?Hub\b/gi,"Σούι Χαμπ"]];
+const spoken=text=>SPOKEN.reduce((t,[from,to])=>t.replace(from,to),String(text??""));
+// The driver voice barely pauses at a full stop, so in the request only (never in line.text) each sentence end that is not the last
+// gets a <break>: ELEVENLABS_SENTENCE_BREAK seconds (default 0.4, max 3, 0 turns it off), at most 6 per request (more make the voice
+// unstable). Only the v2/v2.5 models support break tags; v3 and later read them aloud or ignore them.
+const BREAK_MODELS=/^eleven_(multilingual_v2|turbo_v2|turbo_v2_5|flash_v2|flash_v2_5)$/,MAX_BREAKS=6;
+const sentenceBreak=()=>{const s=Number(env.ELEVENLABS_SENTENCE_BREAK||0.4);return Number.isNaN(s)?0.4:Math.min(3,Math.max(0,s));};
+const withBreaks=(text,seconds)=>{let n=0;return text.replace(/[.!?…]+[»"'”’)]*(?=\s+\S)/g,end=>++n<=MAX_BREAKS?end+` <break time="${seconds}s" />`:end);};
+export const ttsBody=(text,role)=>{const model=env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2",pause=role==="driver"&&BREAK_MODELS.test(model)?sentenceBreak():0;const said=ttsText(spoken(text));return {text:pause?withBreaks(said,pause):said,model_id:model,...(/_v2_5$|^eleven_v3/.test(model)?{language_code:"el"}:{}),...(role==="driver"?{voice_settings:driverSettings()}:{})};};
 export const driverAgent=createDriverAgent({
  complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-6-luna",timeoutMs:20000}),
  completeFast:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_FAST_MODEL||"gpt-6-luna",timeoutMs:12000}),
