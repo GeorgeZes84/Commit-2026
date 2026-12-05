@@ -51,6 +51,35 @@ test("the stop count goes to /api/route and /api/line; the schematic fallback sh
   }finally{s.restore();}
 });
 
+test("the ride's seed and recent stops go to /api/route and every /api/line, unchanged; none sent when missing",async()=>{
+  const rotation={seed:4242,avoid:["ChIJ-a","ChIJ_b"]};
+  for(const [where,booking] of [["custom",{destination:dest}],["preset",{destinationId:"omonia"}]]){
+    const s=stub(okHandler);
+    try{
+      resetDemo();
+      await demoApi("/api/rooms",{...booking,name:"Γ",stops:3,...rotation},"code");
+      const q=new URL(s.calls[0].url,"http://x").searchParams;
+      assert.equal(q.get("seed"),"4242",where);
+      assert.equal(q.get("avoid"),"ChIJ-a,ChIJ_b",where);
+      await demoApi("/api/rooms/DEMO/start",{},"code");
+      await drive("code",3);
+      const lines=s.calls.filter(c=>c.url==="/api/line");
+      assert.ok(lines.length>=1,where);
+      for(const c of lines){assert.equal(c.body.seed,4242);assert.deepEqual(c.body.avoid,rotation.avoid);}
+    }finally{s.restore();}
+  }
+  const s=stub(okHandler);
+  try{
+    resetDemo();
+    await demoApi("/api/rooms",{destination:dest,name:"Γ",seed:"x",avoid:"nope"},"code");
+    const q=new URL(s.calls[0].url,"http://x").searchParams;
+    assert.equal(q.has("seed"),false);assert.equal(q.has("avoid"),false);
+    await demoApi("/api/rooms/DEMO/start",{},"code");
+    await drive("code",3);
+    for(const c of s.calls.filter(c=>c.url==="/api/line")){assert.equal("seed" in c.body,false);assert.equal("avoid" in c.body,false);}
+  }finally{s.restore();}
+});
+
 test("destination errors carry their code; other errors carry the server message",async()=>{
   let s=stub(()=>json(400,{error:"too_short",message:"Πολύ κοντά."}));
   try{await assert.rejects(demoApi("/api/rooms",{destination:dest}),e=>e.code==="too_short"&&e.message==="Πολύ κοντά.");}finally{s.restore();}

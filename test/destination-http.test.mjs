@@ -109,3 +109,34 @@ test("geocode: per-IP limiter answers 429 rate_limited after 30 requests",async 
  assert.equal(last.status,429);assert.equal(last.body.error,"rate_limited");
  const other=await call("/api/geocode?q=kafes","GET",null,{"x-forwarded-for":"203.0.113.10"});assert.equal(other.status,200);
 });
+test("stop rotation: /api/route, every /api/line and the driver ride pick the same stops for one ride (preset and custom)",async t=>{if(missing)return t.skip(missing);
+ // A custom road with 6 places; the builder is asked for all it fits (10) when the ride has a rotation.
+ const calls=[],six=args=>{calls.push(args);const [lng,lat]=args.coord,o={lat:37.978615,lng:23.729095};
+  return {id:args.id,origin:o,destination:{lat,lng},geometry:[o,{lat:(o.lat+lat)/2,lng:(o.lng+lng)/2+0.0003},{lat,lng}],meta:{destination_name:args.name},
+   pois:Array.from({length:6},(_,i)=>({id:"six-"+i,name:"Μαγαζί "+"ΑΒΓΔΕΖ"[i],location:{lat:o.lat+(lat-o.lat)*(i+1)/7,lng:o.lng+(lng-o.lng)*(i+1)/7},routeProgress:(i+1)/7,picks:[{quote:"Περίμενα πολύ ώρα "+i,funny:3+i,stars:2}]}))};};
+ installFakes(calls,async a=>six(a));
+ const sel={seed:123456,avoid:["six-0","six-5","ChIJUU72ifC9oRQRgSfjvID2Ev8"]};
+ const query=new URLSearchParams({stops:"3",seed:String(sel.seed),avoid:sel.avoid.join(",")});
+ try{await withSolo(async()=>{
+  for(const [where,q,body] of [["preset","destinationId=syntagma",{destinationId:"syntagma"}],["custom","lat=37.98&lng=23.733&name=Home",{destination:{lat:37.98,lng:23.733,name:"Home"}}]]){
+   const route=(await call("/api/route?"+q+"&"+query,"GET",null,ip(7))).body;
+   assert.equal(route.pois.length,3,where);
+   if(where==="custom"){assert.equal(calls.at(-1).maxStops,10);assert.ok(route.pois.every(p=>!sel.avoid.includes(p.id)));}
+   else assert.ok(!route.pois.some(p=>p.id===sel.avoid[2]));
+   // The solo ride asks /api/line per stop index with the same values (seed a number, avoid an array, as in the body).
+   for(let i=0;i<3;i++){prompts.length=0;const r=await call("/api/line","POST",{accessCode:"secret-code",kind:"poi",index:i,stops:3,...sel,...body});
+    assert.equal(r.status,200);assert.ok(prompts[0].includes(JSON.stringify(route.pois[i].name).slice(1,-1)),where+" stop "+i);}
+   // The story flow: same stops in the plan and at every /next (rebuilt from the signed state).
+   const h={"x-host-code":"secret-code"},ride=await call("/api/driver/rides","POST",{stops:3,...sel,...body},h);
+   assert.equal(ride.status,201,JSON.stringify(ride.body));
+   assert.deepEqual(ride.body.plan.stops.map(s=>s.placeId),route.pois.map(p=>p.id),where);
+   let state=ride.body.state;const spoken=[];
+   for(let i=0;i<6;i++){const n=await call(`/api/driver/rides/${ride.body.rideId}/next`,"POST",{state},h);assert.equal(n.status,200);if(!n.body.line)break;state=n.body.state;if(n.body.line.kind==="poi")spoken.push(n.body.line.stop.placeId);}
+   assert.deepEqual(spoken,route.pois.map(p=>p.id),where);
+   // Another seed: the caches hold whole routes, so a new ride picks its own stops.
+   const other=(await call("/api/route?"+q+"&stops=3&seed=7","GET",null,ip(7))).body;
+   const otherRide=await call("/api/driver/rides","POST",{stops:3,seed:7,...body},h);
+   assert.deepEqual(otherRide.body.plan.stops.map(s=>s.placeId),other.pois.map(p=>p.id),where);
+  }
+ });}finally{installFakes([]);}
+});
