@@ -308,7 +308,8 @@ test("the prompts carry no rule about insults, grudges, moods or apologies, and 
   const banned = /insult|rude|offen[cds]|grudge|apolog|\bmoods?\b|sulk|\bresent|πρόσβαλ|προσβάλ|προσβολ|θιγ|πειραγμέν|συγγνώμ|συγνώμ|κακία|μούτρ|θυμωμέν|διάθεσ/i;
   assert.equal(text.match(banned), null);
   assert.doesNotMatch(text, /το πολύ μία αναφορά|με μέτρο|you may connect|no need to repeat it back|rideMemory|passengerLog|stopsCovered/);
-  assert.match(PERSONA_GR, /conversationSoFar είναι ολόκληρη η κουβέντα μέχρι τώρα/);
+  assert.match(PERSONA_GR, /conversationSoFar είναι η κουβέντα μέχρι τώρα/);
+  assert.doesNotMatch(PERSONA_GR, /μνήμη ελέφαντα|καλό ή κακό/);
   assert.match(PERSONA_GR, /Μπορείς να πειράζεις τον επιβάτη .* χωρίς να γίνεσαι επιθετικός ή προσβλητικός/);
 });
 

@@ -515,7 +515,7 @@ test("buildUserMessage: a stop asks or ends on the punchline as the session deci
     assert.doesNotMatch(task({ kind, story: { askPassenger: false } }), NO, kind);
     assert.doesNotMatch(task({ kind, story: { askPassenger: true } }), ASK, kind);
   }
-  assert.match(task({ kind: "answer" }), /if your last line ended with a question/);
+  assert.match(task({ kind: "answer" }), /if your last line in conversationSoFar ended with a question/);
   assert.match(task({ kind: "arrival" }), /five stars as a request, not a question/);
   // The flag is not repeated in the story the model sees; the rest of the story is kept.
   assert.deepEqual(payloadOf(buildUserMessage({ kind: "poi", story: { askPassenger: false, premise: "x" } })).story, { premise: "x" });
