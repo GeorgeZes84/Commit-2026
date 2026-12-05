@@ -11,6 +11,18 @@ what changed, why, and anything to watch out for.
 
 ## 2026-12-05
 
+### Driver intro: stop listing the city's problems in one sentence (direct push, no pull request)
+
+By @yorgossot.
+
+After the "written for the ear" change, the pickup intro still ran together in one
+place: «Η Αθήνα έχει γίνει άνω κάτω, έργα, κίνηση, τιμές, όλα αλλάζουν!». The intro task
+itself asked for a list ("traffic, roadworks, prices, everything changing") and the
+comma rule allowed short lists. The intro task now says to pick one thing and never
+list them, and the comma rule forbids hanging a list on a complete clause, with that
+line as the bad example (`src/driver/persona.mjs`). Prompt wording only; no code or
+behaviour changes elsewhere.
+
 ### Driver: write lines for the ear, so the voice pauses and stresses in the right places (direct push, no pull request)
 
 By @yorgossot.
