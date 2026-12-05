@@ -112,15 +112,26 @@ test("the same holds when every call is rebuilt from the signed state by a fresh
   assert.equal(json.split(JOB).length, 2, "the passenger line is stored exactly once");
 });
 
-// Seeded text that deflate cannot shrink much: Greek letters, accented and capital ones too, and spaces.
-function noise(seed) {
-  const letters = "αβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ";
-  const rand = () => { // mulberry32: integer maths, so the sequence does not collapse into a short cycle
+// mulberry32: integer maths, so the sequence does not collapse into a short cycle
+function random(seed) {
+  return () => {
     let t = (seed = (seed + 0x6d2b79f5) | 0);
     t = Math.imul(t ^ (t >>> 15), t | 1);
     t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
+}
+// The longest rotation selection: the largest seed and 30 random 64-character ids from the allowed alphabet
+// (src/stops.mjs), which deflate cannot shrink much either.
+function worstSelection(seed) {
+  const rand = random(seed), chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_:.-";
+  const avoid = Array.from({ length: 30 }, () => Array.from({ length: 64 }, () => chars[Math.floor(rand() * chars.length)]).join(""));
+  return { seed: 4294967295, avoid };
+}
+// Seeded text that deflate cannot shrink much: Greek letters, accented and capital ones too, and spaces.
+function noise(seed) {
+  const letters = "αβγδεζηθικλμνξοπρστυφχψωάέήίόύώϊϋΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ";
+  const rand = random(seed);
   return (n) => {
     for (;;) {
       let s = "";
@@ -142,10 +153,10 @@ function maxLLM(greek) {
 test("worst-case 10-stop ride keeps the state well under MAX_STATE_CHARS, and loses nothing", async () => {
   const greek = noise(7);
   const agent = createDriverAgent({ complete: maxLLM(greek) });
-  // The longest rotation selection too: 30 avoided ids of 64 characters.
-  const avoid = Array.from({ length: 30 }, (_, i) => (i + "x").repeat(40).slice(0, 64));
-  let r = await call(agent, BASE, { stops: 10, seed: 4294967295, avoid });
+  const sel = worstSelection(5);
+  let r = await call(agent, BASE, { stops: 10, ...sel });
   assert.equal(r.status, 201);
+  assert.deepEqual(stateOf(r.body.state).sel, sel, "the whole selection travels in the state");
   const { rideId } = r.body;
   let max = r.body.state.length;
   const spoken = [r.body.line.text], asked = [];
@@ -167,28 +178,35 @@ test("worst-case 10-stop ride keeps the state well under MAX_STATE_CHARS, and lo
   assert.equal(spoken.filter((t) => t.length >= MAX_STOP_CHARS).length, 10);
   assert.equal(spoken.filter((t) => t.length >= MAX_LINE_CHARS).length, 10 + 11 + 2);
   console.log(`worst-case 10-stop state: ${max} characters (limit 30000)`);
-  assert.ok(max < 20000, "clear margin under 30000: " + max);
+  assert.ok(max < 22000, "clear margin under 30000: " + max);
   // Nothing was shortened: the last state holds every line exactly as spoken.
   const s = stateOf(r.body.state);
   assert.deepEqual(s.history.filter((h) => h.speaker === "driver").map((h) => h.text), spoken);
   assert.deepEqual(s.history.filter((h) => h.speaker === "passenger").map((h) => h.text), asked);
 });
 
-test("safety valve: a ride far past the worst case still fits, shortening old driver stop lines first", async () => {
+// A ride far past the worst case: 10 stops with 2 passenger lines each, then 6 more, then (more: true) 60 more.
+async function overflowRide(more) {
   const greek = noise(11);
   const ride = createRideSession({ agent: createDriverAgent({ complete: maxLLM(greek) }), places: routePlaces, destination: "Σύνταγμα" });
   await ride.start();
   const asked = [];
   const askMany = async (k) => { for (let i = 0; i < k; i++) { const t = greek(180); asked.push(t); await ride.ask(t); } };
+  for (let n = 0; n < 10; n++) { await ride.next(); await askMany(2); }
+  await askMany(6);
+  if (more) await askMany(60);
+  return { ride, asked };
+}
+const withoutIds = (history) => history.map(({ id, ...h }) => h); // line ids depend on the clock
+
+test("safety valve: a ride far past the worst case still fits, shortening old driver stop lines first", async () => {
+  let { ride, asked } = await overflowRide(false);
   const size = () => {
-    // As http.mjs encodes it, with the longest rotation selection (30 ids of 64 characters).
-    const sel = { seed: 4294967295, avoid: Array.from({ length: 30 }, (_, i) => (i + "x").repeat(40).slice(0, 64)) };
-    const json = JSON.stringify({ v: 2, id: "x".repeat(12), route: "suihub_to_parliament", stops: 10, sel, created: Date.now(), ...ride.snapshot() });
+    // As http.mjs encodes it, with the longest rotation selection.
+    const json = JSON.stringify({ v: 2, id: "x".repeat(12), route: "suihub_to_parliament", stops: 10, sel: worstSelection(5), created: Date.now(), ...ride.snapshot() });
     return deflateRawSync(Buffer.from(json, "utf8")).toString("base64url").length + 44;
   };
   // Moderate overflow: the oldest stop lines are cut to their start; every passenger line stays whole.
-  for (let n = 0; n < 10; n++) { await ride.next(); await askMany(2); }
-  await askMany(6);
   let h = ride.history;
   assert.ok(size() < 30000, "state " + size());
   assert.deepEqual(h.filter((e) => e.speaker === "passenger").map((e) => e.text), asked);
@@ -196,9 +214,12 @@ test("safety valve: a ride far past the worst case still fits, shortening old dr
   assert.ok(stopLines[0].text.endsWith("…") && stopLines[0].text.length <= 160, "oldest stop line shortened");
   assert.equal(stopLines.at(-1).text.length, MAX_STOP_CHARS, "newest stop line whole");
   assert.ok(h.filter((e) => e.kind === "answer").every((e) => !e.text.endsWith("…")), "answers untouched while stop lines suffice");
+  // Deterministic: the same ride shortens exactly the same lines.
+  assert.deepEqual(withoutIds((await overflowRide(false)).ride.history), withoutIds(h));
   // Far past it (60 more questions): still under the limit, the newest lines whole, deterministic.
-  await askMany(60);
+  ({ ride, asked } = await overflowRide(true));
   h = ride.history;
+  assert.deepEqual(withoutIds((await overflowRide(true)).ride.history), withoutIds(h));
   assert.ok(size() < 30000, "state " + size());
   assert.equal(h.at(-2).text, asked.at(-1));
   assert.equal(h.at(-1).text.length, MAX_LINE_CHARS);
