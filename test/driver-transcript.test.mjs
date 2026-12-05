@@ -268,6 +268,19 @@ test("a state from before the transcript loads, keeps what it remembered, and th
   assert.ok(s.history.every((h) => "step" in h));
 });
 
+test("an old state: a passenger line lost from the window is kept even when the same text is still in it", () => {
+  const places = routePlaces.slice(0, 4);
+  const old = oldState(places);
+  // «Συμφωνώ.» was said early (lost from the window) and again at the end (kept); «Χαχα, ίσως.» only once (kept).
+  old.passengerLog.unshift({ passenger: "Συμφωνώ.", driver: "Μπράβο σου, αρχηγέ." });
+  const t = createRideSession({ agent: createDriverAgent(), places, destination: "Σύνταγμα", state: old }).transcript;
+  assert.equal(t[1], "[earlier] Επιβάτης: Συμφωνώ.");
+  assert.equal(t[2], "[earlier, answer] Οδηγός: Μπράβο σου, αρχηγέ.");
+  assert.equal(t.filter((l) => l.endsWith("Επιβάτης: Συμφωνώ.")).length, 2);
+  assert.equal(t.filter((l) => l.endsWith("Επιβάτης: Χαχα, ίσως.")).length, 1);
+  assert.equal(t.length, 3 + 2 + 12);
+});
+
 test("an old signed state goes through the API (fresh instance per call) and the ride finishes", async () => {
   // The places such a state rebuilds: ask the API for a ride with the same stops and selection.
   const calls = [];

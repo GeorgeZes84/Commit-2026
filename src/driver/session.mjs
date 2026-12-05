@@ -87,9 +87,13 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
       if (typeof t === "string" && t && n + 1 <= step && !tail.some((h) => h.kind === "poi" && h.step === n + 1))
         earlier.push({ speaker: "driver", text: cut(t, 80), kind: "poi", step: n + 1 });
     });
-    const heard = new Set(tail.filter((h) => h.speaker === "passenger").map((h) => h.text));
-    for (const e of Array.isArray(old.passengerLog) ? old.passengerLog : []) {
-      if (typeof e?.passenger !== "string" || heard.has(e.passenger)) continue;
+    // passengerLog also holds the passenger lines still in the window: the newest entries with a kept line's text are
+    // those, older repeats of the same text had been lost from it.
+    const kept = new Map();
+    for (const h of tail) if (h.speaker === "passenger") kept.set(h.text, (kept.get(h.text) ?? 0) + 1);
+    const log = (Array.isArray(old.passengerLog) ? old.passengerLog : []).filter((e) => typeof e?.passenger === "string");
+    const lost = log.filter((e, k) => log.slice(k).filter((x) => x.passenger === e.passenger).length > (kept.get(e.passenger) ?? 0));
+    for (const e of lost) {
       earlier.push({ speaker: "passenger", text: e.passenger, kind: "question", step: null });
       if (typeof e.driver === "string" && e.driver) earlier.push({ speaker: "driver", text: cut(e.driver, 120), kind: "answer", step: null });
     }
