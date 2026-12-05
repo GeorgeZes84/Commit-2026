@@ -10,6 +10,7 @@ import { createRideSession, MAX_MEMORY_STATE_CHARS } from "../src/driver/session
 import { createDriverApi } from "../src/driver/http.mjs";
 import { loadRide } from "../src/driver/places.mjs";
 import { isRisky } from "../src/driver/comments.mjs";
+import { fallbackText } from "../src/driver/fallback.mjs";
 import { SYSTEM_PROMPT, PERSONA_GR, MAX_LINE_CHARS, MAX_STOP_CHARS, buildUserMessage } from "../src/driver/persona.mjs";
 
 const { places: routePlaces } = loadRide(fileURLToPath(new URL("../data/routes/suihub_to_parliament.json", import.meta.url)));
@@ -362,4 +363,53 @@ test("the room flow (no session) still sends its last few lines as conversationS
   assert.deepEqual(sent.conversationSoFar, recent);
   assert.equal("rideMemory" in sent, false);
   assert.deepEqual(payloadOf(buildUserMessage({ kind: "intro" })).conversationSoFar, []);
+});
+
+// He talks back: a reply is a full turn when it needs one, and the next line still carries the exchange.
+const RESUME = /The passenger just spoke and you answered[\s\S]*still warm: open this line still on it/;
+
+test("the answer task asks for a real reply, a full turn when it needs one, and no longer for a short one", () => {
+  const task = payloadOf(buildUserMessage({ kind: "answer", question: INSULT })).task;
+  assert.match(task, /Reply as yourself to what they actually said, never with a change of subject/);
+  assert.match(task, new RegExp(`full turn, 2-3 thoughts, up to ${MAX_LINE_CHARS} characters`));
+  assert.match(task, /A rhetorical question is fine, but ask nothing they have to answer, and do not start the next stop/);
+  assert.doesNotMatch(task, /SHORT|under 200 characters|1-2 thoughts|Do not ask another question/);
+  assert.match(task, /do not start with «Ρε φίλε» or with the same words as your previous reply/); // the variety rule stays
+  assert.match(PERSONA_GR, /Δεν αφήνεις τίποτα να πέσει κάτω/);
+  // The canned reply (model down or line rejected) does not assume the passenger asked a question.
+  for (const seed of [0, 1]) assert.doesNotMatch(fallbackText("answer", { seed }), /ερώτησ|ρωτάς/);
+});
+
+test("a 300-character comeback from the model is accepted as it is", async () => {
+  const text = "Κλέφτης εγώ; Τριάντα χρόνια στην πιάτσα, μεγάλε μου, και κανείς δεν μου το έχει πει. Γύρω γύρω, λέει! Αυτή είναι η γραφική διαδρομή. " +
+    "Από εδώ κόβω από μέσα για να γλιτώσεις το κόλλημα. Το ρολόι γράφει το ίδιο, σου λέω, όποιον δρόμο κι αν πάρω. Την άλλη φορά πάρε το λεωφορείο να δεις τι θα πει γύρω γύρω!";
+  assert.ok(text.length >= 300 && text.length <= MAX_LINE_CHARS, String(text.length));
+  let opts;
+  const agent = createDriverAgent({ complete: async (_m, o) => { opts = o; return JSON.stringify({ text, contextType: "fictional", usedCommentIds: [] }); } });
+  const line = await agent.generate({ kind: "answer", question: INSULT, place: routePlaces[0], comments: routePlaces[0].picks });
+  assert.equal(line.source, "llm");
+  assert.equal(line.text, text);
+  assert.equal(opts.maxTokens, 350);
+});
+
+test("the line after the passenger spoke opens on that exchange; a line without one does not", async () => {
+  const calls = [];
+  const ride = createRideSession({ agent: createDriverAgent({ complete: scriptedLLM(calls) }), places: routePlaces, destination: "Σύνταγμα", stops: 2 });
+  await ride.start();
+  await ride.next(); // stop 1, nobody spoke
+  await ride.ask(INSULT);
+  await ride.next(); // stop 2, right after the passenger
+  await ride.ask("Καλά, εντάξει, πάμε.");
+  await ride.next(); // arrival, right after the passenger
+  const [stop1, , stop2, , arrival] = calls.slice(1);
+  assert.deepEqual([stop1.kind, stop2.kind, arrival.kind], ["poi", "poi", "arrival"]);
+  assert.doesNotMatch(stop1.task, RESUME);
+  for (const p of [stop2, arrival]) {
+    assert.match(p.task, RESUME, p.kind);
+    assert.doesNotMatch(p.task, /move on|interrupted you/, p.kind);
+    assert.ok(said(p, INSULT), p.kind);
+  }
+  assert.match(stop2.task, /It is the same conversation still: what the passenger said to you and how it has gone colour how you tell this/);
+  assert.match(arrival.task, /Close the conversation the way it has gone/);
+  assert.doesNotMatch(payloadOf(buildUserMessage({ kind: "intro", story: { resumeAfterInterruption: true } })).task, RESUME);
 });

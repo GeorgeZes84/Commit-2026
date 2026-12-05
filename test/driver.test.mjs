@@ -247,10 +247,10 @@ test("validateOutput trims an over-long line at the last whole sentence", () => 
 
 test("resume instruction is only sent right after an interruption", async () => {
   const { buildUserMessage } = await import("../src/driver/persona.mjs");
-  assert.doesNotMatch(buildUserMessage({ kind: "poi", story: { premise: "x" } }), /interrupted you/);
-  assert.match(buildUserMessage({ kind: "poi", story: { premise: "x", resumeAfterInterruption: true } }), /interrupted you/);
+  assert.doesNotMatch(buildUserMessage({ kind: "poi", story: { premise: "x" } }), /The passenger just spoke/);
+  assert.match(buildUserMessage({ kind: "poi", story: { premise: "x", resumeAfterInterruption: true } }), /The passenger just spoke/);
   assert.match(buildUserMessage({ kind: "poi" }), /μπαγάσα μου/); // the hook is offered as one of the openers
-  assert.match(buildUserMessage({ kind: "answer", question: "γιατί;" }), /SHORT/);
+  assert.match(buildUserMessage({ kind: "answer", question: "γιατί;" }), /Reply as yourself to what they actually said/);
 });
 
 test("the arrival line always ends the ride with «Καλό βράδυ, φτάσατε!»", async () => {
@@ -509,7 +509,7 @@ test("buildUserMessage: a stop asks or ends on the punchline as the session deci
   }
   assert.match(task({ kind: "poi", story: { askPassenger: false } }), NO);
   assert.doesNotMatch(task({ kind: "poi", story: { askPassenger: false } }), ASK);
-  assert.match(task({ kind: "poi", story: { askPassenger: false, resumeAfterInterruption: true } }), /interrupted you[\s\S]*Do not end with a question/);
+  assert.match(task({ kind: "poi", story: { askPassenger: false, resumeAfterInterruption: true } }), /The passenger just spoke[\s\S]*Do not end with a question/);
   assert.match(task({ kind: "intro" }), /END with one simple personal question/);
   for (const kind of ["intro", "answer", "arrival"]) {
     assert.doesNotMatch(task({ kind, story: { askPassenger: false } }), NO, kind);
