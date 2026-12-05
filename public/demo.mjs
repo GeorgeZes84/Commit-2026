@@ -1,8 +1,12 @@
 import {Room} from "./room.mjs";
-let room,chosen={destinationId:"syntagma"}; // what the server needs to rebuild this ride: a preset id or the custom {lat,lng,name}, and the stop count
+let room,chosen={destinationId:"syntagma"}; // what the server needs to rebuild this ride: a preset id or the custom {lat,lng,name}, the stop count and the stop rotation
 // The booker's stop count (1..10, default 4); the server validates it again. /api/route returns exactly that many stops
 // (or fewer that fit), and /api/line gets the same count so its stop index points at the same place.
 const stopCount=v=>{const n=v==null||v===""?NaN:Number(v);return Number.isInteger(n)?Math.min(10,Math.max(1,n)):4;};
+// The ride's stop rotation (public/rotation.mjs): seed and recent stop ids, sent unchanged to /api/route and every
+// /api/line so they pick the same stops (src/stops.mjs validates them again). Missing ones are left out.
+const rotationOf=d=>({...(Number.isInteger(d?.seed)&&d.seed>=0?{seed:d.seed}:{}),...(Array.isArray(d?.avoid)&&d.avoid.some(x=>typeof x==="string")?{avoid:d.avoid.filter(x=>typeof x==="string")}:{})});
+const rotationQuery=r=>({...(r.seed!=null?{seed:String(r.seed)}:{}),...(r.avoid?{avoid:r.avoid.join(",")}:{})});
 const DEST_CODES=["out_of_zone","off_road","no_route","too_short","invalid_destination"];
 const ROUTE_DOWN="Η διαδρομή δεν είναι διαθέσιμη αυτή τη στιγμή. Δοκίμασε ξανά.";
 const code="DEMO";
@@ -35,18 +39,18 @@ async function generateLine(current,pending,accessCode){
  }catch{/* keep the canned line */}
  current.resolve(pending.id,text,source,Date.now());
 }
-async function realRoute(destinationId,stops){
+async function realRoute(destinationId,stops,rotation={}){
  try{
-   const response=await fetch("/api/route?"+new URLSearchParams({destinationId,stops:String(stops)}),{signal:AbortSignal.timeout(8000)});
+   const response=await fetch("/api/route?"+new URLSearchParams({destinationId,stops:String(stops),...rotationQuery(rotation)}),{signal:AbortSignal.timeout(8000)});
    if(!response.ok)return null;
    const route=await response.json();
    return Array.isArray(route?.pois)&&route.pois.length&&Array.isArray(route.geometry)?route:null;
  }catch{return null;}
 }
 // Custom destination: the server builds the route; never fall back to the schematic one (it would not match the pick).
-async function customRoute({lat,lng,name},stops){
+async function customRoute({lat,lng,name},stops,rotation={}){
  let response;
- try{response=await fetch("/api/route?"+new URLSearchParams({lat:String(lat),lng:String(lng),name:String(name??""),stops:String(stops)}),{signal:AbortSignal.timeout(10000)});}
+ try{response=await fetch("/api/route?"+new URLSearchParams({lat:String(lat),lng:String(lng),name:String(name??""),stops:String(stops),...rotationQuery(rotation)}),{signal:AbortSignal.timeout(10000)});}
  catch{throw Error(ROUTE_DOWN);}
  const body=await response.json().catch(()=>({}));
  if(!response.ok){const message=body?.message||(typeof body?.error==="string"&&body.error.includes(" ")?body.error:"")||ROUTE_DOWN;throw Object.assign(Error(message),response.status===400&&DEST_CODES.includes(body?.error)?{code:body.error}:{});}
@@ -67,4 +71,4 @@ async function generateAnswer(current,pending,accessCode){
  }catch{/* The ride continues if the provider is unavailable. */}
  current.resolve(pending.id,text,source,Date.now());
 }
-export async function demoApi(path,data,accessCode=null){if(path==="/api/rooms"&&data?.destination&&typeof data.destination==="object"){const {lat,lng,name}=data.destination,stops=stopCount(data.stops);const route=await customRoute({lat,lng,name},stops);chosen={destination:{lat,lng,name},stops};room=new Room(code,"demo",route);room.addPlayer("demo",data.name||"Επισκέπτης");return {code,hostToken:"demo",joinUrl:"",qr:"",state:room.view(true)};}if(path==="/api/rooms"){const d=destinations.find(d=>d.id===data.destinationId);if(!d)throw Error("Διάλεξε προορισμό");const origin=[23.737,37.977],geometry=[origin,...coords.map(p=>p.coord),d.coord],stops=stopCount(data.stops);chosen={destinationId:d.id,stops};const route=await realRoute(d.id,stops)||{origin,destination:d,geometry,pois:coords.map((p,i)=>({...p,id:"p"+i,category:"neighborhood",progress:(i+1)/(geometry.length-1)})).slice(0,stops),source:"demo"};room=new Room(code,"demo",route);room.addPlayer("demo",data.name||"Επισκέπτης");return {code,hostToken:"demo",joinUrl:"",qr:"",state:room.view(true)};}if(!room)throw Error("Ξεκίνα πρώτα μια δοκιμαστική διαδρομή");pump(accessCode);const action=path.split("/").pop();if(action==="start")room.start(Date.now());else if(action==="ack")room.ack(data.lineId,Date.now());else if(action==="select")room.select(data.id);else if(action==="next")room.next(Date.now());else if(action==="question"){const q=room.submit("demo",data.windowId,String(data.text).trim().slice(0,180),Date.now());room.select(q);}else if(action!=="state")throw Error("Δεν έχει ρυθμιστεί κοινόχρηστη αποθήκευση");pump(accessCode);return room.view(true,"demo");}
+export async function demoApi(path,data,accessCode=null){if(path==="/api/rooms"&&data?.destination&&typeof data.destination==="object"){const {lat,lng,name}=data.destination,stops=stopCount(data.stops),rotation=rotationOf(data);const route=await customRoute({lat,lng,name},stops,rotation);chosen={destination:{lat,lng,name},stops,...rotation};room=new Room(code,"demo",route);room.addPlayer("demo",data.name||"Επισκέπτης");return {code,hostToken:"demo",joinUrl:"",qr:"",state:room.view(true)};}if(path==="/api/rooms"){const d=destinations.find(d=>d.id===data.destinationId);if(!d)throw Error("Διάλεξε προορισμό");const origin=[23.737,37.977],geometry=[origin,...coords.map(p=>p.coord),d.coord],stops=stopCount(data.stops),rotation=rotationOf(data);chosen={destinationId:d.id,stops,...rotation};const route=await realRoute(d.id,stops,rotation)||{origin,destination:d,geometry,pois:coords.map((p,i)=>({...p,id:"p"+i,category:"neighborhood",progress:(i+1)/(geometry.length-1)})).slice(0,stops),source:"demo"};room=new Room(code,"demo",route);room.addPlayer("demo",data.name||"Επισκέπτης");return {code,hostToken:"demo",joinUrl:"",qr:"",state:room.view(true)};}if(!room)throw Error("Ξεκίνα πρώτα μια δοκιμαστική διαδρομή");pump(accessCode);const action=path.split("/").pop();if(action==="start")room.start(Date.now());else if(action==="ack")room.ack(data.lineId,Date.now());else if(action==="select")room.select(data.id);else if(action==="next")room.next(Date.now());else if(action==="question"){const q=room.submit("demo",data.windowId,String(data.text).trim().slice(0,180),Date.now());room.select(q);}else if(action!=="state")throw Error("Δεν έχει ρυθμιστεί κοινόχρηστη αποθήκευση");pump(accessCode);return room.view(true,"demo");}
