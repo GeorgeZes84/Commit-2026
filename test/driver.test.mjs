@@ -597,3 +597,14 @@ test("buildUserMessage: a stop asks or ends on the punchline as the session deci
   assert.deepEqual(payloadOf(buildUserMessage({ kind: "poi", story: { askPassenger: false, premise: "x" } })).story, { premise: "x" });
   assert.equal(payloadOf(buildUserMessage({ kind: "poi" })).story, null);
 });
+
+test("stops are introduced by the place's name; the street may come with it, never instead of it", async () => {
+  const { buildUserMessage, PERSONA_GR } = await import("../src/driver/persona.mjs");
+  let sent = "";
+  const agent = createDriverAgent({ complete: async (m) => { sent = m[1].content; return JSON.stringify({ text: "Βλέπεις το Bartesera; Άσ' τα, εδώ γίνεται χαμός, σου λέω.", contextType: "fictional", usedCommentIds: [] }); } });
+  await agent.generate({ kind: "poi", place: { id: "p", name: "Bartesera", road_name: "Κολοκοτρώνη", category: "bar" } });
+  assert.match(sent, /"name": "Bartesera"/);
+  assert.match(sent, /"street": "Κολοκοτρώνη"/);
+  assert.match(buildUserMessage({ kind: "poi" }), /introduce the stop by its NAME/);
+  assert.match(PERSONA_GR, /λέγε πάντα το όνομα του μαγαζιού/);
+});
