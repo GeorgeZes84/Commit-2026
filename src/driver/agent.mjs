@@ -232,11 +232,17 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
   // Plan mode: read all places + comments, choose the cheesiest comment per stop, and design
   // one story that runs through the whole ride. Never throws; falls back to a simple plan.
   // stops: how many places to tell the story at (the model picks the funniest; default all).
-  async function planStory({ places = [], destination = null, stops: wanted = null } = {}) {
+  // seed (optional, the ride's rotation seed): which of each place's 3 funniest comments is offered first (and is
+  // the fallback's choice), so the same stop does not always get the same comment; without it, the funniest.
+  async function planStory({ places = [], destination = null, stops: wanted = null, seed = null } = {}) {
+    const rotate = (list, i) => {
+      const top = Math.min(3, list.length), r = Number.isInteger(seed) && seed >= 0 && top > 1 ? (seed + i) % top : 0;
+      return r ? [...list.slice(r, top), ...list.slice(0, r), ...list.slice(top)] : list;
+    };
     const prepared = places.map((p, i) => ({
       id: String(p.place_id ?? p.id ?? "place" + (i + 1)),
       place: p,
-      comments: selectComments(p.picks?.length ? p.picks : p.comments ?? p.reviews ?? [], PLAN_COMMENTS)
+      comments: rotate(selectComments(p.picks?.length ? p.picks : p.comments ?? p.reviews ?? [], PLAN_COMMENTS), i)
     }));
     const pick = wanted && wanted > 0 && wanted < prepared.length ? Math.floor(wanted) : prepared.length;
     const fallbackPlan = (source, reason) => ({
