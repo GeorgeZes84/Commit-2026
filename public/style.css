@@ -97,8 +97,9 @@ main:has(#home:not([hidden]), #host:not([hidden])){max-width:1480px;padding:0 0 
 .ride-art{position:absolute;inset:0;background:url("/img/ride.jpg") center/100% 100%}
 .ride-phase{padding:4% 5% 0;font-weight:800;font-size:.8em}
 .ride-screen h2{padding:2% 5%;font-size:1.18em}
-.ride-screen .mapbox{height:auto;flex:1;min-height:44px;background:#ebe3d0;border:0;border-radius:0;box-shadow:none}
-.ride-screen .overlay{font-size:8px;top:auto;bottom:2px;left:2px;padding:2px 6px}
+.ride-screen .mapbox{height:auto;flex:1;min-height:52px;background:#ebe3d0;border:0;border-radius:0;box-shadow:none}
+/* top-left: the Mapbox logo (bottom-left) and attribution (bottom-right) must stay clear; hidden at phone widths below */
+.ride-screen .overlay{font-size:8px;top:2px;bottom:auto;left:2px;padding:2px 6px}
 .trip-progress progress{display:block;margin:4px 0}
 #host .dashboard{padding:16px;grid-template-columns:1.6fr 1fr}
 #host .room{grid-row:auto}
@@ -211,3 +212,20 @@ body:has(#host:not([hidden])) #error:not(:empty){position:fixed;z-index:40;left:
 /* Host side panel: a fixed QR to the public site instead of the room code and join link (those stay in the DOM, hidden, for app.js). */
 .site-qr img{display:block;width:min(100%,210px);height:auto;margin:12px auto 8px;border-radius:16px;background:#fff;border:4px solid var(--yellow)}
 .site-qr p{margin:0 0 8px;font-weight:700}
+/* Custom destination picker (host setup form). */
+.dest-picker{display:flex;flex-direction:column;gap:8px}
+.dest-picker p{margin:0}
+.dest-search{position:relative;display:flex;flex-direction:column;gap:6px}
+#destResults{position:absolute;top:100%;left:0;right:0;z-index:30;margin:4px 0 0;padding:4px;list-style:none;max-height:240px;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px #1c223333}
+#destResults li{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:44px;padding:8px 12px;border-radius:10px;font-weight:600;font-size:14px;cursor:pointer;overflow-wrap:anywhere}
+#destResults li:hover,#destResults li.active{background:#fdecb4}
+#destResults li.active{outline:2px solid var(--red);outline-offset:-2px}
+.picker-map{position:relative;height:260px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#ebe3d0}
+#pickerMapbox,#pickerSvg{position:absolute;inset:0;width:100%;height:100%}
+#pickerSvg{cursor:crosshair;touch-action:manipulation}
+#pickerSvg:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+#destStatus.warning{color:#a34a00;font-weight:700}
+@media(max-width:560px){.picker-map{height:220px}}
+#destResults li small{font-weight:400;font-size:12px;color:var(--muted,#6b6455)}
+#pickerCredit{right:0;bottom:0;padding:2px 12px 2px 6px;white-space:nowrap;border-top-left-radius:8px}
+.picker-origin{width:17px;height:17px;box-sizing:border-box;border-radius:50%;background:#1c2233;border:3px solid #fffdf8;pointer-events:none}

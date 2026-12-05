@@ -111,7 +111,7 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
 
     const fallback = (source, reason) => ({
       ...base,
-      text: fallbackText(kind, { placeName: kind === "poi" ? place?.name : null, seed: input.seed ?? 0 }),
+      text: fallbackText(kind, { placeName: kind === "poi" ? place?.name : null, seed: input.seed ?? 0, destination: input.destination ?? null, customDestination: input.customDestination === true }),
       contextType: "fictional",
       usedCommentIds: [],
       source,
@@ -130,6 +130,7 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
           comments,
           question,
           destination: input.destination ?? null,
+          customDestination: input.customDestination === true,
           story: input.story ?? null,
           rideMemory: input.rideMemory ?? null,
           recent: (input.recent ?? []).slice(-MAX_RECENT).map((r) => (typeof r === "string" ? r : r?.text)).filter(Boolean)
@@ -161,14 +162,14 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
   }
   // Story mode: several places → one connected story (intro, one beat per place, arrival).
   // Each beat is validated on its own; an invalid beat is replaced by a fallback line, the rest are kept.
-  async function generateStory({ places = [], destination = null } = {}) {
+  async function generateStory({ places = [], destination = null, customDestination = false } = {}) {
     const prepared = places.map((p, i) => {
       const id = String(p.place_id ?? p.id ?? "place" + (i + 1));
       return { id, place: p, comments: selectComments(p.picks?.length ? p.picks : p.comments ?? p.reviews ?? []) };
     });
     const fallbackBeat = (kind, p, i, source, reason) => ({
       id: newId(), kind, ...(p ? { poiId: p.id } : {}),
-      text: fallbackText(kind, { placeName: p?.place?.name, seed: i }),
+      text: fallbackText(kind, { placeName: p?.place?.name, seed: i, destination, customDestination }),
       contextType: "fictional", usedCommentIds: [], source, ...(reason ? { reason } : {})
     });
     const allFallback = (source, reason) => ({

@@ -1,0 +1,1183 @@
+{
+ "id": "fx-acropolis",
+ "origin": {
+  "lat": 37.978615,
+  "lng": 23.729095
+ },
+ "destination": {
+  "lat": 37.9715,
+  "lng": 23.7257
+ },
+ "geometry": [
+  {
+   "lat": 37.9777423,
+   "lng": 23.7292943
+  },
+  {
+   "lat": 37.9776944,
+   "lng": 23.7298443
+  },
+  {
+   "lat": 37.9776691,
+   "lng": 23.7301351
+  },
+  {
+   "lat": 37.9776503,
+   "lng": 23.7303461
+  },
+  {
+   "lat": 37.9776345,
+   "lng": 23.7305239
+  },
+  {
+   "lat": 37.9776179,
+   "lng": 23.7307236
+  },
+  {
+   "lat": 37.9776058,
+   "lng": 23.7308691
+  },
+  {
+   "lat": 37.9775858,
+   "lng": 23.7311338
+  },
+  {
+   "lat": 37.9775852,
+   "lng": 23.7311415
+  },
+  {
+   "lat": 37.9775761,
+   "lng": 23.7312178
+  },
+  {
+   "lat": 37.9775373,
+   "lng": 23.7315214
+  },
+  {
+   "lat": 37.9774986,
+   "lng": 23.7318251
+  },
+  {
+   "lat": 37.9774783,
+   "lng": 23.7319603
+  },
+  {
+   "lat": 37.9774421,
+   "lng": 23.7322018
+  },
+  {
+   "lat": 37.9773998,
+   "lng": 23.7325285
+  },
+  {
+   "lat": 37.9773651,
+   "lng": 23.7327968
+  },
+  {
+   "lat": 37.977355,
+   "lng": 23.732875
+  },
+  {
+   "lat": 37.9773196,
+   "lng": 23.7331462
+  },
+  {
+   "lat": 37.9773205,
+   "lng": 23.7333231
+  },
+  {
+   "lat": 37.9773456,
+   "lng": 23.7334044
+  },
+  {
+   "lat": 37.9774488,
+   "lng": 23.7336007
+  },
+  {
+   "lat": 37.9774574,
+   "lng": 23.733617
+  },
+  {
+   "lat": 37.9774996,
+   "lng": 23.7337272
+  },
+  {
+   "lat": 37.9772889,
+   "lng": 23.7339056
+  },
+  {
+   "lat": 37.9770782,
+   "lng": 23.7340839
+  },
+  {
+   "lat": 37.9767585,
+   "lng": 23.7343545
+  },
+  {
+   "lat": 37.9767209,
+   "lng": 23.7343863
+  },
+  {
+   "lat": 37.9766622,
+   "lng": 23.734435
+  },
+  {
+   "lat": 37.9766165,
+   "lng": 23.7344574
+  },
+  {
+   "lat": 37.9765823,
+   "lng": 23.7344685
+  },
+  {
+   "lat": 37.9765445,
+   "lng": 23.7344673
+  },
+  {
+   "lat": 37.9764027,
+   "lng": 23.7344311
+  },
+  {
+   "lat": 37.9763347,
+   "lng": 23.7344138
+  },
+  {
+   "lat": 37.976291,
+   "lng": 23.7344026
+  },
+  {
+   "lat": 37.9761998,
+   "lng": 23.7343793
+  },
+  {
+   "lat": 37.9761689,
+   "lng": 23.7342959
+  },
+  {
+   "lat": 37.9761376,
+   "lng": 23.7342506
+  },
+  {
+   "lat": 37.9761067,
+   "lng": 23.7342129
+  },
+  {
+   "lat": 37.976085,
+   "lng": 23.7341961
+  },
+  {
+   "lat": 37.9760105,
+   "lng": 23.7341505
+  },
+  {
+   "lat": 37.9757955,
+   "lng": 23.734045
+  },
+  {
+   "lat": 37.9757405,
+   "lng": 23.7340216
+  },
+  {
+   "lat": 37.9756916,
+   "lng": 23.734002
+  },
+  {
+   "lat": 37.9756233,
+   "lng": 23.733989
+  },
+  {
+   "lat": 37.9755371,
+   "lng": 23.7339801
+  },
+  {
+   "lat": 37.9753021,
+   "lng": 23.733993
+  },
+  {
+   "lat": 37.9752137,
+   "lng": 23.7339994
+  },
+  {
+   "lat": 37.9751738,
+   "lng": 23.7340101
+  },
+  {
+   "lat": 37.9751424,
+   "lng": 23.7340304
+  },
+  {
+   "lat": 37.9750499,
+   "lng": 23.7340904
+  },
+  {
+   "lat": 37.9750731,
+   "lng": 23.7338894
+  },
+  {
+   "lat": 37.9750831,
+   "lng": 23.7338107
+  },
+  {
+   "lat": 37.9751341,
+   "lng": 23.7333081
+  },
+  {
+   "lat": 37.9751447,
+   "lng": 23.7332186
+  },
+  {
+   "lat": 37.9751854,
+   "lng": 23.7328152
+  },
+  {
+   "lat": 37.9752261,
+   "lng": 23.7324118
+  },
+  {
+   "lat": 37.9748088,
+   "lng": 23.7323143
+  },
+  {
+   "lat": 37.9747367,
+   "lng": 23.7322983
+  },
+  {
+   "lat": 37.9744558,
+   "lng": 23.7322312
+  },
+  {
+   "lat": 37.9741748,
+   "lng": 23.7321642
+  },
+  {
+   "lat": 37.97393,
+   "lng": 23.7321102
+  },
+  {
+   "lat": 37.9736852,
+   "lng": 23.7320563
+  },
+  {
+   "lat": 37.973649,
+   "lng": 23.732365
+  },
+  {
+   "lat": 37.9736128,
+   "lng": 23.7326737
+  },
+  {
+   "lat": 37.9735836,
+   "lng": 23.7328905
+  },
+  {
+   "lat": 37.9735783,
+   "lng": 23.7329297
+  },
+  {
+   "lat": 37.9733563,
+   "lng": 23.7329458
+  },
+  {
+   "lat": 37.9731195,
+   "lng": 23.732994
+  },
+  {
+   "lat": 37.9727294,
+   "lng": 23.7331241
+  },
+  {
+   "lat": 37.972667,
+   "lng": 23.7331429
+  },
+  {
+   "lat": 37.9726099,
+   "lng": 23.7331778
+  },
+  {
+   "lat": 37.9725624,
+   "lng": 23.7332381
+  },
+  {
+   "lat": 37.9724308,
+   "lng": 23.733466
+  },
+  {
+   "lat": 37.9724055,
+   "lng": 23.7334514
+  },
+  {
+   "lat": 37.9723641,
+   "lng": 23.7334365
+  },
+  {
+   "lat": 37.9723305,
+   "lng": 23.7334331
+  },
+  {
+   "lat": 37.9723035,
+   "lng": 23.7334383
+  },
+  {
+   "lat": 37.9722516,
+   "lng": 23.7334666
+  },
+  {
+   "lat": 37.9722051,
+   "lng": 23.7335235
+  },
+  {
+   "lat": 37.972094,
+   "lng": 23.7337039
+  },
+  {
+   "lat": 37.9720633,
+   "lng": 23.7337578
+  },
+  {
+   "lat": 37.9720294,
+   "lng": 23.7338171
+  },
+  {
+   "lat": 37.9717208,
+   "lng": 23.7335429
+  },
+  {
+   "lat": 37.9713757,
+   "lng": 23.7332363
+  },
+  {
+   "lat": 37.9710976,
+   "lng": 23.7329892
+  },
+  {
+   "lat": 37.9710224,
+   "lng": 23.732928
+  },
+  {
+   "lat": 37.9709695,
+   "lng": 23.7328849
+  },
+  {
+   "lat": 37.9708478,
+   "lng": 23.7327898
+  },
+  {
+   "lat": 37.9707816,
+   "lng": 23.7327227
+  },
+  {
+   "lat": 37.9707028,
+   "lng": 23.7326185
+  },
+  {
+   "lat": 37.970646,
+   "lng": 23.7325312
+  },
+  {
+   "lat": 37.9706007,
+   "lng": 23.7324546
+  },
+  {
+   "lat": 37.9705839,
+   "lng": 23.7324211
+  },
+  {
+   "lat": 37.970564,
+   "lng": 23.7323756
+  },
+  {
+   "lat": 37.9705364,
+   "lng": 23.7322972
+  },
+  {
+   "lat": 37.9705161,
+   "lng": 23.7322298
+  },
+  {
+   "lat": 37.9704472,
+   "lng": 23.7319992
+  },
+  {
+   "lat": 37.9704231,
+   "lng": 23.7319434
+  },
+  {
+   "lat": 37.9703968,
+   "lng": 23.7318917
+  },
+  {
+   "lat": 37.9703637,
+   "lng": 23.7318436
+  },
+  {
+   "lat": 37.9703305,
+   "lng": 23.7318023
+  },
+  {
+   "lat": 37.9702961,
+   "lng": 23.7317682
+  },
+  {
+   "lat": 37.9702494,
+   "lng": 23.7317356
+  },
+  {
+   "lat": 37.9702071,
+   "lng": 23.7317053
+  },
+  {
+   "lat": 37.970163,
+   "lng": 23.7316786
+  },
+  {
+   "lat": 37.9701141,
+   "lng": 23.7316564
+  },
+  {
+   "lat": 37.9700489,
+   "lng": 23.7316326
+  },
+  {
+   "lat": 37.9699997,
+   "lng": 23.7316255
+  },
+  {
+   "lat": 37.9698984,
+   "lng": 23.7316181
+  },
+  {
+   "lat": 37.9696785,
+   "lng": 23.7316128
+  },
+  {
+   "lat": 37.9696483,
+   "lng": 23.7316121
+  },
+  {
+   "lat": 37.9695627,
+   "lng": 23.73161
+  },
+  {
+   "lat": 37.9692586,
+   "lng": 23.7316025
+  },
+  {
+   "lat": 37.9689545,
+   "lng": 23.731595
+  },
+  {
+   "lat": 37.9685669,
+   "lng": 23.7315855
+  },
+  {
+   "lat": 37.9684561,
+   "lng": 23.7315889
+  },
+  {
+   "lat": 37.9683722,
+   "lng": 23.731545
+  },
+  {
+   "lat": 37.9683002,
+   "lng": 23.7314824
+  },
+  {
+   "lat": 37.9681538,
+   "lng": 23.7312945
+  },
+  {
+   "lat": 37.9678928,
+   "lng": 23.7309465
+  },
+  {
+   "lat": 37.9678154,
+   "lng": 23.7308402
+  },
+  {
+   "lat": 37.9676066,
+   "lng": 23.7305843
+  },
+  {
+   "lat": 37.9674601,
+   "lng": 23.7303936
+  },
+  {
+   "lat": 37.9673971,
+   "lng": 23.730308
+  },
+  {
+   "lat": 37.9673534,
+   "lng": 23.7302488
+  },
+  {
+   "lat": 37.9673949,
+   "lng": 23.730116
+  },
+  {
+   "lat": 37.9675096,
+   "lng": 23.7296962
+  },
+  {
+   "lat": 37.9676243,
+   "lng": 23.7292765
+  },
+  {
+   "lat": 37.9676369,
+   "lng": 23.7292303
+  },
+  {
+   "lat": 37.967656,
+   "lng": 23.7291614
+  },
+  {
+   "lat": 37.9676744,
+   "lng": 23.7290932
+  },
+  {
+   "lat": 37.9676854,
+   "lng": 23.7290527
+  },
+  {
+   "lat": 37.967803,
+   "lng": 23.7286224
+  },
+  {
+   "lat": 37.9679206,
+   "lng": 23.728192
+  },
+  {
+   "lat": 37.9680164,
+   "lng": 23.7278414
+  },
+  {
+   "lat": 37.9680898,
+   "lng": 23.7275728
+  },
+  {
+   "lat": 37.968111,
+   "lng": 23.7274998
+  },
+  {
+   "lat": 37.9681505,
+   "lng": 23.727391
+  },
+  {
+   "lat": 37.9682887,
+   "lng": 23.7270107
+  },
+  {
+   "lat": 37.9684269,
+   "lng": 23.7266304
+  },
+  {
+   "lat": 37.9684561,
+   "lng": 23.72655
+  },
+  {
+   "lat": 37.9686325,
+   "lng": 23.7260648
+  },
+  {
+   "lat": 37.9686936,
+   "lng": 23.7258965
+  },
+  {
+   "lat": 37.9689293,
+   "lng": 23.7258561
+  },
+  {
+   "lat": 37.9691651,
+   "lng": 23.7258157
+  },
+  {
+   "lat": 37.9691732,
+   "lng": 23.7254569
+  },
+  {
+   "lat": 37.9691813,
+   "lng": 23.725098
+  },
+  {
+   "lat": 37.9694664,
+   "lng": 23.7250663
+  },
+  {
+   "lat": 37.9697514,
+   "lng": 23.7250347
+  }
+ ],
+ "pois": [
+  {
+   "id": "ChIJUU72ifC9oRQRgSfjvID2Ev8",
+   "name": "Tarzan The Souvlaki Project",
+   "location": {
+    "lat": 37.9775884,
+    "lng": 23.730279
+   },
+   "category": "Grill",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: When I opened the box, they all laughed!..& I'll explain, I've never seen a smaller kebab... it's literally 2 small bites!!",
+    "A reviewer wrote: I almost never write reviews, but somewhere I sinned! 3.20€ for a wrap with 2 slices of tomato, 4 onion rings and the meat of your choice, total weight 150 grams!!!!!!!????",
+    "A reviewer wrote: More than the onslaught of giant moussaka, the normalization of the Lilliputian tylihto is looming.",
+    "A reviewer wrote: along with your souvlaki you will also eat a lot of shoving.",
+    "A reviewer wrote: The project doesn't have potatoes because the souvlaki restaurants didn't have them in the 80s."
+   ],
+   "routeProgress": 0.0365,
+   "place_id": "ChIJUU72ifC9oRQRgSfjvID2Ev8",
+   "address": "Kolokotroni 39, Athina 105 62, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfANKMD6MI-_mFH7qRI_wLvxqrY7sMbdwvNwyjPohOi3RhqlsGKwgVNJot-i4-YfLcjVbiSSTFbqlgR_lSmEhFz53b_Qdy0etRdqXTJTqONapsc4VF8cnpLRgkMANZePS0IMBbblAJqviMB=w408-h611-k-no",
+   "road_name": "Kolokotroni",
+   "passPoint": {
+    "lat": 37.9776503,
+    "lng": 23.7303461
+   },
+   "distance_along_m": 92.8,
+   "side": "right",
+   "taxi_heading": 96.4,
+   "streetView": {
+    "pano_id": "ePRP8V0ycMLtnqQzxBjkkA",
+    "lat": 37.97762220194868,
+    "lng": 23.73049949946424,
+    "heading": 259.0
+   },
+   "picks": [
+    {
+     "quote": "When I opened the box, they all laughed!..& I'll explain, I've never seen a smaller kebab... it's literally 2 small bites!!",
+     "hook": "Opened the box and the whole room laughed",
+     "funny": 5,
+     "stars": 2
+    },
+    {
+     "quote": "I almost never write reviews, but somewhere I sinned! 3.20€ for a wrap with 2 slices of tomato, 4 onion rings and the meat of your choice, total weight 150 grams!!!!!!!????",
+     "hook": "He counted the onion rings and weighed the wrap",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "More than the onslaught of giant moussaka, the normalization of the Lilliputian tylihto is looming.",
+     "hook": "Warns of the rise of the Lilliputian souvlaki",
+     "funny": 4,
+     "stars": 2
+    },
+    {
+     "quote": "along with your souvlaki you will also eat a lot of shoving.",
+     "hook": "Souvlaki served with a side of elbows",
+     "funny": 4,
+     "stars": 2
+    },
+    {
+     "quote": "The project doesn't have potatoes because the souvlaki restaurants didn't have them in the 80s.",
+     "hook": "No fries, for historical accuracy",
+     "funny": 4,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJHYhyezy9oRQR8dIhlTC4t3c",
+   "name": "the paper place co.",
+   "location": {
+    "lat": 37.9775351,
+    "lng": 23.7310092
+   },
+   "category": "Art supply store",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: I don't know which I've been more scared of, an escape room or this store!",
+    "A reviewer wrote: there are no testers and they warn you not to touch too much is extreme for me as a painter!",
+    "A reviewer wrote: I'll never go there again, even from outside.",
+    "A reviewer wrote: opening time 10.30 but it is 11.00 and it is still closed.",
+    "A reviewer wrote: Too snob...."
+   ],
+   "routeProgress": 0.0638,
+   "place_id": "ChIJHYhyezy9oRQR8dIhlTC4t3c",
+   "address": "Kolokotroni 27, 10562, Athina 105 62, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcT_d7B9rJztTd1Af2L5UxMdHWVKZ7MWoSpOh_QmiELCYGUQcyZDDvDQ6wVxOyJNbP4CV-ERQWaMlLEgwBl3TdhgEKV-mSuTY6Hh9CbkyRdLpQGKCrN_QTzy6vVFxD8C_G_8GdU=w408-h313-k-no",
+   "road_name": "Kolokotroni",
+   "passPoint": {
+    "lat": 37.9775858,
+    "lng": 23.7311338
+   },
+   "distance_along_m": 162.2,
+   "side": "right",
+   "taxi_heading": 95.5,
+   "streetView": {
+    "pano_id": "MxLBZcW0hz5YlO0TCUt-Og",
+    "lat": 37.97757680716489,
+    "lng": 23.7309680017486,
+    "heading": 142.1
+   },
+   "picks": [
+    {
+     "quote": "I don't know which I've been more scared of, an escape room or this store!",
+     "hook": "A stationery shop scarier than an escape room",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "there are no testers and they warn you not to touch too much is extreme for me as a painter!",
+     "hook": "Art supply store: look, don't touch",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "I'll never go there again, even from outside.",
+     "hook": "Boycotting the shop even from the pavement",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "opening time 10.30 but it is 11.00 and it is still closed.",
+     "hook": "Reviewing from the doorstep at 11:00",
+     "funny": 3,
+     "stars": 1
+    },
+    {
+     "quote": "Too snob....",
+     "hook": "Paper shop judged 'too snob'",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJbSh6cTy9oRQRCaxmwCOkta8",
+   "name": "Elephant and Castle",
+   "location": {
+    "lat": 37.9774657,
+    "lng": 23.7316351
+   },
+   "category": "Hair salon",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: What does cousin IT from the Addams family get for his haircut?",
+    "A reviewer wrote: they were all trying to look at my head a lot and wasn't very discreet. I have no idea why, I don't have dirty hair or lice or dandruff",
+    "A reviewer wrote: I'd rather stumble into a closet with scissors and give them to gauze.",
+    "A reviewer wrote: Love you guys but you keep raising the prices for no apparent reason",
+    "A reviewer wrote: Stood in front of the shop and wanted to buy shampoo.…nodded and proceeded to completely ignore me."
+   ],
+   "routeProgress": 0.0879,
+   "place_id": "ChIJbSh6cTy9oRQRCaxmwCOkta8",
+   "address": "105 62, Kolokotroni 21, Athina 105 62, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_A_WsF1CXXrwb2x1Fngp9TxhUTuxrNBcZ_1PRamC4TEqueKvVm2ySUZPj5OiQEhbMcYW4KKSzBWMILDYrAZX9p5KMyINSjR7gMa71KDtdoT9BP6TAz9n5jgavnKL5FngE2JNi=w408-h293-k-no",
+   "road_name": "Kolokotroni",
+   "passPoint": {
+    "lat": 37.9774986,
+    "lng": 23.7318251
+   },
+   "distance_along_m": 223.5,
+   "side": "right",
+   "taxi_heading": 99.2,
+   "streetView": {
+    "pano_id": "05ZE7_TDVt729FehNuQ_Hw",
+    "lat": 37.97751153838307,
+    "lng": 23.7315508143846,
+    "heading": 124.6
+   },
+   "picks": [
+    {
+     "quote": "What does cousin IT from the Addams family get for his haircut?",
+     "hook": "Sixty euros for fine hair; what would Cousin Itt pay?",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "they were all trying to look at my head a lot and wasn't very discreet. I have no idea why, I don't have dirty hair or lice or dandruff",
+     "hook": "Paranoid that hairdressers keep looking at his head",
+     "funny": 4,
+     "stars": 2
+    },
+    {
+     "quote": "I'd rather stumble into a closet with scissors and give them to gauze.",
+     "hook": "Prefers a dark closet and scissors to this haircut",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "Love you guys but you keep raising the prices for no apparent reason",
+     "hook": "Loves them, four stars, still complaining about prices",
+     "funny": 3,
+     "stars": 4
+    },
+    {
+     "quote": "Stood in front of the shop and wanted to buy shampoo.…nodded and proceeded to completely ignore me.",
+     "hook": "Acknowledged with a nod, then ignored forever",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJMSq-Djy9oRQRMuAmwjC78eA",
+   "name": "Kolokotroni 9",
+   "location": {
+    "lat": 37.9773296,
+    "lng": 23.7324939
+   },
+   "category": "Bar",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: We asked for non-alcoholic beer, he didn't have it! We asked for Coca-Cola Zero, he didn't have it! We asked for tea, he didn't know if they serve it at 8:10 PM!",
+    "A reviewer wrote: For the first time I saw the Margarita cocktail in a glass that serves rakomelo!",
+    "A reviewer wrote: It only has one toilet and the sink faucet is very short",
+    "A reviewer wrote: He wants a job.",
+    "A reviewer wrote: The accompaniment was an ouzo glass with salty sticks."
+   ],
+   "routeProgress": 0.1125,
+   "place_id": "ChIJMSq-Djy9oRQRMuAmwjC78eA",
+   "address": "Kolokotroni 9, Athina 105 62, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbSaflIdlfK9Y1kH_HmcCvI2RW-cBGLpHdCWvKemmApKjDjEG_7vktg_1Gq1hcN8MK2TcibXmF4Bm_nROVTzFou4-ob9DF2LDJ860SW-Q_oafOfrxgcYOtUtKP1wh5rY5J9uheFw=w408-h272-k-no",
+   "road_name": "Kolokotroni",
+   "passPoint": {
+    "lat": 37.9773998,
+    "lng": 23.7325285
+   },
+   "distance_along_m": 286.2,
+   "side": "right",
+   "taxi_heading": 99.3,
+   "streetView": {
+    "pano_id": "ioAvIgDq5E_aBfDVzTzbwA",
+    "lat": 37.97738754927884,
+    "lng": 23.73247519623025,
+    "heading": 165.7
+   },
+   "picks": [
+    {
+     "quote": "We asked for non-alcoholic beer, he didn't have it! We asked for Coca-Cola Zero, he didn't have it! We asked for tea, he didn't know if they serve it at 8:10 PM!",
+     "hook": "Bar with a no to every order",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "For the first time I saw the Margarita cocktail in a glass that serves rakomelo!",
+     "hook": "Margarita in a rakomelo glass",
+     "funny": 4,
+     "stars": 2
+    },
+    {
+     "quote": "It only has one toilet and the sink faucet is very short",
+     "hook": "Critique of the tap's length",
+     "funny": 3,
+     "stars": 2
+    },
+    {
+     "quote": "He wants a job.",
+     "hook": "Three stars and a mystery: 'He wants a job'",
+     "funny": 3,
+     "stars": 3
+    },
+    {
+     "quote": "The accompaniment was an ouzo glass with salty sticks.",
+     "hook": "Bar snack: a shot glass of pretzel sticks",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJldoXnD69oRQR7I0-NfaEtHY",
+   "name": "McDonald's Σύνταγμα",
+   "location": {
+    "lat": 37.9758885,
+    "lng": 23.7337461
+   },
+   "category": "Fast food restaurant",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: i paid for 2 sandwiches and she gave me 1 pickle !!!",
+    "A reviewer wrote: I have been looking for a foolproof excuse to never feed my son McDonald's again, and this location delivered.",
+    "A reviewer wrote: I could clearly hear them breathe, then they just hanged up.",
+    "A reviewer wrote: A smartphone from 2010 lags less than the damn things!",
+    "A reviewer wrote: I wish I could get some wrapping paper inside."
+   ],
+   "routeProgress": 0.2428,
+   "place_id": "ChIJldoXnD69oRQR7I0-NfaEtHY",
+   "address": "Ermou 2, Athina 105 63, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDWp568KmNHenGzSWemOOGqoqTf8uETSulHCD1F6V1N0Dmj8vP6Rq3n9edNQYEKjooNj4hOWQk1Xfi4fLp2cWAjmQvDWJZyXl8y6ANCWBciOsdPzr7O3AFB6Jvm311amdmxcPs=w408-h544-k-no",
+   "road_name": "Πλατεία Συντάγματος",
+   "passPoint": {
+    "lat": 37.9757955,
+    "lng": 23.734045
+   },
+   "distance_along_m": 617.7,
+   "side": "right",
+   "taxi_heading": 201.1,
+   "streetView": {
+    "pano_id": "qlaYiSfUS_iEVAIzflicDA",
+    "lat": 37.97570200943219,
+    "lng": 23.73372189707403,
+    "heading": 5.8
+   },
+   "picks": [
+    {
+     "quote": "i paid for 2 sandwiches and she gave me 1 pickle !!!",
+     "hook": "Paid for two sandwiches, received one pickle",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "I have been looking for a foolproof excuse to never feed my son McDonald's again, and this location delivered.",
+     "hook": "Finally an excuse to ban McDonald's for the kid",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "I could clearly hear them breathe, then they just hanged up.",
+     "hook": "Phone order answered only by heavy breathing",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "A smartphone from 2010 lags less than the damn things!",
+     "hook": "Order screens slower than a 2010 phone",
+     "funny": 3,
+     "stars": 1
+    },
+    {
+     "quote": "I wish I could get some wrapping paper inside.",
+     "hook": "One star: wanted wrapping paper",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJs4fG6lO9oRQRdDmVZV9QLYk",
+   "name": "V1935 Roof Garden",
+   "location": {
+    "lat": 37.974995,
+    "lng": 23.7324513
+   },
+   "category": "Italian restaurant",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: Got our order wrong and then had the audacity to ask to leave a review so here it is.",
+    "A reviewer wrote: Roof top? Where exactly? The hotel opposite with the narrow balcony?",
+    "A reviewer wrote: The place is super touristy, with terrible fake lemon decorations. Despite being on a rooftop, there's not even a nice view",
+    "A reviewer wrote: the sauce lacked salt, on the other hand, it was served on a beautiful plate.",
+    "A reviewer wrote: The salad with parmesan had none."
+   ],
+   "routeProgress": 0.3533,
+   "place_id": "ChIJs4fG6lO9oRQRdDmVZV9QLYk",
+   "address": "Voulis 29, Athina 105 57, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIlS4IDIi-suo7XOhnsdcv2EeAd-E0w5pjPEgzVD2732irIgu_SX4inxE-iFw1cuwzSAzxcZ69x22x1WFt7rPLh4-Vl1doEv6m_eMaIMX6UnNTJeCVZ-9yhdlfA5I0MkLrL-4D=w408-h272-k-no",
+   "road_name": "Voulis",
+   "passPoint": {
+    "lat": 37.9748088,
+    "lng": 23.7323143
+   },
+   "distance_along_m": 898.8,
+   "side": "left",
+   "taxi_heading": 190.4,
+   "streetView": {
+    "pano_id": "dML_o3aFPYsUuVl0l9p1iw",
+    "lat": 37.97502489918027,
+    "lng": 23.73235643672321,
+    "heading": 111.8
+   },
+   "picks": [
+    {
+     "quote": "Got our order wrong and then had the audacity to ask to leave a review so here it is.",
+     "hook": "They asked for a review; they got one",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "Roof top? Where exactly? The hotel opposite with the narrow balcony?",
+     "hook": "Roof garden whose view is the hotel opposite",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "The place is super touristy, with terrible fake lemon decorations. Despite being on a rooftop, there's not even a nice view",
+     "hook": "Italian tourist furious about fake lemons, no view",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "the sauce lacked salt, on the other hand, it was served on a beautiful plate.",
+     "hook": "Bad pasta, but what a beautiful plate",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "The salad with parmesan had none.",
+     "hook": "Parmesan salad contained no parmesan",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJifhRwD29oRQRnKjY3wAgPgI",
+   "name": "Loser Bar",
+   "location": {
+    "lat": 37.9740893,
+    "lng": 23.7322216
+   },
+   "category": "Cocktail bar",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: Boring place with service that is sometimes present. Fits the name.",
+    "A reviewer wrote: I didn't sit down, I passed by and it didn't interest me to sit down.",
+    "A reviewer wrote: the cocktails have more ice than anything else",
+    "A reviewer wrote: I drank here the worst daiquiri of my life :(",
+    "A reviewer wrote: For the prices you expect the drink to be from a bottle."
+   ],
+   "routeProgress": 0.3815,
+   "place_id": "ChIJifhRwD29oRQRnKjY3wAgPgI",
+   "address": "Voulis 45-47, Athina 105 57, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9PnIMFSegOvpTs6cSYtyfoIUE-wlIpbOGVWcoDXSj0N7xXC9gn9EYQzoedOmAOEtH2sGiLX_N_7KwFaax2BlxEIdMjzUblxfI8ht2FIpTLYWPb0uD7QTXUkZTrYJBoRceipzk=w408-h607-k-no",
+   "road_name": "Voulis",
+   "passPoint": {
+    "lat": 37.9741748,
+    "lng": 23.7321642
+   },
+   "distance_along_m": 970.5,
+   "side": "left",
+   "taxi_heading": 190.7,
+   "streetView": {
+    "pano_id": "cCkbtDWM_PiQeaLGfOWXHg",
+    "lat": 37.97392428402875,
+    "lng": 23.7321054800021,
+    "heading": 29.0
+   },
+   "picks": [
+    {
+     "quote": "Boring place with service that is sometimes present. Fits the name.",
+     "hook": "Loser Bar lives up to its name",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "I didn't sit down, I passed by and it didn't interest me to sit down.",
+     "hook": "Two stars from a man who just walked past",
+     "funny": 5,
+     "stars": 2
+    },
+    {
+     "quote": "the cocktails have more ice than anything else",
+     "hook": "Cocktail or iceberg",
+     "funny": 3,
+     "stars": 3
+    },
+    {
+     "quote": "I drank here the worst daiquiri of my life :(",
+     "hook": "Worst daiquiri of a lifetime, sad face included",
+     "funny": 3,
+     "stars": 3
+    },
+    {
+     "quote": "For the prices you expect the drink to be from a bottle.",
+     "hook": "At these prices, hoped the drink came from a bottle",
+     "funny": 3,
+     "stars": 2
+    }
+   ]
+  },
+  {
+   "id": "ChIJgb5S_hW9oRQRtiJDqDfjlSc",
+   "name": "St. Paul's Anglican Church",
+   "location": {
+    "lat": 37.9723248,
+    "lng": 23.7336815
+   },
+   "category": "Anglican church",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: the church organ is out of tune (below 434 A), a torture for anyone who participates in it!! They will tune it in September though!!!!!",
+    "A reviewer wrote: When you decide to have a theatrical performance in the winter, you also take care of the heating. We thawed out.",
+    "A reviewer wrote: I didn't like the temple of heretics.",
+    "A reviewer wrote: Since when do concerts take place in a place like this??",
+    "A reviewer wrote: old"
+   ],
+   "routeProgress": 0.5008,
+   "place_id": "ChIJgb5S_hW9oRQRtiJDqDfjlSc",
+   "address": "Filellinon 27, Athina 105 57, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfO4v1in7YJ7rB3QX4IXTnLaxyjj7uT7_q3ydnEsYawGV7VKrj-iCM_zWFmQVOJmu_HZqomhYxGeZv61ArYUq3VOwMlkrZCwGAyR3TV0iksKVxVczE_2MsX6nSzKU8NhHgQcUQn2lvspPDt=w408-h407-k-no",
+   "road_name": "Filellinon",
+   "passPoint": {
+    "lat": 37.9722051,
+    "lng": 23.7335235
+   },
+   "distance_along_m": 1274.0,
+   "side": "left",
+   "taxi_heading": 136.0,
+   "streetView": {
+    "pano_id": "mKtY2oaLgcyvF8QsE1ZCaw",
+    "lat": 37.97223583912982,
+    "lng": 23.73346540252786,
+    "heading": 62.4
+   },
+   "picks": [
+    {
+     "quote": "the church organ is out of tune (below 434 A), a torture for anyone who participates in it!! They will tune it in September though!!!!!",
+     "hook": "Organ flat below 434 Hz; tuning scheduled for September",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "When you decide to have a theatrical performance in the winter, you also take care of the heating. We thawed out.",
+     "hook": "Audience needed thawing after the play",
+     "funny": 4,
+     "stars": 3
+    },
+    {
+     "quote": "I didn't like the temple of heretics.",
+     "hook": "One star for the temple of heretics",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "Since when do concerts take place in a place like this??",
+     "hook": "Scandalised by music in a church",
+     "funny": 3,
+     "stars": 1
+    },
+    {
+     "quote": "old",
+     "hook": "Review of a 19th-century church: old",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "origin_name": "SuiHub Athens (Agiou Markou 22)",
+  "destination_name": "acropolis",
+  "length_m": 2543.7,
+  "direct_shortest_m": 2299.5,
+  "detour_factor": 1.11,
+  "oneway_respected": true,
+  "oneway_note": "OSM `oneway` tags respected. Turn restrictions, access times and current traffic rules are NOT modelled: plausible, not guaranteed legal to drive.",
+  "destination_note": "Destination coordinate is APPROXIMATE: written from memory, not looked up. The drive ends at the nearest drivable OSM node to it.",
+  "start_snap_m": 98.6,
+  "end_snap_m": 203.0,
+  "end_road": "Erechtheiou",
+  "streets": [
+   "Kolokotroni",
+   "Stadiou",
+   "Πλατεία Συντάγματος",
+   "Mitropoleos",
+   "Voulis",
+   "Navarchou Nikodimou",
+   "Νίκης",
+   "Filellinon",
+   "Vasilissis Amalias",
+   "Andrea Syngrou",
+   "Χατζηχρήστου",
+   "Rovertou Gkalli",
+   "Parthenonos",
+   "Kallisperi",
+   "Erechtheiou"
+  ],
+  "u_turns": 0,
+  "repeated_road_m": 0.0,
+  "geometry_note": "Every OSM node on the path, [lat,lng] objects; segments longer than 50 m are subdivided.",
+  "credits": "Road data © OpenStreetMap contributors (ODbL)",
+  "reviews_note": "Reviews are individual customers' claims, not verified facts. Attribute them ('one reviewer says...').",
+  "generator": "scraper/build_route.py"
+ }
+}

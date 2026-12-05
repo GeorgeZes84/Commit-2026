@@ -9,11 +9,18 @@ const byDistance = (a, b) => (a.distance_m ?? Infinity) - (b.distance_m ?? Infin
 const byRoute = (a, b) => (a.routeProgress ?? Infinity) - (b.routeProgress ?? Infinity);
 const hasComments = (p) => (p.picks?.length ?? 0) + (p.reviews?.length ?? 0) > 0;
 
+// A route JSON ({ pois: [...] }) as a ride: POIs in driving order. Returns { places, destination, isRoute: true }.
+export function rideFromRoute(json, { first, requireComments = true } = {}) {
+  const places = [...(Array.isArray(json?.pois) ? json.pois : [])]
+    .sort(byRoute)
+    .filter((p) => p && p.name && (!requireComments || hasComments(p)))
+    .slice(0, first ?? Infinity);
+  return { places, destination: json?.meta?.destination_name ?? json?.destination?.name ?? null, isRoute: true };
+}
+
 // Returns { places, destination, isRoute }.
 export function loadRide(source, { first, requireComments = true } = {}) {
   let places;
-  let destination = null;
-  let isRoute = false;
   if (statSync(source).isDirectory()) {
     places = readdirSync(source)
       .filter((f) => f.endsWith(".json"))
@@ -21,17 +28,13 @@ export function loadRide(source, { first, requireComments = true } = {}) {
       .sort(byDistance);
   } else {
     const json = JSON.parse(readFileSync(source, "utf8"));
-    if (Array.isArray(json?.pois)) {
-      isRoute = true;
-      places = [...json.pois].sort(byRoute);
-      destination = json.meta?.destination_name ?? json.destination?.name ?? null;
-    } else {
+    if (Array.isArray(json?.pois)) return rideFromRoute(json, { first, requireComments });
+    else {
       places = (Array.isArray(json) ? json : json.places ?? []).sort(byDistance);
     }
   }
-  const limit = first ?? (isRoute ? Infinity : 3); // a route: every stop; a place list: the first 3
-  places = places.filter((p) => p && p.name && (!requireComments || hasComments(p))).slice(0, limit);
-  return { places, destination, isRoute };
+  places = places.filter((p) => p && p.name && (!requireComments || hasComments(p))).slice(0, first ?? 3); // a place list: the first 3
+  return { places, destination: null, isRoute: false };
 }
 
 export function loadPlaces(source, options) {

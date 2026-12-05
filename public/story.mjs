@@ -14,7 +14,7 @@ export function createStory({fetchJson,speak,onEnd=()=>{},onPause=()=>{},pauseMs
  const turn=async line=>{await say(line);if((line?.kind==="poi"||line?.kind==="intro")&&!pendingAsk)await pause();};
  const step=()=>run(async()=>{if(stopped||pendingAsk)return;if(done){stopped=true;return onEnd();}const r=await fetchJson("/api/driver/rides/"+rideId+"/next",{state});state=r.state??state;done=r.done;if(!r.line){stopped=true;return onEnd();}await turn(r.line);if(!pendingAsk)step();});
  return{
-  async start(){const r=await fetchJson("/api/driver/rides",{});rideId=r.rideId;state=r.state??null;done=r.done;run(async()=>{await turn(r.line);if(!pendingAsk)step();});return r;},
+  async start(body){const r=await fetchJson("/api/driver/rides",body??{});rideId=r.rideId;state=r.state??null;done=r.done;run(async()=>{await turn(r.line);if(!pendingAsk)step();});return r;},
   ask(text){pendingAsk++;wake?.();return run(async()=>{try{const r=await fetchJson("/api/driver/rides/"+rideId+"/ask",{text,state});state=r.state??state;await say(r.line);}finally{pendingAsk--;}if(!pendingAsk)step();});},
   get rideId(){return rideId;},get state(){return state;},get done(){return done;},skip(){wake?.();},get waiting(){return wake!=null;},stop(){stopped=true;wake?.();}
  };

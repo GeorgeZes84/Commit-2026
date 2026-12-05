@@ -23,11 +23,20 @@ const LINES = {
   arrival: [
     "Σύνταγμα, αρχηγέ! Η γραφική διαδρομή είναι δώρο, η κούρσα όχι. Πέντε αστέρια, παρακαλώ. Καλό βράδυ, φτάσατε!",
     "Ορίστε, στο Σύνταγμα, λεβέντη. Έχεις ψιλά; Γιατί ρέστα δεν έχω. Καλό βράδυ, φτάσατε!"
+  ],
+  arrivalCustom: [
+    "«{destination}», αρχηγέ! Η γραφική διαδρομή είναι δώρο, η κούρσα όχι. Πέντε αστέρια, παρακαλώ. Καλό βράδυ, φτάσατε!",
+    "Ορίστε, φτάσαμε στο «{destination}», λεβέντη. Έχεις ψιλά; Γιατί ρέστα δεν έχω. Καλό βράδυ, φτάσατε!"
   ]
 };
 
-export function fallbackText(kind, { placeName, seed = 0 } = {}) {
-  const pool = kind === "poi" && placeName ? LINES.poiWithPlace : LINES[kind] ?? ["Φίλε μου, συνεχίζουμε."];
+// customDestination: the ride goes to a passenger's own destination (named in the line), not the built-in Syntagma route.
+const DEFAULT_DESTINATION = "Προορισμός"; // a custom ride whose destination has no name
+
+export function fallbackText(kind, { placeName, seed = 0, destination = null, customDestination = false } = {}) {
+  const custom = kind === "arrival" && customDestination === true;
+  const pool = custom ? LINES.arrivalCustom : kind === "poi" && placeName ? LINES.poiWithPlace : LINES[kind] ?? ["Φίλε μου, συνεχίζουμε."];
   const line = pool[Math.abs(seed) % pool.length];
-  return line.replace("{place}", String(placeName ?? "").slice(0, 60));
+  const dest = String(destination ?? "").trim().slice(0, 60) || DEFAULT_DESTINATION;
+  return line.replace("{place}", () => String(placeName ?? "").slice(0, 60)).replace("{destination}", () => dest);
 }

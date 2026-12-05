@@ -187,6 +187,10 @@ The road data is cached in `data/osm/roads_1700m.json` (all `highway=*` ways wit
 the build still runs: the fields are null and the drivable file is empty.
 Road data © OpenStreetMap contributors, available under the Open Database License (ODbL).
 
+`data/osm/roads_1700m.json` and `data/places_ready.json` are also read at runtime by `src/route/builder.mjs`, which builds routes to custom destinations. Both are bundled into the Vercel function through `includeFiles` in `vercel.json` (`data/routes/**`, `data/osm/roads_1700m.json`, `data/places_ready.json`), so renaming or moving them breaks custom destinations in production.
+
+The committed `data/routes/suihub_to_parliament.json` was built from an older `places_ready.json` (commit 00fb5d6) and differs from what the builder produces today (7 of 10 stops in common). It is intentionally not regenerated.
+
 ## Demo set: `places_ready.json` (use this file for the demo)
 
 Written by `python3 scraper/build_app_data.py`. Same place structure as `app_places.json`, but only

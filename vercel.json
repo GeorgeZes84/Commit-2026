@@ -11,7 +11,7 @@
   "functions": {
     "api/index.mjs": {
       "maxDuration": 60,
-      "includeFiles": "data/routes/**"
+      "includeFiles": "{data/routes/**,data/osm/roads_1700m.json,data/places_ready.json}"
     }
   }
 }

@@ -18,7 +18,7 @@ const MAX_SAID_CHARS = 80; // start of each stop line, so the next stops do not 
 export const endsWithQuestion = (text) => /[;\u037E?][»"'”’)]*\s*$/.test(String(text ?? ""));
 
 // stops: how many of the places to stop and talk at (the plan picks the funniest); default all.
-export function createRideSession({ agent, places: allPlaces = [], destination = null, state = null, stops = null }) {
+export function createRideSession({ agent, places: allPlaces = [], destination = null, state = null, stops = null, customDestination = false }) {
   // Ride steps: intro, one per planned place, arrival. step = index of the last step spoken (-1 = not started).
   let places = allPlaces;
   let steps = [];
@@ -112,6 +112,7 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
       comments: s.kind === "poi" ? commentsOf(s.place) : [],
       focusCommentId: s.kind === "poi" ? planFor(i)?.commentId ?? null : null,
       destination,
+      customDestination,
       story: storyContext(i, {
         ...(interrupted && s.kind !== "intro" ? { resumeAfterInterruption: true } : {}),
         ...(s.kind === "poi" ? { askPassenger: !lastBeatAsked } : {})
@@ -158,6 +159,7 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
         place,
         comments: commentsOf(place),
         destination,
+        customDestination,
         story: storyContext(Math.max(step, 0)),
         rideMemory: rideMemory(),
         recent: recent(),

@@ -6,9 +6,12 @@ import {config,makeRoute,driverLine,speech,driverAgent} from "./src/providers.mj
 import {createDriverApi} from "./src/driver/http.mjs";
 import {claimSession,isKnownSession,joinAssets} from "./src/sessions.mjs";
 import {createTranslator} from "./src/translate.mjs";
+import {createGeocoder,geocodeErrorResponse} from "./src/geocode.mjs";
+import {destinationErrorBody,zoneInfoOrNull} from "./src/destination.mjs";
 
 const driverApi=createDriverApi({agent:driverAgent,speech});
 const translate=createTranslator();
+const geocode=createGeocoder();
 const rooms=new Map(), audio=new Map();
 const token=()=>randomBytes(24).toString("hex");
 const fail=(message,status=400)=>Object.assign(Error(message),{status});
@@ -30,12 +33,18 @@ function pump(r){
  driverLine(p.kind,r).then(result=>r.resolve(p.id,result.text,result.source,Date.now())).catch(()=>r.resolve(p.id,"Φίλε μου, συνεχίζουμε.","mock-fallback",Date.now()));
 }
 const timer=setInterval(()=>{const now=Date.now();for(const [id,r] of rooms){if(now-r.created>7200000||(r.phase==="done"&&now-r.touched>120000)){rooms.delete(id);for(const k of audio.keys())if(k.startsWith(id+":"))audio.delete(k);}else pump(r);}for(const [k,v] of rate)if(now>v.until)rate.delete(k);},200);timer.unref();
-const staticFiles={"/img/booking.jpg":["img/booking.jpg","image/jpeg"],"/img/home-taxi.jpg":["img/home-taxi.jpg","image/jpeg"],"/img/ride.jpg":["img/ride.jpg","image/jpeg"],"/img/athens-map.webp":["img/athens-map.webp","image/webp"],"/kostas.mjs":["kostas.mjs","text/javascript"],"/kostas.jpg":["kostas.jpg","image/jpeg"],"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/fare.mjs":["fare.mjs","text/javascript; charset=utf-8"],"/story.mjs":["story.mjs","text/javascript; charset=utf-8"],"/subtitles.mjs":["subtitles.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"],"/img/hero.jpg":["img/hero.jpg","image/jpeg"],"/img/driver.jpg":["img/driver.jpg","image/jpeg"],"/img/taxi.svg":["img/taxi.svg","image/svg+xml"],"/img/site-qr.svg":["img/site-qr.svg","image/svg+xml"],"/driver-cam.mjs":["driver-cam.mjs","text/javascript; charset=utf-8"],"/video/kostas-ride.mp4":["video/kostas-ride.mp4","video/mp4"],"/img/driver-mask.png":["img/driver-mask.png","image/png"]};
+const staticFiles={"/img/booking.jpg":["img/booking.jpg","image/jpeg"],"/img/home-taxi.jpg":["img/home-taxi.jpg","image/jpeg"],"/img/ride.jpg":["img/ride.jpg","image/jpeg"],"/img/athens-map.webp":["img/athens-map.webp","image/webp"],"/kostas.mjs":["kostas.mjs","text/javascript"],"/kostas.jpg":["kostas.jpg","image/jpeg"],"/":["index.html","text/html; charset=utf-8"],"/app.js":["app.js","text/javascript; charset=utf-8"],"/room.mjs":["room.mjs","text/javascript; charset=utf-8"],"/fare.mjs":["fare.mjs","text/javascript; charset=utf-8"],"/story.mjs":["story.mjs","text/javascript; charset=utf-8"],"/demo.mjs":["demo.mjs","text/javascript; charset=utf-8"],"/subtitles.mjs":["subtitles.mjs","text/javascript; charset=utf-8"],"/style.css":["style.css","text/css; charset=utf-8"],"/img/hero.jpg":["img/hero.jpg","image/jpeg"],"/img/driver.jpg":["img/driver.jpg","image/jpeg"],"/img/taxi.svg":["img/taxi.svg","image/svg+xml"],"/img/site-qr.svg":["img/site-qr.svg","image/svg+xml"],"/driver-cam.mjs":["driver-cam.mjs","text/javascript; charset=utf-8"],"/video/kostas-ride.mp4":["video/kostas-ride.mp4","video/mp4"],"/img/driver-mask.png":["img/driver-mask.png","image/png"]};
 const server=http.createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,"http://localhost"),p=url.pathname,m=req.method;
   if(m==="GET"&&staticFiles[p]){const [file,mime]=staticFiles[p];const data=await readFile(new URL("./public/"+file,import.meta.url));const range=/^bytes=(\d*)-(\d*)$/.exec(req.headers.range||"");if(range&&mime.startsWith("video/")){const start=range[1]?Number(range[1]):Math.max(0,data.length-Number(range[2])),end=range[1]&&range[2]?Math.min(Number(range[2]),data.length-1):data.length-1;if(start>end||start>=data.length){res.writeHead(416,{"Content-Range":"bytes */"+data.length});return res.end();}res.writeHead(206,{"Content-Type":mime,"Content-Range":"bytes "+start+"-"+end+"/"+data.length,"Accept-Ranges":"bytes","Content-Length":end-start+1,"X-Content-Type-Options":"nosniff","Cache-Control":"no-cache"});return res.end(data.subarray(start,end+1));}res.writeHead(200,{"Content-Type":mime,"X-Content-Type-Options":"nosniff","Cache-Control":"no-cache"});return res.end(data);}
-  if(m==="GET"&&p==="/api/config")return send(res,200,{...config(),sharedStorage:true,soloVoice:false,sessionCount:20});
+  if(m==="GET"&&p==="/api/config"){const zone=await zoneInfoOrNull();return send(res,200,{...config(),...(zone?{zone}:{}),sharedStorage:true,soloVoice:false,sessionCount:20});}
+  if(m==="GET"&&p==="/api/geocode"){
+   // Address search inside the zone. Open to passengers, so no host code; rate-limited.
+   try{limit(req,"geocode",30,60000);}catch(e){if(e.status===429)return send(res,429,{error:"rate_limited",message:"Πάρα πολλά αιτήματα· δοκίμασε ξανά σε λίγο."});throw e;}
+   try{return send(res,200,{results:await geocode(url.searchParams.get("q"))});}
+   catch(e){const g=geocodeErrorResponse(e);return send(res,g.status,g.body);}
+  }
   if(m==="POST"&&p==="/api/translate"){
    // English subtitles for the Greek captions (public/subtitles.mjs). Passengers call it too, so no host code; rate-limited.
    limit(req,"translate",60,60000);
@@ -50,8 +59,8 @@ const server=http.createServer(async(req,res)=>{
    const name=normalized(input.name,30)||"Οικοδεσπότης";
    creating++;
    try{
+    const route=await makeRoute(input.destination!=null?(typeof input.destination==="object"?input.destination:null):(typeof input.destinationId==="string"?input.destinationId:null));
     const session=claimSession(activeCodes());
-    const route=await makeRoute(input.destinationId);
     const member=token();
     const r=new Room(session.code,member,route);
     r.addPlayer(member,name);
@@ -81,6 +90,6 @@ const server=http.createServer(async(req,res)=>{
   if(action==="ack"&&m==="POST"){const input=await body(req);r.ack(input.lineId,Date.now());pump(r);return send(res,200,r.view(true));}
   if(action==="audio"&&m==="GET"){const line=r.line;if(!line||String(line.id)!==url.searchParams.get("line"))throw fail("Line expired",404);const timed=url.searchParams.get("timing")==="1";const key=r.code+":"+line.id+":"+timed;if(!audio.has(key))audio.set(key,speech(line,timed));const clip=await audio.get(key);if(!clip){res.writeHead(204,{"Cache-Control":"no-store"});return res.end();}if(timed){res.writeHead(200,{"Content-Type":"application/json","Cache-Control":"no-store"});return res.end(JSON.stringify(clip));}res.writeHead(200,{"Content-Type":"audio/mpeg","Cache-Control":"no-store"});return res.end(clip);}
   throw fail("Method not allowed",405);
- }catch(e){if(!res.headersSent)send(res,e.status||400,{error:e.status?e.message:(e.message?.startsWith("fetch")?"Provider unavailable":String(e.message||"Request failed").slice(0,200))});else res.end();}
+ }catch(e){const dest=destinationErrorBody(e);if(!res.headersSent)send(res,dest?400:e.status||400,dest||{error:e.status?e.message:(e.message?.startsWith("fetch")?"Provider unavailable":String(e.message||"Request failed").slice(0,200))});else res.end();}
 });
 server.listen(Number(process.env.PORT)||3000,"0.0.0.0",()=>console.log("AUA ready on port "+(process.env.PORT||3000)));

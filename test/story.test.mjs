@@ -36,3 +36,13 @@ test("waiting for the passenger has no time limit; skip() continues without an a
  await s.start();await finished;
  assert.deepEqual(spoken,["intro","l1","l2"]);
 });
+
+test("start(body) posts the body to /api/driver/rides, and no body posts {}",async()=>{
+ const sent=[];
+ const fetchJson=async(path,data)=>{sent.push([path,data]);return{rideId:"r",line:null,done:true};};
+ const dest={destination:{lat:37.975,lng:23.734,name:"Ερμού 20"}};
+ await createStory({fetchJson,speak:async()=>{}}).start(dest);
+ await createStory({fetchJson,speak:async()=>{}}).start();
+ assert.deepEqual(sent[0],["/api/driver/rides",dest]);
+ assert.deepEqual(sent[1],["/api/driver/rides",{}]);
+});

@@ -6,16 +6,28 @@ import {createDriverApi} from "../src/driver/http.mjs";
 import {MAX_STOP_CHARS} from "../src/driver/persona.mjs";
 import {claimSession,isKnownSession,joinAssets,listSessions} from "../src/sessions.mjs";
 import {createTranslator} from "../src/translate.mjs";
+import {createGeocoder,geocodeErrorResponse} from "../src/geocode.mjs";
+import {DestinationError,destinationErrorBody,zoneInfoOrNull} from "../src/destination.mjs";
 
 const fail=(msg,status=400)=>Object.assign(Error(msg),{status});
 const token=()=>randomBytes(24).toString("hex");
 const translate=createTranslator();
+const geocode=createGeocoder();
 // Story-ride driver API (docs/DRIVER_API.md). Serverless: rides travel as a signed `state`, not in memory.
 const driverApi=createDriverApi({agent:driverAgent,speech,memory:false});
 const shared=()=>Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 const soloVoice=()=>!shared()&&Boolean(process.env.ELEVENLABS_API_KEY&&process.env.ELEVENLABS_DRIVER_VOICE_ID&&process.env.HOST_ACCESS_CODE);
 const soloReply=()=>!shared()&&Boolean(process.env.OPENAI_API_KEY&&process.env.HOST_ACCESS_CODE);
 const hostCodeOk=v=>{const a=Buffer.from(String(v??"")),b=Buffer.from(process.env.HOST_ACCESS_CODE||"");return b.length>0&&a.length===b.length&&timingSafeEqual(a,b);};
+// Best-effort per-instance limiter for /api/geocode (serverless instances do not share it): 30 requests / 60 s per IP.
+const geoHits=new Map();
+function geocodeAllowed(req){
+  const now=Date.now(),ip=String(req.headers["x-forwarded-for"]||"").split(",")[0].trim()||req.socket?.remoteAddress||"unknown";
+  for(const [k,v] of geoHits)if(now>v.until)geoHits.delete(k);
+  const rec=geoHits.get(ip);
+  if(!rec){if(geoHits.size>=1000)geoHits.delete(geoHits.keys().next().value);geoHits.set(ip,{n:1,until:now+60000});return true;}
+  return ++rec.n<=30;
+}
 const pathname=code=>"aua/rooms/"+code+".json";
 const serialize=r=>JSON.stringify({...r,players:[...r.players]});
 const load=async code=>{const x=await get(pathname(code),{access:"private",useCache:false});if(!x||!x.stream)throw fail("Το δωμάτιο δεν βρέθηκε",404);const data=JSON.parse(await new Response(x.stream).text());if(Date.now()-data.created>7200000)throw fail("Το δωμάτιο έληξε",404);const r=Object.assign(new Room(data.code,data.hostToken,data.route,data.created),data,{players:new Map(data.players)});return {r,etag:x.blob.etag};};
@@ -46,13 +58,14 @@ if(p==="driver"||p.startsWith("driver/")){
  const readBody=()=>{try{return typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};}catch{throw fail("Invalid JSON");}};
  if(await driverApi.handle(req,res,{url:new URL("/api/"+p,"https://localhost"),send,readBody}))return;
 }
-if(p==="config"&&m==="GET"){const c=config();return send(res,200,{...c,sharedStorage:shared(),soloVoice:soloVoice(),soloReply:soloReply(),sessionCount:listSessions().length,hostCodeRequired:shared()&&(c.hostCodeRequired||c.llmConfigured||c.ttsConfigured)});}
+if(p==="config"&&m==="GET"){const c=config();const zone=await zoneInfoOrNull();return send(res,200,{...c,...(zone?{zone}:{}),sharedStorage:shared(),soloVoice:soloVoice(),soloReply:soloReply(),sessionCount:listSessions().length,hostCodeRequired:shared()&&(c.hostCodeRequired||c.llmConfigured||c.ttsConfigured)});}
 if(p==="reply"&&m==="POST"){
  if(!soloReply())throw fail("Οι δυναμικές απαντήσεις δεν είναι διαθέσιμες",503);
  const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
  if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);
  if(input.check===true)return send(res,200,{ok:true});
  const question=value(input.question,180);
+ if(input.destination!=null)throw new DestinationError("invalid_destination");
  const destination=config().destinations.find(d=>d.id===input.destinationId);
  if(!question||!destination)throw fail("Χρειάζεται ερώτηση και προορισμός");
  const recent=Array.isArray(input.recent)?input.recent.slice(-4).map(entry=>({kind:value(entry?.kind,12),text:value(entry?.text,320)})):[];
@@ -62,6 +75,7 @@ if(p==="reply"&&m==="POST"){
 }
 if(p==="route"&&m==="GET"){
  // Real route (Supabase, else built-in) for the single-user ride, so its stops and reviews reach the browser.
+ if((u.searchParams.get("lat")??req.query?.lat)!=null||(u.searchParams.get("lng")??req.query?.lng)!=null)throw new DestinationError("invalid_destination");
  return send(res,200,await makeRoute(u.searchParams.get("destinationId")||req.query?.destinationId));
 }
 if(p==="line"&&m==="POST"){
@@ -71,7 +85,8 @@ if(p==="line"&&m==="POST"){
  if(!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);
  const kind=["intro","poi","arrival"].includes(input.kind)?input.kind:null;
  if(!kind)throw fail("Άγνωστο είδος ατάκας");
- const route=await makeRoute(input.destinationId);
+ if(input.destination!=null)throw new DestinationError("invalid_destination");
+ const route=await makeRoute(typeof input.destinationId==="string"?input.destinationId:null);
  const index=Math.max(0,Math.min(route.pois.length-1,Number.parseInt(input.index,10)||0));
  const recent=Array.isArray(input.recent)?input.recent.slice(-4).map(entry=>({kind:value(entry?.kind,12),text:value(entry?.text,320)})):[];
  return send(res,200,await driverLine(kind,{route,index,previous:recent,selected:null}));
@@ -85,14 +100,20 @@ if(p==="translate"&&m==="POST"){
  if(!out.body)return res.status(out.status).end();
  return send(res,out.status,out.body);
 }
+if(p==="geocode"&&m==="GET"){
+ // Address search inside the zone. Stateless and open to passengers, so no host code.
+ if(!geocodeAllowed(req))return send(res,429,{error:"rate_limited",message:"Πάρα πολλά αιτήματα· δοκίμασε ξανά σε λίγο."});
+ try{return send(res,200,{results:await geocode(u.searchParams.get("q")??req.query?.q)});}
+ catch(e){const g=geocodeErrorResponse(e);return send(res,g.status,g.body);}
+}
 if(!shared())throw fail("Ρύθμισε BLOB_READ_WRITE_TOKEN για κοινόχρηστα δωμάτια. Η λειτουργία για έναν χρήστη καταργήθηκε.",503);
 const input=typeof req.body==="string"?JSON.parse(req.body||"{}"):req.body||{};
 if(p==="rooms"&&m==="POST"){
 const c=config();if((c.llmConfigured||c.ttsConfigured)&&!process.env.HOST_ACCESS_CODE)throw fail("Όρισε κωδικός οικοδεσπότη πριν ενεργοποιήσεις τις πληρωμένες υπηρεσίες",503);
 if(process.env.HOST_ACCESS_CODE&&!hostCodeOk(input.accessCode))throw fail("Λάθος κωδικός οικοδεσπότη",403);
 const name=value(input.name,30)||"Οικοδεσπότης";
+const route=await makeRoute(input.destination!=null?(typeof input.destination==="object"?input.destination:null):(typeof input.destinationId==="string"?input.destinationId:null));
 const session=claimSession(await occupiedCodes());
-const route=await makeRoute(input.destinationId);
 const member=token();
 const r=new Room(session.code,member,route);
 r.addPlayer(member,name);
@@ -110,4 +131,4 @@ const pending=advance(r);
 if(pending&&r.inflight!==pending.id){r.inflight=pending.id;r.generationStarted=Date.now();return {generate:pending,context:r};}if(pending&&Date.now()-r.generationStarted>15000){r.resolve(pending.id,"Φίλε μου, συνεχίζουμε.","mock-fallback",Date.now());}return {state:r.view(true)};});
 if(result.generate){const p=result.generate;const line=await driverLine(p.kind,result.context);const view=await mutate(code,r=>{r.resolve(p.id,line.text,line.source,Date.now());return r.view(true);});return send(res,200,view);}
 return send(res,action==="join"?201:200,result.state&&!result.playerToken?result.state:result);
-}catch(e){return send(res,e.status||500,{error:e.status?e.message:"Το αίτημα απέτυχε. Έλεγξε την αποθήκευση και τις ρυθμίσεις του project."});}}
+}catch(e){const body=destinationErrorBody(e);if(body)return send(res,400,body);return send(res,e.status||500,{error:e.status?e.message:"Το αίτημα απέτυχε. Έλεγξε την αποθήκευση και τις ρυθμίσεις του project."});}}

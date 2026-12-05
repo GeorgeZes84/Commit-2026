@@ -1,19 +1,21 @@
 import { animate, rest } from "./kostas.mjs";
 import { talk, hush } from "./driver-cam.mjs";
 import { createStory } from "./story.mjs";
-import { buildFare, euros, cardExcuses } from "./fare.mjs";
-let story=null,storyProgress=0,storyEnded=false,taxiAnim=0,chatTimer=0;
+import { buildFare, euros, cardExcuses, zoneFrom, IMAGE_BOUNDS, inZone, distanceM, zoneBBox, circleRing, makeProjection, rideBounds, destinationPayload, destinationError, DEFAULT_DESTINATION_NAME, round5 } from "./fare.mjs";
+let customDest=null,zone=zoneFrom(null),picked=null,nameAuto=true,pmap=null,pmarker=null,porigin=null,pickProj=null,pickerTried=false,submitting=false,mapTried=false,story=null,storyProgress=0,storyEnded=false,taxiAnim=0,chatTimer=0;
+const MAP_LOCALE={"ScrollZoomBlocker.CtrlMessage":"Ctrl + κύλιση για ζουμ στον χάρτη","ScrollZoomBlocker.CmdMessage":"⌘ + κύλιση για ζουμ στον χάρτη","TouchPanBlocker.Message":"Μετακίνησε τον χάρτη με δύο δάχτυλα"};
 const $=id=>document.getElementById(id);
 let soloCode="",askShownFor=0,fareShown=false,storyAnswers=0,excuse=0;const answered=new Set();
-let cfg,mode="home",code="",auth="",state=null,joinUrl="",qrData="",polling=false,activeLine=null,playedId=0,sound=null,speechTimeout=null,map=null,mapRoute=null,marker=null,scanStream=null,scanTimer=0,jsqrLoader=null;
-const show=screen=>{mode=screen;for(const x of ["home","join","host","passenger"])$(x).hidden=x!==screen;};
+let cfg,mode="home",code="",auth="",state=null,joinUrl="",qrData="",polling=false,activeLine=null,playedId=0,sound=null,speechTimeout=null,map=null,mapRoute=null,mapXY=null,marker=null,scanStream=null,scanTimer=0,jsqrLoader=null;
+const show=screen=>{mode=screen;for(const x of ["home","join","host","passenger"])$(x).hidden=x!==screen;if(screen!=="home")dropPicker();else if($("destination").value==="custom")initPickerMap();};
 const error=e=>{$("error").textContent=e?.message||String(e||"");};
+const apiError=j=>Object.assign(Error(j.message||j.error||"Το αίτημα απέτυχε"),{code:j.error});
 const api=async(path,{method="GET",data,authenticated=true}={})=>{
  if(cfg?.sharedStorage===false && path.startsWith("/api/rooms")){
    const {demoApi}=await import("./demo.mjs");
    return demoApi(path,data,cfg.soloReply && soloCode ? soloCode : null);
  }
- const headers={};if(data!==undefined)headers["Content-Type"]="application/json";if(authenticated&&auth)headers.Authorization="Bearer "+auth;const r=await fetch(path,{method,headers,body:data===undefined?undefined:JSON.stringify(data),cache:"no-store"});const j=await r.json().catch(()=>({}));if(!r.ok)throw Error(j.error||"Το αίτημα απέτυχε");return j;};
+ const headers={};if(data!==undefined)headers["Content-Type"]="application/json";if(authenticated&&auth)headers.Authorization="Bearer "+auth;const r=await fetch(path,{method,headers,body:data===undefined?undefined:JSON.stringify(data),cache:"no-store"});const j=await r.json().catch(()=>({}));if(!r.ok)throw apiError(j);return j;};
 const endpoint=action=>"/api/rooms/"+code+"/"+action;
 const busy=(form,on)=>{for(const el of form.querySelectorAll("button,input,select,textarea"))el.disabled=on;};
 const parseJoinCode=raw=>{const text=String(raw||"").trim();try{const u=new URL(text);const join=u.searchParams.get("join");if(join)return join.toUpperCase().replace(/[^A-Z]/g,"").slice(0,4);}catch{/* plain code or relative */}const m=text.toUpperCase().match(/(?:JOIN[=/]|CODE[=/])?([A-Z]{4})\b/);return m?m[1]:"";};
@@ -30,7 +32,7 @@ async function init(){try{cfg=await api("/api/config",{authenticated:false});$("
  $("accessLabel").firstChild.textContent="Κωδικός οικοδεσπότη (για ιστορία και φωνή του οδηγού)";
  $("joinInstead").hidden=true;$("scanQr").hidden=true;
  }
- for(const d of cfg.destinations){const opt=document.createElement("option");opt.value=d.id;opt.textContent=d.name;$("destination").append(opt);}const join=new URLSearchParams(location.search).get("join");if(join && cfg.sharedStorage!==false){$("code").value=join.toUpperCase();show("join");}else show("home");}catch(e){error(e);}}
+ for(const d of cfg.destinations){const opt=document.createElement("option");opt.value=d.id;opt.textContent=d.name;$("destination").append(opt);}setupPicker();const join=new URLSearchParams(location.search).get("join");if(join && cfg.sharedStorage!==false){$("code").value=join.toUpperCase();show("join");}else show("home");}catch(e){error(e);}}
 $("joinInstead").onclick=()=>show("join");$("backHome").onclick=()=>show("home");
 $("scanQr").onclick=()=>startScanner();$("scanFromJoin").onclick=()=>startScanner();
 $("closeScanner").onclick=()=>{stopScanner();$("scanner").close();};
@@ -38,13 +40,14 @@ $("scanner").addEventListener("close",stopScanner);
 $("scanFile").onchange=async e=>{const file=e.target.files?.[0];e.target.value="";if(!file)return;$("scanStatus").textContent="Διαβάζουμε τη φωτογραφία…";try{const bmp=await createImageBitmap(file);if(!(await decodeFrame(bmp))){$("scanStatus").textContent="Δεν βρέθηκε QR. Δοκίμασε άλλη φωτογραφία ή γράψε τον κωδικό.";}bmp.close?.();}catch{$("scanStatus").textContent="Αποτυχία ανάγνωσης εικόνας.";} };
 $("showQr").onclick=()=>openQrDialog();
 $("closeQr").onclick=()=>$("qrDialog").close();
-$("create").onsubmit=async e=>{e.preventDefault();const form=e.currentTarget;busy(form,true);error("");try{
+$("create").onsubmit=async e=>{e.preventDefault();const form=e.currentTarget;busy(form,true);submitting=true;error("");$("destStatus").classList.remove("warning");try{
+ customDest=null;if($("destination").value==="custom"){if(!picked)throw Error("Διάλεξε σημείο στον χάρτη ή ψάξε διεύθυνση.");const dp=destinationPayload({...picked,name:$("destName").value});if(!inZone(round5([dp.lng,dp.lat]),zone))throw Object.assign(Error(destinationError("out_of_zone",zone)),{code:"out_of_zone"});customDest=dp;}
  if(cfg.sharedStorage===false){
    soloCode=$("accessCode").value;
    if(soloCode && (cfg.soloReply||cfg.soloVoice))
      await api(cfg.soloReply?"/api/reply":"/api/speak",{method:"POST",data:{accessCode:soloCode,check:true}});
  }
- const r=await api("/api/rooms",{method:"POST",data:{destinationId:$("destination").value,name:$("hostName").value,accessCode:$("accessCode").value},authenticated:false});code=r.code;auth=r.hostToken||r.playerToken;joinUrl=r.joinUrl||"";qrData=r.qr||"";state=r.state;$("qr").hidden=true;if(qrData)$("qr").src=qrData;$("showQr").hidden=!qrData&&!joinUrl;$("copyLink").hidden=!joinUrl;$("roomCode").textContent=cfg.sharedStorage===false?"":code;$("joinLink").textContent=joinUrl;$("lanWarning").textContent=/localhost|127\.0\.0\.1/.test(joinUrl)?"Τα κινητά δεν βλέπουν το localhost. Άνοιξε τη σελίδα από την IP του τοπικού δικτύου ή όρισε PUBLIC_BASE_URL.":"";show("host");render();}catch(ex){error(ex);}finally{busy(form,false);}};
+ const r=await api("/api/rooms",{method:"POST",data:{...(customDest?{destination:customDest}:{destinationId:$("destination").value}),name:$("hostName").value,accessCode:$("accessCode").value},authenticated:false});code=r.code;auth=r.hostToken||r.playerToken;joinUrl=r.joinUrl||"";qrData=r.qr||"";state=r.state;$("qr").hidden=true;if(qrData)$("qr").src=qrData;$("showQr").hidden=!qrData&&!joinUrl;$("copyLink").hidden=!joinUrl;$("roomCode").textContent=cfg.sharedStorage===false?"":code;$("joinLink").textContent=joinUrl;$("lanWarning").textContent=/localhost|127\.0\.0\.1/.test(joinUrl)?"Τα κινητά δεν βλέπουν το localhost. Άνοιξε τη σελίδα από την IP του τοπικού δικτύου ή όρισε PUBLIC_BASE_URL.":"";show("host");render();}catch(ex){const cu=$("destination").value==="custom",m=destinationError(ex.code,zone)||(!picked&&cu?ex.message:null);if(m&&cu){$("destPicker").hidden=false;destMsg(m,true);error("");}else error(m||ex);}finally{submitting=false;busy(form,false);}};
 $("joinForm").onsubmit=async e=>{e.preventDefault();const form=e.currentTarget;busy(form,true);error("");try{code=$("code").value.toUpperCase().trim();const r=await api(endpoint("join"),{method:"POST",data:{name:$("name").value},authenticated:false});auth=r.playerToken;state=r.state;$("passengerCode").textContent=code;$("passengerTitle").textContent="Καλώς ήρθες, "+$("name").value.trim()+".";show("passenger");render();}catch(ex){error(ex);}finally{busy(form,false);}};
 $("copyLink").onclick=async()=>{try{await navigator.clipboard.writeText(joinUrl);$("copyLink").textContent="Αντιγράφηκε!";}catch{error("Αντίγραψε τον σύνδεσμο με το χέρι.");}};
 $("start").onclick=async()=>{try{error("");unlockAudio();if("speechSynthesis" in window)speechSynthesis.resume();$("start").disabled=true;if((cfg.sharedStorage!==false||soloCode)&&await startStory())return;state=await api(endpoint("start"),{method:"POST",data:{}});render();}catch(e){error(e);$("start").disabled=false;}};
@@ -71,21 +74,18 @@ function driveTo(target,ms=4000){cancelAnimationFrame(taxiAnim);const from=story
 function storyPause(){clearInterval(chatTimer);const asked=/[;\u037E?][»"'”’)]*\s*$/.test($("caption").textContent);$("phase").textContent="ΣΕΙΡΑ ΣΟΥ";$("hostWindow").textContent=asked?"Ο ΟΔΗΓΟΣ ΠΕΡΙΜΕΝΕΙ ΤΗΝ ΑΠΑΝΤΗΣΗ ΣΟΥ":"ΠΕΣ ΚΑΤΙ ΣΤΟΝ ΟΔΗΓΟ Ή ΣΥΝΕΧΙΣΕ";$("hostAsk").hidden=false;$("nextStop").textContent="Συνέχισε τη διαδρομή →";$("nextStop").hidden=false;$("hostQuestion").placeholder=asked?"Απάντησε στον οδηγό…":"Πες κάτι στον οδηγό…";$("hostQuestion").focus({preventScroll:true});}
 function pointAt(g,p){const i=Math.max(0,Math.min(g.length-1,p*(g.length-1))),lo=Math.floor(i),hi=Math.min(g.length-1,lo+1),t=i-lo;return [g[lo][0]+(g[hi][0]-g[lo][0])*t,g[lo][1]+(g[hi][1]-g[lo][1])*t];}
 function renderMap(route,progress){
- const g=route.geometry,pt=pointAt(g,progress);$("mapStatus").textContent=route.source==="mapbox"?"ΔΙΑΔΡΟΜΗ MAPBOX":"ΣΧΗΜΑΤΙΚΗ ΔΙΑΔΡΟΜΗ";
- if(cfg.mapboxToken&&window.mapboxgl&&!map){try{mapboxgl.accessToken=cfg.mapboxToken;map=new mapboxgl.Map({container:"map",style:"mapbox://styles/mapbox/streets-v12",center:g[0],zoom:13,attributionControl:true});map.on("load",()=>{const data={type:"Feature",geometry:{type:"LineString",coordinates:g}};map.addSource("route",{type:"geojson",data});map.addLayer({id:"route",type:"line",source:"route",paint:{"line-color":"#1f3a8a","line-width":5}});const bounds=new mapboxgl.LngLatBounds();g.forEach(c=>bounds.extend(c));map.fitBounds(bounds,{padding:50,duration:0});for(const poi of route.pois)new mapboxgl.Marker({color:"#dc1232"}).setLngLat(poi.coord).addTo(map);const node=document.createElement("div");node.className="taxi-marker";marker=new mapboxgl.Marker({element:node}).setLngLat(pt).addTo(map);$("fallbackMap").hidden=true;});map.on("error",()=>{if(!marker)$("fallbackMap").hidden=false;});}catch{map=null;}}
+ const g=route.geometry,pt=pointAt(g,progress),dc=Array.isArray(route.destination?.coord)&&route.destination.coord.every(Number.isFinite)?route.destination.coord:g[g.length-1];$("mapStatus").textContent=["fixture","demo"].includes(route.source)?"ΣΧΗΜΑΤΙΚΗ ΔΙΑΔΡΟΜΗ":route.source==="mapbox"?"ΔΙΑΔΡΟΜΗ MAPBOX":"ΠΡΑΓΜΑΤΙΚΗ ΔΙΑΔΡΟΜΗ";
+ if(cfg.mapboxToken&&window.mapboxgl&&!map&&!mapTried){mapTried=true;try{mapboxgl.accessToken=cfg.mapboxToken;map=new mapboxgl.Map({container:"map",style:"mapbox://styles/mapbox/streets-v12",center:g[0],zoom:13,cooperativeGestures:true,attributionControl:true,locale:MAP_LOCALE});map.on("load",()=>{const data={type:"Feature",geometry:{type:"LineString",coordinates:g}};map.addSource("route",{type:"geojson",data});map.addLayer({id:"route",type:"line",source:"route",paint:{"line-color":"#1f3a8a","line-width":5}});const bounds=new mapboxgl.LngLatBounds();g.forEach(c=>bounds.extend(c));bounds.extend(dc);route.pois.forEach(q=>q?.coord&&bounds.extend(q.coord));const box=map.getContainer();map.fitBounds(bounds,{padding:Math.max(4,Math.min(50,Math.floor(Math.min(box.clientWidth,box.clientHeight)/5))),duration:0});for(const poi of route.pois)new mapboxgl.Marker({color:"#dc1232"}).setLngLat(poi.coord).addTo(map);const node=document.createElement("div");node.className="taxi-marker";new mapboxgl.Marker({color:"#1e2536"}).setLngLat(dc).addTo(map);marker=new mapboxgl.Marker({element:node}).setLngLat(pt).addTo(map);$("fallbackMap").toggleAttribute("hidden",true);});map.on("error",()=>{if(!marker)$("fallbackMap").toggleAttribute("hidden",false);});}catch{map=null;}}
  if(marker)marker.setLngLat(pt);
- const xs=g.map(c=>c[0]),ys=g.map(c=>c[1]),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);
- const xy=c=>[40+(c[0]-minX)/(maxX-minX||1)*560,260-(c[1]-minY)/(maxY-minY||1)*220];
- // The bundled OSM map extends from 23.718° E, 37.988° N to 23.743° E, 37.975° N.
- const [west,north]=xy([23.718,37.988]),[east,south]=xy([23.743,37.975]);
- const basemap=$("routeBasemap");
- basemap.setAttribute("x",west);basemap.setAttribute("y",north);
- basemap.setAttribute("width",east-west);basemap.setAttribute("height",south-north);
- $("routePath").setAttribute("points",g.map(c=>xy(c).join(",")).join(" "));const [x,y]=xy(pt);
- $("rideTaxi").setAttribute("transform",`translate(${x} ${y})`);
- const [endX,endY]=xy(g[g.length-1]);
- $("destinationPin").setAttribute("transform",`translate(${endX} ${endY})`);
- if(mapRoute!==route.destination.id){mapRoute=route.destination.id;$("poiDots").replaceChildren();for(const poi of route.pois){const [px,py]=xy(poi.coord),n=document.createElementNS("http://www.w3.org/2000/svg","circle");n.setAttribute("cx",px);n.setAttribute("cy",py);n.setAttribute("r",6);n.setAttribute("fill","#dc1232");n.setAttribute("stroke","#fffdf8");n.setAttribute("stroke-width",2);$("poiDots").append(n);}}
+ const rkey=[route.destination?.id,dc.join(),g[0].join(),g.length,route.pois.length].join("|");
+ if(mapRoute!==rkey||!mapXY){mapRoute=rkey;const xy=mapXY=makeProjection(rideBounds(route),640,300,40,48).toXY;
+  // The bundled OSM map covers IMAGE_BOUNDS only; the cream grid backdrop shows around it.
+  const [west,north]=xy([IMAGE_BOUNDS.west,IMAGE_BOUNDS.north]),[east,south]=xy([IMAGE_BOUNDS.east,IMAGE_BOUNDS.south]),basemap=$("routeBasemap");
+  basemap.setAttribute("x",west);basemap.setAttribute("y",north);basemap.setAttribute("width",east-west);basemap.setAttribute("height",south-north);
+  $("routePath").setAttribute("points",g.map(c=>xy(c).join(",")).join(" "));
+  const [endX,endY]=xy(dc);$("destinationPin").setAttribute("transform",`translate(${endX} ${endY})`);
+  $("poiDots").replaceChildren();for(const poi of route.pois){const [px,py]=xy(poi.coord),n=document.createElementNS("http://www.w3.org/2000/svg","circle");n.setAttribute("cx",px);n.setAttribute("cy",py);n.setAttribute("r",6);n.setAttribute("fill","#dc1232");n.setAttribute("stroke","#fffdf8");n.setAttribute("stroke-width",2);$("poiDots").append(n);}}
+ const [x,y]=mapXY(pt);$("rideTaxi").setAttribute("transform",`translate(${x} ${y})`);
 }
 // The passenger voice (Maria) is much quieter than Kostas, so her clips go through a gain stage with a limiter.
 // The context is unlocked on the Start click; if it is not running, clips play at normal volume rather than silently.
@@ -106,9 +106,9 @@ if(r.headers.get("content-type")?.includes("application/json")){
   blob=new Blob([Uint8Array.from(atob(clip.audio_base64),c=>c.charCodeAt(0))],{type:"audio/mpeg"});
 }else blob=await r.blob();if(activeLine!==line.id)return;sound=new Audio(URL.createObjectURL(blob));if(line.role==="passenger")boost(sound,PASSENGER_GAIN);sound.onended=()=>finish(line.id);sound.onerror=()=>{if(activeLine===line.id){stopAudio();browserVoice(line);}};await sound.play();if(activeLine!==line.id)return;if(line.role==="driver"){animate(sound,alignment,line.text);talk();}$("voiceStatus").textContent="ElevenLabs · "+line.source;speechTimeout=setTimeout(()=>finish(line.id),30000);}catch{if(activeLine===line.id){stopAudio();browserVoice(line);}}}
 // Story API (Node server only): plays intro → stops → arrival, answers questions in between. Falls back to the room flow.
-const storyFetch=async(path,data)=>{const headers={"Content-Type":"application/json"};const c=$("accessCode")?.value;if(c)headers["x-host-code"]=c;const r=await fetch(path,{method:"POST",headers,body:JSON.stringify(data??{}),cache:"no-store"});const j=await r.json().catch(()=>({}));if(!r.ok)throw Error(j.error||"Το αίτημα απέτυχε");return j;};
+const storyFetch=async(path,data)=>{const headers={"Content-Type":"application/json"};const c=$("accessCode")?.value;if(c)headers["x-host-code"]=c;const r=await fetch(path,{method:"POST",headers,body:JSON.stringify(data??{}),cache:"no-store"});const j=await r.json().catch(()=>({}));if(!r.ok)throw apiError(j);return j;};
 function storySpeak(line){return new Promise(async resolve=>{stopAudio();activeLine=null;clearInterval(chatTimer);$("hostWindow").textContent="";const to=stopProgress(line);if(to!=null)driveTo(to);$("speaker").textContent="Κώστας";$("caption").textContent=line.text;$("phase").textContent="ΜΙΛΑΕΙ";const done=()=>{clearTimeout(speechTimeout);rest();hush();resolve();};speechTimeout=setTimeout(done,Math.max(3000,line.text.length*70));try{const headers={"Content-Type":"application/json"};if($("accessCode")?.value)headers["x-host-code"]=$("accessCode").value;const r=await fetch("/api/driver/rides/"+story.rideId+"/lines/"+line.id+"/audio",{method:"POST",headers,body:JSON.stringify({state:story.state})});if(r.status!==200){$("voiceStatus").textContent="Μόνο υπότιτλοι · "+line.source;return;}if(!story)return;sound=new Audio(URL.createObjectURL(await r.blob()));sound.onended=done;await sound.play();talk();clearTimeout(speechTimeout);speechTimeout=setTimeout(done,60000);$("voiceStatus").textContent="ElevenLabs · "+line.source;}catch{$("voiceStatus").textContent="Μόνο υπότιτλοι · "+line.source;}});}
-async function startStory(){fareShown=false;storyAnswers=0;try{storyProgress=0;storyEnded=false;story=createStory({fetchJson:storyFetch,speak:storySpeak,pauseMs:Infinity,onPause:storyPause,onEnd:()=>{storyEnded=true;clearInterval(chatTimer);$("hostWindow").textContent="";$("hostAsk").hidden=true;$("phase").textContent="ΦΤΑΣΑΜΕ";$("caption").textContent="Φτάσαμε! Ευχαριστούμε που διαλέξατε AUA!";showFare();}});$("caption").textContent="Ο οδηγός σκέφτεται…";const r=await story.start();if(r.plan?.title)$("rideDestination").textContent=r.plan.title;$("host").classList.add("moving");$("hostAsk").hidden=false;render();return true;}catch{story=null;return false;}}
+async function startStory(){fareShown=false;storyAnswers=0;try{storyProgress=0;storyEnded=false;story=createStory({fetchJson:storyFetch,speak:storySpeak,pauseMs:Infinity,onPause:storyPause,onEnd:()=>{storyEnded=true;clearInterval(chatTimer);$("hostWindow").textContent="";$("hostAsk").hidden=true;$("phase").textContent="ΦΤΑΣΑΜΕ";$("caption").textContent="Φτάσαμε! Ευχαριστούμε που διαλέξατε AUA!";showFare();}});$("caption").textContent="Ο οδηγός σκέφτεται…";const r=await story.start(customDest?{destination:customDest}:{});if(!customDest&&r.plan?.title)$("rideDestination").textContent=r.plan.title;$("host").classList.add("moving");$("hostAsk").hidden=false;render();return true;}catch(e){story=null;$("voiceStatus").textContent="Συνεχίζουμε χωρίς την ιστορία του οδηγού.";return false;}}
 // Full screen for the whole app: button, or F when not typing.
 const page=document.documentElement,fsButton=$("fullscreen");
 const fsActive=()=>document.fullscreenElement||document.webkitFullscreenElement;
@@ -127,4 +127,62 @@ function showFare(){if(fareShown||!state?.route)return;fareShown=true;const f=bu
  const d=$("fareDialog");if(!d.open)setTimeout(()=>{if(!d.open)d.showModal();},1200);}
 $("payCard").onclick=()=>{$("fareExcuse").textContent=cardExcuses[excuse++%cardExcuses.length];const b=$("payCard");b.classList.remove("nope");void b.offsetWidth;b.classList.add("nope");};
 $("keepChange").onclick=()=>$("fareDialog").close();
+// Custom destination picker (host setup form): address search + click-a-map, in Mapbox or the SVG fallback.
+const NS="http://www.w3.org/2000/svg",sInput=$("destSearch"),sList=$("destResults"),sNote=t=>{$("destSearchNote").textContent=t||"";};
+const distTxt=(c)=>Math.round(distanceM(c,zone.center))+" μ. από το SuiHub";
+const SFAIL="Η αναζήτηση δεν απάντησε. Δοκίμασε ξανά ή πάτα στον χάρτη.";
+let sTimer=0,sCtl=null,sRes=[],sAct=-1;
+const destMsg=(t,warn)=>{$("destStatus").textContent=t||"";$("destStatus").classList.toggle("warning",!!warn);};
+function padKey(ev){const d={ArrowUp:[0,1],ArrowDown:[0,-1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[ev.key];if(!d||ev.altKey||ev.ctrlKey||ev.metaKey)return;ev.preventDefault();ev.stopPropagation();const c=picked?[picked.lng,picked.lat]:zone.center,dLat=(ev.shiftKey?200:50)/1000/6371*180/Math.PI,dLng=dLat/Math.cos(c[1]*Math.PI/180);mapClick([c[0]+d[0]*dLng,c[1]+d[1]*dLat]);}
+function setupPicker(){
+ zone=zoneFrom(cfg);const opt=document.createElement("option");opt.value="custom";opt.textContent="Άλλο σημείο…";$("destination").append(opt);
+ if(cfg.sharedStorage===false){opt.disabled=true;$("destNote").textContent="Στην ατομική διαδρομή υπάρχουν μόνο οι έτοιμοι προορισμοί· το δικό σου σημείο χρειάζεται κοινόχρηστα δωμάτια.";$("destNote").hidden=false;}
+ pickProj=makeProjection(zoneBBox(zone),400,300,24,48);const xy=pickProj.toXY,[w,n]=xy([IMAGE_BOUNDS.west,IMAGE_BOUNDS.north]),[e,so]=xy([IMAGE_BOUNDS.east,IMAGE_BOUNDS.south]),img=$("pickerBasemap");
+ img.setAttribute("x",w);img.setAttribute("y",n);img.setAttribute("width",e-w);img.setAttribute("height",so-n);
+ $("pickerZone").setAttribute("points",circleRing(zone).map(c=>xy(c).join(",")).join(" "));$("pickerOrigin").setAttribute("transform","translate("+xy(zone.center).join(" ")+")");
+ $("pickerSvg").onclick=ev=>{const svg=$("pickerSvg"),m=svg.getScreenCTM();if(!m)return;const pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;const q=pt.matrixTransform(m.inverse());mapClick(pickProj.toLngLat([q.x,q.y]));};
+ $("pickerSvg").onkeydown=padKey;
+ $("destination").onchange=()=>{const c=$("destination").value==="custom";$("destPicker").hidden=!c;if(c){initPickerMap();if(pmap){pmap.resize();if(!picked)fitZone();}}};
+ $("destName").oninput=()=>{nameAuto=!$("destName").value.trim();};
+ sInput.oninput=()=>{clearTimeout(sTimer);sCtl?.abort();sCtl=null;sClose();const q=sInput.value.trim();if(q.length<3){sClose();sNote("");return;}sTimer=setTimeout(()=>sFetch(q),600);};
+ sInput.onkeydown=ev=>{const k=ev.key,c=sRes.length;if(k==="ArrowDown"||k==="ArrowUp"){ev.preventDefault();if(c)sActive(k==="ArrowDown"?(sAct+1)%c:sAct<0?c-1:(sAct-1+c)%c);}else if(k==="Enter"){if(ev.isComposing)return;ev.preventDefault();if(sAct>=0)sPick(sAct);}else if(k==="Escape"&&!sList.hidden){ev.preventDefault();ev.stopPropagation();sClose();}};
+ $("destSearchWrap").addEventListener("focusout",ev=>{if(!$("destSearchWrap").contains(ev.relatedTarget))sClose();});
+ document.addEventListener("click",ev=>{if(!$("destSearchWrap").contains(ev.target))sClose();});
+}
+function sClose(){sList.hidden=true;sList.replaceChildren();sRes=[];sAct=-1;sInput.setAttribute("aria-expanded","false");sInput.removeAttribute("aria-activedescendant");}
+function sActive(i){sAct=i;[...sList.children].forEach((li,k)=>{li.setAttribute("aria-selected",String(k===i));li.classList.toggle("active",k===i);});if(i>=0){sInput.setAttribute("aria-activedescendant","destOpt"+i);sList.children[i].scrollIntoView?.({block:"nearest"});}else sInput.removeAttribute("aria-activedescendant");}
+function sShow(list){sRes=list;sAct=-1;sInput.removeAttribute("aria-activedescendant");sList.replaceChildren(...list.map((r,i)=>{const li=document.createElement("li");li.id="destOpt"+i;li.setAttribute("role","option");li.setAttribute("aria-selected","false");const nm=document.createElement("span");nm.textContent=r.name;const ds=document.createElement("small");ds.textContent=distTxt([r.lng,r.lat]);li.append(nm,ds);li.onpointerdown=ev=>ev.preventDefault();li.onclick=()=>sPick(i);return li;}));sList.hidden=!list.length;sInput.setAttribute("aria-expanded",String(!!list.length));}
+function sPick(i){const r=sRes[i];if(!r)return;clearTimeout(sTimer);sCtl?.abort();sCtl=null;sInput.value=r.name;sClose();sNote("");setPick(r.lng,r.lat,r.name);}
+function sGone(){const f=document.activeElement===sInput;$("destSearchWrap").hidden=true;if(f)(pmap&&$("pickerSvg").hasAttribute("hidden")?pmap.getCanvas():$("pickerSvg")).focus();sClose();sNote("Η αναζήτηση διεύθυνσης δεν είναι διαθέσιμη· πάτα στον χάρτη.");}
+async function sFetch(q,retry){
+ sCtl?.abort();const ctl=sCtl=new AbortController(),dead=()=>ctl.signal.aborted||ctl!==sCtl;sNote("Ψάχνω…");
+ try{const r=await fetch("/api/geocode?q="+encodeURIComponent(q),{signal:ctl.signal,cache:"no-store"});if(dead())return;
+  if([404,405,501].includes(r.status))return sGone();const j=await r.json().catch(()=>null);if(dead())return;
+  if(r.status===429&&j?.error==="geocode_busy"&&!retry){sTimer=setTimeout(()=>{if(!dead()&&sInput.value.trim()===q)sFetch(q,true);},1100);return;}
+  if(!r.ok||!j||typeof j!=="object"){sClose();return sNote(typeof j?.message==="string"&&j.message||SFAIL);}
+  const list=(Array.isArray(j.results)?j.results:[]).filter(x=>x&&typeof x.name==="string"&&inZone([x.lng,x.lat],zone)).slice(0,5);sShow(list);sNote(list.length?"":"Δεν βρέθηκε τίποτα στη ζώνη. Δοκίμασε άλλη διεύθυνση ή πάτα στον χάρτη.");
+ }catch(e){if(e?.name==="AbortError"||dead())return;sClose();sNote(SFAIL);}
+}
+function mapClick(c){if(submitting)return;if(!inZone(round5(c),zone)){destMsg(destinationError("out_of_zone",zone),true);return;}setPick(c[0],c[1],null);}
+// name: a search result's name, or null for a map click (keeps a name the host typed).
+function setPick(lng,lat,name){
+ picked={lat,lng};const nm=$("destName");if(name!=null){nm.value=name.slice(0,60);nameAuto=true;}else if(nameAuto||!nm.value.trim()){nm.value=DEFAULT_DESTINATION_NAME;nameAuto=true;if(sInput.value){clearTimeout(sTimer);sCtl?.abort();sCtl=null;sClose();sNote("");sInput.value="";}}
+ const pin=$("pickerPin");pin.setAttribute("transform","translate("+pickProj.toXY([lng,lat]).join(" ")+")");pin.toggleAttribute("hidden",false);
+ placeMarker(lng,lat,true);
+ destMsg("Πινέζα στα "+distTxt([lng,lat]));
+}
+// Mapbox picker only: put the marker on the current pick (never touches the name field).
+function placeMarker(lng,lat,ease){if(!pmap||!$("pickerSvg").hasAttribute("hidden"))return;if(!pmarker)pmarker=new mapboxgl.Marker({color:"#ce1436"}).setLngLat([lng,lat]).addTo(pmap);else pmarker.setLngLat([lng,lat]);if(ease)pmap.easeTo({center:[lng,lat],duration:400});}
+function fitZone(){const bb=zoneBBox(zone);pmap.fitBounds([[bb.west,bb.south],[bb.east,bb.north]],{padding:20,duration:0});}
+// Remove the picker's Mapbox map (and its WebGL context) and restore the SVG/credit state, so a later initPickerMap starts clean.
+function dropPicker(){const m=pmap;pmap=null;pmarker=null;porigin=null;pickerTried=false;$("pickerSvg").toggleAttribute("hidden",false);$("pickerCredit").hidden=false;if(m)try{m.remove();}catch{/* already gone */}$("pickerMapbox").replaceChildren();}
+function initPickerMap(){
+ if(pickerTried||mode!=="home")return;pickerTried=true;if(!(cfg.mapboxToken&&window.mapboxgl))return;
+ try{mapboxgl.accessToken=cfg.mapboxToken;let loaded=false;pmap=new mapboxgl.Map({container:"pickerMapbox",style:"mapbox://styles/mapbox/streets-v12",center:zone.center,zoom:13.5,cooperativeGestures:true,attributionControl:true,locale:MAP_LOCALE});
+  pmap.on("load",()=>{loaded=true;pmap.addSource("zone",{type:"geojson",data:{type:"Feature",geometry:{type:"Polygon",coordinates:[circleRing(zone)]}}});pmap.addLayer({id:"zone-fill",type:"fill",source:"zone",paint:{"fill-color":"#dc1232","fill-opacity":.1}});pmap.addLayer({id:"zone-line",type:"line",source:"zone",paint:{"line-color":"#dc1232","line-width":2,"line-dasharray":[2,2]}});const sv=$("pickerSvg"),hadFocus=document.activeElement===sv;sv.toggleAttribute("hidden",true);$("pickerCredit").hidden=true;if(hadFocus)pmap.getCanvas().focus();const oe=document.createElement("div");oe.className="picker-origin";porigin=new mapboxgl.Marker({element:oe}).setLngLat(zone.center).addTo(pmap);fitZone();if(picked)placeMarker(picked.lng,picked.lat);});
+  pmap.getCanvas().addEventListener("keydown",padKey);
+  pmap.on("click",ev=>mapClick([ev.lngLat.lng,ev.lngLat.lat]));
+  pmap.on("error",()=>{if(!loaded){$("pickerSvg").toggleAttribute("hidden",false);}});
+ }catch{pmap=null;}
+}
 init();

@@ -1,0 +1,636 @@
+{
+ "id": "fx-monastiraki",
+ "origin": {
+  "lat": 37.978615,
+  "lng": 23.729095
+ },
+ "destination": {
+  "lat": 37.976,
+  "lng": 23.7255
+ },
+ "geometry": [
+  {
+   "lat": 37.9777423,
+   "lng": 23.7292943
+  },
+  {
+   "lat": 37.9776944,
+   "lng": 23.7298443
+  },
+  {
+   "lat": 37.9776691,
+   "lng": 23.7301351
+  },
+  {
+   "lat": 37.9776503,
+   "lng": 23.7303461
+  },
+  {
+   "lat": 37.9776345,
+   "lng": 23.7305239
+  },
+  {
+   "lat": 37.9776179,
+   "lng": 23.7307236
+  },
+  {
+   "lat": 37.9776058,
+   "lng": 23.7308691
+  },
+  {
+   "lat": 37.9775858,
+   "lng": 23.7311338
+  },
+  {
+   "lat": 37.9775852,
+   "lng": 23.7311415
+  },
+  {
+   "lat": 37.9775761,
+   "lng": 23.7312178
+  },
+  {
+   "lat": 37.9775373,
+   "lng": 23.7315214
+  },
+  {
+   "lat": 37.9774986,
+   "lng": 23.7318251
+  },
+  {
+   "lat": 37.9774783,
+   "lng": 23.7319603
+  },
+  {
+   "lat": 37.9774421,
+   "lng": 23.7322018
+  },
+  {
+   "lat": 37.9773998,
+   "lng": 23.7325285
+  },
+  {
+   "lat": 37.9773651,
+   "lng": 23.7327968
+  },
+  {
+   "lat": 37.977355,
+   "lng": 23.732875
+  },
+  {
+   "lat": 37.9773196,
+   "lng": 23.7331462
+  },
+  {
+   "lat": 37.9773205,
+   "lng": 23.7333231
+  },
+  {
+   "lat": 37.9773456,
+   "lng": 23.7334044
+  },
+  {
+   "lat": 37.9774488,
+   "lng": 23.7336007
+  },
+  {
+   "lat": 37.9774574,
+   "lng": 23.733617
+  },
+  {
+   "lat": 37.9774996,
+   "lng": 23.7337272
+  },
+  {
+   "lat": 37.9772889,
+   "lng": 23.7339056
+  },
+  {
+   "lat": 37.9770782,
+   "lng": 23.7340839
+  },
+  {
+   "lat": 37.9767585,
+   "lng": 23.7343545
+  },
+  {
+   "lat": 37.9767209,
+   "lng": 23.7343863
+  },
+  {
+   "lat": 37.9766622,
+   "lng": 23.734435
+  },
+  {
+   "lat": 37.9766165,
+   "lng": 23.7344574
+  },
+  {
+   "lat": 37.9765823,
+   "lng": 23.7344685
+  },
+  {
+   "lat": 37.9765445,
+   "lng": 23.7344673
+  },
+  {
+   "lat": 37.9764027,
+   "lng": 23.7344311
+  },
+  {
+   "lat": 37.9763347,
+   "lng": 23.7344138
+  },
+  {
+   "lat": 37.976291,
+   "lng": 23.7344026
+  },
+  {
+   "lat": 37.9761998,
+   "lng": 23.7343793
+  },
+  {
+   "lat": 37.9762601,
+   "lng": 23.7340812
+  },
+  {
+   "lat": 37.9763107,
+   "lng": 23.7338002
+  },
+  {
+   "lat": 37.9763175,
+   "lng": 23.7337544
+  },
+  {
+   "lat": 37.9763254,
+   "lng": 23.7336867
+  },
+  {
+   "lat": 37.9763519,
+   "lng": 23.7334596
+  },
+  {
+   "lat": 37.9763846,
+   "lng": 23.7332339
+  },
+  {
+   "lat": 37.9763955,
+   "lng": 23.7331488
+  },
+  {
+   "lat": 37.9764148,
+   "lng": 23.7330306
+  },
+  {
+   "lat": 37.9764576,
+   "lng": 23.7326858
+  },
+  {
+   "lat": 37.9765197,
+   "lng": 23.7321748
+  },
+  {
+   "lat": 37.9765724,
+   "lng": 23.7317226
+  },
+  {
+   "lat": 37.9765795,
+   "lng": 23.7316426
+  },
+  {
+   "lat": 37.9766296,
+   "lng": 23.7310831
+  },
+  {
+   "lat": 37.9766541,
+   "lng": 23.7308084
+  },
+  {
+   "lat": 37.9766747,
+   "lng": 23.7305784
+  },
+  {
+   "lat": 37.9766817,
+   "lng": 23.7305006
+  },
+  {
+   "lat": 37.9766889,
+   "lng": 23.730419
+  },
+  {
+   "lat": 37.9767176,
+   "lng": 23.7301024
+  },
+  {
+   "lat": 37.9767559,
+   "lng": 23.7295541
+  },
+  {
+   "lat": 37.9767606,
+   "lng": 23.729515
+  },
+  {
+   "lat": 37.9767973,
+   "lng": 23.7292033
+  },
+  {
+   "lat": 37.9768339,
+   "lng": 23.7288916
+  },
+  {
+   "lat": 37.9768376,
+   "lng": 23.72886
+  },
+  {
+   "lat": 37.9768415,
+   "lng": 23.7288236
+  },
+  {
+   "lat": 37.9768988,
+   "lng": 23.7282925
+  },
+  {
+   "lat": 37.9768999,
+   "lng": 23.7282821
+  },
+  {
+   "lat": 37.9769054,
+   "lng": 23.7282343
+  },
+  {
+   "lat": 37.9769587,
+   "lng": 23.7277694
+  },
+  {
+   "lat": 37.9769784,
+   "lng": 23.7276744
+  },
+  {
+   "lat": 37.9769898,
+   "lng": 23.7276195
+  },
+  {
+   "lat": 37.9770385,
+   "lng": 23.7272697
+  },
+  {
+   "lat": 37.9770701,
+   "lng": 23.7269618
+  },
+  {
+   "lat": 37.9771496,
+   "lng": 23.7267343
+  },
+  {
+   "lat": 37.9772209,
+   "lng": 23.7265487
+  },
+  {
+   "lat": 37.977268,
+   "lng": 23.7264159
+  },
+  {
+   "lat": 37.9772755,
+   "lng": 23.7263772
+  },
+  {
+   "lat": 37.9772911,
+   "lng": 23.7262964
+  },
+  {
+   "lat": 37.9769656,
+   "lng": 23.7262112
+  },
+  {
+   "lat": 37.9769343,
+   "lng": 23.7262032
+  },
+  {
+   "lat": 37.9768441,
+   "lng": 23.72618
+  },
+  {
+   "lat": 37.9768294,
+   "lng": 23.7261761
+  },
+  {
+   "lat": 37.9767094,
+   "lng": 23.7261449
+  },
+  {
+   "lat": 37.9767151,
+   "lng": 23.726096
+  },
+  {
+   "lat": 37.9767211,
+   "lng": 23.7260445
+  },
+  {
+   "lat": 37.9767395,
+   "lng": 23.7258859
+  },
+  {
+   "lat": 37.9767621,
+   "lng": 23.7256911
+  }
+ ],
+ "pois": [
+  {
+   "id": "ChIJpy2u0sW9oRQRiO4MwzPYfF4",
+   "name": "Starlight Burgers",
+   "location": {
+    "lat": 37.9776438,
+    "lng": 23.7309913
+   },
+   "category": "Hamburger restaurant",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: If you’ve ever wondered what it’s like to eat disappointment between two buns, look no further.",
+    "A reviewer wrote: I asked for the burger without pickles and the girl said yes, of course… It came with pickles and it wasn’t terrible.",
+    "A reviewer wrote: shops that have nothing to offer today's society except excess calories.",
+    "A reviewer wrote: A burger doesn't even fill you up at the thought",
+    "A reviewer wrote: they didn't put any onion and two pickle slices for an idea."
+   ],
+   "routeProgress": 0.0999,
+   "place_id": "ChIJpy2u0sW9oRQRiO4MwzPYfF4",
+   "address": "Praxitelous 1, Athina 105 62, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeU2sokiLAVL6suM0CQ_KXlQ0XKQIbdlOAAifcA0cN3pEk3Oc18MOkaPrxM7CQLeAYw88Gj4CI0hEtnXXPBoF28r2G_JGfVP3mTLKWkVTelx1jpyJ26xK6YwLNrGsEaU7Y9pZC8GDUQ_D3m=w408-h543-k-no",
+   "road_name": "Kolokotroni",
+   "passPoint": {
+    "lat": 37.9776058,
+    "lng": 23.7308691
+   },
+   "distance_along_m": 138.9,
+   "side": "left",
+   "taxi_heading": 96.0,
+   "streetView": {
+    "pano_id": "MxLBZcW0hz5YlO0TCUt-Og",
+    "lat": 37.97757680716489,
+    "lng": 23.7309680017486,
+    "heading": 15.3
+   },
+   "picks": [
+    {
+     "quote": "If you’ve ever wondered what it’s like to eat disappointment between two buns, look no further.",
+     "hook": "Disappointment served between two buns",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "I asked for the burger without pickles and the girl said yes, of course… It came with pickles and it wasn’t terrible.",
+     "hook": "Pickle betrayal that turned out fine",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "shops that have nothing to offer today's society except excess calories.",
+     "hook": "Burger joint offers society only excess calories",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "A burger doesn't even fill you up at the thought",
+     "hook": "Burger too small to fill you even in theory",
+     "funny": 3,
+     "stars": 1
+    },
+    {
+     "quote": "they didn't put any onion and two pickle slices for an idea.",
+     "hook": "Two pickle slices, just to suggest the concept",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJMSq-Djy9oRQRMuAmwjC78eA",
+   "name": "Kolokotroni 9",
+   "location": {
+    "lat": 37.9773296,
+    "lng": 23.7324939
+   },
+   "category": "Bar",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: We asked for non-alcoholic beer, he didn't have it! We asked for Coca-Cola Zero, he didn't have it! We asked for tea, he didn't know if they serve it at 8:10 PM!",
+    "A reviewer wrote: For the first time I saw the Margarita cocktail in a glass that serves rakomelo!",
+    "A reviewer wrote: It only has one toilet and the sink faucet is very short",
+    "A reviewer wrote: He wants a job.",
+    "A reviewer wrote: The accompaniment was an ouzo glass with salty sticks."
+   ],
+   "routeProgress": 0.206,
+   "place_id": "ChIJMSq-Djy9oRQRMuAmwjC78eA",
+   "address": "Kolokotroni 9, Athina 105 62, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbSaflIdlfK9Y1kH_HmcCvI2RW-cBGLpHdCWvKemmApKjDjEG_7vktg_1Gq1hcN8MK2TcibXmF4Bm_nROVTzFou4-ob9DF2LDJ860SW-Q_oafOfrxgcYOtUtKP1wh5rY5J9uheFw=w408-h272-k-no",
+   "road_name": "Kolokotroni",
+   "passPoint": {
+    "lat": 37.9773998,
+    "lng": 23.7325285
+   },
+   "distance_along_m": 286.2,
+   "side": "right",
+   "taxi_heading": 99.3,
+   "streetView": {
+    "pano_id": "ioAvIgDq5E_aBfDVzTzbwA",
+    "lat": 37.97738754927884,
+    "lng": 23.73247519623025,
+    "heading": 165.7
+   },
+   "picks": [
+    {
+     "quote": "We asked for non-alcoholic beer, he didn't have it! We asked for Coca-Cola Zero, he didn't have it! We asked for tea, he didn't know if they serve it at 8:10 PM!",
+     "hook": "Bar with a no to every order",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "For the first time I saw the Margarita cocktail in a glass that serves rakomelo!",
+     "hook": "Margarita in a rakomelo glass",
+     "funny": 4,
+     "stars": 2
+    },
+    {
+     "quote": "It only has one toilet and the sink faucet is very short",
+     "hook": "Critique of the tap's length",
+     "funny": 3,
+     "stars": 2
+    },
+    {
+     "quote": "He wants a job.",
+     "hook": "Three stars and a mystery: 'He wants a job'",
+     "funny": 3,
+     "stars": 3
+    },
+    {
+     "quote": "The accompaniment was an ouzo glass with salty sticks.",
+     "hook": "Bar snack: a shot glass of pretzel sticks",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJ67owzjy9oRQRGVELgyd4lgY",
+   "name": "hoocut",
+   "location": {
+    "lat": 37.9768491,
+    "lng": 23.7280964
+   },
+   "category": "Restaurant",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: … my worst fears were reawakened when I saw my pita gyro the size of a pencil. …",
+    "A reviewer wrote: … The goat meat was totally burned like carbohydrates! …",
+    "A reviewer wrote: This is the smallest and most expensive pork Gyors i’ve had in my life, so honestly I was expecting to find some gold inside.. …",
+    "A reviewer wrote: … the \"black pig\" is a hotdog in a pita and not very good …",
+    "A reviewer wrote: Good street food but recycle non exist...we are at 2022 in Athens."
+   ],
+   "routeProgress": 0.7965,
+   "place_id": "ChIJ67owzjy9oRQRGVELgyd4lgY",
+   "address": "Pl. Agias Irinis 9, Athina 105 63, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcty-HKWrmrVNvEQUM3Bt2GsUOFi2v5Ygju--r0B33Xdk-qIuInLr9dmWwcRYq93ldGCTglL8EMsnruPSMYHhCtYuSJNKj-uUA_evFvdgpzBtU2O5Wo9uA_ZcAWNlHr2mIZQuVw=w426-h240-k-no",
+   "road_name": "Athinaidos",
+   "passPoint": {
+    "lat": 37.9769054,
+    "lng": 23.7282343
+   },
+   "distance_along_m": 1106.6,
+   "side": "left",
+   "taxi_heading": 278.3,
+   "streetView": {
+    "pano_id": "qc8X10rBAw1w-_7loCzkJg",
+    "lat": 37.97690890567336,
+    "lng": 23.72815643710484,
+    "heading": 218.4
+   },
+   "picks": [
+    {
+     "quote": "… my worst fears were reawakened when I saw my pita gyro the size of a pencil. …",
+     "hook": "A pita gyro the size of a pencil",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "… The goat meat was totally burned like carbohydrates! …",
+     "hook": "Goat burned 'like carbohydrates'",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "This is the smallest and most expensive pork Gyors i’ve had in my life, so honestly I was expecting to find some gold inside.. …",
+     "hook": "At that price, expected gold inside",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "… the \"black pig\" is a hotdog in a pita and not very good …",
+     "hook": "The famous black pig is a hotdog",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "Good street food but recycle non exist...we are at 2022 in Athens.",
+     "hook": "One star for the lack of recycling",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  },
+  {
+   "id": "ChIJOWmTyHq9oRQR2AKfb_ebq1o",
+   "name": "SNOB Athens Luxury Rooms & Espresso Gastro Bar",
+   "location": {
+    "lat": 37.9770616,
+    "lng": 23.7267262
+   },
+   "category": "Brunch restaurant",
+   "source": "Google Maps reviews (data/places_ready.json)",
+   "verifiedContext": [
+    "A reviewer wrote: …we had the baklava dessert and it look amazing until the waiter smushed it to a bowl of mush. It tasted good but jeeess it looked like a forgotten bowl of cornflakes…",
+    "A reviewer wrote: The smallest pancake I ever see for 10 Euros ! Normally for 10 euros u take a normal pancake but here is for dwarfs or only for Instagram photo…",
+    "A reviewer wrote: …The hotel has a night club on the first floor, and it literally sounds like the DJ is in the room with you.",
+    "A reviewer wrote: …didn’t need a hotel if I knew I wouldn’t sleep. The purpose of a hotel is to sleep…",
+    "A reviewer wrote: A place, where the name \"snob\", is an understatement.…"
+   ],
+   "routeProgress": 0.8936,
+   "place_id": "ChIJOWmTyHq9oRQR2AKfb_ebq1o",
+   "address": "Agias Irinis 17, Athina 105 51, Greece",
+   "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-I78VTLRMyRhO0XR2jGYHFAcXUAoZNbdW71BGnM3FXp6PU5lyk6IZQ1yKRhxV1QUzTmM1jbw9IMbEbGRZ5ddbW_OLq6tz6hjCVXSATkIE7u3YLqJBuAbf_l0GL6fi54-_YbMu=w408-h544-k-no",
+   "road_name": "Agias Eirinis",
+   "passPoint": {
+    "lat": 37.9771496,
+    "lng": 23.7267343
+   },
+   "distance_along_m": 1241.5,
+   "side": "left",
+   "taxi_heading": 293.9,
+   "streetView": {
+    "pano_id": "1WuWXAAVEj5UskIZZ4aIGw",
+    "lat": 37.97714898505815,
+    "lng": 23.72672922145165,
+    "heading": 181.6
+   },
+   "picks": [
+    {
+     "quote": "…we had the baklava dessert and it look amazing until the waiter smushed it to a bowl of mush. It tasted good but jeeess it looked like a forgotten bowl of cornflakes…",
+     "hook": "Waiter smushed the baklava into forgotten cornflakes.",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "The smallest pancake I ever see for 10 Euros ! Normally for 10 euros u take a normal pancake but here is for dwarfs or only for Instagram photo…",
+     "hook": "A ten-euro pancake sized for Instagram only.",
+     "funny": 5,
+     "stars": 1
+    },
+    {
+     "quote": "…The hotel has a night club on the first floor, and it literally sounds like the DJ is in the room with you.",
+     "hook": "The DJ is basically your roommate.",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "…didn’t need a hotel if I knew I wouldn’t sleep. The purpose of a hotel is to sleep…",
+     "hook": "Paid for a hotel, got a nightclub with a bed.",
+     "funny": 4,
+     "stars": 1
+    },
+    {
+     "quote": "A place, where the name \"snob\", is an understatement.…",
+     "hook": "The name Snob is apparently underselling it.",
+     "funny": 3,
+     "stars": 1
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "origin_name": "SuiHub Athens (Agiou Markou 22)",
+  "destination_name": "monastiraki",
+  "length_m": 1389.4,
+  "direct_shortest_m": 1389.4,
+  "detour_factor": 1.0,
+  "oneway_respected": true,
+  "oneway_note": "OSM `oneway` tags respected. Turn restrictions, access times and current traffic rules are NOT modelled: plausible, not guaranteed legal to drive.",
+  "destination_note": "Destination coordinate is APPROXIMATE: written from memory, not looked up. The drive ends at the nearest drivable OSM node to it.",
+  "start_snap_m": 98.6,
+  "end_snap_m": 86.4,
+  "end_road": "Ermou",
+  "streets": [
+   "Kolokotroni",
+   "Stadiou",
+   "Karageorgi Servias",
+   "Perikleous",
+   "Athinaidos",
+   "Agias Eirinis",
+   "Athinas",
+   "Ermou"
+  ],
+  "u_turns": 0,
+  "repeated_road_m": 0.0,
+  "geometry_note": "Every OSM node on the path, [lat,lng] objects; segments longer than 50 m are subdivided.",
+  "credits": "Road data © OpenStreetMap contributors (ODbL)",
+  "reviews_note": "Reviews are individual customers' claims, not verified facts. Attribute them ('one reviewer says...').",
+  "generator": "scraper/build_route.py"
+ }
+}

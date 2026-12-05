@@ -61,7 +61,7 @@ The roast material (Google Maps reviews of places within 1.5 km of SuiHub) is on
 | `supabase/` | The same demo data for Supabase: `schema.sql` (tables `places`, `picks`, `routes`, view `places_with_picks`, public read only), `payload/*.json` upload rows written by `python3 scraper/export_supabase.py`, and the upload steps in [supabase/README.md](supabase/README.md). `src/supabase.mjs` reads it back. |
 | `data/curated/` | Hand-picked picks per place (`part_1.json` to `part_11.json`). |
 | `data/apify/` | Raw Apify dumps (`reviews_*.json`), the candidate list (`candidates_1500m.json`) and the Street View check (`streetview/`). |
-| `data/osm/` | Cached OpenStreetMap roads (`roads_1700m.json`). © OpenStreetMap contributors, ODbL. |
+| `data/osm/` | Cached OpenStreetMap roads (`roads_1700m.json`), also read at runtime by `src/route/builder.mjs`. © OpenStreetMap contributors, ODbL. |
 | `data/raw/places/` | Per-place Street View references from an early scrape (139 files). |
 | `scraper/build_dataset.py`, `scraper/build_app_data.py`, `scraper/fetch_osm_roads.py` | Offline builders (only `fetch_osm_roads.py` uses the network, once, to fill the road cache). |
 
@@ -92,7 +92,8 @@ The name **AUA** is the working title selected in the brainstorm. The final logo
 
 ## 3. Experience flow
 
-1. **Booking:** A ride-booking-style screen inspired by FREE NOW. Default pickup is SuiHub; the host selects a destination inside a defined Athens demo zone. No real ride is ordered.
+1. **Booking:** A ride-booking-style screen inspired by FREE NOW. Default pickup is SuiHub; the host selects a destination inside a defined Athens demo zone: one of three presets, or a custom one by address search (`GET /api/geocode?q=`) or a pin on the map, within 1,500 m of SuiHub (`zone` in `GET /api/config`). Custom destinations send `destination: {lat, lng, name}` to `POST /api/rooms`, and a runtime route builder (`src/route/builder.mjs`) creates the route and stops; bad ones get HTTP 400 `{error, message}` (`out_of_zone`, `off_road`, `no_route`, `too_short`, `invalid_destination`). No real ride is ordered.
+   **Known limits:** solo/demo mode supports only the preset destinations; presets still ride the prebuilt `data/routes/suihub_to_parliament.json`, not the runtime builder; without a Mapbox token, address search uses Nominatim at about 1 request per second shared by all users (429 `geocode_busy` beyond that). See `docs/BUILD.md`.
 2. **Route creation:** Build a plausible, intentionally non-optimal virtual route incorporating a small number of interesting nearby places. The app need not show the entire route in advance. Keep an internally known route and deterministic demo fallback.
 3. **Pickup intro:** The driver welcomes the passenger and may ask what they were doing at SuiHub. The hackathon/startup context is an immediate comedy hook.
 4. **Ride:** The taxi marker advances along a real map. The lower screen shows the driver, subtitles, and optionally the current location's name/photo or visual card. As it reaches points of interest (POIs), the driver tells short stories and gives absurd opinions.

@@ -9,7 +9,7 @@
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",
     "test": "node --test",
-    "check": "node --check server.mjs && node --check public/app.js && node --check src/room.mjs && node --check src/providers.mjs && node --check src/sessions.mjs && node --check api/index.mjs && node --check public/room.mjs && node --check src/driver/agent.mjs && node --check src/driver/places.mjs && node --check src/driver/session.mjs && node --check src/driver/http.mjs && node --check scripts/try-driver.mjs && node --check scripts/driver-story.mjs && node --check scripts/driver-chat.mjs"
+    "check": "node --check server.mjs && node --check public/app.js && node --check src/room.mjs && node --check src/providers.mjs && node --check src/sessions.mjs && node --check api/index.mjs && node --check public/room.mjs && node --check src/driver/agent.mjs && node --check src/driver/places.mjs && node --check src/driver/session.mjs && node --check src/driver/http.mjs && node --check scripts/try-driver.mjs && node --check scripts/driver-story.mjs && node --check scripts/driver-chat.mjs && node --check src/destination.mjs && node --check src/geocode.mjs && node --check src/geo/zone.mjs && node --check src/route/builder.mjs && node --check src/driver/fallback.mjs && node --check src/driver/persona.mjs && node --check public/fare.mjs && node --check public/story.mjs && node --check public/demo.mjs"
   },
   "dependencies": {
     "qrcode": "1.5.4",

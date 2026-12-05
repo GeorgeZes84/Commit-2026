@@ -1,12 +1,17 @@
 // HTTP API for the interactive driver (text only). The voice/TTS workstream calls these
 // endpoints and speaks `line.text`; see docs/DRIVER_API.md for the contract and examples.
 //
-//   POST /api/driver/rides                    {route?, stops?} → 201 {rideId, plan, line, done, state}
+//   POST /api/driver/rides                    {route?, stops?, destination?} → 201 {rideId, plan, line, done, state}
 //   POST /api/driver/rides/:id/next           {state?}         → 200 {line, done, state}
 //   POST /api/driver/rides/:id/ask            {text, state?}   → 200 {line, done, state}
 //   GET  /api/driver/rides/:id                                 → 200 {rideId, plan, position, done, history}  (local server only)
 //   GET  /api/driver/rides/:id/lines/:lineId/audio             → audio/mpeg (ElevenLabs) or 204 if TTS unavailable
 //   POST /api/driver/rides/:id/lines/:lineId/audio {state}     → same, for serverless
+//
+// `destination` ({lat, lng, name}) asks for a custom ride within the SuiHub zone: the route and its stops come
+// from buildCustomRoute (src/destination.mjs) and the driver arrives at `name`. Without it the built-in `route`
+// (default suihub_to_parliament) is used. Bad destinations fail with a DestinationError (HTTP 400, see its .code).
+// Custom rides keep `dest` in the state instead of a route name and are rebuilt from it on every call.
 //
 // Two ways to keep a ride between calls:
 // - memory (local `npm start`): the server remembers rides (max 50, 2 hours).
@@ -17,7 +22,8 @@ import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypt
 import { deflateRawSync, inflateRawSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 import { createRideSession } from "./session.mjs";
-import { loadRide } from "./places.mjs";
+import { loadRide, rideFromRoute } from "./places.mjs";
+import { parseDestination, buildCustomRoute, DestinationError } from "../destination.mjs";
 
 const ROUTES = {
   suihub_to_parliament: fileURLToPath(new URL("../../data/routes/suihub_to_parliament.json", import.meta.url))
@@ -26,6 +32,7 @@ const MAX_RIDES = 50;
 const DEFAULT_STOPS = 4; // the driver talks at 4 of the route's stops (the funniest), a bit longer at each
 const TTL_MS = 2 * 60 * 60 * 1000;
 const MAX_STATE_CHARS = 30000;
+const MAX_CUSTOM_CACHE = 50;
 
 const error = (message, status = 400) => Object.assign(Error(message), { status });
 
@@ -39,20 +46,39 @@ function stateKey(env = process.env) {
 export function createDriverApi({ agent, speech = null, memory = true, secret = stateKey() }) {
   const rides = new Map(); // id → { session, route, created, touched }
   const routeCache = new Map();
+  const customCache = new Map(); // dest id + name → { places, destination } (the builder caches the route itself)
 
   const ride = (route) => {
     if (!routeCache.has(route)) routeCache.set(route, loadRide(ROUTES[route]));
     return routeCache.get(route);
   };
+  // A custom ride from a destination ({lat, lng, name}); the ride's destination name is the cleaned one the passenger chose.
+  const customRide = async (input) => {
+    const dest = await parseDestination(input);
+    const key = dest.id + "|" + dest.name;
+    if (!customCache.has(key)) {
+      const raw = await buildCustomRoute(dest);
+      let { places } = rideFromRoute(raw);
+      // The room flow shows every POI; do not reject a route whose stops have no review comments yet.
+      if (!places.length) ({ places } = rideFromRoute(raw, { requireComments: false }));
+      if (!places.length) throw new DestinationError("no_route");
+      // Same ids as the room route (String(p.id)), so both flows name a stop the same way.
+      places = places.map((p) => (p.id != null ? { ...p, place_id: String(p.id) } : p));
+      if (customCache.size >= MAX_CUSTOM_CACHE) customCache.delete(customCache.keys().next().value);
+      customCache.set(key, { places, destination: dest.name });
+    }
+    const [lng, lat] = dest.coord;
+    return { ...customCache.get(key), dest: { lat, lng, name: dest.name } };
+  };
   const sign = (data) => createHmac("sha256", secret).update(data).digest("base64url");
 
   // v2: the snapshot carries the ride memory (passengerLog, said); older states are rejected cleanly.
   const encodeState = (id, r) => {
-    const json = JSON.stringify({ v: 2, id, route: r.route, created: r.created, ...r.session.snapshot() });
+    const json = JSON.stringify({ v: 2, id, route: r.dest ? null : r.route, ...(r.dest ? { dest: r.dest } : {}), created: r.created, ...r.session.snapshot() });
     const data = deflateRawSync(Buffer.from(json, "utf8")).toString("base64url");
     return data + "." + sign(data);
   };
-  const decodeState = (id, token) => {
+  const decodeState = async (id, token) => {
     const bad = () => error("Μη έγκυρη κατάσταση διαδρομής· ξεκίνα νέα διαδρομή", 400);
     if (typeof token !== "string" || token.length > MAX_STATE_CHARS) throw bad();
     const [data, mac] = token.split(".");
@@ -61,11 +87,13 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
     if (expected.length !== given.length || !timingSafeEqual(expected, given)) throw bad();
     let s;
     try { s = JSON.parse(inflateRawSync(Buffer.from(data, "base64url"), { maxOutputLength: 200000 }).toString("utf8")); } catch { throw bad(); }
-    if (s?.v !== 2 || s.id !== id || !ROUTES[s.route]) throw bad();
+    if (s?.v !== 2 || s.id !== id) throw bad();
+    if (s.dest == null && !ROUTES[s.route]) throw bad();
     if (Date.now() - s.created > TTL_MS) throw error("Η διαδρομή έληξε", 404);
-    const { places, destination } = ride(s.route);
-    const session = createRideSession({ agent, places, destination, state: s });
-    return { session, route: s.route, created: s.created, touched: Date.now() };
+    const custom = s.dest != null ? await customRide(s.dest) : null;
+    const { places, destination } = custom ?? ride(s.route);
+    const session = createRideSession({ agent, places, destination, state: s, customDestination: custom != null });
+    return { session, route: custom ? null : s.route, dest: custom?.dest ?? null, created: s.created, touched: Date.now() };
   };
 
   const sweep = () => {
@@ -73,9 +101,9 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
     for (const [id, r] of rides) if (now - r.touched > TTL_MS) rides.delete(id);
   };
   // The ride for a request: the state sent by the client, else this server's memory.
-  const rideFor = (id, state) => {
+  const rideFor = async (id, state) => {
     if (state != null) {
-      const r = decodeState(id, state);
+      const r = await decodeState(id, state);
       if (memory) rides.set(id, r);
       return r;
     }
@@ -104,12 +132,13 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
       sweep();
       if (memory && rides.size >= MAX_RIDES) throw error("Πάρα πολλές ενεργές διαδρομές· δοκίμασε ξανά σε λίγο", 503);
       const route = input.route ?? "suihub_to_parliament";
-      if (!ROUTES[route]) throw error("Άγνωστη διαδρομή: " + String(route).slice(0, 40));
-      const { places, destination } = ride(route);
+      const custom = input.destination != null ? await customRide(input.destination) : null;
+      if (!custom && !ROUTES[route]) throw error("Άγνωστη διαδρομή: " + String(route).slice(0, 40));
+      const { places, destination } = custom ?? ride(route);
       const count = Number.isInteger(input.stops) && input.stops >= 1 && input.stops <= places.length ? input.stops : DEFAULT_STOPS;
-      const session = createRideSession({ agent, places, destination, stops: count });
+      const session = createRideSession({ agent, places, destination, stops: count, customDestination: custom != null });
       const rideId = randomBytes(9).toString("base64url");
-      const r = { session, route, created: Date.now(), touched: Date.now() };
+      const r = { session, route: custom ? null : route, dest: custom?.dest ?? null, created: Date.now(), touched: Date.now() };
       const line = await session.start();
       if (memory) rides.set(rideId, r);
       send(res, 201, { rideId, plan: publicPlan(session.plan), line: publicLine(line), done: session.done, state: encodeState(rideId, r) });
@@ -118,12 +147,12 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
     if (!id) throw error("Δεν βρέθηκε", 404);
 
     if (!action && m === "GET") {
-      const s = rideFor(id).session;
+      const s = (await rideFor(id)).session;
       send(res, 200, { rideId: id, plan: publicPlan(s.plan), position: s.position, done: s.done, history: s.history });
       return true;
     }
     if (action === "next" && m === "POST") {
-      const r = rideFor(id, input.state);
+      const r = await rideFor(id, input.state);
       const line = await r.session.next();
       send(res, 200, { line: publicLine(line), done: r.session.done, state: encodeState(id, r) });
       return true;
@@ -131,14 +160,14 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
     if (action === "ask" && m === "POST") {
       const text = typeof input.text === "string" ? input.text.replace(/[\x00-\x1f\x7f]/g, " ").trim().slice(0, 180) : "";
       if (!text) throw error("Γράψε ένα μήνυμα για τον οδηγό ({\"text\": \"...\"})");
-      const r = rideFor(id, input.state);
+      const r = await rideFor(id, input.state);
       const line = await r.session.ask(text);
       send(res, 200, { line: publicLine(line), done: r.session.done, state: encodeState(id, r) });
       return true;
     }
     if (action === "lines" && lineId && audio === "audio" && (m === "GET" || m === "POST")) {
       // Only lines the driver actually said in this ride can be spoken (no open TTS proxy).
-      const r = rideFor(id, input.state);
+      const r = await rideFor(id, input.state);
       const line = r.session.history.find((h) => h.speaker === "driver" && h.id === lineId);
       if (!line) throw error("Η ατάκα δεν βρέθηκε", 404);
       const clip = speech ? await speech({ role: "driver", text: line.text }) : null;

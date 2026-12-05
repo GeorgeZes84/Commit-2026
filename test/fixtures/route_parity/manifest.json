@@ -1,0 +1,18 @@
+{
+  "note": "The parity fixtures were produced by the unmodified scraper/build_route.py against the data files with these hashes. If the hashes differ, the parity tests skip: regenerate the fixtures.",
+  "data_sha256": {
+    "data/osm/roads_1700m.json": "065f5d9e73dfc95ab171691f56f240d2777bb8625037ee71933c38352e110e2a",
+    "data/places_ready.json": "3bc6879ec35ab29419d29bf35e1adc6012481e1db6b2a8665380a381f400970d"
+  },
+  "how": "Copy scraper/build_route.py into <scratch>/scraper/, symlink <scratch>/data/places_ready.json and <scratch>/data/osm to the repo data (the script writes to <root>/data/routes), then run python3 scraper/build_route.py with the arguments below.",
+  "commands": {
+    "parliament": "python3 scraper/build_route.py",
+    "acropolis": "python3 scraper/build_route.py --dest 37.9715,23.7257 --pois 8 --id fx-acropolis --name fx_acropolis --dest-name acropolis",
+    "monastiraki": "python3 scraper/build_route.py --dest 37.9760,23.7255 --pois 4 --id fx-monastiraki --name fx_monastiraki --dest-name monastiraki",
+    "omonia": "python3 scraper/build_route.py --dest 37.9842,23.7281 --pois 6 --id fx-omonia --name fx_omonia --dest-name omonia",
+    "kolonaki": "python3 scraper/build_route.py --dest 37.9800,23.7400 --pois 10 --id fx-kolonaki --name fx_kolonaki --dest-name kolonaki",
+    "thiseio": "python3 scraper/build_route.py --dest 37.9765,23.7190 --pois 5 --id fx-thiseio --name fx_thiseio --dest-name thiseio",
+    "psyrri": "python3 scraper/build_route.py --dest 37.9780,23.7240 --pois 3 --id fx-psyrri --name fx_psyrri --dest-name psyrri"
+  },
+  "places_ready_00fb5d6.json.gz": "data/places_ready.json at commit 00fb5d6 trimmed to the fields the script reads; running the script on it reproduces data/routes/suihub_to_parliament.json. Needs only the roads hash to match."
+}

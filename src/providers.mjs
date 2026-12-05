@@ -4,6 +4,7 @@ import {openAIChat} from "./driver/llm.mjs";
 import {fallbackText} from "./driver/fallback.mjs";
 import {fetchRoute} from "./supabase.mjs";
 import {readFileSync} from "node:fs";
+import {DestinationError,parseDestination,buildCustomRoute} from "./destination.mjs";
 const env=process.env;
 const destinations=[
  {id:"monastiraki",name:"Μοναστηράκι",coord:[23.7257,37.9763]},
@@ -39,7 +40,7 @@ export function routeFromSupabase(row){
   return {id:String(p.id),name:short(p.name,80),coord:lngLat(p.location),category:short(p.category,40),progress:byIndex(f),address:short(p.address,160),image_url:typeof p.image_url==="string"&&p.image_url.startsWith("https://")?p.image_url:"",picks,context:notes.slice(0,3).map(n=>short(n,220)).join("\n")};
  });
  if(!pois.length||!pois[0].name)throw Error("no POIs");
- return {origin:lngLat(row.origin),destination:{id:String(row.id),name:short(row.meta?.destination_name,80)||"Σύνταγμα",coord:lngLat(row.destination)},geometry,pois,source:"supabase"};
+ return {origin:lngLat(row.origin),destination:{id:String(row.id),name:short(row.meta?.destination_name||row.destination?.name,80)||"Σύνταγμα",coord:lngLat(row.destination)},geometry,pois,source:"supabase"};
 }
 async function supabaseRoute(){
  if(!env.SUPABASE_URL||!env.SUPABASE_ANON_KEY)return null;
@@ -53,8 +54,14 @@ export function builtinRoute(){
  try{return {...routeFromSupabase(JSON.parse(readFileSync(new URL("../data/routes/suihub_to_parliament.json",import.meta.url),"utf8"))),source:"builtin"};}
  catch(e){console.warn("Built-in route unavailable: "+(e?.message||"error"));return null;}
 }
+async function customRoute(dest){
+ const d=await parseDestination(dest),raw=await buildCustomRoute(d);let route;
+ try{route=routeFromSupabase(raw);}catch(e){console.warn("Custom route unusable: "+(e?.message||"error"));throw new DestinationError("no_route");}
+ return {...route,destination:{id:d.id,name:d.name,coord:route.destination.coord},source:"custom"};
+}
 export async function makeRoute(destinationId){
- const destination=destinations.find(d=>d.id===destinationId);if(!destination)throw Error("Διάλεξε προορισμό μέσα στη ζώνη της Αθήνας");
+ if(destinationId!==null&&typeof destinationId==="object")return customRoute(destinationId);
+ const destination=destinations.find(d=>d.id===destinationId);if(!destination)throw new DestinationError("invalid_destination");
  const stored=await supabaseRoute();if(stored)return stored;
  const local=builtinRoute();if(local)return local;
  const coords=[origin,...waypointList.map(p=>p.coord),destination.coord];
@@ -97,12 +104,12 @@ export const driverAgent=createDriverAgent({
  complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-6-luna",timeoutMs:20000}),
  completeFast:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_FAST_MODEL||"gpt-6-luna",timeoutMs:12000}),
  logger:console});
-export function fallbackLine(kind,room){return fallbackText(kind,{placeName:kind==="poi"?room?.route?.pois?.[room.index]?.name:null,seed:room?.index??0});}
+export function fallbackLine(kind,room){return fallbackText(kind,{placeName:kind==="poi"?room?.route?.pois?.[room.index]?.name:null,seed:room?.index??0,destination:room?.route?.destination?.name??null,customDestination:room?.route?.source==="custom"});}
 export async function driverLine(kind,room){
  // During "answer" the room index has already moved past the POI the question was asked at.
  const poiIndex=kind==="answer"?room.index-1:room.index;
  const poi=kind==="poi"||kind==="answer"?room.route.pois[poiIndex]??null:null;
- const line=await driverAgent.generate({kind,place:poi,comments:kind==="poi"?(poi?.picks??poi?.comments??poi?.reviews??[]):[],question:kind==="answer"?room.selected?.text:null,destination:room.route.destination?.name??null,recent:room.previous.slice(-4).map(p=>(p.kind==="passenger"?"Επιβάτης: ":"Οδηγός: ")+p.text),seed:room.index});
+ const line=await driverAgent.generate({kind,place:poi,comments:kind==="poi"?(poi?.picks??poi?.comments??poi?.reviews??[]):[],question:kind==="answer"?room.selected?.text:null,destination:room.route.destination?.name??null,customDestination:room.route?.source==="custom",recent:room.previous.slice(-4).map(p=>(p.kind==="passenger"?"Επιβάτης: ":"Οδηγός: ")+p.text),seed:room.index});
  return {text:line.text,source:line.source==="llm"?"openai":line.source==="mock"?"mock":"mock-fallback",contextType:line.contextType,usedCommentIds:line.usedCommentIds};
 }
 export async function speech(line, timed = false){
