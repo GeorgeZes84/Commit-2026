@@ -115,7 +115,7 @@ function chosen(prepared, planned, n) {
 const GOODBYE = "Καλό βράδυ, φτάσατε!";
 const closing = (kind, text) => (kind === "arrival" && !/φτάσατε/i.test(text) ? `${text.replace(/\s+$/, "")} ${GOODBYE}` : text);
 
-// completeFast (optional): a faster model for short replies to the passenger, so the conversation stays snappy.
+// completeFast (optional): a faster model for the replies to the passenger, so the conversation stays snappy.
 export function createDriverAgent({ complete = null, completeFast = null, logger = null } = {}) {
   async function generate(input = {}) {
     const kind = KINDS.includes(input.kind) ? input.kind : "poi";

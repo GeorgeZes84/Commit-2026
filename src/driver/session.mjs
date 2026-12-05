@@ -3,7 +3,7 @@
 //    and plans ONE story along the whole route (agent.planStory), then speaks the pickup intro.
 // 2. next(): tells the next part of the story at the next stop, using that stop's chosen comment.
 // 3. ask(text): the passenger interrupts; the driver answers knowing the story and where he is,
-//    steers back to it, and the next stop picks the thread back up.
+//    and the next stop starts with a few words on that exchange (the arrival makes it its callback).
 // Memory: the ride's transcript (`history`): every line of the driver and the passenger, in order, untruncated, each
 // with the step of the ride it was said at. Every call after the intro gets all of it, and snapshot() carries all of it.
 // UI-agnostic: used by the terminal chat (scripts/driver-chat.mjs) and the HTTP API (src/driver/http.mjs).

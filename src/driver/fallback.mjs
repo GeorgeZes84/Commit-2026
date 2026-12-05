@@ -17,9 +17,10 @@ const LINES = {
     "Το «{place}»! Κάθε βάρδια που περνάω λέω θα μπω. Τριάντα χρόνια λέω, μάστορα. Συνεχίζουμε."
   ],
   answer: [
-    // Canned replies fit anything the passenger said (a question, a remark, a joke): they never assume it was a question.
+    // Canned replies fit anything the passenger said (a question, a remark, a joke, a jab): they neither answer it nor
+    // agree with it. He is busy with the traffic and will come back to it.
     "Άκου να δεις, φίλε μου. Έχω να σου πω πολλά γι' αυτό. Πρώτα όμως να βγούμε από το κόλλημα. Άντε, συνεχίζουμε!",
-    "Εμένα τα λες, μεγάλε; Κράτα το, θα τα πούμε στο φανάρι. Τώρα κοιτάω τον δρόμο. Το ρολόι γράφει."
+    "Στάσου μισό, μεγάλε. Ο μπροστινός πάει να μου κόψει τον δρόμο! Αυτό θα το πούμε στο φανάρι. Το ρολόι γράφει."
   ],
   arrival: [
     "Σύνταγμα, αρχηγέ! Η γραφική διαδρομή είναι δώρο, η κούρσα όχι. Πέντε αστέρια, παρακαλώ. Καλό βράδυ, φτάσατε!",
