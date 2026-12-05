@@ -53,6 +53,7 @@ $("nextStop").onclick=async()=>{if(story){$("nextStop").hidden=true;$("hostWindo
 async function sendQuestion(text,form){if(story){text=String(text||"").trim();if(!text||storyEnded)return;story.ask(text);storyAnswers++;clearInterval(chatTimer);$("hostWindow").textContent="Ο οδηγός σε άκουσε…";$("phase").textContent="ΣΚΕΦΤΕΤΑΙ";$("nextStop").hidden=true;return;}busy(form,true);error("");try{await api(endpoint("question"),{method:"POST",data:{windowId:state.windowId,text}});state.hasSubmitted=true;render();}catch(ex){error(ex);}finally{busy(form,false);}}
 $("ask").onsubmit=async e=>{e.preventDefault();const text=$("question").value;$("question").value="";$("sent").textContent="Η ερώτηση στάλθηκε. Ο οδηγός ίσως απαντήσει μόλις λήξει ο χρόνος.";await sendQuestion(text,e.currentTarget);};
 $("hostAsk").onsubmit=async e=>{e.preventDefault();const text=$("hostQuestion").value;$("hostQuestion").value="";await sendQuestion(text,e.currentTarget);};
+for(const id of ["hostQuestion","question"])$(id).addEventListener("keydown",e=>{if(e.key!=="Enter"||e.shiftKey)return;e.preventDefault();e.currentTarget.form.requestSubmit();});
 async function poll(){if(!auth||polling||!["host","passenger"].includes(mode))return;polling=true;try{state=await api(endpoint("state"));render();}catch(e){error(e);}finally{polling=false;}}
 setInterval(poll,700);
 function seconds(){return Math.max(0,Math.ceil((state.windowEnd-state.serverNow)/1000));}
