@@ -1,6 +1,6 @@
 # Driver API: interactive story (text)
 
-The driver agent tells one story along the prototype route, **SuiHub → Parliament (Syntagma)**. The ride makes as many stops as the booker chose: send `{"stops": n}` (1-10, default 4) when creating a ride. From the 10 stops in `data/routes/suihub_to_parliament.json` it keeps the `n` best (highest score of the route builder: 10 × the funniest review + the number of reviews up to 6, ties by place id), in driving order, and talks at **every one** of them; the room and solo routes (`POST /api/rooms`, `GET /api/route`) keep the same `n`, so the map shows exactly the stops the driver talks at. It is a conversation: the intro ends with a question to the passenger, and so do some stops, never two in a row (the others end on the punchline); send what the passenger says with `ask`, the driver reacts briefly, then call `next` for the next stop. Each review is told as the story of a passenger he once drove («Είχα πάρει έναν πελάτη που μου είπε ότι…»), and the ride always ends with «Καλό βράδυ, φτάσατε!». At pickup it reads every stop's reviews, picks the cheesiest comment at each stop and plans one running story. It then tells the story one stop at a time. A passenger can interrupt with text at any moment: the driver answers in character, steers back to the story, and picks the thread up again at the next stop.
+The driver agent tells one story along the prototype route, **SuiHub → Parliament (Syntagma)**. The ride makes as many stops as the booker chose: send `{"stops": n}` (1-10, default 4) when creating a ride. From the 10 stops in `data/routes/suihub_to_parliament.json` it keeps the `n` best (highest score of the route builder: 10 × the funniest review + the number of reviews up to 6, ties by place id), in driving order, and talks at **every one** of them (with `seed`/`avoid` the stops rotate between rides instead, see [Rotating stops](#rotating-stops)); the room and solo routes (`POST /api/rooms`, `GET /api/route`) keep the same `n`, so the map shows exactly the stops the driver talks at. It is a conversation: the intro ends with a question to the passenger, and so do some stops, never two in a row (the others end on the punchline); send what the passenger says with `ask`, the driver reacts briefly, then call `next` for the next stop. Each review is told as the story of a passenger he once drove («Είχα πάρει έναν πελάτη που μου είπε ότι…»), and the ride always ends with «Καλό βράδυ, φτάσατε!». At pickup it reads every stop's reviews, picks the cheesiest comment at each stop and plans one running story. It then tells the story one stop at a time. A passenger can interrupt with text at any moment: the driver answers in character, steers back to the story, and picks the thread up again at the next stop.
 
 All lines are in Greek and are returned as **text**. The voice side sends `line.text` to ElevenLabs.
 
@@ -30,7 +30,7 @@ Base: `https://aua-commit-2026.vercel.app/api/driver/rides` (live) or `http://lo
 
 | Call | Body | Returns |
 |---|---|---|
-| `POST /api/driver/rides` | `{}` (optional `{"stops": 6}`, `{"route": "suihub_to_parliament"}` or `{"destination": {"lat": 37.9755, "lng": 23.7348, "name": "Σύνταγμα"}}`, see below) | `201 {rideId, plan, line, done, state}`: plans the story and speaks the pickup intro. Takes a few seconds (one planning call plus one line). |
+| `POST /api/driver/rides` | `{}` (optional `{"stops": 6}`, `{"seed": 123456, "avoid": ["ChIJ…"]}`, `{"route": "suihub_to_parliament"}` or `{"destination": {"lat": 37.9755, "lng": 23.7348, "name": "Σύνταγμα"}}`, see below) | `201 {rideId, plan, line, done, state}`: plans the story and speaks the pickup intro. Takes a few seconds (one planning call plus one line). |
 | `POST /api/driver/rides/:rideId/next` | `{"state": "…"}` | `200 {line, done, state}`: the next part of the story (stop 1…n, then arrival). `line: null` once the ride is over. |
 | `POST /api/driver/rides/:rideId/ask` | `{"text": "Γιατί πάμε από εδώ;", "state": "…"}` (text max 180 chars) | `200 {line, done, state}`: the driver's answer. The ride position does not move; call `next` to continue the story. |
 | `GET /api/driver/rides/:rideId` | none | `200 {rideId, plan, position, done, history}`: the transcript so far. Local server only. |
@@ -44,6 +44,17 @@ An optional `destination` `{lat, lng, name}` (numbers or numeric strings; `name`
 The signed `state` of a custom ride holds `dest: {lat, lng, name}` and `route: null`; the ride is rebuilt from `dest` on every call. States without `dest` (all earlier ones) are still accepted and use `route`. Both shapes are `v: 2`.
 
 `stops` is validated on the server: an integer or numeric string, clamped to 1-10; missing or invalid means 4. The state carries it as `stops`, so every call rebuilds the same stops. States without `stops` (from before it existed) rebuild the full route (custom: up to 10 stops) and keep the stops their saved plan chose.
+
+### Rotating stops
+
+Without more input a ride always gets the same `n` best stops. To vary them between rides, send two optional fields (`src/stops.mjs`, `pickStops`):
+
+- `seed`: an integer 0 to 4294967295 (or its digits as a string), new for every ride.
+- `avoid`: the place ids of recent rides' stops, oldest first (an array, or a comma-separated string in a query). At most 30 are used (the most recent); ids are 1-64 characters of `A-Z a-z 0-9 _ : . -`.
+
+Places not in `avoid` are chosen first, as a random sample weighted by the stop score (funnier places are likelier, not certain) drawn from `seed`; when too few are left, the avoided ones fill up, least recently visited first. The stops stay in driving order. A custom destination then asks the builder for as many stops as the road fits and picks `n` of them the same way, so the route line may also pass places that are not stops (as on the preset route). Same inputs, same stops, on any server; malformed values are ignored, and without both fields the ride keeps the `n` best stops as before. The seed also rotates which of a stop's three funniest reviews the story plan offers first.
+
+**Send the same `seed` and `avoid` to every request of one ride** that picks stops: `POST /api/rooms`, `GET /api/route` (query `seed=…&avoid=id1,id2`), `POST /api/line` and `POST /api/driver/rides`, so the map shows exactly the stops the driver talks at. The web app does this: it keeps the last 20 stop ids in `localStorage` (`aua.recentStops`, `public/rotation.mjs`), adding a ride's stops when it starts. The state carries the selection as `sel: {seed, avoid}`, so `next`, `ask` and `audio` rebuild the same places; states without `sel` (no rotation, or issued before it) keep the best stops. All are still `v: 2`.
 
 ### `line`
 
