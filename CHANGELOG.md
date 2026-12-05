@@ -11,7 +11,7 @@ what changed, why, and anything to watch out for.
 
 ## 2026-12-05
 
-### Add a hand-maintained changelog and rules for changing the code (#TBD)
+### Add a hand-maintained changelog and rules for changing the code ([#43](https://github.com/GeorgeZes84/Commit-2026/pull/43))
 
 By @yorgossot.
 
