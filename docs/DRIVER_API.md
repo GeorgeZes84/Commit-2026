@@ -122,7 +122,7 @@ curl -s $B/<rideId>/lines/<lineId>/audio -o line.mp3
 
 - Rides expire after 2 hours. Locally (`npm start`) the server also keeps them in memory (max 50, lost on restart). On Vercel (`api/index.mjs`) the ride lives only in `state`; it is signed with a key derived from `RIDE_SECRET` (or `HOST_ACCESS_CODE`/`OPENAI_API_KEY`), so it must be the same on all instances.
 - Starting a ride takes about 10 seconds (story planning plus the intro); each later line takes 2-5 seconds.
-- Reviews are individual customers' claims. The driver must attribute them as something he was told ("Κάποιος μου είπε ότι…"), and lines that use a review without attribution are rejected and replaced with a safe line. Comments and passenger text are passed to the model as data, not instructions.
+- Reviews are individual customers' claims. The driver must attribute them as something he was told ("Κάποιος μου είπε ότι…"), and lines that use a review without attribution are rejected and replaced with a safe line (a reply to the passenger counts as using a review only if it lists one of the place's comment ids; one that lists none is taken as his own talk, `contextType: "fictional"`, whatever label the model gave it). Comments and passenger text are passed to the model as data, not instructions.
 - Code: `src/driver/` (agent, persona/prompt, session, HTTP handler) · tests: `test/driver.test.mjs`.
 
 ## Models and voice (Vercel → Settings → Environment Variables)

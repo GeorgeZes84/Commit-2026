@@ -44,7 +44,10 @@ export function passengerText(question, conversation = []) {
 
 // Parse + validate the model's JSON. Returns { ok, line } or { ok:false, reason }.
 // heard (optional, from passengerText): a risky word the passenger used may be repeated (see isRisky).
-export function validateOutput(raw, allowedIds, maxChars = MAX_LINE_CHARS, heard = "") {
+// kind (optional, the line's kind): for "answer", a reply that lists no allowed comment id counts as fictional
+// whatever contextType the model gave it, so a mislabelled comeback is not rejected as an unattributed review.
+// Without it (stops, intro, arrival, story beats) the check is as before.
+export function validateOutput(raw, allowedIds, maxChars = MAX_LINE_CHARS, heard = "", kind = null) {
   let obj;
   try {
     obj = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
@@ -68,7 +71,7 @@ export function validateOutput(raw, allowedIds, maxChars = MAX_LINE_CHARS, heard
   const used = Array.isArray(obj.usedCommentIds) ? obj.usedCommentIds.map(String).filter((id) => allowedIds.has(id)) : [];
   let contextType = CONTEXT_TYPES.includes(obj.contextType) ? obj.contextType : used.length ? "mixed" : "fictional";
   if (used.length && contextType === "fictional") contextType = "mixed";
-  if (!used.length && contextType !== "fictional" && allowedIds.size === 0) contextType = "fictional";
+  if (!used.length && contextType !== "fictional" && (allowedIds.size === 0 || kind === "answer")) contextType = "fictional";
   // A line that leans on a real review must say it is someone's review.
   if ((used.length || contextType !== "fictional") && !ATTRIBUTION.test(text)) return { ok: false, reason: "unattributed-review" };
 
@@ -83,6 +86,12 @@ const RETRY_HINTS = {
   "risky-content": "Rejected by the safety check: do not mention hygiene, illness, crime, police, theft, fraud, violence or discrimination, not even as a joke. Rewrite the same line about a harmless complaint (waiting, prices, service, attitude). Same JSON format.",
   "not-json": "Return ONLY the JSON object described in the instructions."
 };
+// A reply to the passenger has to stay a reply on the retry, so it gets its own hint where the general one would
+// move it to another subject. Every other reason uses RETRY_HINTS for answers too.
+const ANSWER_RETRY_HINTS = {
+  "risky-content": "Rejected by the safety check: do not mention hygiene, illness, crime, police, theft, fraud, violence or discrimination, not even as a joke. Rewrite your reply so it still responds to what the passenger just said, leaving out the word or topic the check rejected. Same JSON format."
+};
+const retryHint = (kind, reason) => (kind === "answer" && ANSWER_RETRY_HINTS[reason]) || RETRY_HINTS[reason];
 
 // `n` places spread evenly along the route (route order kept).
 function spread(list, n) {
@@ -155,12 +164,12 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
       const maxChars = kind === "poi" ? MAX_STOP_CHARS : MAX_LINE_CHARS;
       const llm = kind === "answer" && completeFast ? completeFast : complete;
       const raw = await llm(messages, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 20000 : 12000 });
-      let result = validateOutput(raw, allowed, maxChars, heard);
+      let result = validateOutput(raw, allowed, maxChars, heard, kind);
       // One retry for fixable rejections, telling the model what was wrong.
       if (!result.ok && RETRY_HINTS[result.reason]) {
         logger?.warn?.("[driver-agent] retrying after:", result.reason);
-        const again = [...messages, { role: "assistant", content: typeof raw === "string" ? raw : JSON.stringify(raw) }, { role: "user", content: RETRY_HINTS[result.reason] }];
-        result = validateOutput(await llm(again, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 20000 : 12000 }), allowed, maxChars, heard);
+        const again = [...messages, { role: "assistant", content: typeof raw === "string" ? raw : JSON.stringify(raw) }, { role: "user", content: retryHint(kind, result.reason) }];
+        result = validateOutput(await llm(again, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 20000 : 12000 }), allowed, maxChars, heard, kind);
       }
       if (!result.ok) {
         logger?.warn?.("[driver-agent] rejected LLM output:", result.reason);
