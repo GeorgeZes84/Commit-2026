@@ -4,7 +4,7 @@ What has changed on `main`, newest first, one line per change. Maintained by han
 
 ## 2026-12-05
 
-- **Shorten the changelog to one line per change** (#TBD, @yorgossot): The changelog now has one short bullet per change so it can be scanned in a minute; the details stay in the pull requests.
+- **Shorten the changelog to one line per change** ([#44](https://github.com/GeorgeZes84/Commit-2026/pull/44), @yorgossot): The changelog now has one short bullet per change so it can be scanned in a minute; the details stay in the pull requests.
 - **Driver voice: pause between sentences, «SuiHub» said the Greek way** (direct push, @yorgossot): The driver's voice now pauses briefly between sentences, and «SuiHub» is spoken as «Σούι Χαμπ» so questions ending on it sound natural. Watch out: new optional env var `ELEVENLABS_SENTENCE_BREAK` sets the pause (default 0.4 s, `0` turns it off).
 - **Driver intro: one complaint, not a list** (direct push, @yorgossot): Kostas's pickup intro now picks one thing about the city instead of listing several problems in one run-on sentence; prompt wording only.
 - **Driver lines written for the ear** (direct push, @yorgossot): Kostas now speaks in short, one-thought sentences so the voice pauses and stresses properly; long solo stop lines are no longer cut off.
