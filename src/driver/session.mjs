@@ -17,7 +17,7 @@ export const MAX_MEMORY_STATE_CHARS = 24000;
 const KEEP_WHOLE = 4; // the newest transcript lines are never shortened
 const BEATS = new Set(["intro", "poi", "arrival"]);
 // A line ends with a question: Greek «;» (or ";", "?"), maybe followed by a closing quote or bracket.
-export const endsWithQuestion = (text) => /[;;?][»"'”’)]*\s*$/.test(String(text ?? ""));
+export const endsWithQuestion = (text) => /[;\u037E?][»"'”’)]*\s*$/.test(String(text ?? ""));
 
 // The start of `text` within `max` characters, cut after a sentence (or else a word), marked with «…».
 function shorten(text, max) {
@@ -227,8 +227,6 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
     get done() { return step >= steps.length - 1; },
     get history() { return history.map((h) => ({ ...h })); },
     // The transcript as the driver sees it (conversationSoFar), one tagged line per entry.
-    get transcript() { return transcript(); },
-    // Kept for older callers: the ride memory is now just the transcript (null before anything was said).
-    get rideMemory() { return history.length ? { transcript: transcript() } : null; }
+    get transcript() { return transcript(); }
   };
 }

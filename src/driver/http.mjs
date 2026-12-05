@@ -91,7 +91,8 @@ export function createDriverApi({ agent, speech = null, memory = true, secret = 
   const agentFor = (sel) => (sel?.seed != null ? Object.assign(Object.create(agent), { planStory: (input) => agent.planStory({ ...input, seed: sel.seed }) }) : agent);
   const sign = (data) => createHmac("sha256", secret).update(data).digest("base64url");
 
-  // v2: the snapshot carries the ride memory (passengerLog, said); older states are rejected cleanly.
+  // v2: the snapshot carries the ride's whole transcript (history); v2 states from before it (with passengerLog and
+  // said) still load. States of any other version are rejected cleanly.
   const encodeState = (id, r) => {
     const json = JSON.stringify({ v: 2, id, route: r.dest ? null : r.route, ...(r.dest ? { dest: r.dest } : {}), ...(r.stops != null ? { stops: r.stops } : {}), ...(r.sel ? { sel: r.sel } : {}), created: r.created, ...r.session.snapshot() });
     const data = deflateRawSync(Buffer.from(json, "utf8")).toString("base64url");

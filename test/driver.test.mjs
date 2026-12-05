@@ -372,7 +372,7 @@ test("the transcript keeps everything: canned fallback lines and risky passenger
     `[stop 1/1: ${stops[0].name}] Επιβάτης: Μου έκαναν κλοπή στο μετρό`
   ]);
   assert.ok(ride.transcript.includes(`[stop 1/1: ${stops[0].name}] Επιβάτης: Μου έκαναν κλοπή στο μετρό`));
-  assert.deepEqual(ride.rideMemory, { transcript: ride.transcript });
+  assert.equal("rideMemory" in ride, false); // the transcript is the only memory
 });
 
 test("the transcript survives snapshot → restore", async () => {
