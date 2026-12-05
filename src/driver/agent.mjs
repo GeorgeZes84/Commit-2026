@@ -32,8 +32,19 @@ function placeSummary(place) {
   };
 }
 
+// A passenger line as the model gets it: in a ride's transcript "[stop 2/4: Draxmi] Επιβάτης: ...", in the room
+// flow's recent lines "Επιβάτης: ...". The tag cannot contain "]", so a driver line never matches.
+const PASSENGER_LINE = /^(?:\[(?:intro|arrival|earlier|stop \d+\/\d+: [^\]\n]*)\] )?Επιβάτης: ([\s\S]*)$/;
+// Everything the passenger said that this call gets: the question and the passenger lines of the conversation.
+// Only this can let the driver repeat a risky word (validateOutput's `heard`); reviews and driver lines never do.
+export function passengerText(question, conversation = []) {
+  const lines = conversation.map((l) => (typeof l === "string" ? l.match(PASSENGER_LINE)?.[1] : null));
+  return [question, ...lines].filter(Boolean).join(" \n ");
+}
+
 // Parse + validate the model's JSON. Returns { ok, line } or { ok:false, reason }.
-export function validateOutput(raw, allowedIds, maxChars = MAX_LINE_CHARS) {
+// heard (optional, from passengerText): a risky word the passenger used may be repeated (see isRisky).
+export function validateOutput(raw, allowedIds, maxChars = MAX_LINE_CHARS, heard = "") {
   let obj;
   try {
     obj = typeof raw === "string" ? JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, "")) : raw;
@@ -52,7 +63,7 @@ export function validateOutput(raw, allowedIds, maxChars = MAX_LINE_CHARS) {
   const greek = (text.match(GREEK) || []).length;
   const latin = (text.match(LATIN) || []).length;
   if (greek < 10 || greek < latin * 2) return { ok: false, reason: "not-greek" };
-  if (isRisky(text)) return { ok: false, reason: "risky-content" };
+  if (isRisky(text, heard)) return { ok: false, reason: "risky-content" };
 
   const used = Array.isArray(obj.usedCommentIds) ? obj.usedCommentIds.map(String).filter((id) => allowedIds.has(id)) : [];
   let contextType = CONTEXT_TYPES.includes(obj.contextType) ? obj.contextType : used.length ? "mixed" : "fictional";
@@ -119,6 +130,9 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
 
     if (!complete) return fallback("mock");
 
+    // A ride sends its whole transcript; the room flow sends its last few lines as `recent`.
+    const conversation = (input.transcript ?? input.recent ?? []).map((r) => (typeof r === "string" ? r : r?.text)).filter(Boolean);
+    const heard = passengerText(question, conversation);
     const messages = [
       { role: "system", content: SYSTEM_PROMPT },
       {
@@ -131,8 +145,7 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
           destination: input.destination ?? null,
           customDestination: input.customDestination === true,
           story: input.story ?? null,
-          // A ride sends its whole transcript; the room flow sends its last few lines as `recent`.
-          conversation: (input.transcript ?? input.recent ?? []).map((r) => (typeof r === "string" ? r : r?.text)).filter(Boolean)
+          conversation
         })
       }
     ];
@@ -142,12 +155,12 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
       const maxChars = kind === "poi" ? MAX_STOP_CHARS : MAX_LINE_CHARS;
       const llm = kind === "answer" && completeFast ? completeFast : complete;
       const raw = await llm(messages, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 20000 : 12000 });
-      let result = validateOutput(raw, allowed, maxChars);
+      let result = validateOutput(raw, allowed, maxChars, heard);
       // One retry for fixable rejections, telling the model what was wrong.
       if (!result.ok && RETRY_HINTS[result.reason]) {
         logger?.warn?.("[driver-agent] retrying after:", result.reason);
         const again = [...messages, { role: "assistant", content: typeof raw === "string" ? raw : JSON.stringify(raw) }, { role: "user", content: RETRY_HINTS[result.reason] }];
-        result = validateOutput(await llm(again, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 20000 : 12000 }), allowed, maxChars);
+        result = validateOutput(await llm(again, { maxTokens: kind === "poi" ? 600 : 350, timeout: kind === "poi" ? 20000 : 12000 }), allowed, maxChars, heard);
       }
       if (!result.ok) {
         logger?.warn?.("[driver-agent] rejected LLM output:", result.reason);

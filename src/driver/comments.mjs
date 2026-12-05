@@ -25,9 +25,18 @@ const clean = (s, max) =>
     .trim()
     .slice(0, max);
 
-export const isRisky = (text) => {
-  const t = " " + String(text).toLowerCase() + " ";
-  return RISKY.some((w) => t.includes(w));
+const padded = (text) => " " + String(text).toLowerCase() + " ";
+const bare = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, ""); // without Greek accents and diaeresis
+// heard (optional): what the passenger said in this ride. A stem the passenger used there is not counted, so the
+// driver may repeat the passenger's own word («Κλέφτης εγώ;»); every other stem still is. The passenger may type
+// without accents or in capitals («ΚΛΕΦΤΗΣ», «κλεφτης»), so there the stem is also matched without accents, but only
+// stems of 4+ letters: «βία» without its accent is in «βιάζομαι». Without `heard`, exactly the plain check.
+export const isRisky = (text, heard = "") => {
+  const t = padded(text);
+  const h = heard ? padded(heard) : "";
+  const hBare = h && bare(h);
+  const echoed = (w) => h !== "" && (h.includes(w) || (bare(w).length >= 4 && hBare.includes(bare(w))));
+  return RISKY.some((w) => t.includes(w) && !echoed(w));
 };
 
 // Accepts: plain strings, curated picks {review_id, quote, hook, funny, stars},
