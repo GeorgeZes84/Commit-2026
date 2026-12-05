@@ -72,8 +72,8 @@ export async function makeRoute(destinationId){
  }catch{return fixture;}
 }
 // Driver dialogue is produced by the driver agent (src/driver/agent.mjs, workstream C).
-// The driver needs a strong model for natural Greek (stops, intro, arrival, story plan) and a fast one for
-// short replies to the passenger. DRIVER_MODEL / DRIVER_FAST_MODEL override them.
+// The driver uses gpt-6-luna: natural Greek and fast (~2 s per line; gpt-6.2-astra is a bit better but ~3x slower).
+// DRIVER_MODEL (story, stops) and DRIVER_FAST_MODEL (replies to the passenger) override it.
 // ElevenLabs request: Greek text; models that support language enforcement (v2.5 Turbo/Flash, v3) are told it is Greek.
 // The driver gets livelier settings than the ElevenLabs defaults (less monotone, more character);
 // ELEVENLABS_DRIVER_SETTINGS (JSON, e.g. {"stability":0.3,"style":0.5}) overrides them.
@@ -82,7 +82,7 @@ const driverSettings=()=>{let extra={};try{extra=JSON.parse(env.ELEVENLABS_DRIVE
 export const ttsText=text=>String(text??"").replace(/(?<=[\u0370-\u03FF\u1F00-\u1FFF][»"'”’)\]}›…]*)[;\u037E](?=[\s»"'”’)\]}›]|$)/g,"?");
 export const ttsBody=(text,role)=>{const model=env.ELEVENLABS_MODEL_ID||"eleven_multilingual_v2";return {text:ttsText(text),model_id:model,...(/_v2_5$|^eleven_v3/.test(model)?{language_code:"el"}:{}),...(role==="driver"?{voice_settings:driverSettings()}:{})};};
 export const driverAgent=createDriverAgent({
- complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-6.2-astra",timeoutMs:20000}),
+ complete:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_MODEL||"gpt-6-luna",timeoutMs:20000}),
  completeFast:openAIChat({apiKey:env.OPENAI_API_KEY,model:env.DRIVER_FAST_MODEL||"gpt-6-luna",timeoutMs:12000}),
  logger:console});
 export function fallbackLine(kind,room){return fallbackText(kind,{placeName:kind==="poi"?room?.route?.pois?.[room.index]?.name:null,seed:room?.index??0});}

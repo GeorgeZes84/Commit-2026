@@ -102,7 +102,7 @@ curl -s $B/<rideId>/lines/<lineId>/audio -o line.mp3
 
 | Variable | Default | What it does |
 |---|---|---|
-| `DRIVER_MODEL` | `gpt-6.2-astra` | Writes the story plan, intro, stops and arrival (best natural Greek, ~6 s per stop). |
+| `DRIVER_MODEL` | `gpt-6-luna` | Writes the story plan, intro, stops and arrival (~2 s per stop, ~6 s to start). `gpt-6.2-astra` has slightly richer Greek but is ~3x slower. |
 | `DRIVER_FAST_MODEL` | `gpt-6-luna` | Writes the short replies to the passenger (~1.5 s), so the conversation stays quick. |
 | `ELEVENLABS_DRIVER_VOICE_ID` | none | The driver's voice. Pick a **native Greek** voice (ElevenLabs Voice Library → Language: Greek) for a real Greek accent. |
 | `ELEVENLABS_MODEL_ID` | `eleven_multilingual_v2` | `eleven_v3` is the most expressive; `eleven_flash_v2_5` is the fastest. v2.5 and v3 are also told the text is Greek (`language_code: el`). |
