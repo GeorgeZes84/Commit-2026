@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { createDriverAgent, validateOutput, speakability } from "../src/driver/agent.mjs";
+import { createDriverAgent, validateOutput } from "../src/driver/agent.mjs";
 import { selectComments } from "../src/driver/comments.mjs";
 
 const places = JSON.parse(readFileSync(new URL("./fixtures/driver_places.json", import.meta.url), "utf8")).places;
@@ -478,39 +478,6 @@ test("worst-case ride (4 stops, 10 max-length questions, max-length lines) keeps
   assert.equal(last.passengerLog.length, 10);
 });
 
-test("speakability flags comma-spliced sentences and digits, not address or filler commas", async () => {
-  const { fallbackText } = await import("../src/driver/fallback.mjs");
-  const spliced = "Καλώς τον, αρχηγέ, Σύνταγμα πάμε. Άνω κάτω η Αθήνα, τον έναν δρόμο τον σκάβουν, στον άλλον κάθονται όλοι και περιμένουν, θα δεις μέχρι να φτάσουμε. Εσύ τι έκανες στο Σούι Χαμπ;";
-  assert.equal(speakability(spliced).length, 1);
-  assert.match(speakability(spliced)[0], /^run-on: Άνω κάτω/);
-  assert.deepEqual(speakability("Ως εδώ το ρολόι γράφει 15€."), ["digits"]);
-  for (const ok of [
-    "Καλώς τον, αρχηγέ! Πάμε Σύνταγμα. Άσ' τα, η Αθήνα έχει γίνει άνω κάτω. Τον έναν δρόμο τον σκάβουν. Στον άλλον δεν κουνιέται φύλλο. Θα το δεις μέχρι να φτάσουμε. Εσύ, τι έκανες σήμερα στο SuiHub;",
-    "Μα το ξέρω τι λέει το GPS, φιλαράκο. Το GPS, όμως, ταξί στην Αθήνα δεν έχει οδηγήσει ποτέ.",
-    "Ο γαμπρός μου πήρε ηλεκτρικό πατίνι. Πρώτη μέρα, πρώτη στροφή... κάτω! Μέσα στη λεωφορειολωρίδα, ρε συ."
-  ]) assert.deepEqual(speakability(ok), [], ok);
-  for (const kind of ["intro", "poi", "answer", "arrival"])
-    for (let seed = 0; seed < 3; seed++)
-      for (const placeName of [undefined, "Μπαρ"]) assert.deepEqual(speakability(fallbackText(kind, { placeName, seed })), [], kind + seed);
-  // Soft: a hard-to-say line is still valid.
-  const r = validateOutput({ text: spliced, contextType: "fictional", usedCommentIds: [] }, new Set());
-  assert.equal(r.ok, true);
-  assert.equal(r.hardToSay.length, 1);
-});
-
-test("a run-on line is returned as-is after one LLM call (speakability never triggers a retry)", async () => {
-  const spliced = { text: "Βλέπεις εκεί; Ο κόσμος περιμένει, η ουρά δεν κουνιέται, ο ταμίας μιλάει στο τηλέφωνο, εγώ γυρνάω άδειος.", contextType: "fictional", usedCommentIds: [] };
-  assert.ok(speakability(spliced.text).length > 0);
-  for (const kind of ["intro", "poi", "answer", "arrival"]) {
-    let calls = 0;
-    const agent = createDriverAgent({ complete: async () => { calls++; return JSON.stringify(spliced); } });
-    const line = await agent.generate({ kind, question: "Τι λες;" });
-    assert.equal(calls, 1, kind);
-    assert.equal(line.source, "llm");
-    assert.ok(line.text.startsWith(spliced.text), kind); // arrival gets the goodbye appended
-  }
-});
-
 // Scripted LLM for the "ask only sometimes" tests: a plan for the plan call, then a line that ends with a question or not.
 // mode "obey": asks when the task says END with a question; "always" / "never": ignores the instruction.
 function questionLLM(calls, stops, mode = "obey") {
@@ -524,7 +491,9 @@ function questionLLM(calls, stops, mode = "obey") {
     return JSON.stringify({ text, contextType: "fictional", usedCommentIds: [] });
   };
 }
-const askedAtStops = (calls) => calls.filter((p) => p.kind === "poi").map((p) => p.story.askPassenger);
+// What the session told the driver at a stop: the decision reaches the model only as task text.
+const toldToAsk = (p) => /END with one short, natural question/.test(p.task);
+const askedAtStops = (calls) => calls.filter((p) => p.kind === "poi").map(toldToAsk);
 
 test("endsWithQuestion: Greek ; (also before a closing quote), Greek question mark and ?; not ; in the middle", async () => {
   const { endsWithQuestion } = await import("../src/driver/session.mjs");
@@ -547,7 +516,7 @@ test("the driver asks in the intro and at every second stop, never at two stops 
   assert.doesNotMatch(calls[2].task, /Do not end with a question/);
   await ride.next();
   assert.equal(calls.at(-1).kind, "arrival");
-  assert.equal("askPassenger" in calls.at(-1).story, false);
+  for (const p of calls) assert.equal("askPassenger" in (p.story ?? {}), false, p.kind); // never sent as a story field
 });
 
 test("asking follows what was actually said, so a model that ignores the instruction does not get stuck", async () => {
@@ -578,7 +547,7 @@ test("after a fallback line without a question the next stop asks", async () => 
   assert.doesNotMatch(intro.text, /;$/);
   const stop1 = await ride.next();
   assert.notEqual(stop1.source, "llm");
-  assert.ok(calls.filter((p) => p.kind === "poi").every((p) => p.story.askPassenger === true));
+  assert.ok(calls.filter((p) => p.kind === "poi").every(toldToAsk));
   await ride.next();
   assert.equal(askedAtStops(calls).at(-1), !/;$/.test(stop1.text));
 });
@@ -595,7 +564,7 @@ test("whether the last beat asked survives snapshot → restore", async () => {
     const calls = [];
     const again = createRideSession({ agent: createDriverAgent({ complete: questionLLM(calls, places) }), places, destination: "Βουλή", state });
     await again.next();
-    assert.equal(calls.at(-1).story.askPassenger, expected, "after " + stopsBefore + " stops");
+    assert.equal(toldToAsk(calls.at(-1)), expected, "after " + stopsBefore + " stops");
   }
   // A state saved before this change has no lastBeatAsked: the next stop asks.
   const ride = createRideSession({ agent: createDriverAgent({ complete: questionLLM([], places) }), places, destination: "Βουλή" });
@@ -603,7 +572,7 @@ test("whether the last beat asked survives snapshot → restore", async () => {
   const { lastBeatAsked, ...old } = ride.snapshot();
   const calls = [];
   await createRideSession({ agent: createDriverAgent({ complete: questionLLM(calls, places) }), places, destination: "Βουλή", state: old }).next();
-  assert.equal(calls.at(-1).story.askPassenger, true);
+  assert.equal(toldToAsk(calls.at(-1)), true);
 });
 
 test("buildUserMessage: a stop asks or ends on the punchline as the session decides; intro, answer and arrival are unchanged", async () => {
@@ -624,4 +593,7 @@ test("buildUserMessage: a stop asks or ends on the punchline as the session deci
   }
   assert.match(task({ kind: "answer" }), /if your last line ended with a question/);
   assert.match(task({ kind: "arrival" }), /five stars as a request, not a question/);
+  // The flag is not repeated in the story the model sees; the rest of the story is kept.
+  assert.deepEqual(payloadOf(buildUserMessage({ kind: "poi", story: { askPassenger: false, premise: "x" } })).story, { premise: "x" });
+  assert.equal(payloadOf(buildUserMessage({ kind: "poi" })).story, null);
 });

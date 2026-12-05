@@ -79,7 +79,7 @@ export async function makeRoute(destinationId){
 // ELEVENLABS_DRIVER_SETTINGS (JSON, e.g. {"stability":0.3,"style":0.5}) overrides them.
 const driverSettings=()=>{let extra={};try{extra=JSON.parse(env.ELEVENLABS_DRIVER_SETTINGS||"{}");}catch{/* keep defaults */}return {stability:0.4,similarity_boost:0.8,style:0.35,use_speaker_boost:true,...extra};};
 // Greek writes "?" as ";" but ElevenLabs reads it as a semicolon (no rising tone), so a ";" ending a Greek question becomes "?" for TTS only.
-// Same length; nothing maps the alignment onto line.text (public/kostas.mjs reads alignment.characters), it is kept for future caption sync.
+// One character for one, so the length is kept; ttsBody's respelling and breaks change it, and nothing maps the alignment back onto line.text.
 const GREEK_Q=/(?<=[\u0370-\u03FF\u1F00-\u1FFF][»"'”’)\]}›…]*)[;\u037E](?=[\s»"'”’)\]}›]|$)/g;
 export const ttsText=text=>String(text??"").replace(GREEK_Q,"?");
 // Names the Greek voice should say the Greek way, in the request only; captions keep the Latin spelling. A question ending on one

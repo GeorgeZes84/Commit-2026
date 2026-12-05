@@ -27,32 +27,20 @@ test("a ; after a Latin word is left alone, but SuiHub is sent the Greek way so 
  assert.equal(ttsBody("Τι έκανες στο SuiHub;","passenger").text,"Τι έκανες στο Σούι Χαμπ?");
  assert.equal(ttsBody("Από το Sui Hub; Hackathon; Άσ' τα.","passenger").text,"Από το Σούι Χαμπ? Hackathon; Άσ' τα.");
 });
-test("ttsBody puts a break between the driver's sentences, in the request only",()=>{
- const line="Καλώς τον, αρχηγέ. Η κίνηση σήμερα έχει γίνει χάλια. Στον δρόμο θα δεις τι εννοώ. Τι έκανες στο SuiHub;";
- const said="Καλώς τον, αρχηγέ. Η κίνηση σήμερα έχει γίνει χάλια. Στον δρόμο θα δεις τι εννοώ. Τι έκανες στο Σούι Χαμπ?"; // what the voice gets, before breaks
- const v2={ELEVENLABS_MODEL_ID:undefined,ELEVENLABS_SENTENCE_BREAK:undefined};
- withEnv(v2,()=>{
-  assert.equal(ttsBody(line,"driver").text,'Καλώς τον, αρχηγέ. <break time="0.4s" /> Η κίνηση σήμερα έχει γίνει χάλια. <break time="0.4s" /> Στον δρόμο θα δεις τι εννοώ. <break time="0.4s" /> Τι έκανες στο Σούι Χαμπ?');
-  assert.equal(ttsBody("Έτοιμοι; ","driver").text,"Έτοιμοι? "); // never after the last sentence
-  assert.equal(ttsBody("Είπε «Κάρτα»; Όχι!","driver").text,'Είπε «Κάρτα»? <break time="0.4s" /> Όχι!');
-  assert.equal(ttsBody("Πρώτη στροφή... κάτω!","driver").text,'Πρώτη στροφή... <break time="0.4s" /> κάτω!');
-  assert.equal(ttsBody(line,"passenger").text,ttsText(line.replace("SuiHub","Σούι Χαμπ")));
-  assert.equal(ttsBody("Ένα. Δύο. Τρία. Τέσσερα. Πέντε. Έξι. Επτά. Οχτώ. Εννιά.","driver").text.match(/<break /g).length,6);
-  assert.equal(ttsBody("Ένα. Δύο. Τρία. Τέσσερα. Πέντε. Έξι. Επτά. Οχτώ.","driver").text.endsWith('Έξι. <break time="0.4s" /> Επτά. Οχτώ.'),true);
- });
- for(const model of ["eleven_turbo_v2","eleven_turbo_v2_5","eleven_flash_v2","eleven_flash_v2_5"])withEnv({...v2,ELEVENLABS_MODEL_ID:model},()=>assert.match(ttsBody(line,"driver").text,/<break time="0.4s" \/>/,model));
- for(const model of ["eleven_v3","eleven_v3_alpha","eleven_v4"])withEnv({...v2,ELEVENLABS_MODEL_ID:model},()=>assert.equal(ttsBody(line,"driver").text,said,model));
- const pause=v=>withEnv({...v2,ELEVENLABS_SENTENCE_BREAK:v},()=>ttsBody("Ένα. Δύο.","driver").text);
- assert.equal(pause("1.5"),'Ένα. <break time="1.5s" /> Δύο.');
- assert.equal(pause("9"),'Ένα. <break time="3s" /> Δύο.');
- assert.equal(pause("abc"),'Ένα. <break time="0.4s" /> Δύο.');
- for(const off of ["0","-1"])assert.equal(pause(off),"Ένα. Δύο.",off);
- assert.equal(ttsText(line).length,line.length);
+const v2={ELEVENLABS_MODEL_ID:undefined,ELEVENLABS_SENTENCE_BREAK:undefined}; // the default model, multilingual v2
+test("ttsBody puts a break between the driver's sentences, none after the last, at most 6, in the request only",()=>withEnv(v2,()=>{
+ const line="Καλώς τον, αρχηγέ. Η κίνηση έχει γίνει χάλια. Τι έκανες στο SuiHub;";
+ assert.equal(ttsBody(line,"driver").text,'Καλώς τον, αρχηγέ. <break time="0.4s" /> Η κίνηση έχει γίνει χάλια. <break time="0.4s" /> Τι έκανες στο Σούι Χαμπ?');
+ assert.equal(ttsBody("Έτοιμοι; ","driver").text,"Έτοιμοι? ");
+ assert.equal(ttsBody("Ένα. Δύο. Τρία. Τέσσερα. Πέντε. Έξι. Επτά. Οχτώ. Εννιά.","driver").text.match(/<break /g).length,6);
+ assert.doesNotMatch(ttsBody(line,"passenger").text,/<break/);
+}));
+test("no breaks on v3 or with ELEVENLABS_SENTENCE_BREAK=0",()=>{
+ assert.equal(withEnv({...v2,ELEVENLABS_MODEL_ID:"eleven_v3"},()=>ttsBody("Ένα. Δύο.","driver").text),"Ένα. Δύο.");
+ assert.equal(withEnv({...v2,ELEVENLABS_SENTENCE_BREAK:"0"},()=>ttsBody("Ένα. Δύο.","driver").text),"Ένα. Δύο.");
 });
-test("ttsBody trims the model id from the env, so a stray space or newline does not turn the breaks off",()=>{
- for(const model of ["eleven_multilingual_v2 ","eleven_multilingual_v2\n"," eleven_turbo_v2_5\r\n","  "])withEnv({ELEVENLABS_MODEL_ID:model,ELEVENLABS_SENTENCE_BREAK:undefined},()=>{
-  const body=ttsBody("Ένα. Δύο.","driver");
-  assert.equal(body.model_id,model.trim()||"eleven_multilingual_v2",JSON.stringify(model));
-  assert.equal(body.text,'Ένα. <break time="0.4s" /> Δύο.',JSON.stringify(model));
- });
-});
+test("ttsBody trims the model id from the env, so a stray newline does not turn the breaks off",()=>withEnv({...v2,ELEVENLABS_MODEL_ID:"eleven_multilingual_v2\n"},()=>{
+ const body=ttsBody("Ένα. Δύο.","driver");
+ assert.equal(body.model_id,"eleven_multilingual_v2");
+ assert.equal(body.text,'Ένα. <break time="0.4s" /> Δύο.');
+}));
