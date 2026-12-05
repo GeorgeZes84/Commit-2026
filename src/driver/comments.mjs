@@ -26,7 +26,7 @@ const clean = (s, max) =>
     .slice(0, max);
 
 const padded = (text) => " " + String(text).toLowerCase() + " ";
-const bare = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, ""); // without Greek accents and diaeresis
+const bare = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); // without Greek accents and diaeresis
 // heard (optional): what the passenger said in this ride. A stem the passenger used there is not counted, so the
 // driver may repeat the passenger's own word («Κλέφτης εγώ;»); every other stem still is. The passenger may type
 // without accents or in capitals («ΚΛΕΦΤΗΣ», «κλεφτης»), so there the stem is also matched without accents, but only
