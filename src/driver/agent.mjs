@@ -16,7 +16,7 @@ const MAX_QUESTION_CHARS = 180;
 const PLAN_COMMENTS = 5; // comments per place the planner chooses from
 // "Κάποιος μου είπε..." is the phrasing the persona asks for; the older review wordings are still accepted as attributed.
 const ATTRIBUTION = /μου (είπ|ειπ|'πε|λέγαν|λεγαν)|κριτικ|έγραψ|γράφ|σχόλι|πελάτ|λέει (ένας|μια|κάποι)|λένε|στο ίντερνετ|στο google/i;
-const GREEK = /[Ͱ-Ͽἀ-῿]/g;
+const GREEK = /[\u0370-\u03ff\u1f00-\u1fff]/g;
 const LATIN = /[a-z]/gi;
 
 let counter = 0;

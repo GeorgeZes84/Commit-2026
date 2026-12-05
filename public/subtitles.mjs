@@ -5,7 +5,7 @@
 const CAPTION_IDS = ["caption", "passengerCaption"];
 const DEBOUNCE_MS = 150;
 const MAX_CHARS = 600;
-const GREEK = /[Ͱ-Ͽἀ-῿]/;
+const GREEK = /[\u0370-\u03ff\u1f00-\u1fff]/;
 
 const enabled = new URLSearchParams(location.search).get("subs") !== "0";
 const cache = new Map();     // Greek text -> English
