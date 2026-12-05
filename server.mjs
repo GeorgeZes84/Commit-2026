@@ -59,7 +59,7 @@ const server=http.createServer(async(req,res)=>{
    const name=normalized(input.name,30)||"Οικοδεσπότης";
    creating++;
    try{
-    const route=await makeRoute(input.destination!=null?(typeof input.destination==="object"?input.destination:null):(typeof input.destinationId==="string"?input.destinationId:null),{stops:input.stops});
+    const route=await makeRoute(input.destination!=null?(typeof input.destination==="object"?input.destination:null):(typeof input.destinationId==="string"?input.destinationId:null),{stops:input.stops,seed:input.seed,avoid:input.avoid});
     const session=claimSession(activeCodes());
     const member=token();
     const r=new Room(session.code,member,route);
