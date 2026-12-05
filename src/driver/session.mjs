@@ -4,18 +4,29 @@
 // 2. next(): tells the next part of the story at the next stop, using that stop's chosen comment.
 // 3. ask(text): the passenger interrupts; the driver answers knowing the story and where he is,
 //    steers back to it, and the next stop picks the thread back up.
+// Memory: the ride's transcript (`history`): every line of the driver and the passenger, in order, untruncated, each
+// with the step of the ride it was said at. Every call after the intro gets all of it, and snapshot() carries all of it.
 // UI-agnostic: used by the terminal chat (scripts/driver-chat.mjs) and the HTTP API (src/driver/http.mjs).
 
-import { isRisky } from "./comments.mjs";
+import { deflateRawSync } from "node:zlib";
 
-export const MAX_RECENT = 8; // full lines the driver sees as conversationSoFar
-const MAX_SAVED = 12; // history entries kept in a snapshot
-// Ride memory, kept for the whole ride (and in the snapshot) so the driver can call back to it:
-const MAX_REPLY_CHARS = 120; // driver reply kept next to each passenger line
-const MAX_LOG_CHARS = 4000; // passengerLog budget: oldest replies go first, then oldest passenger lines are shortened
-const MAX_SAID_CHARS = 80; // start of each stop line, so the next stops do not repeat its person/wording
+// Safety valve for the signed state (src/driver/http.mjs rejects tokens over 30000 characters): when the plan and the
+// transcript, deflated and in base64, pass this budget, the least valuable text is shortened first. A worst-case
+// ten-stop ride stays far below it (see test/driver-transcript.test.mjs), so in practice it never triggers.
+export const MAX_MEMORY_STATE_CHARS = 24000;
+const KEEP_WHOLE = 4; // the newest transcript lines are never shortened
+const BEATS = new Set(["intro", "poi", "arrival"]);
 // A line ends with a question: Greek «;» (or ";", "?"), maybe followed by a closing quote or bracket.
-export const endsWithQuestion = (text) => /[;\u037E?][»"'”’)]*\s*$/.test(String(text ?? ""));
+export const endsWithQuestion = (text) => /[;;?][»"'”’)]*\s*$/.test(String(text ?? ""));
+
+// The start of `text` within `max` characters, cut after a sentence (or else a word), marked with «…».
+function shorten(text, max) {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  const sentence = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! "), cut.lastIndexOf("; "));
+  const end = sentence >= max / 3 ? sentence + 1 : cut.lastIndexOf(" ") >= max / 3 ? cut.lastIndexOf(" ") : cut.length;
+  return cut.slice(0, end).trim() + "…";
+}
 
 // stops: how many of the places to stop and talk at (the plan picks the funniest); default all.
 export function createRideSession({ agent, places: allPlaces = [], destination = null, state = null, stops = null, customDestination = false }) {
@@ -37,9 +48,10 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
   let step = -1;
   let plan = null;
   let interrupted = false; // passenger spoke since the last story beat
-  let history = []; // { speaker: "driver" | "passenger", text, kind, id? }
-  let passengerLog = []; // { passenger, driver? }: everything the passenger said, with the driver's reply
-  let said = []; // said[n - 1]: start of the line spoken at stop n (LLM lines only)
+  // The transcript: { speaker: "driver" | "passenger", text, kind, id?, step }. kind: intro | poi | arrival (story
+  // beats), question (the passenger), answer (the driver's reply). step: the ride step it was said at (null: unknown,
+  // only for lines recovered from an older state).
+  let history = [];
   // Whether the last intro/stop line actually ended with a question. The intro always asks; a stop asks only when
   // the beat before it did not, so never two in a row. Set from the spoken text, so a fallback line or a model
   // that ignored the instruction cannot lock the ride into always or never asking.
@@ -50,26 +62,75 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
     setPlaces(planned(plan));
     step = Math.max(-1, Math.min(steps.length - 1, Number.isInteger(state.step) ? state.step : -1));
     interrupted = Boolean(state.interrupted);
-    history = Array.isArray(state.history) ? state.history.slice(-MAX_SAVED) : [];
-    passengerLog = Array.isArray(state.passengerLog) ? state.passengerLog.filter((e) => typeof e?.passenger === "string") : [];
-    said = Array.isArray(state.said) ? state.said.map((t) => (typeof t === "string" ? t : null)) : [];
+    const saved = (Array.isArray(state.history) ? state.history : []).filter((h) => typeof h?.text === "string" && (h.speaker === "driver" || h.speaker === "passenger"));
+    // States from before the transcript (they have passengerLog and said) kept only their last 12 lines.
+    history = Array.isArray(state.passengerLog) || Array.isArray(state.said)
+      ? fromOldState(saved, state)
+      : saved.map((h) => ({ ...h, step: Number.isInteger(h.step) && h.step >= 0 && h.step <= step ? h.step : null }));
     lastBeatAsked = Boolean(state.lastBeatAsked);
   }
 
+  // An older state: its last lines get their steps by counting the story beats back from `step`, and the lines it
+  // had already lost are rebuilt from its lossy memory: the start of each stop line (said) and what the passenger
+  // said with the start of the reply (passengerLog). Where those were said is unknown, so they come first.
+  function fromOldState(saved, old) {
+    let at = step;
+    const tail = [];
+    for (let k = saved.length - 1; k >= 0; k--) {
+      const { speaker, text, kind, id } = saved[k];
+      tail.unshift({ speaker, text, kind, ...(id ? { id } : {}), step: at >= 0 ? at : null });
+      if (BEATS.has(kind)) at--;
+    }
+    const cut = (t, max) => (t.length >= max ? t + "…" : t);
+    const earlier = [];
+    (Array.isArray(old.said) ? old.said : []).forEach((t, n) => {
+      if (typeof t === "string" && t && n + 1 <= step && !tail.some((h) => h.kind === "poi" && h.step === n + 1))
+        earlier.push({ speaker: "driver", text: cut(t, 80), kind: "poi", step: n + 1 });
+    });
+    const heard = new Set(tail.filter((h) => h.speaker === "passenger").map((h) => h.text));
+    for (const e of Array.isArray(old.passengerLog) ? old.passengerLog : []) {
+      if (typeof e?.passenger !== "string" || heard.has(e.passenger)) continue;
+      earlier.push({ speaker: "passenger", text: e.passenger, kind: "question", step: null });
+      if (typeof e.driver === "string" && e.driver) earlier.push({ speaker: "driver", text: cut(e.driver, 120), kind: "answer", step: null });
+    }
+    return [...earlier, ...tail];
+  }
+
+  // Keeps the plan and the transcript within MAX_MEMORY_STATE_CHARS once deflated (as http.mjs encodes the state).
+  // Least valuable first: the oldest stop lines, then the driver's other old lines, then the passenger's, each cut to
+  // its start; only then the oldest lines go. The newest KEEP_WHOLE lines are never touched.
+  const memorySize = () => Math.ceil((deflateRawSync(Buffer.from(JSON.stringify({ plan, history }), "utf8")).length * 4) / 3);
+  function fit() {
+    if (memorySize() <= MAX_MEMORY_STATE_CHARS) return;
+    const rounds = [
+      [(h) => h.kind === "poi", 160],
+      [(h) => h.speaker === "driver", 160],
+      [(h) => h.speaker === "driver", 60],
+      [(h) => h.speaker === "passenger", 60]
+    ];
+    for (const [which, max] of rounds) {
+      for (let k = 0; k < history.length - KEEP_WHOLE; k++) {
+        const h = history[k];
+        if (!which(h) || h.text.length <= max) continue;
+        h.text = shorten(h.text, max);
+        if (memorySize() <= MAX_MEMORY_STATE_CHARS) return;
+      }
+    }
+    while (history.length > KEEP_WHOLE && memorySize() > MAX_MEMORY_STATE_CHARS) history.shift();
+  }
+
   const remember = (speaker, text, kind, id) => {
-    history.push(id ? { speaker, text, kind, id } : { speaker, text, kind });
-    if (history.length > 60) history.shift();
+    history.push({ speaker, text, kind, ...(id ? { id } : {}), step });
+    fit();
   };
-  const recent = () =>
-    history.slice(-MAX_RECENT).map((h) => (h.speaker === "passenger" ? "Επιβάτης: " : "Οδηγός: ") + h.text);
-  const logChars = () => passengerLog.reduce((n, e) => n + e.passenger.length + (e.driver?.length ?? 0), 0);
-  const logPassenger = (text, line) => {
-    if (isRisky(text)) return;
-    passengerLog.push(line.source === "llm" ? { passenger: text, driver: line.text.slice(0, MAX_REPLY_CHARS) } : { passenger: text });
-    for (let i = 0; logChars() > MAX_LOG_CHARS && i < passengerLog.length; i++) delete passengerLog[i].driver;
-    for (let i = 0; logChars() > MAX_LOG_CHARS && i < passengerLog.length; i++) passengerLog[i].passenger = passengerLog[i].passenger.slice(0, 40);
-    while (logChars() > MAX_LOG_CHARS) passengerLog.shift();
+  // Where in the ride a line was said, as the driver sees it: "[stop 2/4: Draxmi] Επιβάτης: ...".
+  const where = (at) => {
+    const s = Number.isInteger(at) ? steps[at] : null;
+    if (!s) return "earlier";
+    return s.kind === "poi" ? `stop ${at}/${places.length}: ${s.place.name}` : s.kind;
   };
+  const transcript = () =>
+    history.map((h) => `[${where(h.step)}${h.kind === "answer" ? ", answer" : ""}] ${h.speaker === "passenger" ? "Επιβάτης" : "Οδηγός"}: ${h.text}`);
   const commentsOf = (place) => (place?.picks?.length ? place.picks : place?.comments ?? place?.reviews ?? []);
   const stopNumber = (i) => i; // steps[0] is the intro, so step i is stop i
   const planFor = (i) => plan?.stops?.[stopNumber(i) - 1] ?? null;
@@ -78,18 +139,6 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
     for (let i = step; i >= 0; i--) if (steps[i].kind === "poi") return i;
     return -1;
   };
-
-  // What happened earlier in the ride; null while there is nothing yet (so the intro does not invent history).
-  function rideMemory() {
-    const stopsCovered = [];
-    for (let i = 1; i <= step && i < steps.length; i++) {
-      if (steps[i].kind !== "poi") continue;
-      const angle = planFor(i)?.angle, start = said[stopNumber(i) - 1];
-      stopsCovered.push({ name: steps[i].place.name, ...(angle ? { angle } : {}), ...(start ? { said: start } : {}) });
-    }
-    if (!passengerLog.length && !stopsCovered.length) return null;
-    return { ...(passengerLog.length ? { passengerLog } : {}), ...(stopsCovered.length ? { stopsCovered } : {}) };
-  }
 
   // What the driver knows about his own story at this point of the ride.
   function storyContext(i, extra = {}) {
@@ -117,14 +166,12 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
         ...(interrupted && s.kind !== "intro" ? { resumeAfterInterruption: true } : {}),
         ...(s.kind === "poi" ? { askPassenger: !lastBeatAsked } : {})
       }),
-      rideMemory: rideMemory(),
-      recent: recent(),
+      transcript: transcript(),
       seed: i
     });
     step = i;
     interrupted = false;
     if (s.kind === "intro" || s.kind === "poi") lastBeatAsked = endsWithQuestion(line.text);
-    if (s.kind === "poi" && line.source === "llm") said[stopNumber(i) - 1] = line.text.slice(0, MAX_SAID_CHARS);
     remember("driver", line.text, s.kind, line.id);
     return {
       ...line,
@@ -161,26 +208,27 @@ export function createRideSession({ agent, places: allPlaces = [], destination =
         destination,
         customDestination,
         story: storyContext(Math.max(step, 0)),
-        rideMemory: rideMemory(),
-        recent: recent(),
+        transcript: transcript(),
         seed: history.length
       });
       interrupted = true;
-      logPassenger(text, line);
       remember("driver", line.text, "answer", line.id);
       return line;
     },
 
     // Everything needed to continue this ride later with createRideSession({ ..., state }).
     snapshot() {
-      return { step, plan, interrupted, history: history.slice(-MAX_SAVED), passengerLog, said, lastBeatAsked };
+      return { step, plan, interrupted, history: history.map((h) => ({ ...h })), lastBeatAsked };
     },
 
     get plan() { return plan; },
     get place() { const i = currentIndex(); return i >= 0 ? steps[i].place : null; },
     get position() { return { step, of: steps.length - 1, kind: steps[step]?.kind ?? null }; },
     get done() { return step >= steps.length - 1; },
-    get history() { return history.slice(); },
-    get rideMemory() { return rideMemory(); }
+    get history() { return history.map((h) => ({ ...h })); },
+    // The transcript as the driver sees it (conversationSoFar), one tagged line per entry.
+    get transcript() { return transcript(); },
+    // Kept for older callers: the ride memory is now just the transcript (null before anything was said).
+    get rideMemory() { return history.length ? { transcript: transcript() } : null; }
   };
 }

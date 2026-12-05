@@ -9,7 +9,6 @@
 import { SYSTEM_PROMPT, MAX_LINE_CHARS, MAX_STOP_CHARS, buildUserMessage, STORY_INSTRUCTIONS, buildStoryMessage, PLAN_INSTRUCTIONS, buildPlanMessage } from "./persona.mjs";
 import { selectComments, isRisky } from "./comments.mjs";
 import { fallbackText } from "./fallback.mjs";
-import { MAX_RECENT } from "./session.mjs";
 
 export const KINDS = ["intro", "poi", "answer", "arrival"];
 const CONTEXT_TYPES = ["fictional", "sourced", "mixed"];
@@ -132,8 +131,8 @@ export function createDriverAgent({ complete = null, completeFast = null, logger
           destination: input.destination ?? null,
           customDestination: input.customDestination === true,
           story: input.story ?? null,
-          rideMemory: input.rideMemory ?? null,
-          recent: (input.recent ?? []).slice(-MAX_RECENT).map((r) => (typeof r === "string" ? r : r?.text)).filter(Boolean)
+          // A ride sends its whole transcript; the room flow sends its last few lines as `recent`.
+          conversation: (input.transcript ?? input.recent ?? []).map((r) => (typeof r === "string" ? r : r?.text)).filter(Boolean)
         })
       }
     ];
