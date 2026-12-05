@@ -12,11 +12,11 @@ Node.js 22 app using ES modules. `README.md` is the team handoff and
 This applies to every merge or direct push to `main`, by a human or an agent. Do
 it in the same pull request, not afterwards.
 
-1. Add an entry at the top of `CHANGELOG.md`, under today's date, in the format
-   of the existing entries: the title and PR number, who made the change (GitHub
-   login), and what changed and why, in plain language for a teammate who has not
-   seen the PR. Mention anything to watch out for: new env vars, schema or data
-   changes, behaviour changes.
+1. Add one bullet at the top of `CHANGELOG.md`, under today's date, in the
+   format of the existing bullets (title, PR link, GitHub login) with one
+   sentence on what changed. Add a `Watch out:` sentence only for something a
+   teammate could trip over. Details belong in the pull request description,
+   not the changelog.
 2. Update the docs the change affects. If none are affected, leave them alone.
    - `README.md`: team handoff, product plan, contracts, review data overview.
    - `docs/BUILD.md`: setup, providers, demo protocol, Vercel deployment.
